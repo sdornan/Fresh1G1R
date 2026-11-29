@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation</name>
-		<description>Sony - PlayStation - Datfile (10986) (2026-11-28 02-42-08)</description>
-		<version>2026-11-28 02-42-08</version>
-		<date>2026-11-28 02-42-08</date>
+		<description>Sony - PlayStation - Datfile (10986) (2026-11-29 03-47-26)</description>
+		<version>2026-11-29 03-47-26</version>
+		<date>2026-11-29 03-47-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -52709,19 +52709,26 @@
 		<rom name="Legaia Densetsu (Japan).cue" size="89" crc="d9ca6371" md5="1f1408e7ffc56fa295eaf7eb2e4deb24" sha1="7d6ac20600fb8e57c36a0b33d37d78d295501e74"/>
 		<rom name="Legaia Densetsu (Japan).bin" size="467443536" crc="4f55792e" md5="e6cb8e42797aea85c0771044db12d575" sha1="49440bc2b060fe54079253f8e309abd54100278a"/>
 	</game>
-	<game name="Legaia Densetsu (Japan) (Demo 1)" id="80032">
+	<game name="Legaia Densetsu (Japan) (Taikenban 1)" id="36846">
 		<category>Demos</category>
-		<serial>PCPX 96130</serial>
-		<description>Legaia Densetsu (Japan) (Demo 1)</description>
-		<rom name="Legaia Densetsu (Japan) (Demo 1).cue" size="98" crc="a536713d" md5="becc954fd5cd2b860b450f77fdd9f599" sha1="5456f28999e88d3a559db45c18d227e33181608d"/>
-		<rom name="Legaia Densetsu (Japan) (Demo 1).bin" size="111578880" crc="6db77481" md5="b44d13950b808bfc922b7dd7c9650d4c" sha1="8fdb26a8a7315e93c0e14213db119f57d736cf71"/>
+		<serial>PAPX 90040, PCPX 96127</serial>
+		<description>Legaia Densetsu (Japan) (Taikenban 1)</description>
+		<rom name="Legaia Densetsu (Japan) (Taikenban 1).cue" size="103" crc="1abb9036" md5="1d9b34c067682f6604d57cbbf5982bcd" sha1="be6959bd53e6a9f875d9bb3d740afa1585b82043"/>
+		<rom name="Legaia Densetsu (Japan) (Taikenban 1).bin" size="184098096" crc="019489b1" md5="5edc57e61d9541134bcc0d7954650dd8" sha1="ad0510e846ea267b8673ed8be224acba1e7fc249"/>
 	</game>
-	<game name="Legaia Densetsu (Japan) (Demo 2)" id="35071">
+	<game name="Legaia Densetsu (Japan) (Taikenban 2)" id="35071">
 		<category>Demos</category>
 		<serial>PAPX 90055</serial>
-		<description>Legaia Densetsu (Japan) (Demo 2)</description>
-		<rom name="Legaia Densetsu (Japan) (Demo 2).cue" size="98" crc="a46b57ec" md5="0953abf09560945c97c3b3ea25c25425" sha1="890d704cab1b3389ff8e713689a1968f8af75de8"/>
-		<rom name="Legaia Densetsu (Japan) (Demo 2).bin" size="198156000" crc="d81f20a3" md5="eb6d273b298ed3ffa15ed42d1014e286" sha1="37aceb4739fce384a1a0c93923755dfad937ee28"/>
+		<description>Legaia Densetsu (Japan) (Taikenban 2)</description>
+		<rom name="Legaia Densetsu (Japan) (Taikenban 2).cue" size="103" crc="1be6b6e7" md5="20edfba096b93d55663a88a212e225bc" sha1="a38e638f56528668c506efc00c30031437814d8e"/>
+		<rom name="Legaia Densetsu (Japan) (Taikenban 2).bin" size="198156000" crc="d81f20a3" md5="eb6d273b298ed3ffa15ed42d1014e286" sha1="37aceb4739fce384a1a0c93923755dfad937ee28"/>
+	</game>
+	<game name="Legaia Densetsu (Japan) (Tentou Houei-you Movie Rom)" id="80032">
+		<category>Demos</category>
+		<serial>PCPX 96130</serial>
+		<description>Legaia Densetsu (Japan) (Tentou Houei-you Movie Rom)</description>
+		<rom name="Legaia Densetsu (Japan) (Tentou Houei-you Movie Rom).cue" size="118" crc="dd7cf231" md5="035a81effd4c84c1e133241c61c2c07b" sha1="0f3af86d46dccd98c898a5b5cfd26fcf0f6d415c"/>
+		<rom name="Legaia Densetsu (Japan) (Tentou Houei-you Movie Rom).bin" size="111578880" crc="6db77481" md5="b44d13950b808bfc922b7dd7c9650d4c" sha1="8fdb26a8a7315e93c0e14213db119f57d736cf71"/>
 	</game>
 	<game name="Legend (Europe)" id="23105">
 		<category>Games</category>
@@ -69162,19 +69169,19 @@
 		<rom name="Omega Boost (Europe) (En,Fr,De,Es,It).cue" size="103" crc="4bf3acc4" md5="f10ad1bc4373d25de2f283b5b764b6c0" sha1="6e5c82a710bfcd9f26d503b961493236ce6184b0"/>
 		<rom name="Omega Boost (Europe) (En,Fr,De,Es,It).bin" size="594420960" crc="4c403f3c" md5="e78344605eab8ee86361d22a935496ae" sha1="f33cdd8d3305ef6778c7fe7287a0429e88bcfd17"/>
 	</game>
-	<game name="Omega Boost (Japan) (Demo)" id="63235">
-		<category>Demos</category>
-		<serial>PAPX 90080</serial>
-		<description>Omega Boost (Japan) (Demo)</description>
-		<rom name="Omega Boost (Japan) (Demo).cue" size="92" crc="133ac027" md5="a4b6cebbcce854be5acbcf3ea060a313" sha1="cd3b365fc94e14f153e3e34568098fd087383385"/>
-		<rom name="Omega Boost (Japan) (Demo).bin" size="170162496" crc="6a6c3554" md5="b036e41920bcafd50fd1f328e8c784b2" sha1="29b0bc9a60d98355a92b5f784b69ab6033a72261"/>
-	</game>
 	<game name="Omega Boost (Japan) (En,Ja)" id="3722">
 		<category>Games</category>
 		<serial>SCPS 10020</serial>
 		<description>Omega Boost (Japan) (En,Ja)</description>
 		<rom name="Omega Boost (Japan) (En,Ja).cue" size="93" crc="913e384c" md5="03f0868e3b3d74f68793f291f451f386" sha1="8c6182f04a256bd1207a97f69a2fb5f38aaf10b9"/>
 		<rom name="Omega Boost (Japan) (En,Ja).bin" size="612604272" crc="667535f8" md5="bf606cd4237e8f6ce013d17974508b6f" sha1="5387a5436f38fa9c6e4755862307ac7c1aa1da2e"/>
+	</game>
+	<game name="Omega Boost (Japan) (Taikenban)" id="63235">
+		<category>Demos</category>
+		<serial>PAPX 90080</serial>
+		<description>Omega Boost (Japan) (Taikenban)</description>
+		<rom name="Omega Boost (Japan) (Taikenban).cue" size="97" crc="c9e7ca61" md5="ace029a98006247be3c4ab903063b698" sha1="e19c3b2701563ee57673805e7f4b2bf458aaee9a"/>
+		<rom name="Omega Boost (Japan) (Taikenban).bin" size="170162496" crc="6a6c3554" md5="b036e41920bcafd50fd1f328e8c784b2" sha1="29b0bc9a60d98355a92b5f784b69ab6033a72261"/>
 	</game>
 	<game name="Omega Boost (USA)" id="1505">
 		<category>Games</category>
@@ -73419,39 +73426,32 @@
 		<rom name="Play-Pre Vol. 13 (Japan) (Disc 1) (Track 3).bin" size="10678080" crc="7c51bb00" md5="1101f4e0338390301ddc9f9778b9fe19" sha1="0939872cc375a6457326ac9a478265dc59220cc0"/>
 		<rom name="Play-Pre Vol. 13 (Japan) (Disc 1) (Track 4).bin" size="42789936" crc="a2cc3bd5" md5="26d92549b65c142e1f9dfcf9cb50d188" sha1="3db2ed0464ac53c6f1da35bdcc0c08694d91788a"/>
 	</game>
-	<game name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora Trial Version)" id="36844">
+	<game name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora)" id="36844">
 		<category>Demos</category>
 		<serial>PCPX 96119</serial>
-		<description>Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora Trial Version)</description>
-		<rom name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora Trial Version).cue" size="124" crc="def25f85" md5="28fc8c27ca77c59575e29121193abd03" sha1="66a8433dd5f494f9b6bdb55d77af6e5c11b89a4f"/>
-		<rom name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora Trial Version).bin" size="469753200" crc="53a982a0" md5="aabb2e91316bc7841e588241fc16f7de" sha1="cd87672809d470a115e3c827f023da6ac73ce1ef"/>
+		<description>Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora)</description>
+		<rom name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora).cue" size="110" crc="ba32bca7" md5="1d730defbfe4e5e4c9b61dcbe7dd6613" sha1="1c957fe28e3ef44ab7c3fa54b9e21fe2a81d9c8a"/>
+		<rom name="Play-Pre Vol. 13 (Japan) (Disc 2) (Yarudora).bin" size="469753200" crc="53a982a0" md5="aabb2e91316bc7841e588241fc16f7de" sha1="cd87672809d470a115e3c827f023da6ac73ce1ef"/>
 	</game>
-	<game name="Play-Pre Vol. 14 (Japan) (Disc 1)" id="36845">
+	<game name="Play-Pre Vol. 14 (Japan)" id="36845">
 		<category>Demos</category>
 		<serial>PCPX 96126</serial>
-		<description>Play-Pre Vol. 14 (Japan) (Disc 1)</description>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1).cue" size="1774" crc="919a3e02" md5="ea3124419a0a8e96408325617b52f944" sha1="409d7a9f2fab342ea14ec3b1fc39cac68ebf0e09"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 01).bin" size="524517168" crc="b0216a4a" md5="288845c9b17cb8139fac2a78407b1a01" sha1="a1dceec545b6f2ded87d04f909dc90bb31cc22fe"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 02).bin" size="10939152" crc="15e43331" md5="0fd7916d11f168be9a6c12b476828bb6" sha1="221c764128de49fd9f554e9b1182b106ce9db00a"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 03).bin" size="7411152" crc="bfb512be" md5="17f69fd696a218bb51f7039a90eb9550" sha1="6642fe6e7245d4710f4ce41fccdc5ae361ab3540"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 04).bin" size="6811392" crc="d7faea5a" md5="373d41d950f83823341c4ec1072251f1" sha1="3caa6347530401643ea9b8a9e11edc76037d2d17"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 05).bin" size="1909824" crc="8d953a53" md5="125d0d06cdb0a730ff3e581d7fa9f04b" sha1="9fac410384b63bd667c6930603d14905610ddb3a"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 06).bin" size="3535056" crc="b58d71b8" md5="33d15d69376bd5270adc7cca8f7fe411" sha1="889f84b0ae6a629fe0df0d941ab5b892de145f8b"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 07).bin" size="18439680" crc="b7d48f14" md5="e0f8f2cf9bbfa6a48c48704165376404" sha1="bd65a6f323f4af99de7b6e9290f2511f5143a7f8"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 08).bin" size="8144976" crc="a74dc844" md5="7d9314e92487b567c8b55a460e6be046" sha1="b0a69588fcd189f747d1efa667c32a7e9e8dac26"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 09).bin" size="13754496" crc="eb8127e5" md5="2a8113dbbd78e603ff41588c36e91233" sha1="e227bacb244fe64c976ca3a099e79f699c75f392"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 10).bin" size="3299856" crc="4a7c7d9e" md5="a6cac1bc2d545e2147ca039aa2c05ee2" sha1="6fa7e022ab66df96ed226106e86b036da4654f11"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 11).bin" size="3464496" crc="18264b50" md5="b6f570c8ad105ababcdb25c5fee65904" sha1="50f510bec0d616cea6a6f792179540da9180de95"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 12).bin" size="3680880" crc="2c80996b" md5="abe586de96e2c7b31481e37a2e436900" sha1="3d1ddf1404e9c1aedaed67acbf04813c208ace79"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 13).bin" size="3330432" crc="ea3224d3" md5="dbde60e33bc534866514fe12ea520133" sha1="26f27010afc05d8f24ea34a03c11fee808cd3a85"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 1) (Track 14).bin" size="42789936" crc="a2cc3bd5" md5="26d92549b65c142e1f9dfcf9cb50d188" sha1="3db2ed0464ac53c6f1da35bdcc0c08694d91788a"/>
-	</game>
-	<game name="Play-Pre Vol. 14 (Japan) (Disc 2) (Legaia Densetsu Trial Version)" id="36846">
-		<category>Demos</category>
-		<serial>PAPX 90040, PCPX 96127</serial>
-		<description>Play-Pre Vol. 14 (Japan) (Disc 2) (Legaia Densetsu Trial Version)</description>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 2) (Legaia Densetsu Trial Version).cue" size="131" crc="b300e71c" md5="5e35c0c3859092665daaaebabe334fd5" sha1="c63ca23c57f86a2b291a62320a8f19dae4f151d5"/>
-		<rom name="Play-Pre Vol. 14 (Japan) (Disc 2) (Legaia Densetsu Trial Version).bin" size="184098096" crc="019489b1" md5="5edc57e61d9541134bcc0d7954650dd8" sha1="ad0510e846ea267b8673ed8be224acba1e7fc249"/>
+		<description>Play-Pre Vol. 14 (Japan)</description>
+		<rom name="Play-Pre Vol. 14 (Japan).cue" size="1648" crc="a42a31f5" md5="85f199db5789bf2157e8ea24b52c3be9" sha1="3f6378b284105d84b6e969490396e3a688f31090"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 01).bin" size="524517168" crc="b0216a4a" md5="288845c9b17cb8139fac2a78407b1a01" sha1="a1dceec545b6f2ded87d04f909dc90bb31cc22fe"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 02).bin" size="10939152" crc="15e43331" md5="0fd7916d11f168be9a6c12b476828bb6" sha1="221c764128de49fd9f554e9b1182b106ce9db00a"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 03).bin" size="7411152" crc="bfb512be" md5="17f69fd696a218bb51f7039a90eb9550" sha1="6642fe6e7245d4710f4ce41fccdc5ae361ab3540"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 04).bin" size="6811392" crc="d7faea5a" md5="373d41d950f83823341c4ec1072251f1" sha1="3caa6347530401643ea9b8a9e11edc76037d2d17"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 05).bin" size="1909824" crc="8d953a53" md5="125d0d06cdb0a730ff3e581d7fa9f04b" sha1="9fac410384b63bd667c6930603d14905610ddb3a"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 06).bin" size="3535056" crc="b58d71b8" md5="33d15d69376bd5270adc7cca8f7fe411" sha1="889f84b0ae6a629fe0df0d941ab5b892de145f8b"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 07).bin" size="18439680" crc="b7d48f14" md5="e0f8f2cf9bbfa6a48c48704165376404" sha1="bd65a6f323f4af99de7b6e9290f2511f5143a7f8"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 08).bin" size="8144976" crc="a74dc844" md5="7d9314e92487b567c8b55a460e6be046" sha1="b0a69588fcd189f747d1efa667c32a7e9e8dac26"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 09).bin" size="13754496" crc="eb8127e5" md5="2a8113dbbd78e603ff41588c36e91233" sha1="e227bacb244fe64c976ca3a099e79f699c75f392"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 10).bin" size="3299856" crc="4a7c7d9e" md5="a6cac1bc2d545e2147ca039aa2c05ee2" sha1="6fa7e022ab66df96ed226106e86b036da4654f11"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 11).bin" size="3464496" crc="18264b50" md5="b6f570c8ad105ababcdb25c5fee65904" sha1="50f510bec0d616cea6a6f792179540da9180de95"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 12).bin" size="3680880" crc="2c80996b" md5="abe586de96e2c7b31481e37a2e436900" sha1="3d1ddf1404e9c1aedaed67acbf04813c208ace79"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 13).bin" size="3330432" crc="ea3224d3" md5="dbde60e33bc534866514fe12ea520133" sha1="26f27010afc05d8f24ea34a03c11fee808cd3a85"/>
+		<rom name="Play-Pre Vol. 14 (Japan) (Track 14).bin" size="42789936" crc="a2cc3bd5" md5="26d92549b65c142e1f9dfcf9cb50d188" sha1="3db2ed0464ac53c6f1da35bdcc0c08694d91788a"/>
 	</game>
 	<game name="Play-Pre Vol. 15 (Japan) (Disc 1)" id="36847">
 		<category>Demos</category>
@@ -73514,7 +73514,7 @@
 	<game name="Play-Pre Vol. 18 (Japan) (Disc 2) (What's Next)" id="36853">
 		<category>Demos</category>
 		<serial>PCPX 96157</serial>
-		<description>Play-Pre Vol. 18 (Japan) (Disc 2) (What's Next)</description>
+		<description>Play-Pre Vol. 18 (Japan) (Disc 2) (What's Next?)</description>
 		<rom name="Play-Pre Vol. 18 (Japan) (Disc 2) (What's Next).cue" size="113" crc="01c3d5df" md5="78c064c8a79cf5363321d4c3d8e66142" sha1="1303d5427eaa745fc798c60f2f757536de435a19"/>
 		<rom name="Play-Pre Vol. 18 (Japan) (Disc 2) (What's Next).bin" size="593788272" crc="3fcf54bf" md5="b6d765899cca2bcb67a1ed79b201b23a" sha1="8786c303a58397b22cf5fc86dc97e5895da97df5"/>
 	</game>
@@ -73530,7 +73530,7 @@
 	<game name="Play-Pre Vol. 19 (Japan) (Disc 2) (What's Next 1999 Aug)" id="36856">
 		<category>Demos</category>
 		<serial>PCPX 96168</serial>
-		<description>Play-Pre Vol. 19 (Japan) (Disc 2) (What's Next 1999 Aug)</description>
+		<description>Play-Pre Vol. 19 (Japan) (Disc 2) (What's Next? 1999 Aug)</description>
 		<rom name="Play-Pre Vol. 19 (Japan) (Disc 2) (What's Next 1999 Aug).cue" size="122" crc="2577e6ca" md5="60cd8caf0d50dab5199a5787a33f578e" sha1="f208bcdabc4eaedc98b9056de2b3205207e560c1"/>
 		<rom name="Play-Pre Vol. 19 (Japan) (Disc 2) (What's Next 1999 Aug).bin" size="526241184" crc="baf6f0fe" md5="76a3512d1b587d344e5bbb1dcd39f3c9" sha1="c1532531a296d8618eca1269828522c61a14e8f0"/>
 	</game>

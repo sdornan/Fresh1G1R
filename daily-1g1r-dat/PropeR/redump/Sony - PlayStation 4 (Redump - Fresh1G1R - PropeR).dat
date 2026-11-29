@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4 (Retool)</name>
-		<description>Sony - PlayStation 4 (1,977) (-y) [-aAbBcdkmMpPuv] (2026-11-26 17-01-46) (Retool)</description>
-		<version>2026-11-26 17-01-46</version>
-		<date>2026-11-28 10-12-06</date>
+		<description>Sony - PlayStation 4 (1,979) (-y) [-aAbBcdkmMpPuv] (2026-11-29 07-20-23) (Retool)</description>
+		<version>2026-11-29 07-20-23</version>
+		<date>2026-11-29 10-23-19</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -4897,6 +4897,13 @@
 		<version>01.00</version>
 		<rom name="Friday the 13th - The Game (USA).iso" size="25024331776" crc="73a2cd45" md5="a4dc7be0b1d8d4ffb52591cb3ca42742" sha1="28f3f52c7dbfc4acab0c5a6d3ee81baf9c486c47"/>
 	</game>
+	<game name="Frogun - Deluxe Edition (Europe) (En,Es)" id="140627">
+		<category>Games</category>
+		<description>Frogun: Deluxe Edition (Europe) (En,Es)</description>
+		<serial>CUSA-34914</serial>
+		<version>02.00</version>
+		<rom name="Frogun - Deluxe Edition (Europe) (En,Es).iso" size="25024331776" crc="6f7cb2d4" md5="cd5636253d24894712e27bf5599116f5" sha1="41bac3a4a5da3777950543af8f4637548db28873"/>
+	</game>
 	<game name="Frostpunk - Console Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Tr)" id="74889">
 		<category>Games</category>
 		<description>Frostpunk: Console Edition (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Tr)</description>
@@ -8969,6 +8976,13 @@
 		<version>01.01</version>
 		<rom name="Omega Quintet (USA).iso" size="25024331776" crc="997f494e" md5="ca65c9415e9fff6cd79cb4578f6c9e29" sha1="6ef55c3b8e3e896c6aad0391f35f6cda19107489"/>
 	</game>
+	<game name="OmegaBot (Europe)" id="140622">
+		<category>Games</category>
+		<description>OmegaBot (Europe)</description>
+		<serial>CUSA-34648</serial>
+		<version>02.00</version>
+		<rom name="OmegaBot (Europe).iso" size="25024331776" crc="b931854a" md5="3bcbbdad40063a806720d20e9d746ab9" sha1="67dcad015e33e7ecbbcfa72fa9e3823e6fb59d34"/>
+	</game>
 	<game name="One Night Stand (Europe) (En,Fr,De,Es,Pt,Zh,Ru)" id="94711">
 		<category>Games</category>
 		<description>One Night Stand (Europe) (En,Fr,De,Es,Pt,Zh,Ru)</description>
@@ -10019,12 +10033,12 @@
 		<version>01.00</version>
 		<rom name="Resident Evil - Origins Collection (USA) (En,Ja,Fr,De,Es,It).iso" size="40247492608" crc="04adaf2d" md5="ef424fe37c7b113136acc7d23e948c86" sha1="e531b40263ec521bc613af6626e71a3df275fa42"/>
 	</game>
-	<game name="Resident Evil - Revelations (Russia)" id="95372">
+	<game name="Resident Evil - Revelations (Europe)" id="95372">
 		<category>Games</category>
-		<description>Resident Evil: Revelations (Russia)</description>
-		<serial>CUSA-06212/RUS</serial>
+		<description>Resident Evil: Revelations (Europe)</description>
+		<serial>CUSA-06212/RUS, CUSA-06212</serial>
 		<version>01.01</version>
-		<rom name="Resident Evil - Revelations (Russia).iso" size="19318898688" crc="7c506552" md5="a045fb5e9f36b351781e898ee81b70f4" sha1="16abf0e2d59eb36b15b37197ded03ea892af55f9"/>
+		<rom name="Resident Evil - Revelations (Europe).iso" size="19318898688" crc="7c506552" md5="a045fb5e9f36b351781e898ee81b70f4" sha1="16abf0e2d59eb36b15b37197ded03ea892af55f9"/>
 	</game>
 	<game name="Resident Evil - Revelations 2 (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)" id="76715">
 		<category>Games</category>

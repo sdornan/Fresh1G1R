@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,763) (-ly) [-aAbBcdDefkmMopPruv] (2026-11-28 09-42-08) (Retool)</description>
-		<version>2026-11-28 09-42-08</version>
-		<date>2026-11-28 10-07-48</date>
+		<description>IBM - PC compatible (13,763) (-ly) [-aAbBcdDefkmMopPruv] (2026-11-29 09-40-23) (Retool)</description>
+		<version>2026-11-29 09-40-23</version>
+		<date>2026-11-29 10-16-05</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -14066,11 +14066,12 @@
 		<rom name="CIA Operative - Solo Missions (USA) (Track 5).bin" size="27095040" crc="df67fa5a" md5="9fe349465ea7268a723b35b43760584a" sha1="5c38e6a3afe4b0e42ea4648bfe79fef49940b7b8"/>
 		<rom name="CIA Operative - Solo Missions (USA).cue" size="627" crc="0b32da13" md5="c1df9d46594ea782a2a5afa0ae610f4e" sha1="b4245e4f2cbbc7560130f6f39feb0b6ae3f21ff8"/>
 	</game>
-	<game name="CSI - Crime Scene Investigation (Europe) (En,Fr,De,It) (Rerelease) (2005-05-03)" id="78015">
+	<game name="CSI - Crime Scene Investigation (Europe) (En,Fr,De,It)" id="22405">
 		<category>Games</category>
-		<description>CSI: Crime Scene Investigation (Europe) (En,Fr,De,It) (Rerelease) (2005-05-03)</description>
-		<serial>112/1</serial>
-		<rom name="CSI - Crime Scene Investigation (Europe) (En,Fr,De,It) (Rerelease) (2005-05-03).iso" size="1810432000" crc="8836df92" md5="ae43239e1379a7f74bd990c11c447a99" sha1="7a70dd610fbbca57584dd0533cada967c05af0c0"/>
+		<description>CSI: Crime Scene Investigation (Europe) (En,Fr,De,It)</description>
+		<serial>LEX854AF-DVD, 300048403</serial>
+		<version>1.02</version>
+		<rom name="CSI - Crime Scene Investigation (Europe) (En,Fr,De,It).iso" size="1833271296" crc="2d2440d1" md5="2797cd0811d73f23949e69f28fa02089" sha1="3f7125ffa842b53492716cdf60cacb96e0b3e51b"/>
 	</game>
 	<game name="CSI - Crime Scene Investigation (USA) (DVD-ROM)" id="107279">
 		<category>Games</category>
@@ -14150,15 +14151,16 @@
 	<game name="CSI - Crime Scene Investigation - Deadly Intent (USA, Europe) (En,Fr,De,Es,It)" id="114935">
 		<category>Games</category>
 		<description>CSI: Crime Scene Investigation: Deadly Intent (USA, Europe) (En,Fr,De,Es,It)</description>
-		<serial>300025244, 685753-DVD</serial>
+		<serial>300025244, 685753-DVD, 300048407</serial>
 		<version>1.0</version>
 		<rom name="CSI - Crime Scene Investigation - Deadly Intent (USA, Europe) (En,Fr,De,Es,It).iso" size="3721035776" crc="2f69b716" md5="aeea63978665e6263ba5fa23ec56b305" sha1="40fc293859e082b69eb3c948411fa9ab59253013"/>
 	</game>
-	<game name="CSI - Crime Scene Investigation - Fatal Conspiracy (Europe) (En,Fr,De,Es,It)" id="94311">
+	<game name="CSI - Crime Scene Investigation - Fatal Conspiracy (Europe) (En,Fr,De,Es,It) (Rev 1)" id="140618">
 		<category>Games</category>
-		<description>CSI: Crime Scene Investigation: Fatal Conspiracy (Europe) (En,Fr,De,Es,It)</description>
-		<serial>300034558</serial>
-		<rom name="CSI - Crime Scene Investigation - Fatal Conspiracy (Europe) (En,Fr,De,Es,It).iso" size="2677735424" crc="6c4def53" md5="bb991fcf7d12793f03a3be26db795338" sha1="85be4087e7c8fc48c146797cf204313d7022a95f"/>
+		<description>CSI: Crime Scene Investigation: Fatal Conspiracy (Europe) (En,Fr,De,Es,It) (Rev 1)</description>
+		<serial>300048408</serial>
+		<version>1.01</version>
+		<rom name="CSI - Crime Scene Investigation - Fatal Conspiracy (Europe) (En,Fr,De,Es,It) (Rev 1).iso" size="2673016832" crc="da5bdc79" md5="e5db43c736586cb077045870a087986e" sha1="35a6e1d015b2617dde421cc6ce7baf7abf422593"/>
 	</game>
 	<game name="CSI - Crime Scene Investigation - Hard Evidence (USA) (En,Fr,De,Es,It)" id="82016">
 		<category>Games</category>
@@ -31946,12 +31948,6 @@
 		<rom name="Expert Pool (Europe) (En,Fr,De,Es,It) (Track 16).bin" size="39871104" crc="f1d4f987" md5="e0484b97a4ab7dc6146e7c4f8bf1dcbf" sha1="451b3644dc992cdb3312f907f95953fd2b70d12c"/>
 		<rom name="Expert Pool (Europe) (En,Fr,De,Es,It) (Track 17).bin" size="42439488" crc="aed0cd59" md5="7c0e750c90cce92bfb2216b77b8783e1" sha1="07f495165cada0234c07638c906b56671a28ed0a"/>
 		<rom name="Expert Pool (Europe) (En,Fr,De,Es,It).cue" size="1881" crc="6836c0f9" md5="afe323ab3f7f89ef6986b15c97723848" sha1="14c4483b33517fa668b3b6601de32926d7ca12fa"/>
-	</game>
-	<game name="Experts, Les - Une aventure palpitante au coeur du crime (France) (En,Fr,De,It)" id="22405">
-		<category>Games</category>
-		<description>Experts, Les : Une aventure palpitante au cœur du crime (France) (En,Fr,De,It)</description>
-		<serial>LEX854AF-DVD</serial>
-		<rom name="Experts, Les - Une aventure palpitante au coeur du crime (France) (En,Fr,De,It).iso" size="1833271296" crc="2d2440d1" md5="2797cd0811d73f23949e69f28fa02089" sha1="3f7125ffa842b53492716cdf60cacb96e0b3e51b"/>
 	</game>
 	<game name="Exploration (USA)" id="81601">
 		<category>Games</category>
@@ -89118,6 +89114,14 @@
 		<rom name="Spectre VR Classic (USA).bin" size="10965024" crc="c9a8016f" md5="6592c6e7fac1986b36dd9f362815c387" sha1="ba02a5e2bdd8fa11a3f554b6d5d4804743159fe0"/>
 		<rom name="Spectre VR Classic (USA).cue" size="90" crc="b364a8f6" md5="481ea9565c35c2424df76a42bd2c52ee" sha1="89d4ffb45f371d62afd37bfc60be73440e33e8ad"/>
 	</game>
+	<game name="Spectre VR-CD (USA)" id="140620">
+		<category>Games</category>
+		<description>Spectre VR/CD (USA)</description>
+		<serial>333-3160</serial>
+		<version>1.04</version>
+		<rom name="Spectre VR-CD (USA).bin" size="351779232" crc="3ff5c69f" md5="6c9a53afe50d50fdbf710ddff58ffd52" sha1="7086cc60c285b4ce1c70890a578ed5cbdf0e2ba3"/>
+		<rom name="Spectre VR-CD (USA).cue" size="108" crc="4613bf3c" md5="8ec7bdf7349c2870f87736808bf78fec" sha1="ef476d894c692d4f177f1deddf4145955197ecb8"/>
+	</game>
 	<game name="Speed Busters (Europe)" id="33000">
 		<category>Games</category>
 		<description>Speed Busters (Europe)</description>
@@ -102244,7 +102248,7 @@
 	<game name="Unreal Tournament 2003 (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (v2107)" id="9600">
 		<category>Games</category>
 		<description>Unreal Tournament 2003 (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (v2107)</description>
-		<serial>1004250, Part# 23956CD1</serial>
+		<serial>1004250, Part# 23956CD1, 1004260</serial>
 		<version>2107</version>
 		<rom name="Unreal Tournament 2003 (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (v2107).bin" size="765794736" crc="f55b92db" md5="785438cc23a331a5c9fc33ca5551211d" sha1="e5d36d46a81fe044b65c72f940c449120550aa68"/>
 		<rom name="Unreal Tournament 2003 (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (v2107).cue" size="136" crc="da5e6117" md5="7c3753532715c53b4f93404a39b965b0" sha1="e10b0eea40e11fe36281aca29cf30587d4abc6b4"/>
