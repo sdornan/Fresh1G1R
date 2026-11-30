@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,757) (-y) [-aAbBcefkmMoprv] (2026-11-29 09-40-23) (Retool)</description>
-		<version>2026-11-29 09-40-23</version>
-		<date>2026-11-29 10-08-27</date>
+		<description>IBM - PC compatible (26,764) (-y) [-aAbBcefkmMoprv] (2026-11-30 08-57-10) (Retool)</description>
+		<version>2026-11-30 08-57-10</version>
+		<date>2026-11-30 11-23-57</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -2422,10 +2422,11 @@
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).bin" size="536154864" crc="32c7ffd3" md5="fcbf1c24866432b3e1c0cc2b91ce6984" sha1="b5f1efd969f5ec929fe2a2b3aa73ce3dc0005209"/>
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).cue" size="100" crc="50ffc3b3" md5="fd3858928693124fceda022b7c07d80d" sha1="95db0964ae884c1e8d08313f7e2662583fb95fc4"/>
 	</game>
-	<game name="4x4 Hummer (Turkey)" id="136050">
+	<game name="4x4 Hummer (Europe) (En,Pl,Hu)" id="140634">
 		<category>Games</category>
-		<description>4x4 Hummer (Turkey)</description>
-		<rom name="4x4 Hummer (Turkey).iso" size="3023765504" crc="15782a2d" md5="f40fd4753b96ee9d6804ba3fea6fe5da" sha1="6304e2a5faa734bc807e23937843633ce41cbceb"/>
+		<description>4x4 Hummer (Europe) (En,Pl,Hu)</description>
+		<version>1.0</version>
+		<rom name="4x4 Hummer (Europe) (En,Pl,Hu).iso" size="3156672512" crc="eeb19a4c" md5="61380701c3bf8f607bddbe8dcf71528d" sha1="cbf9727506a679c20d50ce27a8666d1c6555b031"/>
 	</game>
 	<game name="5 Free Demos (UK)" id="114605">
 		<category>Demos</category>
@@ -25695,6 +25696,12 @@
 		<description>Buka 20 let: Jubilejnaja kollekcija (Russia) (Disc 2)</description>
 		<rom name="Buka 20 let - Jubilejnaja kollekcija (Russia) (Disc 2).iso" size="7561674752" crc="8676d618" md5="58ab5dc06e1dd472d0bc8bad50c6324d" sha1="ee318f26273e19fc98f3cff9e7b5b580c19de5af"/>
 	</game>
+	<game name="Buku Sudoku (Poland)" id="140661">
+		<category>Games</category>
+		<description>Buku Sudoku (Poland)</description>
+		<rom name="Buku Sudoku (Poland).bin" size="79048368" crc="653916b5" md5="30351dc2430fedf988fa3493ed7361ca" sha1="892b4fba23bf3314a43d97a02324bc0bff89de43"/>
+		<rom name="Buku Sudoku (Poland).cue" size="86" crc="1edf6a94" md5="688793bec0e08606cd09a9583c46b2bb" sha1="3d1deb5de41e3636d84b0803e547a08a44877da6"/>
+	</game>
 	<game name="Bullet Butlers (Japan)" id="123256">
 		<category>Games</category>
 		<description>Bullet Butlers (Japan)</description>
@@ -47188,6 +47195,7 @@
 	<game name="Disney's Atlantis - The Lost Games (USA) (Rev 1)" id="59270">
 		<category>Games</category>
 		<description>Disney's Atlantis: The Lost Games (USA) (Rev 1)</description>
+		<serial>G7534</serial>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).bin" size="677305440" crc="097f00b9" md5="22e315fe55619c3d0ef8c5c1ee137b84" sha1="45373fdcef359c37cbbf8c21c42f5453356153b4"/>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).cue" size="114" crc="b99421dc" md5="7b76c7c1203aecf2e0da7028de1e72b3" sha1="928b36670ae63ec554376b679dd35e3006906dbb"/>
 	</game>
@@ -48520,6 +48528,14 @@
 		<description>Disneys Das Dschungelbuch (Germany)</description>
 		<rom name="Disneys Das Dschungelbuch (Germany).bin" size="25994304" crc="c334f0d7" md5="0eb600233a6d55160a6b7e0748b2dc06" sha1="bde540e5e834fb538748e23224fb4915cc69a750"/>
 		<rom name="Disneys Das Dschungelbuch (Germany).cue" size="101" crc="b5abdd64" md5="fd9742ea18d823a211026fdb1a0c62ed" sha1="f39cc0892746b730e0808142c47e6d742c7301c2"/>
+	</game>
+	<game name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany)" id="140637">
+		<category>Games</category>
+		<description>Disneys Der König der Löwen: Rückkehr ins Geweihte Land (Germany)</description>
+		<serial>DE LK OP JG 07</serial>
+		<version>1.0</version>
+		<rom name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany).bin" size="780588816" crc="c013fa25" md5="25ec8f7b219c49eda5867513da50041f" sha1="2aa7a62d99ea63b23aac88c30248a2ba1f44e644"/>
+		<rom name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany).cue" size="132" crc="d0e23b9c" md5="c67cc12ca03d7b0c65fcab09fd4ddf53" sha1="41e21369840e4a84b5024b87b3dc979077c85163"/>
 	</game>
 	<game name="Disneys Der Schatzplanet - Mini-Games Collection (Germany)" id="97605">
 		<category>Games</category>
@@ -70494,26 +70510,26 @@
 		<rom name="Games for PSP - wePlay Strategie (Germany).bin" size="22762656" crc="fa00b208" md5="a9bc4e6ea9e0a9e0667667b3e47bb16b" sha1="89a86a0460c18a0ef0187de8c9f058b68fb521d5"/>
 		<rom name="Games for PSP - wePlay Strategie (Germany).cue" size="108" crc="dc2aeffb" md5="442d5a66b25b43bf9f9ee295b9c22554" sha1="6d2d8d68bbe79378e0c7a13e4080a169148ed860"/>
 	</game>
-	<game name="Games for Windows 95 (USA)" id="117804">
+	<game name="Games for Windows 95 (USA) (1996-01-22)" id="140647">
 		<category>Demos</category>
-		<description>Games for Windows 95 (USA)</description>
-		<serial>1195 Part No. 68711</serial>
-		<rom name="Games for Windows 95 (USA) (Track 01).bin" size="637387296" crc="bb2bfe44" md5="d90e3a765509e3736139f9d8bea91d4a" sha1="c337f68b2705aa37c0c2048a9b32a7b6fa0ad9c6"/>
-		<rom name="Games for Windows 95 (USA) (Track 02).bin" size="15876000" crc="a4d5ad71" md5="95fce9845c6cbc25630bdca09b739a22" sha1="55612e8f1c77108cfde067281cac0feee60042ee"/>
-		<rom name="Games for Windows 95 (USA) (Track 03).bin" size="4233600" crc="ac789bf4" md5="22295c9e4b21d54c0411a83cb7478a52" sha1="65fc4f1170ccca7cf017de9efd9ba801ec55d241"/>
-		<rom name="Games for Windows 95 (USA) (Track 04).bin" size="1587600" crc="4821174f" md5="881c8d69fc7ac8b84421f00ccd792cc0" sha1="25048dc569f8da3ce98037117e0fd3925c678a76"/>
-		<rom name="Games for Windows 95 (USA) (Track 05).bin" size="1587600" crc="d9788eba" md5="3c27cd747830c3bb4ade785ba32e2bec" sha1="04ec2e2339f5943ff81840883ac7f1e59ed60413"/>
-		<rom name="Games for Windows 95 (USA) (Track 06).bin" size="1234800" crc="219139a0" md5="baa983cd7fe08f0824071a17f2829ac0" sha1="ed93beea2cc7b6225dcb72ac8cc651f90b59a4d5"/>
-		<rom name="Games for Windows 95 (USA) (Track 07).bin" size="1587600" crc="c11ee97f" md5="8ef44bdc0091c72abda2fdb80f84bd27" sha1="3287901e370b9aa3156d029c22f18514c026c46a"/>
-		<rom name="Games for Windows 95 (USA) (Track 08).bin" size="1234800" crc="7ef33dea" md5="fa4747d03063f3becf271329470e50e2" sha1="318cb4c2aca182efdd2bb0e500abec47f007dbd7"/>
-		<rom name="Games for Windows 95 (USA) (Track 09).bin" size="1411200" crc="4edadda8" md5="1939f82c0ad624e363e77707d8451807" sha1="dafdfef425563acb486ea00d4e58299c07b17bf6"/>
-		<rom name="Games for Windows 95 (USA) (Track 10).bin" size="1234800" crc="36d37e0c" md5="8568035de349f6788f78843d4136a227" sha1="24bc025d0f1e58ae0fa01c61c6f8c2cc5c5bac0b"/>
-		<rom name="Games for Windows 95 (USA) (Track 11).bin" size="1587600" crc="72ece378" md5="8b5ad8dbc3ec4e2bed0674d4ea8cc4df" sha1="6e28f942e5769dc7da051c7e4f4458c508297621"/>
-		<rom name="Games for Windows 95 (USA) (Track 12).bin" size="1587600" crc="c205c820" md5="eb0bce5efabf663c093a2fc53b4305eb" sha1="efdfd3ddd0083bd613b771e5c5be5fab46b48710"/>
-		<rom name="Games for Windows 95 (USA) (Track 13).bin" size="1587600" crc="d33b5d84" md5="f717cfc7597757d9190c75553afd7e77" sha1="bcd124712acb67e7f09af1f8c18252b7c3f072c3"/>
-		<rom name="Games for Windows 95 (USA) (Track 14).bin" size="1411200" crc="6f219969" md5="8f19008f8970ccb08e162a41ec863d15" sha1="c55ee3faff21c969f1c77ac28f33f180b80e4703"/>
-		<rom name="Games for Windows 95 (USA) (Track 15).bin" size="3175200" crc="70c58b14" md5="ecd556d92f8365679fde284187531b7f" sha1="dd4ba2f6367493e1ec6951cf220108bd2c0c2615"/>
-		<rom name="Games for Windows 95 (USA).cue" size="1797" crc="f47fcf47" md5="de1efc224ddfc143171ae7ce0f1996ca" sha1="6d6b14e078c4c1ae0f86f78515bd7ce9ca368a3e"/>
+		<description>Games for Windows 95 (USA) (1996-01-22)</description>
+		<serial>1295 Disc Assy. 000-27083</serial>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 01).bin" size="610828512" crc="c2e0dd22" md5="2e1f2b9dbbe9f323ac4e67809d07aea1" sha1="4cac57704ac878f42ebe0683e741db978ec38c44"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 02).bin" size="16231152" crc="73340273" md5="0e9b3dfe483aac4f1f87d1ce6ef5b235" sha1="26a088c032d519b6a4766564dc3e2b48a4d12e55"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 03).bin" size="4235952" crc="0269832c" md5="91c6ad8ef238a316c52811e67da99bdb" sha1="2d7232094697c95f5a18abb24e9e017be2bb79c4"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 04).bin" size="1589952" crc="59b6f920" md5="bad462255678b63662b48f92d120bac4" sha1="007e8a7ac245ca2cae39a256ce084b723bfd80dd"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 05).bin" size="1589952" crc="1db21cf3" md5="7016abab9ab9dce0fda96b6b31d44c5b" sha1="4516e98fa2c7f555e529a6583edc445c9dc27f7b"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 06).bin" size="1237152" crc="8517f9e1" md5="74c989122dbc55436dc0b78f6d6ae857" sha1="8d7229783c25a58bcb0228384222ef10ae42d306"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 07).bin" size="1589952" crc="0c68fcbd" md5="f65317f8b828c7c2371393073025e053" sha1="6ac6a9cc3edd6d7c07c4d8b04a4c049015e517ca"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 08).bin" size="1237152" crc="2e19e412" md5="225fa390a3d615f758d5160ea037c088" sha1="f3d3c46e41da323e47f773c5dff615b7c8e3533b"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 09).bin" size="1413552" crc="a6ec7225" md5="5548699f45609d96d24c0da087ac69fc" sha1="aeba310d90b577b76842935b074d494ee69898e2"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 10).bin" size="1237152" crc="4ab1b25a" md5="f1b86e83b0ad6fb789e83ec78681ff46" sha1="072d7b78a7a988ba044ab6684dbe37f5ff0daf1f"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 11).bin" size="1589952" crc="c82e3344" md5="05b999cf7ca9f2aae941622118c077bd" sha1="76f7fdaa48b16bed46dfe1ecf8bd54eedaee9056"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 12).bin" size="1589952" crc="7ccd5659" md5="ab2a6f8707bc017fdd47e01a03c7c443" sha1="cf081a8e1c02607df0dea62762c85e084da416b9"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 13).bin" size="1589952" crc="8978cb64" md5="490b6b5a865cf5cf0a75292c7deab5e1" sha1="1b81b460581e06e7fe26c842d816e40865753db6"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 14).bin" size="1413552" crc="7e153192" md5="0ffb88ae89509470b635cf03bebfa8a7" sha1="f808b50e83705aa5f283384087879e74dd05f1de"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22) (Track 15).bin" size="3704400" crc="b089b180" md5="e1e242b868ef5f5f18e0b5dc586687d0" sha1="36d7ba69b75e396e1242757451ba70b963ea05bc"/>
+		<rom name="Games for Windows 95 (USA) (1996-01-22).cue" size="1716" crc="fa491e1a" md5="ddedf361b1cd84678a5cf926f764e76e" sha1="d54e6801159189dd27f12ae0a78e8f96a899b4ce"/>
 	</game>
 	<game name="Games for Windows 95 - Playable Trial Versions (Europe)" id="107889">
 		<category>Demos</category>
@@ -83888,6 +83904,12 @@
 		<version>1.000</version>
 		<rom name="Hoyle Classic Board Games (USA).bin" size="2869440" crc="b5b8283b" md5="fb742b31923df65cf6a4b0a0886c03a8" sha1="002cac4bb946126148ab1312f7f2450e4cb96129"/>
 		<rom name="Hoyle Classic Board Games (USA).cue" size="120" crc="723fd011" md5="bd8befe01f75e1e38e52d3d9662c0375" sha1="c96a5c61853d4f3851789c54eb26068423f04d77"/>
+	</game>
+	<game name="Hoyle Classic Board Games (USA) (1997)" id="10337">
+		<category>Games</category>
+		<description>Hoyle Classic Board Games (USA) (1997)</description>
+		<rom name="Hoyle Classic Board Games (USA) (1997).bin" size="652087296" crc="1ce17e2c" md5="57d2bfc5a461e952c0a7b12c6df50b4a" sha1="b4e19033ca9976c480ed4ea7ff4ef7701226ee3a"/>
+		<rom name="Hoyle Classic Board Games (USA) (1997).cue" size="127" crc="dbf7610e" md5="a2e366ec25d7c593753b2bd721937904" sha1="4e02ce94999318e8c40c1159fb36096d009280bf"/>
 	</game>
 	<game name="Hoyle Classic Card Games (USA)" id="58698">
 		<category>Games</category>
@@ -97640,6 +97662,12 @@
 		<description>Kurczakowy Pakiet Wyścigowy (Poland)</description>
 		<rom name="Kurczakowy Pakiet Wyscigowy (Poland).bin" size="776649216" crc="49cc0eab" md5="c66b272932176cf6a9d05d75a906c07d" sha1="791a0873cb58ef862bde778fed0fba4974c955c2"/>
 		<rom name="Kurczakowy Pakiet Wyscigowy (Poland).cue" size="102" crc="e3c7cff0" md5="862040e24d61237c0f91854e9a9dbf90" sha1="be4bdd69a8921b651411730107ea6b1e9dd07948"/>
+	</game>
+	<game name="Kurcze Pieczone 2 (Poland)" id="140663">
+		<category>Games</category>
+		<description>Kurczę Pieczone 2 (Poland)</description>
+		<rom name="Kurcze Pieczone 2 (Poland).bin" size="20302464" crc="4aaa00eb" md5="75e5ec907c607ccdbecffa5e2efa4e42" sha1="e88ac461306181b95bb85266e5029d31af4fbc0d"/>
+		<rom name="Kurcze Pieczone 2 (Poland).cue" size="92" crc="af673dee" md5="2d10b10e72678986a70f6c743437aea2" sha1="5049d7159587e3bd6938dcdb522afba17a861934"/>
 	</game>
 	<game name="Kurenai (Japan)" id="115624">
 		<category>Games</category>
@@ -133468,12 +133496,12 @@
 		<rom name="Patrizier II - Gold Edition (Germany).bin" size="822666096" crc="e3876b50" md5="aebd0831a3117afd4f3b9b4ac8211a25" sha1="4cab953608f79bc21d60eac1a88e0b81372573aa"/>
 		<rom name="Patrizier II - Gold Edition (Germany).cue" size="103" crc="b4417c9e" md5="756ceec523d020cb6947bea20bc65bab" sha1="9996935b15d2525642bb50ba7d1d5cc45da84e59"/>
 	</game>
-	<game name="Patrizier, Der (Germany)" id="13736">
+	<game name="Patrizier, Der (Germany)" id="140667">
 		<category>Games</category>
 		<description>Patrizier, Der (Germany)</description>
-		<rom name="Patrizier, Der (Germany) (Track 1).bin" size="254241792" crc="cf3ad908" md5="ed1e80f7a20797026ca3717306042e06" sha1="42ce6b1dd8006cdf93808d654e19d5ca9924bd06"/>
-		<rom name="Patrizier, Der (Germany) (Track 2).bin" size="295310064" crc="5ecd8b25" md5="0746494815abdc1f0d1795fc5655381d" sha1="69792e1feb769253b2c50565c2e16903ce6680a1"/>
-		<rom name="Patrizier, Der (Germany).cue" size="241" crc="53513c20" md5="15ee1e4829ef05493a78ef1efbe5e623" sha1="eefc5781f61bddf5173614ad73a02d93399dc96a"/>
+		<rom name="Patrizier, Der (Germany) (Track 1).bin" size="25048800" crc="046bc8ec" md5="9053a612aab5db1f086db0d972f31b70" sha1="4d01ad9b2a4ab47f6a641b779371b211d2edb89c"/>
+		<rom name="Patrizier, Der (Germany) (Track 2).bin" size="294957264" crc="84b09098" md5="1bc46564186628594836ff30aaf05aae" sha1="7fc08645982b2568a779650a5e25f0bc846ff97a"/>
+		<rom name="Patrizier, Der (Germany).cue" size="218" crc="792e4b31" md5="8073f1a648f3e5c26c640eb3c72cf522" sha1="b31a06a1c57006ed034bce8d00555b1cc630145c"/>
 	</game>
 	<game name="Patrouille Suisse (Switzerland) (En,Fr,De)" id="114006">
 		<category>Add-Ons</category>
@@ -141462,6 +141490,18 @@
 		<rom name="ProTrain 11 - Hamburg - Flensburg (Germany).bin" size="557416944" crc="9af4ed74" md5="c39d3638fcbae7dd7ed9ae1a72b33878" sha1="adc9f975cf86b043b3f30eb5956552e54738660e"/>
 		<rom name="ProTrain 11 - Hamburg - Flensburg (Germany).cue" size="109" crc="93d66ddb" md5="f0654ac38b08cde14d26f98accbbcd3c" sha1="4750743f3d3982dfcd69f11113c213ebf700c705"/>
 	</game>
+	<game name="ProTrain 12 - Karlsruhe - Basel (Germany)" id="140633">
+		<category>Add-Ons</category>
+		<description>ProTrain 12: Karlsruhe - Basel (Germany)</description>
+		<rom name="ProTrain 12 - Karlsruhe - Basel (Germany).bin" size="739807488" crc="7bc134aa" md5="5b416697ccb6344ee2a54a164d0052a2" sha1="7267eb55989501646a6bf02f78f691acd1bef3b8"/>
+		<rom name="ProTrain 12 - Karlsruhe - Basel (Germany).cue" size="107" crc="648348fd" md5="1b19fb7063df31af4ce97201cf416ee9" sha1="d6d90af049eaf26eba7a0fa0f9407ab5c3c87871"/>
+	</game>
+	<game name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany)" id="140660">
+		<category>Add-Ons</category>
+		<description>ProTrain 13: Die Marschbahn Hamburg - Westerland (Germany)</description>
+		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).bin" size="585299904" crc="d23e7f41" md5="1921562bd0376c9e8f933c612e12a302" sha1="b0297dab8fd66145596108ab87981d345fc26150"/>
+		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).cue" size="125" crc="09d6871d" md5="8076f8873ea34e82f4ec17bc7653143c" sha1="d2b285bed1dda2d47340339622db2d21b59206cb"/>
+	</game>
 	<game name="ProTrain 2 (Germany)" id="138115">
 		<category>Add-Ons</category>
 		<description>ProTrain 2 (Germany)</description>
@@ -145055,6 +145095,12 @@
 		<description>Rajd na Berlin / Eskadra Orłów / Strategic Command (Poland)</description>
 		<rom name="Rajd na Berlin &amp; Eskadra Orlow &amp; Strategic Command (Poland).bin" size="435235248" crc="0be30d7e" md5="4082d3f4c97405db9be799a9effe500d" sha1="5fc55b76a5c9f4e0133d2caf3f671ee19666ebac"/>
 		<rom name="Rajd na Berlin &amp; Eskadra Orlow &amp; Strategic Command (Poland).cue" size="125" crc="710bbea4" md5="1de916777e9746a0d178a8bd7e3ccde1" sha1="8ad3a7794d01d94fbcc8fb7910c9aa50a5c9ee02"/>
+	</game>
+	<game name="Rajd na Berlin - Oblezenie (Poland)" id="140662">
+		<category>Games</category>
+		<description>Rajd na Berlin: Oblężenie (Poland)</description>
+		<rom name="Rajd na Berlin - Oblezenie (Poland).bin" size="341341056" crc="ced6aa84" md5="29d234db664add6b2f838d6182f86240" sha1="72f1a03b2407d1a5a4738a05bc2473cfbc2caa2e"/>
+		<rom name="Rajd na Berlin - Oblezenie (Poland).cue" size="101" crc="c4638ea4" md5="08d36db2aeb928e2b11d30159820b105" sha1="59f99c35b1747cfe68d141554629dcd4dd1f7661"/>
 	</game>
 	<game name="Raku Jongg (Japan)" id="63523">
 		<category>Games</category>
@@ -171963,11 +172009,11 @@
 		<rom name="Spelling Jungle (USA).bin" size="36764112" crc="ac0a527e" md5="0c7536cafc6c310c0d83f3eb34098277" sha1="cdc2aa5feba9165068cc4c55c4aff538f8c51772"/>
 		<rom name="Spelling Jungle (USA).cue" size="87" crc="51213ecf" md5="457ab597a5ca46d14a6cd78c1273b727" sha1="8dbfd72dae4e545559fd4f1c07244b3626fac50f"/>
 	</game>
-	<game name="Spells of Gold (USA) (Beta) (2002-05-17)" id="140393">
-		<category>Preproduction</category>
-		<description>Spells of Gold (USA) (Beta) (2002-05-17)</description>
-		<rom name="Spells of Gold (USA) (Beta) (2002-05-17).bin" size="102217920" crc="f79f95f1" md5="4bf84f5c6f9b60c7fd908c26f6174089" sha1="6b51326725949022e72e40f07cb34de599c8f0f3"/>
-		<rom name="Spells of Gold (USA) (Beta) (2002-05-17).cue" size="106" crc="a02dafc6" md5="28c5d711383a8f093f57e14471249b07" sha1="6df1b971060cc7d3bf259b222f3926e94fff89fd"/>
+	<game name="Spells of Gold (Germany)" id="140638">
+		<category>Games</category>
+		<description>Spells of Gold (Germany)</description>
+		<rom name="Spells of Gold (Germany).bin" size="525568512" crc="160faefb" md5="8c2e9ba081ce6a07581f0521da9d8b3c" sha1="f40173c66af6249d55626c020c2d7098b5da04cf"/>
+		<rom name="Spells of Gold (Germany).cue" size="90" crc="1aff1a98" md5="9f23353c066c288d2c44096e90890db1" sha1="e54733e11acac276f871a8680e16172f515374e7"/>
 	</game>
 	<game name="Spelnij Marzenia - Gra Pilkarska Pepsi (Poland)" id="47179">
 		<category>Games</category>

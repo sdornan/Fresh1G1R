@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,763) (-ly) [-aAbBcdDefkmMopPruv] (2026-11-29 09-40-23) (Retool)</description>
-		<version>2026-11-29 09-40-23</version>
-		<date>2026-11-29 10-16-05</date>
+		<description>IBM - PC compatible (13,765) (-ly) [-aAbBcdDefkmMopPruv] (2026-11-30 08-57-10) (Retool)</description>
+		<version>2026-11-30 08-57-10</version>
+		<date>2026-11-30 11-30-06</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -1270,6 +1270,12 @@
 		<version>1.00.139</version>
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).bin" size="536154864" crc="32c7ffd3" md5="fcbf1c24866432b3e1c0cc2b91ce6984" sha1="b5f1efd969f5ec929fe2a2b3aa73ce3dc0005209"/>
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).cue" size="100" crc="50ffc3b3" md5="fd3858928693124fceda022b7c07d80d" sha1="95db0964ae884c1e8d08313f7e2662583fb95fc4"/>
+	</game>
+	<game name="4x4 Hummer (Europe) (En,Pl,Hu)" id="140634">
+		<category>Games</category>
+		<description>4x4 Hummer (Europe) (En,Pl,Hu)</description>
+		<version>1.0</version>
+		<rom name="4x4 Hummer (Europe) (En,Pl,Hu).iso" size="3156672512" crc="eeb19a4c" md5="61380701c3bf8f607bddbe8dcf71528d" sha1="cbf9727506a679c20d50ce27a8666d1c6555b031"/>
 	</game>
 	<game name="5 PC-Spiele - Racing (Germany) (En,Fr,De,Es,It,Ru)" id="67057">
 		<category>Games</category>
@@ -25506,6 +25512,7 @@
 	<game name="Disney's Atlantis - The Lost Games (USA) (Rev 1)" id="59270">
 		<category>Games</category>
 		<description>Disney's Atlantis: The Lost Games (USA) (Rev 1)</description>
+		<serial>G7534</serial>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).bin" size="677305440" crc="097f00b9" md5="22e315fe55619c3d0ef8c5c1ee137b84" sha1="45373fdcef359c37cbbf8c21c42f5453356153b4"/>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).cue" size="114" crc="b99421dc" md5="7b76c7c1203aecf2e0da7028de1e72b3" sha1="928b36670ae63ec554376b679dd35e3006906dbb"/>
 	</game>
@@ -45269,6 +45276,12 @@
 		<version>1.000</version>
 		<rom name="Hoyle Classic Board Games (USA).bin" size="2869440" crc="b5b8283b" md5="fb742b31923df65cf6a4b0a0886c03a8" sha1="002cac4bb946126148ab1312f7f2450e4cb96129"/>
 		<rom name="Hoyle Classic Board Games (USA).cue" size="120" crc="723fd011" md5="bd8befe01f75e1e38e52d3d9662c0375" sha1="c96a5c61853d4f3851789c54eb26068423f04d77"/>
+	</game>
+	<game name="Hoyle Classic Board Games (USA) (1997)" id="10337">
+		<category>Games</category>
+		<description>Hoyle Classic Board Games (USA) (1997)</description>
+		<rom name="Hoyle Classic Board Games (USA) (1997).bin" size="652087296" crc="1ce17e2c" md5="57d2bfc5a461e952c0a7b12c6df50b4a" sha1="b4e19033ca9976c480ed4ea7ff4ef7701226ee3a"/>
+		<rom name="Hoyle Classic Board Games (USA) (1997).cue" size="127" crc="dbf7610e" md5="a2e366ec25d7c593753b2bd721937904" sha1="4e02ce94999318e8c40c1159fb36096d009280bf"/>
 	</game>
 	<game name="Hoyle Classic Card Games (USA)" id="58698">
 		<category>Games</category>

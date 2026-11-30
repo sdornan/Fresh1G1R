@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,325) (-y) [-aAbBcdkmMpPuv] (2026-11-29 09-40-23) (Retool)</description>
-		<version>2026-11-29 09-40-23</version>
-		<date>2026-11-29 10-23-11</date>
+		<description>IBM - PC compatible (27,333) (-y) [-aAbBcdkmMpPuv] (2026-11-30 08-57-10) (Retool)</description>
+		<version>2026-11-30 08-57-10</version>
+		<date>2026-11-30 11-35-48</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -2200,10 +2200,11 @@
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).bin" size="536154864" crc="32c7ffd3" md5="fcbf1c24866432b3e1c0cc2b91ce6984" sha1="b5f1efd969f5ec929fe2a2b3aa73ce3dc0005209"/>
 		<rom name="4x4 Evo 2 (USA, Europe) (En,Fr,De).cue" size="100" crc="50ffc3b3" md5="fd3858928693124fceda022b7c07d80d" sha1="95db0964ae884c1e8d08313f7e2662583fb95fc4"/>
 	</game>
-	<game name="4x4 Hummer (Turkey)" id="136050">
+	<game name="4x4 Hummer (Europe) (En,Pl,Hu)" id="140634">
 		<category>Games</category>
-		<description>4x4 Hummer (Turkey)</description>
-		<rom name="4x4 Hummer (Turkey).iso" size="3023765504" crc="15782a2d" md5="f40fd4753b96ee9d6804ba3fea6fe5da" sha1="6304e2a5faa734bc807e23937843633ce41cbceb"/>
+		<description>4x4 Hummer (Europe) (En,Pl,Hu)</description>
+		<version>1.0</version>
+		<rom name="4x4 Hummer (Europe) (En,Pl,Hu).iso" size="3156672512" crc="eeb19a4c" md5="61380701c3bf8f607bddbe8dcf71528d" sha1="cbf9727506a679c20d50ce27a8666d1c6555b031"/>
 	</game>
 	<game name="5 PC-Spiele - Racing (Germany) (En,Fr,De,Es,It,Ru)" id="67057">
 		<category>Games</category>
@@ -26040,6 +26041,12 @@
 		<description>Buka 20 let: Jubilejnaja kollekcija (Russia) (Disc 2)</description>
 		<rom name="Buka 20 let - Jubilejnaja kollekcija (Russia) (Disc 2).iso" size="7561674752" crc="8676d618" md5="58ab5dc06e1dd472d0bc8bad50c6324d" sha1="ee318f26273e19fc98f3cff9e7b5b580c19de5af"/>
 	</game>
+	<game name="Buku Sudoku (Poland)" id="140661">
+		<category>Games</category>
+		<description>Buku Sudoku (Poland)</description>
+		<rom name="Buku Sudoku (Poland).bin" size="79048368" crc="653916b5" md5="30351dc2430fedf988fa3493ed7361ca" sha1="892b4fba23bf3314a43d97a02324bc0bff89de43"/>
+		<rom name="Buku Sudoku (Poland).cue" size="86" crc="1edf6a94" md5="688793bec0e08606cd09a9583c46b2bb" sha1="3d1deb5de41e3636d84b0803e547a08a44877da6"/>
+	</game>
 	<game name="Bullet Butlers (Japan)" id="123256">
 		<category>Games</category>
 		<description>Bullet Butlers (Japan)</description>
@@ -47933,6 +47940,7 @@
 	<game name="Disney's Atlantis - The Lost Games (USA) (Rev 1)" id="59270">
 		<category>Games</category>
 		<description>Disney's Atlantis: The Lost Games (USA) (Rev 1)</description>
+		<serial>G7534</serial>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).bin" size="677305440" crc="097f00b9" md5="22e315fe55619c3d0ef8c5c1ee137b84" sha1="45373fdcef359c37cbbf8c21c42f5453356153b4"/>
 		<rom name="Disney's Atlantis - The Lost Games (USA) (Rev 1).cue" size="114" crc="b99421dc" md5="7b76c7c1203aecf2e0da7028de1e72b3" sha1="928b36670ae63ec554376b679dd35e3006906dbb"/>
 	</game>
@@ -49371,6 +49379,14 @@
 		<serial>666, DE AC LK 07</serial>
 		<rom name="Disneys Der Konig der Lowen - Malen und Spielen (Germany).bin" size="582094128" crc="9a43a753" md5="3cc1baac83bcaad8e3c0ad16ca147f90" sha1="41802e772bdfc59472d6ef9737c801daeebec1a8"/>
 		<rom name="Disneys Der Konig der Lowen - Malen und Spielen (Germany).cue" size="123" crc="79886cbe" md5="efc818ebec83d68e1a9d9072dd5b5bec" sha1="6abe0a53383452d73f5e58ec4398a2218e4a97f7"/>
+	</game>
+	<game name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany)" id="140637">
+		<category>Games</category>
+		<description>Disneys Der König der Löwen: Rückkehr ins Geweihte Land (Germany)</description>
+		<serial>DE LK OP JG 07</serial>
+		<version>1.0</version>
+		<rom name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany).bin" size="780588816" crc="c013fa25" md5="25ec8f7b219c49eda5867513da50041f" sha1="2aa7a62d99ea63b23aac88c30248a2ba1f44e644"/>
+		<rom name="Disneys Der Konig der Lowen - Ruckkehr ins Geweihte Land (Germany).cue" size="132" crc="d0e23b9c" md5="c67cc12ca03d7b0c65fcab09fd4ddf53" sha1="41e21369840e4a84b5024b87b3dc979077c85163"/>
 	</game>
 	<game name="Disneys Der Schatzplanet - Mini-Games Collection (Germany)" id="97605">
 		<category>Games</category>
@@ -84859,6 +84875,12 @@
 		<rom name="Hoyle Classic Board Games (USA).bin" size="2869440" crc="b5b8283b" md5="fb742b31923df65cf6a4b0a0886c03a8" sha1="002cac4bb946126148ab1312f7f2450e4cb96129"/>
 		<rom name="Hoyle Classic Board Games (USA).cue" size="120" crc="723fd011" md5="bd8befe01f75e1e38e52d3d9662c0375" sha1="c96a5c61853d4f3851789c54eb26068423f04d77"/>
 	</game>
+	<game name="Hoyle Classic Board Games (USA) (1997)" id="10337">
+		<category>Games</category>
+		<description>Hoyle Classic Board Games (USA) (1997)</description>
+		<rom name="Hoyle Classic Board Games (USA) (1997).bin" size="652087296" crc="1ce17e2c" md5="57d2bfc5a461e952c0a7b12c6df50b4a" sha1="b4e19033ca9976c480ed4ea7ff4ef7701226ee3a"/>
+		<rom name="Hoyle Classic Board Games (USA) (1997).cue" size="127" crc="dbf7610e" md5="a2e366ec25d7c593753b2bd721937904" sha1="4e02ce94999318e8c40c1159fb36096d009280bf"/>
+	</game>
 	<game name="Hoyle Classic Card Games (USA)" id="58698">
 		<category>Games</category>
 		<description>Hoyle Classic Card Games (USA)</description>
@@ -100052,6 +100074,12 @@
 		<rom name="Kurczakowy Pakiet Wyscigowy (Poland).bin" size="776649216" crc="49cc0eab" md5="c66b272932176cf6a9d05d75a906c07d" sha1="791a0873cb58ef862bde778fed0fba4974c955c2"/>
 		<rom name="Kurczakowy Pakiet Wyscigowy (Poland).cue" size="102" crc="e3c7cff0" md5="862040e24d61237c0f91854e9a9dbf90" sha1="be4bdd69a8921b651411730107ea6b1e9dd07948"/>
 	</game>
+	<game name="Kurcze Pieczone 2 (Poland)" id="140663">
+		<category>Games</category>
+		<description>Kurczę Pieczone 2 (Poland)</description>
+		<rom name="Kurcze Pieczone 2 (Poland).bin" size="20302464" crc="4aaa00eb" md5="75e5ec907c607ccdbecffa5e2efa4e42" sha1="e88ac461306181b95bb85266e5029d31af4fbc0d"/>
+		<rom name="Kurcze Pieczone 2 (Poland).cue" size="92" crc="af673dee" md5="2d10b10e72678986a70f6c743437aea2" sha1="5049d7159587e3bd6938dcdb522afba17a861934"/>
+	</game>
 	<game name="Kurenai (Japan)" id="115624">
 		<category>Games</category>
 		<description>Kurenai (Japan)</description>
@@ -101113,11 +101141,11 @@
 		<rom name="Land Before Time - Bonus Activities (USA).bin" size="32022480" crc="f1b149de" md5="fcb166f483ea0e0c85bc8e416d1b3f7b" sha1="7486e807f14fe753534b67d058fb565a046cc4d9"/>
 		<rom name="Land Before Time - Bonus Activities (USA).cue" size="107" crc="4431b16d" md5="773960893b91fd8f4e1ebda990aa493b" sha1="76c224c17a440d7a9fb53efade338b6fcc6cef7e"/>
 	</game>
-	<game name="Land Before Time, The - Activity Center (USA) (1997-02-12)" id="98759">
+	<game name="Land Before Time, The - Activity Center (USA) (1997-02-24)" id="140670">
 		<category>Educational</category>
-		<description>Land Before Time, The: Activity Center (USA) (1997-02-12)</description>
-		<rom name="Land Before Time, The - Activity Center (USA) (1997-02-12).bin" size="435778560" crc="97bb8589" md5="380d9b88f800894db26c44c6dc54e6cf" sha1="a862bcc3a6778cc8b921369f409c21b4088c10cf"/>
-		<rom name="Land Before Time, The - Activity Center (USA) (1997-02-12).cue" size="147" crc="048f4cf8" md5="0b254199a9466d1d239d55eed9f61f15" sha1="01dbb7d0e50f6d01d2410b01a5730cb0dccece9c"/>
+		<description>Land Before Time, The: Activity Center (USA) (1997-02-24)</description>
+		<rom name="Land Before Time, The - Activity Center (USA) (1997-02-24).bin" size="436646448" crc="97ef8b58" md5="d023e29dacf229a1aaf26569064ba571" sha1="d5e1e9aa7d0caf6222a861dc18efd834bbec81a8"/>
+		<rom name="Land Before Time, The - Activity Center (USA) (1997-02-24).cue" size="147" crc="f7e0be3e" md5="ed6a250f1b56ade042e1abd436c88bd6" sha1="be97246f8e25e7c7056e970bdba8aace3f8e5e25"/>
 	</game>
 	<game name="Land Before Time, The - Animated Movie Book (USA)" id="62351">
 		<category>Educational</category>
@@ -137802,12 +137830,12 @@
 		<rom name="Patrizier II - Gold Edition (Germany).bin" size="822666096" crc="e3876b50" md5="aebd0831a3117afd4f3b9b4ac8211a25" sha1="4cab953608f79bc21d60eac1a88e0b81372573aa"/>
 		<rom name="Patrizier II - Gold Edition (Germany).cue" size="103" crc="b4417c9e" md5="756ceec523d020cb6947bea20bc65bab" sha1="9996935b15d2525642bb50ba7d1d5cc45da84e59"/>
 	</game>
-	<game name="Patrizier, Der (Germany)" id="13736">
+	<game name="Patrizier, Der (Germany)" id="140667">
 		<category>Games</category>
 		<description>Patrizier, Der (Germany)</description>
-		<rom name="Patrizier, Der (Germany) (Track 1).bin" size="254241792" crc="cf3ad908" md5="ed1e80f7a20797026ca3717306042e06" sha1="42ce6b1dd8006cdf93808d654e19d5ca9924bd06"/>
-		<rom name="Patrizier, Der (Germany) (Track 2).bin" size="295310064" crc="5ecd8b25" md5="0746494815abdc1f0d1795fc5655381d" sha1="69792e1feb769253b2c50565c2e16903ce6680a1"/>
-		<rom name="Patrizier, Der (Germany).cue" size="241" crc="53513c20" md5="15ee1e4829ef05493a78ef1efbe5e623" sha1="eefc5781f61bddf5173614ad73a02d93399dc96a"/>
+		<rom name="Patrizier, Der (Germany) (Track 1).bin" size="25048800" crc="046bc8ec" md5="9053a612aab5db1f086db0d972f31b70" sha1="4d01ad9b2a4ab47f6a641b779371b211d2edb89c"/>
+		<rom name="Patrizier, Der (Germany) (Track 2).bin" size="294957264" crc="84b09098" md5="1bc46564186628594836ff30aaf05aae" sha1="7fc08645982b2568a779650a5e25f0bc846ff97a"/>
+		<rom name="Patrizier, Der (Germany).cue" size="218" crc="792e4b31" md5="8073f1a648f3e5c26c640eb3c72cf522" sha1="b31a06a1c57006ed034bce8d00555b1cc630145c"/>
 	</game>
 	<game name="Patrouille Suisse (Switzerland) (En,Fr,De)" id="114006">
 		<category>Add-Ons</category>
@@ -145920,6 +145948,18 @@
 		<rom name="ProTrain 11 - Hamburg - Flensburg (Germany).bin" size="557416944" crc="9af4ed74" md5="c39d3638fcbae7dd7ed9ae1a72b33878" sha1="adc9f975cf86b043b3f30eb5956552e54738660e"/>
 		<rom name="ProTrain 11 - Hamburg - Flensburg (Germany).cue" size="109" crc="93d66ddb" md5="f0654ac38b08cde14d26f98accbbcd3c" sha1="4750743f3d3982dfcd69f11113c213ebf700c705"/>
 	</game>
+	<game name="ProTrain 12 - Karlsruhe - Basel (Germany)" id="140633">
+		<category>Add-Ons</category>
+		<description>ProTrain 12: Karlsruhe - Basel (Germany)</description>
+		<rom name="ProTrain 12 - Karlsruhe - Basel (Germany).bin" size="739807488" crc="7bc134aa" md5="5b416697ccb6344ee2a54a164d0052a2" sha1="7267eb55989501646a6bf02f78f691acd1bef3b8"/>
+		<rom name="ProTrain 12 - Karlsruhe - Basel (Germany).cue" size="107" crc="648348fd" md5="1b19fb7063df31af4ce97201cf416ee9" sha1="d6d90af049eaf26eba7a0fa0f9407ab5c3c87871"/>
+	</game>
+	<game name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany)" id="140660">
+		<category>Add-Ons</category>
+		<description>ProTrain 13: Die Marschbahn Hamburg - Westerland (Germany)</description>
+		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).bin" size="585299904" crc="d23e7f41" md5="1921562bd0376c9e8f933c612e12a302" sha1="b0297dab8fd66145596108ab87981d345fc26150"/>
+		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).cue" size="125" crc="09d6871d" md5="8076f8873ea34e82f4ec17bc7653143c" sha1="d2b285bed1dda2d47340339622db2d21b59206cb"/>
+	</game>
 	<game name="ProTrain 2 (Germany)" id="138115">
 		<category>Add-Ons</category>
 		<description>ProTrain 2 (Germany)</description>
@@ -149547,6 +149587,12 @@
 		<description>Rajd na Berlin / Eskadra Orłów / Strategic Command (Poland)</description>
 		<rom name="Rajd na Berlin &amp; Eskadra Orlow &amp; Strategic Command (Poland).bin" size="435235248" crc="0be30d7e" md5="4082d3f4c97405db9be799a9effe500d" sha1="5fc55b76a5c9f4e0133d2caf3f671ee19666ebac"/>
 		<rom name="Rajd na Berlin &amp; Eskadra Orlow &amp; Strategic Command (Poland).cue" size="125" crc="710bbea4" md5="1de916777e9746a0d178a8bd7e3ccde1" sha1="8ad3a7794d01d94fbcc8fb7910c9aa50a5c9ee02"/>
+	</game>
+	<game name="Rajd na Berlin - Oblezenie (Poland)" id="140662">
+		<category>Games</category>
+		<description>Rajd na Berlin: Oblężenie (Poland)</description>
+		<rom name="Rajd na Berlin - Oblezenie (Poland).bin" size="341341056" crc="ced6aa84" md5="29d234db664add6b2f838d6182f86240" sha1="72f1a03b2407d1a5a4738a05bc2473cfbc2caa2e"/>
+		<rom name="Rajd na Berlin - Oblezenie (Poland).cue" size="101" crc="c4638ea4" md5="08d36db2aeb928e2b11d30159820b105" sha1="59f99c35b1747cfe68d141554629dcd4dd1f7661"/>
 	</game>
 	<game name="Raku Jongg (Japan)" id="63523">
 		<category>Games</category>
@@ -175797,10 +175843,10 @@
 		<rom name="Sonic Riders (USA) (En,Ja,Fr,De,Es,It) (Disc 3).bin" size="726786816" crc="1cb21bd2" md5="aad5ef5202fc100c24861c9705bc87fc" sha1="200fb92b1958088c51dbd73e6db1564fcdaf3e3d"/>
 		<rom name="Sonic Riders (USA) (En,Ja,Fr,De,Es,It) (Disc 3).cue" size="113" crc="e41740f5" md5="75f0c00615b2882b96dcabdd65f967af" sha1="12090d030b52b05aabfa90e74f3519dce31180b5"/>
 	</game>
-	<game name="Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA)" id="23335">
+	<game name="Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA) (Wii Game Bundle)" id="23335">
 		<category>Bonus Discs</category>
-		<description>Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA)</description>
-		<rom name="Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA).iso" size="12484608" crc="84259b4e" md5="b17b0860db837bca81fadf6ad89e1f98" sha1="49f32fd36d8528361a7932200c921ae4a35cdea0"/>
+		<description>Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA) (Wii Game Bundle)</description>
+		<rom name="Sonic and the Secret Rings Comic Book DVD from Archie Comics (USA) (Wii Game Bundle).iso" size="12484608" crc="84259b4e" md5="b17b0860db837bca81fadf6ad89e1f98" sha1="49f32fd36d8528361a7932200c921ae4a35cdea0"/>
 	</game>
 	<game name="Sonic the Hedgehog CD (Japan) (En,Ja) (Rerelease)" id="71917">
 		<category>Games</category>
@@ -177768,6 +177814,12 @@
 		<description>Spelling Jungle (USA)</description>
 		<rom name="Spelling Jungle (USA).bin" size="36764112" crc="ac0a527e" md5="0c7536cafc6c310c0d83f3eb34098277" sha1="cdc2aa5feba9165068cc4c55c4aff538f8c51772"/>
 		<rom name="Spelling Jungle (USA).cue" size="87" crc="51213ecf" md5="457ab597a5ca46d14a6cd78c1273b727" sha1="8dbfd72dae4e545559fd4f1c07244b3626fac50f"/>
+	</game>
+	<game name="Spells of Gold (Germany)" id="140638">
+		<category>Games</category>
+		<description>Spells of Gold (Germany)</description>
+		<rom name="Spells of Gold (Germany).bin" size="525568512" crc="160faefb" md5="8c2e9ba081ce6a07581f0521da9d8b3c" sha1="f40173c66af6249d55626c020c2d7098b5da04cf"/>
+		<rom name="Spells of Gold (Germany).cue" size="90" crc="1aff1a98" md5="9f23353c066c288d2c44096e90890db1" sha1="e54733e11acac276f871a8680e16172f515374e7"/>
 	</game>
 	<game name="Spelnij Marzenia - Gra Pilkarska Pepsi (Poland)" id="47179">
 		<category>Games</category>
