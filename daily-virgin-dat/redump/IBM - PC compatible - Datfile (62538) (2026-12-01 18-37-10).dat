@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62514) (2026-11-30 08-57-10)</description>
-		<version>2026-11-30 08-57-10</version>
-		<date>2026-11-30 08-57-10</date>
+		<description>IBM - PC compatible - Datfile (62538) (2026-12-01 18-37-10)</description>
+		<version>2026-12-01 18-37-10</version>
+		<date>2026-12-01 18-37-10</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -90205,6 +90205,13 @@
 		<rom name="Crazy Machines - Neues aus dem Labor - Add-On (Germany).cue" size="121" crc="9b69dc66" md5="e0855d3881bfdcf8ee8308a3b92a7b21" sha1="f5c315b4fbd47f205593a4fb71f4b10c8349a6d8"/>
 		<rom name="Crazy Machines - Neues aus dem Labor - Add-On (Germany).bin" size="56165760" crc="5da432ec" md5="5c34d791a9ccfa079bfbac89f9752a98" sha1="cd0209f012fd1beca261d3e920303aa86c71ae65"/>
 	</game>
+	<game name="Crazy Machines - Warsztat wynalazcy (Poland)" id="140684">
+		<category>Games</category>
+		<version>1.01</version>
+		<description>Crazy Machines: Warsztat wynalazcy (Poland)</description>
+		<rom name="Crazy Machines - Warsztat wynalazcy (Poland).cue" size="110" crc="7903ce1d" md5="bf6ceac6cde98fe0a0179fc130be4501" sha1="235f9271181ff875490ab71154b596827f6e3dbc"/>
+		<rom name="Crazy Machines - Warsztat wynalazcy (Poland).bin" size="30832368" crc="0907e3cc" md5="898721bac53cbb433cbfe6ab16906fd4" sha1="0637427d83e20b7163476293cf8d1a314d5176eb"/>
+	</game>
 	<game name="Crazy Machines 1.0 + 1.5 Complete (Europe)" id="128976">
 		<category>Games</category>
 		<description>Crazy Machines 1.0 + 1.5 Complete (Europe)</description>
@@ -93402,6 +93409,13 @@
 		<serial>300018596</serial>
 		<description>CSI: NY: The Game (Europe)</description>
 		<rom name="CSI - NY - The Game (Europe).iso" size="934281216" crc="5eaded42" md5="279d5fd5257002f1ed7e4b9031ad28ff" sha1="47a7ef513c8d5d8c4b9d96300acf2b1098a04231"/>
+	</game>
+	<game name="CSI - NY - The Game (Europe) (En,Fr,De,Es,It) (Rerelease)" id="140683">
+		<category>Games</category>
+		<serial>300018398</serial>
+		<version>1.0</version>
+		<description>CSI: NY: The Game (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
+		<rom name="CSI - NY - The Game (Europe) (En,Fr,De,Es,It) (Rerelease).iso" size="1414496256" crc="33305c83" md5="e6c4bb1a4704a15b446a582ffac7c266" sha1="6dc1c95c4beb23863dd4141ac67a926edf7ebcb0"/>
 	</game>
 	<game name="CSI - NY - The Game (USA)" id="83883">
 		<category>Games</category>
@@ -127424,6 +127438,11 @@
 		<description>Earth 2150: The Moon Project (UK)</description>
 		<rom name="Earth 2150 - The Moon Project (UK).cue" size="100" crc="2d615493" md5="fca704c900ae671808d9b88ba239f468" sha1="f8ce8063d29dea46e7b1bdaa5a016e0a5a4fb5b8"/>
 		<rom name="Earth 2150 - The Moon Project (UK).bin" size="789239472" crc="64e31571" md5="820a119aed37855789baab710558d581" sha1="ba6946829062f3c3f0abb874516a631b5dfdfc77"/>
+	</game>
+	<game name="Earth 2150 Trilogy (Germany)" id="140679">
+		<category>Games</category>
+		<description>Earth 2150 Trilogy (Germany)</description>
+		<rom name="Earth 2150 Trilogy (Germany).iso" size="3294003200" crc="72046a30" md5="96a9c42743e5dc41ada4c3b1d27dd09b" sha1="a45728170955904bba26789d0674ed040b411d19"/>
 	</game>
 	<game name="Earth 2150 Trilogy (USA)" id="90489">
 		<category>Games</category>
@@ -161615,6 +161634,12 @@
 		<rom name="Galline in Fuga - Chicken Run - PC Fun Pack (Italy).cue" size="132" crc="c7549b95" md5="999e6861947844aa648582008ba2523e" sha1="5487281d9f1b19fe4b4db9a06d3f22c782ff1d64"/>
 		<rom name="Galline in Fuga - Chicken Run - PC Fun Pack (Italy).bin" size="450763152" crc="6bf1c81c" md5="eb999cc32658989ba9e4caf7d7c34751" sha1="3ce89f7eb68fd4e7d0856ff700622c8308b1057d"/>
 	</game>
+	<game name="Galswin - [E] wie Entdecken - Vorschule + 1. Klasse (Germany)" id="140680">
+		<category>Educational</category>
+		<description>Galswin: [E] wie Entdecken: Vorschule + 1. Klasse (Germany)</description>
+		<rom name="Galswin - [E] wie Entdecken - Vorschule + 1. Klasse (Germany).cue" size="127" crc="14ec8b2a" md5="f6cb17aeff6907d943bf0aa041b5b76a" sha1="489f1be305d94f779a0fafb704431e09364b1174"/>
+		<rom name="Galswin - [E] wie Entdecken - Vorschule + 1. Klasse (Germany).bin" size="334572000" crc="9fad972e" md5="0a861320bc13c92da7617a0b47e60335" sha1="9b6f9db4577e7e26f224b260f708d8ea2bcdc324"/>
+	</game>
 	<game name="Galswin Mathematik 7. Klasse (Germany)" id="130879">
 		<category>Educational</category>
 		<description>Galswin Mathematik 7. Klasse (Germany)</description>
@@ -190047,12 +190072,6 @@
 		<rom name="Harry Hops auf dem Bauernhof (Germany) (Track 1).bin" size="196410816" crc="d3b2fa39" md5="f26c6cd16bb993d1c7f334db5315c8b6" sha1="c5a2d5bb489286c15a13c152575c1592cdbe3717"/>
 		<rom name="Harry Hops auf dem Bauernhof (Germany) (Track 2).bin" size="21633696" crc="f8f3fae9" md5="251e0435b0470c74d09b8e561e6fb4b0" sha1="b331c62c1390cb3ab721b69e7d56736d6f7a1bdb"/>
 	</game>
-	<game name="Harry Potter (Europe) (En,Ja,Es,It,Pt)" id="81263">
-		<category>Multimedia</category>
-		<description>Harry Potter (Europe) (En,Ja,Es,It,Pt)</description>
-		<rom name="Harry Potter (Europe) (En,Ja,Es,It,Pt).cue" size="127" crc="bad3fd8f" md5="42f9a2e6fb62455a69e0ee8396b84c9e" sha1="dff85d8cc407693af42e84a927818145652f3377"/>
-		<rom name="Harry Potter (Europe) (En,Ja,Es,It,Pt).bin" size="209659632" crc="87b8d0fd" md5="1ca346bf4c9bec8d7cbca1ab62a25557" sha1="cf71ef98fda4dfe33560840e76bdafbc393273e5"/>
-	</game>
 	<game name="Harry Potter - Azkaban De Taofan (Taiwan)" id="77647">
 		<category>Games</category>
 		<version>1.25</version>
@@ -190079,6 +190098,12 @@
 		<description>Harry Potter: Huobei De Kaoyan (Taiwan) (Disc 2)</description>
 		<rom name="Harry Potter - Huobei De Kaoyan (Taiwan) (Disc 2).cue" size="115" crc="e91f76bc" md5="628ec02058510386f130e279c50119be" sha1="372526c1ec70bb2fc9b0152aac50a48896ca60d2"/>
 		<rom name="Harry Potter - Huobei De Kaoyan (Taiwan) (Disc 2).bin" size="788533872" crc="be692af8" md5="ad8cce0bb1dde4ac11b9b39fd148f3b5" sha1="066d6f9334951bcab2a8d7355b9b7d7811ffe3d6"/>
+	</game>
+	<game name="Harry Potter - Promotional PC CD-ROM (Japan, Europe) (En,Ja,Es,It,Pt)" id="81263">
+		<category>Multimedia</category>
+		<description>Harry Potter: Promotional PC CD-ROM (Japan, Europe) (En,Ja,Es,It,Pt)</description>
+		<rom name="Harry Potter - Promotional PC CD-ROM (Japan, Europe) (En,Ja,Es,It,Pt).cue" size="158" crc="802eb46b" md5="7749807257c61fa4d2e490c9700e33d5" sha1="c73f8986768187856eb34a6f5f5e8ca2a47db68c"/>
+		<rom name="Harry Potter - Promotional PC CD-ROM (Japan, Europe) (En,Ja,Es,It,Pt).bin" size="209659632" crc="87b8d0fd" md5="1ca346bf4c9bec8d7cbca1ab62a25557" sha1="cf71ef98fda4dfe33560840e76bdafbc393273e5"/>
 	</game>
 	<game name="Harry Potter - Quidditch Shijiebei (China) (En,Zh)" id="77856">
 		<category>Games</category>
@@ -225525,6 +225550,13 @@
 		<rom name="Kidou Senshi Gundam - Zaku-da EXP (Japan).cue" size="107" crc="6f81b8bb" md5="4fa6534a88bf8e4605c8f9587d83afde" sha1="29e6e6b5dd549404166a7aa5408703efe99ead0c"/>
 		<rom name="Kidou Senshi Gundam - Zaku-da EXP (Japan).bin" size="684980016" crc="7829b3dd" md5="baa79fbd18a86fd6b2b721aee700d6cd" sha1="8a4b5357a8325276c2e663de4c5bd048b1000939"/>
 	</game>
+	<game name="Kidou Senshi Gundam Illustration World Vol. 1 (Japan)" id="28566">
+		<category>Multimedia</category>
+		<serial>MMCR-0001</serial>
+		<description>Kidou Senshi Gundam Illustration World Vol. 1 (Japan)</description>
+		<rom name="Kidou Senshi Gundam Illustration World Vol. 1 (Japan).cue" size="119" crc="c6660e98" md5="1f1b4a214c2e5aa27b7a0aca37d78f93" sha1="1f7b82fcdb7a00ea16047677c996464870338cd5"/>
+		<rom name="Kidou Senshi Gundam Illustration World Vol. 1 (Japan).bin" size="439609968" crc="8af506c3" md5="40ea73ff320299856100daacec890428" sha1="78b98cbe770e2146b647202037fb62847fbf05e3"/>
+	</game>
 	<game name="Kidou Senshi Gundam Seed - Cinema Typing Game (Japan)" id="72767">
 		<category>Games</category>
 		<description>Kidou Senshi Gundam Seed: Cinema Typing Game (Japan)</description>
@@ -247330,6 +247362,13 @@
 		<description>Lord of the Rings, The: Conquest (USA) (En,Fr,De,Es,It,Sv,No,Pl,Ru)</description>
 		<rom name="Lord of the Rings, The - Conquest (USA) (En,Fr,De,Es,It,Sv,No,Pl,Ru).iso" size="6887014400" crc="582e324d" md5="41f116f7c596ef74170f158ebba7bb7b" sha1="5e52c28a1d086e5d02e50efb153afdc38b4ce118"/>
 	</game>
+	<game name="Lord of the Rings, The - The Battle for Middle-Earth (Argentina) (En,Fr,De,Es,It)" id="140686">
+		<category>Games</category>
+		<serial>EAB07704456D</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Battle for Middle-Earth (Argentina) (En,Fr,De,Es,It)</description>
+		<rom name="Lord of the Rings, The - The Battle for Middle-Earth (Argentina) (En,Fr,De,Es,It).iso" size="4246470656" crc="01790912" md5="42c4607bf1695f0e6528a01e45650712" sha1="72c41bd50c22fe88386057876ad89ca2c4d96e94"/>
+	</game>
 	<game name="Lord of the Rings, The - The Battle for Middle-Earth (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Pl) (Rerelease)" id="113445">
 		<category>Games</category>
 		<serial>EAX07705221D</serial>
@@ -251285,6 +251324,30 @@
 		<description>Macht der Ringe Volume II, Die (Germany)</description>
 		<rom name="Macht der Ringe Volume II, Die (Germany).cue" size="106" crc="ffff5715" md5="db6aea3882a7de1dae5f3ee517958757" sha1="e08168bc9a1b465577a19e52b10ac3365c305b36"/>
 		<rom name="Macht der Ringe Volume II, Die (Germany).bin" size="165914784" crc="943320e1" md5="4e256a953dc069299fb26d1829b8bf23" sha1="35cec29b105f9bb94703a26401781c366fca4e3a"/>
+	</game>
+	<game name="MacPeople 1998 No. 8 4.15 (Japan)" id="75238">
+		<category>Coverdiscs</category>
+		<description>MacPeople 1998 No. 8 4.15 (Japan)</description>
+		<rom name="MacPeople 1998 No. 8 4.15 (Japan).cue" size="99" crc="1129fabc" md5="8ccf2ce8993ee7ee8c11e299332e8cdc" sha1="b61a827e17fcca16ba2640f7447b362e177c3d34"/>
+		<rom name="MacPeople 1998 No. 8 4.15 (Japan).bin" size="708838704" crc="cc0b2bfe" md5="b2da16bf3c8219353e90a9029736123a" sha1="ddcf6ca01ad1472741d76633db995dd9251e1130"/>
+	</game>
+	<game name="MacPeople 1999 No. 11 6.1 (Japan)" id="75724">
+		<category>Coverdiscs</category>
+		<description>MacPeople 1999 No. 11 6.1 (Japan)</description>
+		<rom name="MacPeople 1999 No. 11 6.1 (Japan).cue" size="99" crc="2d015415" md5="41af349c5359ea57e461b8ed409d9738" sha1="ed9e77118dccbccb902aa845b3f16cd5b05b12ea"/>
+		<rom name="MacPeople 1999 No. 11 6.1 (Japan).bin" size="770054208" crc="3148c71f" md5="28cf005a4b00ba397238db6bf7e8eefb" sha1="2956e7f3c1f1a1b3f7073bd1e673280bf1ce8ae6"/>
+	</game>
+	<game name="MacPeople 1999 No. 16 8.15 (Japan)" id="75900">
+		<category>Coverdiscs</category>
+		<description>MacPeople 1999 No. 16 8.15 (Japan)</description>
+		<rom name="MacPeople 1999 No. 16 8.15 (Japan).cue" size="100" crc="82a85415" md5="5e7e3dc30f9be7bf1f066296a8c47e18" sha1="75d4f5ebce8b37fe64f7951556dd7c798d51faa9"/>
+		<rom name="MacPeople 1999 No. 16 8.15 (Japan).bin" size="706778352" crc="4d49d03a" md5="0bc85734ec962f8a5bb1f02f28d88a71" sha1="e494bf21b2d06f74495eed85de059a69c36ca2cc"/>
+	</game>
+	<game name="MacPeople 1999 No. 3 2.1 (Japan)" id="75537">
+		<category>Coverdiscs</category>
+		<description>MacPeople 1999 No. 3 2.1 (Japan)</description>
+		<rom name="MacPeople 1999 No. 3 2.1 (Japan).cue" size="98" crc="33a77a02" md5="df5fa9edd9cc531b0ff50f94fae348d8" sha1="9cbec4d78eb7d026665cb23171a25cf430ea0aff"/>
+		<rom name="MacPeople 1999 No. 3 2.1 (Japan).bin" size="732377520" crc="8255bb94" md5="e2e5d08fe433d287820118c7e5138aee" sha1="18974fc94b74a8acfab9b308023b97f8ddc2b734"/>
 	</game>
 	<game name="Macross - Another Story (Japan)" id="68542">
 		<category>Games</category>
@@ -274345,6 +274408,12 @@
 		<serial>WXP46-B/JUNE/05</serial>
 		<description>Microsoft Windows XP: The Official Magazine: Issue 46 June 2005 (UK)</description>
 		<rom name="Microsoft Windows XP - The Official Magazine - Issue 46 June 2005 (UK).iso" size="4023549952" crc="a81f3085" md5="847781ae0347da0ac584bca87c71cf32" sha1="03b86f1fc3b257856899a8d39038c61854d0dfe0"/>
+	</game>
+	<game name="Microsoft Windows XP - The Official Magazine - Issue 47 July 2005 (UK)" id="140678">
+		<category>Coverdiscs</category>
+		<serial>WXP47-B/JULY/05</serial>
+		<description>Microsoft Windows XP: The Official Magazine: Issue 47 July 2005 (UK)</description>
+		<rom name="Microsoft Windows XP - The Official Magazine - Issue 47 July 2005 (UK).iso" size="4247715840" crc="61211937" md5="667ee6bfa4421caba220e9ca2c705915" sha1="fdac4582c3a48e2a4280118972e91e31ef4be3e4"/>
 	</game>
 	<game name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK) (The Family Games Pack)" id="135563">
 		<category>Coverdiscs</category>
@@ -334143,18 +334212,6 @@
 		<rom name="Pixelina och lyan i tradet (Sweden) (Track 10).bin" size="25646208" crc="033071e1" md5="0d2f5ff275c7cdd5623d60ef235e91ff" sha1="d9dbaa70d5b94ff5064dcdd88534ea0ffba2f4d6"/>
 		<rom name="Pixelina och lyan i tradet (Sweden) (Track 11).bin" size="81336864" crc="8cbcb977" md5="e4df9c5496fc5413b73eb6891e63b92c" sha1="2d16c43b36505cfd8355b0aec460f6dfe86c71ed"/>
 	</game>
-	<game name="Pixeline - For Fulde Selj (Denmark) (Rerelease)" id="116428">
-		<category>Games</category>
-		<description>Pixeline: For Fulde Selj (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - For Fulde Selj (Denmark) (Rerelease).cue" size="113" crc="0bfbb020" md5="470f14950dc6823ced4cf85eaa5a814a" sha1="b091198206832596da9b24926c31cfeece589c35"/>
-		<rom name="Pixeline - For Fulde Selj (Denmark) (Rerelease).bin" size="788886672" crc="45501402" md5="09522a05cc4fb932b2470d13a7ee862d" sha1="91eabd1ca571fc06f7f24d05161bc01e9de95113"/>
-	</game>
-	<game name="Pixeline - Fuld af fis og ballade (Denmark) (Rerelease)" id="116835">
-		<category>Games</category>
-		<description>Pixeline: Fuld af fis og ballade (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - Fuld af fis og ballade (Denmark) (Rerelease).cue" size="121" crc="5ac44ecf" md5="4bc1aa29f82df4d7782989c2c764be1b" sha1="c238c10cc95d41861a415bb15e6a9c225c23aed9"/>
-		<rom name="Pixeline - Fuld af fis og ballade (Denmark) (Rerelease).bin" size="628593168" crc="f458a07b" md5="e139cd44aa9696d7d5e054b5e2907edf" sha1="0ef4d6ba461eda3eb19c5560eaa3bc0c81691e23"/>
-	</game>
 	<game name="Pixeline - Hotel Skrottenborg (Denmark)" id="116837">
 		<category>Games</category>
 		<description>Pixeline: Hotel Skrottenborg (Denmark)</description>
@@ -334167,54 +334224,120 @@
 		<rom name="Pixeline - Hotel Skrottenborg (Denmark) (Rerelease).cue" size="117" crc="06f6945b" md5="c06c8897fa1694310b88ad2f6e708ff2" sha1="f408fa51cb05c42a57e9581e4ee991c9dfaa752d"/>
 		<rom name="Pixeline - Hotel Skrottenborg (Denmark) (Rerelease).bin" size="268523136" crc="1cdeea90" md5="f40edf54ed100114974ce92e5b8b1aad" sha1="1c6cc8a5d8fd9cdbf9be7d327599c434bfe9f39a"/>
 	</game>
-	<game name="Pixeline - I Det Vilde Westen (Denmark) (Rerelease)" id="116838">
-		<category>Games</category>
-		<description>Pixeline: I Det Vilde Westen (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - I Det Vilde Westen (Denmark) (Rerelease).cue" size="117" crc="fd128c52" md5="0599889069922f9fb00e6e2556b13f8a" sha1="fd4035893cc2cc314adcb90f215379cd364d842c"/>
-		<rom name="Pixeline - I Det Vilde Westen (Denmark) (Rerelease).bin" size="788886672" crc="99a1f1c8" md5="ebdc5681115fb3a4941a2547621c68f8" sha1="326d11d5a9d43378d0330d09219bc4fd3f62f145"/>
-	</game>
-	<game name="Pixeline - i Sommerhuset (Denmark)" id="116379">
-		<category>Games</category>
-		<serial>177466</serial>
-		<description>Pixeline: i Sommerhuset (Denmark)</description>
-		<rom name="Pixeline - i Sommerhuset (Denmark).cue" size="100" crc="c8c704fb" md5="80e160126fce61338a8ceab40a0c3955" sha1="64fe38f80a4fe4af1fde7aecf727d2df2e418e57"/>
-		<rom name="Pixeline - i Sommerhuset (Denmark).bin" size="218023344" crc="d73213a1" md5="2a8220a54103c5aaad00a13a75dcbf29" sha1="e95697f549891c5dee04acb53561cc274beaebc3"/>
-	</game>
-	<game name="Pixeline - i Sommerhuset (Denmark) (Rerelease)" id="116380">
-		<category>Games</category>
-		<description>Pixeline: i Sommerhuset (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - i Sommerhuset (Denmark) (Rerelease).cue" size="112" crc="ff2f24a2" md5="79a872046ff8f9e3304e082548ea3101" sha1="59ff9af283899e518134acd350942ed436d1b38b"/>
-		<rom name="Pixeline - i Sommerhuset (Denmark) (Rerelease).bin" size="788886672" crc="c7500034" md5="ce97d64d6f54b12a98402a89a0ad7b34" sha1="f8b6dbf52c066ddbabfd3e139611e2ddbd44449b"/>
-	</game>
 	<game name="Pixeline - Magi i Pixieland (Denmark) (Spil-CD)" id="116839">
 		<category>Games</category>
 		<description>Pixeline: Magi i Pixieland (Denmark) (Spil-CD)</description>
 		<rom name="Pixeline - Magi i Pixieland (Denmark) (Spil-CD).cue" size="113" crc="8e0d7ade" md5="89279ea7c494aa2e7ad3076e4bf19c93" sha1="27122c454214966add2607dcb643bdbb833e433f"/>
 		<rom name="Pixeline - Magi i Pixieland (Denmark) (Spil-CD).bin" size="788533872" crc="f810e0d7" md5="d8d7a10cc5ce20930ea6b1da8710af83" sha1="bac5b9d4a66f3449bd5e39c69fae7be7b215e4e7"/>
 	</game>
-	<game name="Pixeline - og Huset i Eventyrskoven (Denmark) (Rerelease)" id="116381">
-		<category>Games</category>
-		<description>Pixeline: og Huset i Eventyrskoven (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - og Huset i Eventyrskoven (Denmark) (Rerelease).cue" size="123" crc="c3357bf7" md5="0dfb002ed98137748fbdb25ceb7d859e" sha1="209bac40fe3868c5a1394e4e210827e2bea1b8a2"/>
-		<rom name="Pixeline - og Huset i Eventyrskoven (Denmark) (Rerelease).bin" size="186885216" crc="5273a022" md5="0f4d99f1b194324316dabb61baff083f" sha1="94916d7bb22d2b89d55a0edfd9f80e31d538153d"/>
-	</game>
-	<game name="Pixeline - og Kong Gulerod (Denmark) (Rerelease)" id="121002">
-		<category>Games</category>
-		<description>Pixeline: og Kong Gulerod (Denmark) (Rerelease)</description>
-		<rom name="Pixeline - og Kong Gulerod (Denmark) (Rerelease).cue" size="114" crc="f487389e" md5="d8e424105ce34c1ebcde494ccccb792e" sha1="ac2eeb389298a63fd37b40fef18bfdd3f20125d7"/>
-		<rom name="Pixeline - og Kong Gulerod (Denmark) (Rerelease).bin" size="788886672" crc="3e6ade54" md5="d37f4ba1c9868d6ef1a0bca92e998455" sha1="739476129e6ae07e6146ec7ad44bb96bb5c4249c"/>
-	</game>
-	<game name="Pixeline - Pa Bedstemors Loft (Denmark)" id="116357">
-		<category>Games</category>
-		<description>Pixeline: På Bedstemors Loft (Denmark)</description>
-		<rom name="Pixeline - Pa Bedstemors Loft (Denmark).cue" size="105" crc="c7852587" md5="52f1f752a098ae260644743ef80b9d5c" sha1="9253e46ee708e5b555a20d7e82edc7695ae7508d"/>
-		<rom name="Pixeline - Pa Bedstemors Loft (Denmark).bin" size="151334736" crc="47d7e2ce" md5="b2ea51bbc316b40ed0d13eb089dbc42e" sha1="0070d6ef24ffb05d3af1c98752cd307bf83296f6"/>
-	</game>
 	<game name="Pixeline - Stjernestov (Denmark)" id="116840">
 		<category>Games</category>
 		<description>Pixeline: Stjernestøv (Denmark)</description>
 		<rom name="Pixeline - Stjernestov (Denmark).cue" size="98" crc="381ebfe7" md5="1d0ffb7e20edfb9515ded0d79cd62d6f" sha1="5d491f02e61e675b6769b8a2c13dfa6a9e9f8756"/>
 		<rom name="Pixeline - Stjernestov (Denmark).bin" size="788886672" crc="f8fa91a4" md5="a36e0c8a0e490373b6080ec40499db61" sha1="89801b98662b55dfb36b8bae391a61f0c131ed59"/>
+	</game>
+	<game name="Pixeline - Syng, leg og laer (Denmark) (Rerelease)" id="140687">
+		<category>Games</category>
+		<description>Pixeline: Syng, leg og lær (Denmark) (Rerelease)</description>
+		<rom name="Pixeline - Syng, leg og laer (Denmark) (Rerelease).cue" size="116" crc="578faeaf" md5="99bcead10188a76a2b2c084999a4bb1b" sha1="df00f6d6d0d1f62b38a6013986bfca7668c22b5a"/>
+		<rom name="Pixeline - Syng, leg og laer (Denmark) (Rerelease).bin" size="89437152" crc="b93ca780" md5="70ae7107020003eac761c8c1cc66119f" sha1="e8691ba3cba1f0aa8132102f5c0fc4120488f1a2"/>
+	</game>
+	<game name="Pixeline for fulde selj (Denmark) (Rerelease) (2003-03-21)" id="140692">
+		<category>Games</category>
+		<description>Pixeline for fulde selj (Denmark) (Rerelease) (2003-03-21)</description>
+		<rom name="Pixeline for fulde selj (Denmark) (Rerelease) (2003-03-21).cue" size="124" crc="8aa58247" md5="f2f7878305e287647457100fd3146e4c" sha1="0c6ba512169d290d7aff53c08f1af5fb085de434"/>
+		<rom name="Pixeline for fulde selj (Denmark) (Rerelease) (2003-03-21).bin" size="300985440" crc="431df2a0" md5="e24241eb04c92afa5a79373609094cd3" sha1="a02112a9d2f65619a7d599172f370467faf71d82"/>
+	</game>
+	<game name="Pixeline for fulde selj (Denmark) (Rerelease) (2006-11-10)" id="116428">
+		<category>Games</category>
+		<description>Pixeline for fulde selj (Denmark) (Rerelease) (2006-11-10)</description>
+		<rom name="Pixeline for fulde selj (Denmark) (Rerelease) (2006-11-10).cue" size="124" crc="749d2d2a" md5="566f094b95cb80451ccdf9e5852b5b6a" sha1="1ee17b116a14ab86a2528bc970b923850d624306"/>
+		<rom name="Pixeline for fulde selj (Denmark) (Rerelease) (2006-11-10).bin" size="788886672" crc="45501402" md5="09522a05cc4fb932b2470d13a7ee862d" sha1="91eabd1ca571fc06f7f24d05161bc01e9de95113"/>
+	</game>
+	<game name="Pixeline fuld af fis og ballade (Denmark)" id="140693">
+		<category>Games</category>
+		<description>Pixeline fuld af fis og ballade (Denmark)</description>
+		<rom name="Pixeline fuld af fis og ballade (Denmark).cue" size="107" crc="335d62eb" md5="1c4b5ac35806e68a8abee63aed183657" sha1="8cf6582eadd1d9e37d1822e326af5b1e7b5f8682"/>
+		<rom name="Pixeline fuld af fis og ballade (Denmark).bin" size="603687840" crc="961b3e4d" md5="9b4a6ec13f8eac9b83a64806f07ed380" sha1="3c25eeaecfe05b48ca20df22f55e7c4f95602ffb"/>
+	</game>
+	<game name="Pixeline fuld af fis og ballade (Denmark) (Rerelease)" id="116835">
+		<category>Games</category>
+		<description>Pixeline fuld af fis og ballade (Denmark) (Rerelease)</description>
+		<rom name="Pixeline fuld af fis og ballade (Denmark) (Rerelease).cue" size="119" crc="897cd042" md5="fc515cb21fc9a42dfe36efca8a73c3db" sha1="8352e3f138a0edd01522a20058a0eaef047ce1af"/>
+		<rom name="Pixeline fuld af fis og ballade (Denmark) (Rerelease).bin" size="628593168" crc="f458a07b" md5="e139cd44aa9696d7d5e054b5e2907edf" sha1="0ef4d6ba461eda3eb19c5560eaa3bc0c81691e23"/>
+	</game>
+	<game name="Pixeline i det vilde westen (Denmark)" id="140695">
+		<category>Games</category>
+		<description>Pixeline i det vilde westen (Denmark)</description>
+		<rom name="Pixeline i det vilde westen (Denmark).cue" size="103" crc="0d63640e" md5="e8e6737118fff17d88b996dc1f7cb92b" sha1="a4486d5e25b9a5b9e80f93b8fcda4dd6b778ab44"/>
+		<rom name="Pixeline i det vilde westen (Denmark).bin" size="275092272" crc="f1fefb7d" md5="cbf6f272fabbfaf61a35709870f70d3a" sha1="f56109e7f080ba11d2d29c0dd0b4aa3c2a6d0624"/>
+	</game>
+	<game name="Pixeline i det vilde westen (Denmark) (Rerelease) (2006-11-18)" id="116838">
+		<category>Games</category>
+		<description>Pixeline i det vilde westen (Denmark) (Rerelease) (2006-11-18)</description>
+		<rom name="Pixeline i det vilde westen (Denmark) (Rerelease) (2006-11-18).cue" size="128" crc="7d7c440e" md5="67e246db9cf1994d8c8be430f16fdf68" sha1="ec02c54dd55bf6607ee224a7796624dd3e006119"/>
+		<rom name="Pixeline i det vilde westen (Denmark) (Rerelease) (2006-11-18).bin" size="788886672" crc="99a1f1c8" md5="ebdc5681115fb3a4941a2547621c68f8" sha1="326d11d5a9d43378d0330d09219bc4fd3f62f145"/>
+	</game>
+	<game name="Pixeline i sommerhuset (Denmark) (Rerelease) (2002-08-06)" id="140691">
+		<category>Games</category>
+		<description>Pixeline i sommerhuset (Denmark) (Rerelease) (2002-08-06)</description>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2002-08-06).cue" size="123" crc="126f042d" md5="ab16369fbc7f8fa106a63e6f4a23bc4d" sha1="48996d3563cb15fde37121a2412bd3b28149abce"/>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2002-08-06).bin" size="218004528" crc="b1334bb7" md5="1e509967cf5bebe00658facf4ae2be2f" sha1="2f7f03ad3adb6577bba3fc7d9041cb71f5ccd0ba"/>
+	</game>
+	<game name="Pixeline i sommerhuset (Denmark) (Rerelease) (2004-02-06)" id="116379">
+		<category>Games</category>
+		<serial>177466</serial>
+		<description>Pixeline i sommerhuset (Denmark) (Rerelease) (2004-02-06)</description>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2004-02-06).cue" size="123" crc="9142739b" md5="62025ef4f6699aff280c47a448c3f9ac" sha1="ef2a76a895abb4ccb7c1301c6917737757d81b0e"/>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2004-02-06).bin" size="218023344" crc="d73213a1" md5="2a8220a54103c5aaad00a13a75dcbf29" sha1="e95697f549891c5dee04acb53561cc274beaebc3"/>
+	</game>
+	<game name="Pixeline i sommerhuset (Denmark) (Rerelease) (2006-11-10)" id="116380">
+		<category>Games</category>
+		<description>Pixeline i sommerhuset (Denmark) (Rerelease) (2006-11-10)</description>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2006-11-10).cue" size="123" crc="1a9638d5" md5="eb932e15b68e1d2c1523ff07ec1acdb6" sha1="93ad5334529f526e23e509301d075bb6d4738cdf"/>
+		<rom name="Pixeline i sommerhuset (Denmark) (Rerelease) (2006-11-10).bin" size="788886672" crc="c7500034" md5="ce97d64d6f54b12a98402a89a0ad7b34" sha1="f8b6dbf52c066ddbabfd3e139611e2ddbd44449b"/>
+	</game>
+	<game name="Pixeline og hulen i traeet (Denmark) (Rerelease)" id="140688">
+		<category>Games</category>
+		<description>Pixeline og hulen i træet (Denmark) (Rerelease)</description>
+		<rom name="Pixeline og hulen i traeet (Denmark) (Rerelease).cue" size="114" crc="f10c1e9d" md5="9c0bf11fce301d2fd4baf88d1966eadd" sha1="aaf4d2faff2af9ed43570c85a66963e5427faaf5"/>
+		<rom name="Pixeline og hulen i traeet (Denmark) (Rerelease).bin" size="125029968" crc="d216a1ad" md5="3a18b161ef890ba3e888a926462c90b1" sha1="70f43712d0e2735c3054623fd82e479be39ec400"/>
+	</game>
+	<game name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2002-08-06)" id="140690">
+		<category>Games</category>
+		<description>Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2002-08-06)</description>
+		<rom name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2002-08-06).cue" size="134" crc="2406725b" md5="5fa81328b0ec8b303cb45913a4a21fcf" sha1="e0b28a3b1af8713496b4f88f95e62cf1bcdd72af"/>
+		<rom name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2002-08-06).bin" size="162041040" crc="c0a2d12d" md5="b2fdf0eedc7eafe20da14850f396b68d" sha1="7adc05a46c27f93b72a0cc71b09a55461ce5ac9b"/>
+	</game>
+	<game name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2007-11-08)" id="116381">
+		<category>Games</category>
+		<description>Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2007-11-08)</description>
+		<rom name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2007-11-08).cue" size="134" crc="a9f9ac1a" md5="f35d5b22d1e1d568c2c2b50bcd9c08c9" sha1="2853c408a3d2c7dc27008ec84bb274aeb8103292"/>
+		<rom name="Pixeline og huset i eventyrskoven (Denmark) (Rerelease) (2007-11-08).bin" size="186885216" crc="5273a022" md5="0f4d99f1b194324316dabb61baff083f" sha1="94916d7bb22d2b89d55a0edfd9f80e31d538153d"/>
+	</game>
+	<game name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-02-20)" id="140694">
+		<category>Games</category>
+		<description>Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-02-20)</description>
+		<rom name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-02-20).cue" size="125" crc="01cba192" md5="fdb6469880cb3018cf40801466122e4b" sha1="20050783f0e5296b729c2dca1942578a5ed38b59"/>
+		<rom name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-02-20).bin" size="268132704" crc="8c2c4405" md5="dc7f4ca6ce7657557776dd4c7b8c4cb5" sha1="cacd07648fd55e81de83c3cf42589e336331bdbd"/>
+	</game>
+	<game name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-11-18)" id="121002">
+		<category>Games</category>
+		<description>Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-11-18)</description>
+		<rom name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-11-18).cue" size="125" crc="533052c5" md5="37f64c13c65a95fcfccb79acc425f37b" sha1="6a23676cf04a2c96ffa6bb037498d3d26f8c1f14"/>
+		<rom name="Pixeline og kong Gulerod (Denmark) (Rerelease) (2006-11-18).bin" size="788886672" crc="3e6ade54" md5="d37f4ba1c9868d6ef1a0bca92e998455" sha1="739476129e6ae07e6146ec7ad44bb96bb5c4249c"/>
+	</game>
+	<game name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2002-08-06)" id="140689">
+		<category>Games</category>
+		<description>Pixeline på bedstemors loft (Denmark) (Rerelease) (2002-08-06)</description>
+		<rom name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2002-08-06).cue" size="128" crc="b1262fc3" md5="7e9706d1c685130e1d9692c2d7444870" sha1="5da04bac17845a0ae0f88b72166ab4c3ba2c5ba8"/>
+		<rom name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2002-08-06).bin" size="127160880" crc="e4c4dc4f" md5="e464f7a2413eb5ce95cef5da0f685558" sha1="b4e723d39ea95344cf71aeacbc69e26e5cc3e162"/>
+	</game>
+	<game name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2007-11-09)" id="116357">
+		<category>Games</category>
+		<description>Pixeline på bedstemors loft (Denmark) (Rerelease) (2007-11-09)</description>
+		<rom name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2007-11-09).cue" size="128" crc="8ac211f2" md5="95ab0c4495c7473b2bb0d0835fbcfc04" sha1="d6f606582d4798fab4dd13513bf79a96925c2343"/>
+		<rom name="Pixeline pa bedstemors loft (Denmark) (Rerelease) (2007-11-09).bin" size="151334736" crc="47d7e2ce" md5="b2ea51bbc316b40ed0d13eb089dbc42e" sha1="0070d6ef24ffb05d3af1c98752cd307bf83296f6"/>
 	</game>
 	<game name="Pixeline Skolehjaelp - Dansk - Pixeline Far det Sidste Ord (Denmark)" id="91250">
 		<category>Educational</category>
@@ -334258,11 +334381,17 @@
 		<rom name="Pixeline und das Haus im Zauberwald (Germany).cue" size="111" crc="959ce6a7" md5="ac778bb090dd8c067abae69e35d53777" sha1="3e3d186ddebc4f04f1d73a0b323f2a9c53ef2ca4"/>
 		<rom name="Pixeline und das Haus im Zauberwald (Germany).bin" size="589618176" crc="e62bb583" md5="0ee97885fcf7532aba223e4490279bc9" sha1="2a6822650d917cee43b80337ed8d5eeda6a1ab28"/>
 	</game>
-	<game name="Pixelines Lillebror - Buller i Bolledejen (Denmark) (Rerelease)" id="115802">
+	<game name="Pixelines Lillebror - Buller i bolledejen (Denmark)" id="140696">
 		<category>Games</category>
-		<description>Pixelines Lillebror: Buller i Bolledejen (Denmark) (Rerelease)</description>
-		<rom name="Pixelines Lillebror - Buller i Bolledejen (Denmark) (Rerelease).cue" size="129" crc="3b98c263" md5="135625bd9f0e716744f08a8fc28b5b3f" sha1="fe661505b0ecef8bf46b222c7e555df2163103ca"/>
-		<rom name="Pixelines Lillebror - Buller i Bolledejen (Denmark) (Rerelease).bin" size="368438448" crc="229cede9" md5="5964de2faa5e66a14980401d62f5f67d" sha1="e9f48550472ca11b36638b4350d3b3967929f110"/>
+		<description>Pixelines Lillebror: Buller i bolledejen (Denmark)</description>
+		<rom name="Pixelines Lillebror - Buller i bolledejen (Denmark).cue" size="117" crc="4dca1200" md5="2dc1710603a9f460e4a5fd184e8b0c54" sha1="bc9846570b61f94107dfb4d7b022426872adf2df"/>
+		<rom name="Pixelines Lillebror - Buller i bolledejen (Denmark).bin" size="343631904" crc="3b738257" md5="3da8fc4e994af393ab76b0448c9fb256" sha1="01294ff3c8d090c8a69dd5f7067d096585a7a1c5"/>
+	</game>
+	<game name="Pixelines lillebror - Buller i bolledejen (Denmark) (Rerelease)" id="115802">
+		<category>Games</category>
+		<description>Pixelines lillebror: Buller i bolledejen (Denmark) (Rerelease)</description>
+		<rom name="Pixelines lillebror - Buller i bolledejen (Denmark) (Rerelease).cue" size="129" crc="f37a4aff" md5="b373b08d6657c227277fa9ea93a882b4" sha1="fbd48a7b30a0b67ac8dc204dfe06a3e9914221ee"/>
+		<rom name="Pixelines lillebror - Buller i bolledejen (Denmark) (Rerelease).bin" size="368438448" crc="229cede9" md5="5964de2faa5e66a14980401d62f5f67d" sha1="e9f48550472ca11b36638b4350d3b3967929f110"/>
 	</game>
 	<game name="Pixis Sampler (Japan)" id="27278">
 		<category>Multimedia</category>
@@ -347307,6 +347436,18 @@
 		<description>ProTrain 13: Die Marschbahn Hamburg - Westerland (Germany)</description>
 		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).cue" size="125" crc="09d6871d" md5="8076f8873ea34e82f4ec17bc7653143c" sha1="d2b285bed1dda2d47340339622db2d21b59206cb"/>
 		<rom name="ProTrain 13 - Die Marschbahn Hamburg - Westerland (Germany).bin" size="585299904" crc="d23e7f41" md5="1921562bd0376c9e8f933c612e12a302" sha1="b0297dab8fd66145596108ab87981d345fc26150"/>
+	</game>
+	<game name="ProTrain 14 - Die Main-Weser-Bahn Kassel - Frankfurt (Germany)" id="140681">
+		<category>Add-Ons</category>
+		<description>ProTrain 14: Die Main-Weser-Bahn Kassel - Frankfurt (Germany)</description>
+		<rom name="ProTrain 14 - Die Main-Weser-Bahn Kassel - Frankfurt (Germany).cue" size="128" crc="ad30dcd5" md5="ccab1e7510747eddd02580610e1353ee" sha1="6f69a365f8ad03706f381db31aa5bb6aa1350fe0"/>
+		<rom name="ProTrain 14 - Die Main-Weser-Bahn Kassel - Frankfurt (Germany).bin" size="538633872" crc="c8088b57" md5="b16c008e3cc6cd546218b3ed64ecfeff" sha1="bb7ccb5d49a8a53d3fa67af34640a27c789631b5"/>
+	</game>
+	<game name="ProTrain 15 - The Inclined Plain - Bamberg - Hof (Germany)" id="140682">
+		<category>Add-Ons</category>
+		<description>ProTrain 15: The Inclined Plain: Bamberg - Hof (Germany)</description>
+		<rom name="ProTrain 15 - The Inclined Plain - Bamberg - Hof (Germany).cue" size="124" crc="a1ecf5a4" md5="415631f5e39eb0a6b890ebc49375a213" sha1="b1937f219974415ffb724692c4babffcfb958c09"/>
+		<rom name="ProTrain 15 - The Inclined Plain - Bamberg - Hof (Germany).bin" size="565082112" crc="5df8b84f" md5="f29cdfeef2ae83b63923a40bcb9d50e4" sha1="f6e099ced77bd72b7c9461e43d4b85057d87b32d"/>
 	</game>
 	<game name="ProTrain 2 (Germany)" id="138115">
 		<category>Add-Ons</category>
@@ -465739,6 +465880,11 @@
 		<description>UberSoldier (USA) (Disc 3)</description>
 		<rom name="UberSoldier (USA) (Disc 3).cue" size="92" crc="1da8e98d" md5="b114c996c75320ab3582fd6df3a5611d" sha1="a35326d81c3ac0a836cdbf80b90c0d9d6a4d0907"/>
 		<rom name="UberSoldier (USA) (Disc 3).bin" size="822837792" crc="f24f063e" md5="eef70e171bbb70a381b97cc87208eba8" sha1="bd51892b4d8892da14d4ab0644cda10c64c13f21"/>
+	</game>
+	<game name="UberSoldier II (Poland)" id="140685">
+		<category>Games</category>
+		<description>UberSoldier II (Poland)</description>
+		<rom name="UberSoldier II (Poland).iso" size="4697948160" crc="53587070" md5="e0b5cf8426e062e2cc7f59896a85c7de" sha1="5ab22cefe7963dd014d5a7323f5f36c3c336aa68"/>
 	</game>
 	<game name="Ubi Qianxi Youxi Zhanshipan (China) (Disc 1)" id="77846">
 		<category>Demos</category>
