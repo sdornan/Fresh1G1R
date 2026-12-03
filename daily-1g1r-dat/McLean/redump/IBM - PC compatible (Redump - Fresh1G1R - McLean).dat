@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,765) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-01 18-37-10) (Retool)</description>
-		<version>2026-12-01 18-37-10</version>
-		<date>2026-12-01 19-10-07</date>
+		<description>IBM - PC compatible (13,780) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-03 00-04-52) (Retool)</description>
+		<version>2026-12-03 00-04-52</version>
+		<date>2026-12-03 00-14-58</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -11649,6 +11649,12 @@
 		<version>1.0</version>
 		<rom name="BlackSite - Area 51 (USA) (En,Fr,De,Es,It) (Disc 2).iso" size="6520668160" crc="3d657f56" md5="110ac822b1c4e75657209c5eb3b593a1" sha1="dcbe306f8008770d7225bfe0dfbc3accbdef933d"/>
 	</game>
+	<game name="Blackberry Honey (USA) (En,Ja,De,Zh,Ru)" id="140717">
+		<category>Games</category>
+		<description>Blackberry Honey (USA) (En,Ja,De,Zh,Ru)</description>
+		<version>1.0.1</version>
+		<rom name="Blackberry Honey (USA) (En,Ja,De,Zh,Ru).iso" size="1585315840" crc="476bb5bd" md5="954c326bc0f604388cb6a9b4cf13e20a" sha1="1d14ef46c9d45375f864aa4dc84979a2d2aa214a"/>
+	</game>
 	<game name="Blackhawk (Europe) (En,Fr,De)" id="33449">
 		<category>Games</category>
 		<description>Blackhawk (Europe) (En,Fr,De)</description>
@@ -18275,6 +18281,13 @@
 		<serial>MRL07CDEU00</serial>
 		<version>1.00</version>
 		<rom name="Colin McRae - Dirt (Europe) (En,Fr,De,Es,It).iso" size="8543305728" crc="b597f46f" md5="6e42ce6f6931fcaabd287da5b0136d48" sha1="fb5c48f9b9abfd452cc9d7d248ebccf2d646ae63"/>
+	</game>
+	<game name="Colin McRae - Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount)" id="92145">
+		<category>Games</category>
+		<description>Colin McRae: Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount)</description>
+		<serial>MRL08CDEU00</serial>
+		<version>1.0</version>
+		<rom name="Colin McRae - Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount).iso" size="7332560896" crc="2a254ea6" md5="191febd9e022a04d6f65b66fda97445b" sha1="11ba703fcf8d646cbf2e127565df8d52afa603e4"/>
 	</game>
 	<game name="Colin McRae Rally (Europe) (En,Fr,De,Es) (Rev 1)" id="67546">
 		<category>Games</category>
@@ -37508,6 +37521,11 @@
 		<rom name="Fury^3 (USA) (Track 6).bin" size="28609728" crc="fc0375e8" md5="7ca3c982bd2a4729ee143dd2a4e08970" sha1="0d670c83483c9da46604b2b1de135286d58deb54"/>
 		<rom name="Fury^3 (USA).cue" size="618" crc="aa8e1e6c" md5="20cf50fc6a82af9a34495e35946761a4" sha1="240d1e0ba71c2a5b6a415f0f59096b25ad604195"/>
 	</game>
+	<game name="Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl)" id="140714">
+		<category>Games</category>
+		<description>Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl)</description>
+		<rom name="Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl).iso" size="4594278400" crc="ece293be" md5="759d1c3d92787183db7a12d6ae2dfa23" sha1="17d3dfd9d449750ecc85a4582aac91f4e54375b1"/>
+	</game>
 	<game name="Futbol Deluxe (Argentina) (En,Es)" id="99941">
 		<category>Games</category>
 		<description>Futbol Deluxe (Argentina) (En,Es)</description>
@@ -42356,6 +42374,12 @@
 		<rom name="Heart of Darkness (USA).bin" size="644499744" crc="896bd487" md5="3852173db6d15ac8c17d407f362887db" sha1="664a6394e2d4a862af90e2c5e624698bb367998e"/>
 		<rom name="Heart of Darkness (USA).cue" size="89" crc="1729658c" md5="92b208c3527920727995424056322d36" sha1="712fefbdd4c4526610f1f746bf04b51b790b9441"/>
 	</game>
+	<game name="Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc)" id="140718">
+		<category>Games</category>
+		<description>Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc)</description>
+		<version>2.1.2</version>
+		<rom name="Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc).iso" size="2952134656" crc="6913da14" md5="ced9e015f580e2e2758cb2867aeaa97f" sha1="be73c0f213b8943e128a69de489df15833bc90b5"/>
+	</game>
 	<game name="Heartlight PC (Europe)" id="31194">
 		<category>Games</category>
 		<description>Heartlight PC (Europe)</description>
@@ -46518,6 +46542,18 @@
 		<category>Games</category>
 		<description>Immortals of Terra, The (USA)</description>
 		<rom name="Immortals of Terra, The (USA).iso" size="4697497600" crc="1c26c066" md5="624bd51cf4badffc841d16e5dcb8b073" sha1="e2a253eb52e64fb27675a8bbed7db6002eea8f14"/>
+	</game>
+	<game name="Imouto Paradise! 2 (USA)" id="140719">
+		<category>Games</category>
+		<description>Imouto Paradise! 2 (USA)</description>
+		<serial>MG-MS-RE004</serial>
+		<rom name="Imouto Paradise! 2 (USA).iso" size="4669626368" crc="640c6e44" md5="2069826f14610941f6406c25092a91ae" sha1="238fe78a241fc41b3d6609d3b8c9beecda79266c"/>
+	</game>
+	<game name="Imouto Paradise! 3 (USA)" id="140720">
+		<category>Games</category>
+		<description>Imouto Paradise! 3 (USA)</description>
+		<serial>MG-MS-RE-006</serial>
+		<rom name="Imouto Paradise! 3 (USA).iso" size="3411830784" crc="5ad98e3c" md5="9555f37a404c467310097bac0253dc0d" sha1="fbee07217fb3992d212ccefe4ea522493ff2ecfc"/>
 	</game>
 	<game name="Imp (Sweden) (En,Sv,No,Da,Fi,Pl) (Glasshard)" id="131692">
 		<category>Games</category>
@@ -56877,6 +56913,12 @@
 		<rom name="Magic Pudding Adventures, The (Australia).bin" size="752143728" crc="94fc06fb" md5="40e767bbf4f945501b058215793fef38" sha1="7cf3ec8f907bce815b4c8f31d0fbe898931e0eb0"/>
 		<rom name="Magic Pudding Adventures, The (Australia).cue" size="107" crc="5df05805" md5="da29c63db9517782e2bba285e37816da" sha1="fd815ae3b0a3c49196ace4a02a9ef0420ee02b4b"/>
 	</game>
+	<game name="Magical Marriage Lunatics!! (USA)" id="140721">
+		<category>Games</category>
+		<description>Magical Marriage Lunatics!! (USA)</description>
+		<serial>MG-MS-RE-005</serial>
+		<rom name="Magical Marriage Lunatics!! (USA).iso" size="3578355712" crc="ac29ab7c" md5="ba85b8effbbc476b779cb392665c1848" sha1="c2d67a1940fc3bdca1ba585727b3514237332008"/>
+	</game>
 	<game name="Magician's Handbook, The - Cursed Valley (USA)" id="110179">
 		<category>Games</category>
 		<description>Magician's Handbook, The: Cursed Valley (USA)</description>
@@ -57256,6 +57298,12 @@
 		<version>1.4</version>
 		<rom name="Major Stryker (USA).bin" size="6597360" crc="90d66d77" md5="0c16fb531989fc24460713dff5a93555" sha1="c74ab0dedbf3766406734a7005cd8aed09549d30"/>
 		<rom name="Major Stryker (USA).cue" size="108" crc="b4893c62" md5="e5de05c7403a255d463e41808ace9f0f" sha1="5f67ad150b23588a0544d3edd5ded53ed9103843"/>
+	</game>
+	<game name="Making-Lovers (USA) (Game Disc)" id="140722">
+		<category>Games</category>
+		<description>Making＊Lovers (USA) (Game Disc)</description>
+		<version>1.02</version>
+		<rom name="Making-Lovers (USA) (Game Disc).iso" size="5394661376" crc="436b0ff2" md5="9547ec8b4d7aa6e302ed907fee3d26d8" sha1="453d64ec1d9a96abf6ed4cac56f20513f81325d2"/>
 	</game>
 	<game name="Malkari (USA)" id="60416">
 		<category>Games</category>
@@ -63935,6 +63983,12 @@
 		<rom name="My Friend Koo (Europe) (Track 35).bin" size="9128112" crc="46599a27" md5="6c7d4a117758515b849ee355dffea2e7" sha1="90049c282d596f76d8a502e4b1c0df3e481f3857"/>
 		<rom name="My Friend Koo (Europe).cue" size="4077" crc="1af3d02f" md5="04184bc69626d5411178bceb80ef17de" sha1="41c051fa3181daca90d009efc75cfd8039b508e0"/>
 	</game>
+	<game name="My Girlfriend is the President (USA)" id="140723">
+		<category>Games</category>
+		<description>My Girlfriend is the President (USA)</description>
+		<version>1.01</version>
+		<rom name="My Girlfriend is the President (USA).iso" size="3871637504" crc="8587009a" md5="68a892a9bf1faa96f25792e68518dcda" sha1="8518eb2d916123399723b42a69b861b1bb378328"/>
+	</game>
 	<game name="My Horse &amp; Me 2 (Germany) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)" id="94804">
 		<category>Games</category>
 		<description>My Horse &amp; Me 2 (Germany) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)</description>
@@ -64820,6 +64874,8 @@
 	<game name="NASCAR 2000 (USA)" id="85781">
 		<category>Games</category>
 		<description>NASCAR 2000 (USA)</description>
+		<serial>1404407</serial>
+		<version>1.0</version>
 		<rom name="NASCAR 2000 (USA).bin" size="703055136" crc="e00298a5" md5="2a2276a34b7d01e64df0eb8364ecdfc0" sha1="5abb894355d3ea590ad7b2eb3aad0e880200fe8b"/>
 		<rom name="NASCAR 2000 (USA).cue" size="83" crc="7e6b287b" md5="438652bc6f612a2fe18711ed0b14bef1" sha1="c46e99579a8e36bb9ec24f76ec7ab51c1d3bc683"/>
 	</game>
@@ -69207,6 +69263,12 @@
 		<description>Ouba: The Great Journey (USA)</description>
 		<rom name="Ouba - The Great Journey (USA).bin" size="175271040" crc="43a89e3a" md5="cfa4a65607c03e639ea2bde1ff68c44e" sha1="459815216374f50786d2680e6e5799dff2a99e46"/>
 		<rom name="Ouba - The Great Journey (USA).cue" size="96" crc="264a62d8" md5="77bf87c494e02c567724524aca6ffa17" sha1="fd5529515c601023a4c0db4c13f35a3c23360e58"/>
+	</game>
+	<game name="Our Home My Keeper (USA) (Game Disc)" id="140724">
+		<category>Games</category>
+		<description>Our Home My Keeper (USA) (Game Disc)</description>
+		<version>1.0.4</version>
+		<rom name="Our Home My Keeper (USA) (Game Disc).iso" size="1371635712" crc="61638e33" md5="9e018e06201bea626588ef273c5b963f" sha1="4cf1dfc9d5c39282400ebb5f0c7a918893194242"/>
 	</game>
 	<game name="Out of This World (USA)" id="37711">
 		<category>Games</category>
@@ -74324,6 +74386,13 @@
 		<rom name="Princess Case, The - A Royal Scoop (Australia).bin" size="300256320" crc="72455559" md5="97ed3f2bf5ce8f7c0ec23df36fd4f8b0" sha1="00557a2ad9bcefff43a066307f39619d0e6c260d"/>
 		<rom name="Princess Case, The - A Royal Scoop (Australia).cue" size="112" crc="366ab26b" md5="a676b19cc3ec509a1cf775d2c19874f7" sha1="6bce5b71638982c040dc8c2d10e709149880b9ad"/>
 	</game>
+	<game name="Princess Evangile W Happiness (USA)" id="140725">
+		<category>Games</category>
+		<description>Princess Evangile W Happiness (USA)</description>
+		<serial>MG-MS-RE-003</serial>
+		<version>1.00</version>
+		<rom name="Princess Evangile W Happiness (USA).iso" size="3686780928" crc="bb95647d" md5="0d19285512225d7dab45ce048fec1251" sha1="b22f6ad62771b307ad16f4f602001721ff824e30"/>
+	</game>
 	<game name="Princess Isabella - A Witch's Curse (USA)" id="82053">
 		<category>Games</category>
 		<description>Princess Isabella: A Witch's Curse (USA)</description>
@@ -75301,7 +75370,7 @@
 	<game name="Putt-Putt and Pep's Dog on a Stick (USA)" id="51068">
 		<category>Games</category>
 		<description>Putt-Putt and Pep's Dog on a Stick (USA)</description>
-		<serial>0001202</serial>
+		<serial>0001202, 0001201</serial>
 		<rom name="Putt-Putt and Pep's Dog on a Stick (USA).bin" size="378624960" crc="f8d5ba3a" md5="a6f8e54ad858b9d9b90fae5408c4158a" sha1="c7d3f2b048409acc76b31e55982cb40a4515fe03"/>
 		<rom name="Putt-Putt and Pep's Dog on a Stick (USA).cue" size="106" crc="2cfbf953" md5="77c054d3496d407d08177a0493b1e493" sha1="ee2319704d87cabc29a75d48f2744dab65b06f56"/>
 	</game>
@@ -92527,6 +92596,11 @@
 		<rom name="Street Sports - Jammit (USA).bin" size="8714160" crc="02f80e4f" md5="246fc438c7a09056440424175a0a0a4b" sha1="054f0d17993a96217e33db23da9139082068e0e2"/>
 		<rom name="Street Sports - Jammit (USA).cue" size="117" crc="ef9b4ebb" md5="3a72614d8592202ac11596c55b3fe58d" sha1="20ebc24505de8e1581a2ff7ea2b3ae5885a1d787"/>
 	</game>
+	<game name="Streets of Rage 4 (Europe)" id="140710">
+		<category>Games</category>
+		<description>Streets of Rage 4 (Europe)</description>
+		<rom name="Streets of Rage 4 (Europe).iso" size="4913889280" crc="cd841672" md5="ac75a8c816b4dec99c1d8709e253a21b" sha1="6e0ddf88143fc267f01c3be73ae10af86a11a7d3"/>
+	</game>
 	<game name="Streets of SimCity (USA)" id="10378">
 		<category>Games</category>
 		<description>Streets of SimCity (USA)</description>
@@ -101859,7 +101933,7 @@
 		<category>Games</category>
 		<description>Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08)</description>
 		<serial>AM801R1</serial>
-		<version>1.0.0.1</version>
+		<version>1.05</version>
 		<rom name="Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08).bin" size="294613872" crc="94ae37c6" md5="019e783a9a639a985bfa242238f5318f" sha1="e7f2b15709d7102b90dda7f711201c13f96cf936"/>
 		<rom name="Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08).cue" size="128" crc="31451fc8" md5="379afeec08cddd64ab8888598878c849" sha1="7e7f64e8a6a3d6ba8977f7f9dda43ebfb14e5be4"/>
 	</game>
@@ -104437,6 +104511,13 @@
 		<rom name="Wakeboarding Unleashed featuring Shaun Murray (USA, Europe) (Disc 2) (Play Disc).bin" size="792515808" crc="e99a9b08" md5="ec852bea64bdf4bc1dfec29d9b0b3b2a" sha1="66e13c958629e736feb60a61febcbbafd72aa569"/>
 		<rom name="Wakeboarding Unleashed featuring Shaun Murray (USA, Europe) (Disc 2) (Play Disc).cue" size="146" crc="e908dd57" md5="46bd9a1a78c78398f5dac61706ee30b7" sha1="1caa9183ddc468e8c2c138a5645b7a5f827e2e4a"/>
 	</game>
+	<game name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It)" id="140715">
+		<category>Games</category>
+		<description>Waldmeister Sause: Edelweiß (Germany) (En,Fr,De,Es,It)</description>
+		<serial>Art.-Nr.: 5157</serial>
+		<rom name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It).bin" size="141122352" crc="f0701c20" md5="ccd3a8807675a164e9e9397ad48e89c3" sha1="7b00b34c2f6c35509d966f6e1bf08e3420d293e4"/>
+		<rom name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It).cue" size="122" crc="d4e4148b" md5="0ad6295ad3c399fefc6f3810df61d767" sha1="4a1b2cc68b7b78186cec76e27c9a697313b03c09"/>
+	</game>
 	<game name="Walking Dead, The - A Telltale Game Series (USA)" id="138423">
 		<category>Games</category>
 		<description>Walking Dead, The: A Telltale Game Series (USA)</description>
@@ -106302,6 +106383,12 @@
 		<version>2.3</version>
 		<rom name="WinPolis de Luxe (Germany) (En,De) (Rerelease).bin" size="11195520" crc="365533f7" md5="876a3e912b935b97d8296ed91cc8b1b9" sha1="330a952b1198a5272ac781865cd4709453a06102"/>
 		<rom name="WinPolis de Luxe (Germany) (En,De) (Rerelease).cue" size="135" crc="a01041dc" md5="81baab8d442dffaf1f8f6d03aed8e6a9" sha1="597b048a2a590663aea51a1afbd32df37da9c2bc"/>
+	</game>
+	<game name="Windows 95 Games 3 (Europe)" id="140755">
+		<category>Games</category>
+		<description>Windows 95 Games 3 (Europe)</description>
+		<rom name="Windows 95 Games 3 (Europe).bin" size="218016288" crc="6517fa21" md5="63b2a851f3f94fdc52e6b3ba0bc303a4" sha1="40a51e1988aefd84f1bf392c044a180101250f1b"/>
+		<rom name="Windows 95 Games 3 (Europe).cue" size="93" crc="7cf4eff2" md5="313be30276bf035a6064e3b1ec722690" sha1="9a3b88ebd0f94316b8dca0f966de40a232c5a5d4"/>
 	</game>
 	<game name="Windows Arcade Pack (USA)" id="75871">
 		<category>Games</category>
@@ -109350,6 +109437,11 @@
 		<category>Games</category>
 		<description>Yakuza Revenge (Italy) (Rerelease)</description>
 		<rom name="Yakuza Revenge (Italy) (Rerelease).iso" size="1124073472" crc="af3ab562" md5="7f6cb5a313e6f64a108c4029badadea9" sha1="b40313b60b6f6c7f303f9e84d8c85c14f32b648d"/>
+	</game>
+	<game name="Yamizome Revenger (USA)" id="140726">
+		<category>Games</category>
+		<description>Yamizome Revenger (USA)</description>
+		<rom name="Yamizome Revenger (USA).iso" size="2968647680" crc="5fc3c84b" md5="a1a3d780568cdf9e084efba465d363f6" sha1="bfd7613e1c9e20e4dccea5ce4fbf838f530bd846"/>
 	</game>
 	<game name="Yin-Yang! X-Change Alternative (USA)" id="37280">
 		<category>Games</category>

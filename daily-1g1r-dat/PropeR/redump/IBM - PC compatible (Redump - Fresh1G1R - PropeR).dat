@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,340) (-y) [-aAbBcdkmMpPuv] (2026-12-01 18-37-10) (Retool)</description>
-		<version>2026-12-01 18-37-10</version>
-		<date>2026-12-01 19-15-09</date>
+		<description>IBM - PC compatible (27,362) (-y) [-aAbBcdkmMpPuv] (2026-12-03 00-04-52) (Retool)</description>
+		<version>2026-12-03 00-04-52</version>
+		<date>2026-12-03 00-19-58</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -16491,6 +16491,12 @@
 		<rom name="Bad Mojo (Japan).bin" size="716569728" crc="e0dc932e" md5="4dd0a54de770c13ad39e016b8a9cf9c8" sha1="3a06faeec7c210478bec2d68b2f20dd87d4bb580"/>
 		<rom name="Bad Mojo (Japan).cue" size="82" crc="84ddc571" md5="c8b00b600bce0cbcb328ca4309168e53" sha1="be00c66c3be98814acb8b64a925d804dc93bc769"/>
 	</game>
+	<game name="Bad Mojo - Redux (Germany)" id="140707">
+		<category>Games</category>
+		<description>Bad Mojo: Redux (Germany)</description>
+		<rom name="Bad Mojo - Redux (Germany).bin" size="809461968" crc="2038c00c" md5="03c0b772ea01784606955fb8b73f3f14" sha1="2e0c95df977b0bee74201e57973202f3ef0ac9d9"/>
+		<rom name="Bad Mojo - Redux (Germany).cue" size="92" crc="bf1b3775" md5="6be7f870c0dcc19c07241b5538c82694" sha1="2f6b84df80e02c47622af0c48d5d26fbd5e8aac6"/>
+	</game>
 	<game name="Bad Mojo - The Roach Game (USA)" id="45589">
 		<category>Games</category>
 		<description>Bad Mojo: The Roach Game (USA)</description>
@@ -21023,6 +21029,12 @@
 		<rom name="Bezumnye mechty (Russia) (Disc 2).bin" size="790319040" crc="3eb75561" md5="48a3b7039590de27a9bca0c9812be1ab" sha1="59da435469663581b9a9eac5e95da982769a355c"/>
 		<rom name="Bezumnye mechty (Russia) (Disc 2).cue" size="99" crc="87e33048" md5="4acedddd94a657d8de1cf916654643c3" sha1="3678ecd3ea2c9bea4c90986ef09b3a8795b4c6e6"/>
 	</game>
+	<game name="Biagio e il Cavalier Delalune (Italy)" id="140747">
+		<category>Educational</category>
+		<description>Biagio e il Cavalier Delalune (Italy)</description>
+		<rom name="Biagio e il Cavalier Delalune (Italy).bin" size="274840608" crc="f14101c2" md5="c01a9bd6b7bf4240a33664e3a893e463" sha1="52733484fa71de76701875c4605234de612b4941"/>
+		<rom name="Biagio e il Cavalier Delalune (Italy).cue" size="103" crc="42701732" md5="08f9fa42a921a5e983d42f63e6bd4320" sha1="2710e0e05f3ef67c56ee5c8ec728903265e79042"/>
+	</game>
 	<game name="Bian Li Shang Dian 2 (Taiwan)" id="30029">
 		<category>Games</category>
 		<description>Bian Li Shang Dian 2 (Taiwan)</description>
@@ -22641,6 +22653,12 @@
 		<description>BlackSite: Area 51 (USA) (En,Fr,De,Es,It) (Disc 2)</description>
 		<version>1.0</version>
 		<rom name="BlackSite - Area 51 (USA) (En,Fr,De,Es,It) (Disc 2).iso" size="6520668160" crc="3d657f56" md5="110ac822b1c4e75657209c5eb3b593a1" sha1="dcbe306f8008770d7225bfe0dfbc3accbdef933d"/>
+	</game>
+	<game name="Blackberry Honey (USA) (En,Ja,De,Zh,Ru)" id="140717">
+		<category>Games</category>
+		<description>Blackberry Honey (USA) (En,Ja,De,Zh,Ru)</description>
+		<version>1.0.1</version>
+		<rom name="Blackberry Honey (USA) (En,Ja,De,Zh,Ru).iso" size="1585315840" crc="476bb5bd" md5="954c326bc0f604388cb6a9b4cf13e20a" sha1="1d14ef46c9d45375f864aa4dc84979a2d2aa214a"/>
 	</game>
 	<game name="Blackhawk (Europe) (En,Fr,De)" id="33449">
 		<category>Games</category>
@@ -33918,11 +33936,12 @@
 		<version>1.00</version>
 		<rom name="Colin McRae - Dirt (Europe) (En,Fr,De,Es,It).iso" size="8543305728" crc="b597f46f" md5="6e42ce6f6931fcaabd287da5b0136d48" sha1="fb5c48f9b9abfd452cc9d7d248ebccf2d646ae63"/>
 	</game>
-	<game name="Colin McRae - Dirt 2 (Poland)" id="138092">
+	<game name="Colin McRae - Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount)" id="92145">
 		<category>Games</category>
-		<description>Colin McRae: Dirt 2 (Poland)</description>
-		<serial>MRL08CDPL00</serial>
-		<rom name="Colin McRae - Dirt 2 (Poland).iso" size="6811484160" crc="dd7cdfcc" md5="576a13063c79ebe24f5e200386862085" sha1="3ed5b7d9082724f35ade780651e4a3bce7509c24"/>
+		<description>Colin McRae: Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount)</description>
+		<serial>MRL08CDEU00</serial>
+		<version>1.0</version>
+		<rom name="Colin McRae - Dirt 2 (Portugal) (En,Fr,De,Es,It) (Covermount).iso" size="7332560896" crc="2a254ea6" md5="191febd9e022a04d6f65b66fda97445b" sha1="11ba703fcf8d646cbf2e127565df8d52afa603e4"/>
 	</game>
 	<game name="Colin McRae Rally (Europe) (En,Fr,De,Es) (Rev 1)" id="67546">
 		<category>Games</category>
@@ -45776,6 +45795,13 @@
 		<rom name="Digital Love (Europe) (En,Fr,De,It) (Track 8).bin" size="7644000" crc="61cf2620" md5="d22a8f9ff8286daf562681a85317887e" sha1="16dcee90f97e16cf41eac42405eff318f398949a"/>
 		<rom name="Digital Love (Europe) (En,Fr,De,It) (Track 9).bin" size="8885856" crc="4c72a711" md5="581869415a1d8442520a46359885b652" sha1="7bf9241003b45a73cea02a7127461dd86455c2b6"/>
 		<rom name="Digital Love (Europe) (En,Fr,De,It).cue" size="982" crc="bf2f30e9" md5="ec3530792484bc4f94326c7a088c77c2" sha1="a33e60ad38130cb71a2ba630e2f70440bd662cb6"/>
+	</game>
+	<game name="Digital Pinball (Germany)" id="140753">
+		<category>Games</category>
+		<description>Digital Pinball (Germany)</description>
+		<serial>Cd311</serial>
+		<rom name="Digital Pinball (Germany).bin" size="295968624" crc="adde0c93" md5="7a0f93e8b4f7eef4975a5bce52f48d3c" sha1="d9acb4fd23f4b012d777a15da109d03fabcdf548"/>
+		<rom name="Digital Pinball (Germany).cue" size="91" crc="ec0ce04f" md5="53fc56adea29626aed66c82998f6de7f" sha1="07e15ef569ef0a92ba4edd99439dd3f0ae1b2256"/>
 	</game>
 	<game name="Digital Plarail (Japan)" id="94551">
 		<category>Games</category>
@@ -69256,6 +69282,11 @@
 		<serial>EAD07705606D</serial>
 		<rom name="Fussball Manager 07 - Verlangerung (Germany).iso" size="739168256" crc="2141bf4a" md5="16051cc2bffdd5ca190d51a64787bf2b" sha1="96637d58fef0a498f48ff5482f97c27e853a90ed"/>
 	</game>
+	<game name="Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl)" id="140714">
+		<category>Games</category>
+		<description>Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl)</description>
+		<rom name="Fussball Manager 09 (Germany) (En,Fr,De,Es,It,Pl).iso" size="4594278400" crc="ece293be" md5="759d1c3d92787183db7a12d6ae2dfa23" sha1="17d3dfd9d449750ecc85a4582aac91f4e54375b1"/>
+	</game>
 	<game name="Fussball Manager 2001 (Germany)" id="51453">
 		<category>Games</category>
 		<description>Fussball Manager 2001 (Germany)</description>
@@ -73270,13 +73301,13 @@
 		<rom name="Ginormous 10 Pack (USA).iso" size="1713143808" crc="376a69fa" md5="a05547cfc7c8599cc6608a4aa241d58b" sha1="6feb94773d1abcda3adcd13920f474802673e7af"/>
 	</game>
 	<game name="Gioca con gli Animali (Italy)" id="132256">
-		<category>Games</category>
+		<category>Educational</category>
 		<description>Gioca con gli Animali (Italy)</description>
 		<rom name="Gioca con gli Animali (Italy).bin" size="27078576" crc="a5828099" md5="d68302c2ed37f3a04a4502cd75347252" sha1="964d9cc93083490e6f0973a83780433f49ad1f56"/>
 		<rom name="Gioca con gli Animali (Italy).cue" size="95" crc="aad57d34" md5="79d49564a00e37d960d62f572e55fa7d" sha1="63fecd31ac129e64163845afb57ca427272fda84"/>
 	</game>
 	<game name="Gioca con i Numeri (Italy)" id="132257">
-		<category>Games</category>
+		<category>Educational</category>
 		<description>Gioca con i Numeri (Italy)</description>
 		<rom name="Gioca con i Numeri (Italy).bin" size="23084880" crc="15beb2a1" md5="4b4e4bc4bb46d68531c69be72bc73199" sha1="1c39affeb99d29ec5692080259f703d80bab8ecf"/>
 		<rom name="Gioca con i Numeri (Italy).cue" size="92" crc="7d195d15" md5="efce4c7181eb58b897d57f9fe356037c" sha1="50f37b2b7a6f8048e535238f1c2592496c0d95b1"/>
@@ -80246,6 +80277,12 @@
 		<serial>DOOR-0001</serial>
 		<rom name="Heart of Hearts (Japan).bin" size="507954384" crc="ce1535b7" md5="4fecc388faae35e57ce32fc2118235d3" sha1="3679bd2fbae5c3dd27e36a4aa6cbef3817ddfa3b"/>
 		<rom name="Heart of Hearts (Japan).cue" size="89" crc="e0932cfc" md5="b25729c4b24edb802cc2254f3e79f9f1" sha1="17ab169c744f79a008bed776e543d95c08526cf6"/>
+	</game>
+	<game name="Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc)" id="140718">
+		<category>Games</category>
+		<description>Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc)</description>
+		<version>2.1.2</version>
+		<rom name="Heart of the Woods (USA) (En,De,Es,Zh) (Game Disc).iso" size="2952134656" crc="6913da14" md5="ced9e015f580e2e2758cb2867aeaa97f" sha1="be73c0f213b8943e128a69de489df15833bc90b5"/>
 	</game>
 	<game name="Heartlight PC (Europe)" id="31194">
 		<category>Games</category>
@@ -87333,6 +87370,18 @@
 		<category>Games</category>
 		<description>Immortals of Terra, The (USA)</description>
 		<rom name="Immortals of Terra, The (USA).iso" size="4697497600" crc="1c26c066" md5="624bd51cf4badffc841d16e5dcb8b073" sha1="e2a253eb52e64fb27675a8bbed7db6002eea8f14"/>
+	</game>
+	<game name="Imouto Paradise! 2 (USA)" id="140719">
+		<category>Games</category>
+		<description>Imouto Paradise! 2 (USA)</description>
+		<serial>MG-MS-RE004</serial>
+		<rom name="Imouto Paradise! 2 (USA).iso" size="4669626368" crc="640c6e44" md5="2069826f14610941f6406c25092a91ae" sha1="238fe78a241fc41b3d6609d3b8c9beecda79266c"/>
+	</game>
+	<game name="Imouto Paradise! 3 (USA)" id="140720">
+		<category>Games</category>
+		<description>Imouto Paradise! 3 (USA)</description>
+		<serial>MG-MS-RE-006</serial>
+		<rom name="Imouto Paradise! 3 (USA).iso" size="3411830784" crc="5ad98e3c" md5="9555f37a404c467310097bac0253dc0d" sha1="fbee07217fb3992d212ccefe4ea522493ff2ecfc"/>
 	</game>
 	<game name="Imp (Sweden) (En,Sv,No,Da,Fi,Pl) (Glasshard)" id="131692">
 		<category>Games</category>
@@ -109827,6 +109876,12 @@
 		<rom name="Magical Drop III - Toretate Zoukangou! (Japan) (Track 48).bin" size="4743984" crc="adffd1cb" md5="442ac0f73f770b007724ae46ffa8f630" sha1="c11c906d7deb536f8e6915e50de014e1a82b08ab"/>
 		<rom name="Magical Drop III - Toretate Zoukangou! (Japan).cue" size="6773" crc="666d67f6" md5="bb490b0dbcbadb7c36212cc57dee3b9c" sha1="150d804fa5c3b4cf9536906d4cb02c5199eca97d"/>
 	</game>
+	<game name="Magical Marriage Lunatics!! (USA)" id="140721">
+		<category>Games</category>
+		<description>Magical Marriage Lunatics!! (USA)</description>
+		<serial>MG-MS-RE-005</serial>
+		<rom name="Magical Marriage Lunatics!! (USA).iso" size="3578355712" crc="ac29ab7c" md5="ba85b8effbbc476b779cb392665c1848" sha1="c2d67a1940fc3bdca1ba585727b3514237332008"/>
+	</game>
 	<game name="Magical Shot (Japan)" id="123088">
 		<category>Games</category>
 		<description>Magical Shot (Japan)</description>
@@ -110859,6 +110914,12 @@
 		<serial>PART NO. 610397-TRCD</serial>
 		<rom name="Making of Tom Clancy's Ghost Recon, The (USA).bin" size="547282176" crc="2c654574" md5="dce584ff0460b60870ed4aaf04c45d21" sha1="5260b0d3f256f518c96b8cb424a5fa0b9ddce32f"/>
 		<rom name="Making of Tom Clancy's Ghost Recon, The (USA).cue" size="111" crc="e1026636" md5="15cabc4557b9a8920a913bd1693a6021" sha1="5873bbbb7890fa7ee9fdffa02773ba44141cb9ee"/>
+	</game>
+	<game name="Making-Lovers (USA) (Game Disc)" id="140722">
+		<category>Games</category>
+		<description>Making＊Lovers (USA) (Game Disc)</description>
+		<version>1.02</version>
+		<rom name="Making-Lovers (USA) (Game Disc).iso" size="5394661376" crc="436b0ff2" md5="9547ec8b4d7aa6e302ed907fee3d26d8" sha1="453d64ec1d9a96abf6ed4cac56f20513f81325d2"/>
 	</game>
 	<game name="Maks - Priklyucheniya na sushe i na more (Russia)" id="137923">
 		<category>Educational</category>
@@ -124818,6 +124879,12 @@
 		<rom name="My Friend Koo (Europe) (Track 35).bin" size="9128112" crc="46599a27" md5="6c7d4a117758515b849ee355dffea2e7" sha1="90049c282d596f76d8a502e4b1c0df3e481f3857"/>
 		<rom name="My Friend Koo (Europe).cue" size="4077" crc="1af3d02f" md5="04184bc69626d5411178bceb80ef17de" sha1="41c051fa3181daca90d009efc75cfd8039b508e0"/>
 	</game>
+	<game name="My Girlfriend is the President (USA)" id="140723">
+		<category>Games</category>
+		<description>My Girlfriend is the President (USA)</description>
+		<version>1.01</version>
+		<rom name="My Girlfriend is the President (USA).iso" size="3871637504" crc="8587009a" md5="68a892a9bf1faa96f25792e68518dcda" sha1="8518eb2d916123399723b42a69b861b1bb378328"/>
+	</game>
 	<game name="My Horse &amp; Me 2 (Germany) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)" id="94804">
 		<category>Games</category>
 		<description>My Horse &amp; Me 2 (Germany) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)</description>
@@ -126057,6 +126124,8 @@
 	<game name="NASCAR 2000 (USA)" id="85781">
 		<category>Games</category>
 		<description>NASCAR 2000 (USA)</description>
+		<serial>1404407</serial>
+		<version>1.0</version>
 		<rom name="NASCAR 2000 (USA).bin" size="703055136" crc="e00298a5" md5="2a2276a34b7d01e64df0eb8364ecdfc0" sha1="5abb894355d3ea590ad7b2eb3aad0e880200fe8b"/>
 		<rom name="NASCAR 2000 (USA).cue" size="83" crc="7e6b287b" md5="438652bc6f612a2fe18711ed0b14bef1" sha1="c46e99579a8e36bb9ec24f76ec7ab51c1d3bc683"/>
 	</game>
@@ -134754,6 +134823,12 @@
 		<rom name="Oujisama Lv1 (Japan) (Track 17).bin" size="37359168" crc="ad4630c5" md5="18d9c50d1dde8490249483b48637dba6" sha1="1254b1ec38ac80d5a03b655df7fbc3bbad89a5b1"/>
 		<rom name="Oujisama Lv1 (Japan) (Track 18).bin" size="25081728" crc="7488f63d" md5="2178d1eea285fdb30602a3f110ee9820" sha1="ccef3b7fe064c21681ec82009b08ae4ad8fb7160"/>
 		<rom name="Oujisama Lv1 (Japan).cue" size="2052" crc="6dfbb58f" md5="516c5d28e22a1b351eff29977b5c0527" sha1="0c5d59eaa9a6a19bf07fd1964530a7889814ede0"/>
+	</game>
+	<game name="Our Home My Keeper (USA) (Game Disc)" id="140724">
+		<category>Games</category>
+		<description>Our Home My Keeper (USA) (Game Disc)</description>
+		<version>1.0.4</version>
+		<rom name="Our Home My Keeper (USA) (Game Disc).iso" size="1371635712" crc="61638e33" md5="9e018e06201bea626588ef273c5b963f" sha1="4cf1dfc9d5c39282400ebb5f0c7a918893194242"/>
 	</game>
 	<game name="Our House Featuring The Family Circus (USA)" id="126207">
 		<category>Educational</category>
@@ -145182,6 +145257,13 @@
 		<rom name="Princess Case, The - A Royal Scoop (Australia).bin" size="300256320" crc="72455559" md5="97ed3f2bf5ce8f7c0ec23df36fd4f8b0" sha1="00557a2ad9bcefff43a066307f39619d0e6c260d"/>
 		<rom name="Princess Case, The - A Royal Scoop (Australia).cue" size="112" crc="366ab26b" md5="a676b19cc3ec509a1cf775d2c19874f7" sha1="6bce5b71638982c040dc8c2d10e709149880b9ad"/>
 	</game>
+	<game name="Princess Evangile W Happiness (USA)" id="140725">
+		<category>Games</category>
+		<description>Princess Evangile W Happiness (USA)</description>
+		<serial>MG-MS-RE-003</serial>
+		<version>1.00</version>
+		<rom name="Princess Evangile W Happiness (USA).iso" size="3686780928" crc="bb95647d" md5="0d19285512225d7dab45ce048fec1251" sha1="b22f6ad62771b307ad16f4f602001721ff824e30"/>
+	</game>
 	<game name="Princess Holiday - Korogaru Ringo Tei Sen'ya Ichiya - Korogaru Ringo (Japan)" id="112922">
 		<category>Bonus Discs</category>
 		<description>Princess Holiday: Korogaru Ringo Tei Sen'ya Ichiya: Korogaru Ringo (Japan)</description>
@@ -146019,6 +146101,12 @@
 		<description>ProTrain 5 (Germany)</description>
 		<rom name="ProTrain 5 (Germany).bin" size="569668512" crc="e3dfabcd" md5="22ad7408d1c42246e441ea3875ed9166" sha1="823a8ffc9bb32ac4758305092df8948fa6ac2bce"/>
 		<rom name="ProTrain 5 (Germany).cue" size="86" crc="3e1326c6" md5="e905e1d24ffda3096d096709ff4d60d4" sha1="e5a87edf7f4a14c150b3fa30c90d15aac153b893"/>
+	</game>
+	<game name="ProTrain 6 - Lubeck - Puttgarden (Germany)" id="140752">
+		<category>Add-Ons</category>
+		<description>ProTrain 6: Lübeck - Puttgarden (Germany)</description>
+		<rom name="ProTrain 6 - Lubeck - Puttgarden (Germany).bin" size="412569024" crc="e66e2427" md5="e0807c2a5355029e24dbde85c94c1a8b" sha1="bfac0e65a1a4b4bb561181fec1157d927cf61e08"/>
+		<rom name="ProTrain 6 - Lubeck - Puttgarden (Germany).cue" size="108" crc="9feaa5d8" md5="c95ec6aa6e696cf4e0a38624b004894e" sha1="fceb8733c31b843a3ff680678ec9bd193fd8cd3f"/>
 	</game>
 	<game name="ProTrain Perfect 2 - Der Eisenbahnsimulator (Germany)" id="112370">
 		<category>Games</category>
@@ -147225,7 +147313,7 @@
 	<game name="Putt-Putt and Pep's Dog on a Stick (USA)" id="51068">
 		<category>Games</category>
 		<description>Putt-Putt and Pep's Dog on a Stick (USA)</description>
-		<serial>0001202</serial>
+		<serial>0001202, 0001201</serial>
 		<rom name="Putt-Putt and Pep's Dog on a Stick (USA).bin" size="378624960" crc="f8d5ba3a" md5="a6f8e54ad858b9d9b90fae5408c4158a" sha1="c7d3f2b048409acc76b31e55982cb40a4515fe03"/>
 		<rom name="Putt-Putt and Pep's Dog on a Stick (USA).cue" size="106" crc="2cfbf953" md5="77c054d3496d407d08177a0493b1e493" sha1="ee2319704d87cabc29a75d48f2744dab65b06f56"/>
 	</game>
@@ -161968,6 +162056,13 @@
 		<rom name="Schiff-Simulator 2005 (Germany).bin" size="287172144" crc="7d8a3b03" md5="638e9f1237ec9bd7f6198eeea7f92198" sha1="8f3cf8d62c147b046945746ed453b8321f1ee25e"/>
 		<rom name="Schiff-Simulator 2005 (Germany).cue" size="97" crc="5530bbf1" md5="10fdccc3c808c3115a28d17cdff1dcca" sha1="e463773efb810e6bb86e7ea49bd9e23cf8f38c32"/>
 	</game>
+	<game name="Schiff-Simulator 2006 (Germany)" id="140709">
+		<category>Games</category>
+		<description>Schiff-Simulator 2006 (Germany)</description>
+		<version>1.0</version>
+		<rom name="Schiff-Simulator 2006 (Germany).bin" size="342954528" crc="d93ffbed" md5="7ee8999e46e2ae74bee31cae3efced90" sha1="83785d0fc8094d22b0a089897468c4538c99b7d5"/>
+		<rom name="Schiff-Simulator 2006 (Germany).cue" size="97" crc="e00bde88" md5="3ea1519eb66aa1cbef3bd2e6f8808946" sha1="16ac96f6b29a7f6b23ea9c1ef4f6b26d1a7c4340"/>
+	</game>
 	<game name="Schiff-Simulator 2008 (Germany)" id="98201">
 		<category>Games</category>
 		<description>Schiff-Simulator 2008 (Germany)</description>
@@ -170289,12 +170384,22 @@
 		<rom name="Siege (USA).bin" size="193964736" crc="93bcb009" md5="bb4f436877358b682e506e00a7a415c3" sha1="73ce68e5873c24930f117c4a2ca26d0e8b7aed31"/>
 		<rom name="Siege (USA).cue" size="77" crc="8e1afffc" md5="0d44d127d64be5d70a355e884630ce19" sha1="636b36d021c9d0c4d3afae3c1b3b73b4745aa608"/>
 	</game>
-	<game name="Siege of Avalon (Poland)" id="105638">
+	<game name="Siege of Avalon (Spain)" id="140705">
 		<category>Games</category>
-		<description>Siege of Avalon (Poland)</description>
-		<version>1.1.2002.323</version>
-		<rom name="Siege of Avalon (Poland).bin" size="805966896" crc="d9489d10" md5="b93a7cac9b59220bb23fd34cf1cf036d" sha1="73d3779e50acfd01ef8f3838c7bfd1bebd0d5d54"/>
-		<rom name="Siege of Avalon (Poland).cue" size="90" crc="8487b324" md5="a4f61eda870639ef87c664e6fe2781f9" sha1="846615030c652a8a65c633a1e0f9520890d978f5"/>
+		<description>Siege of Avalon (Spain)</description>
+		<version>1.7.1.1205</version>
+		<rom name="Siege of Avalon (Spain) (Track 01).bin" size="420838656" crc="47ddffd7" md5="42fa11b2e0aa7fcc9db77535e4119995" sha1="c9551590aa6c9eba86b9d35885b998fecfa7482a"/>
+		<rom name="Siege of Avalon (Spain) (Track 02).bin" size="1284192" crc="d0979c76" md5="61723033ae23226596f1a6345cd5f350" sha1="3ff18a3ed86bd0d274fb7c2ef0d32abe6ca4d392"/>
+		<rom name="Siege of Avalon (Spain) (Track 03).bin" size="1808688" crc="b77d60ef" md5="7cb46cdf1ae7ca336f623dd7d02d031d" sha1="abcc368e64b7b2f83473619dc6e020e4eb1cd2cf"/>
+		<rom name="Siege of Avalon (Spain) (Track 04).bin" size="3506832" crc="958a18ee" md5="79efd9ed7151b9de611d2135ed32eab9" sha1="d8f5bab4138e2d9c1582fa9611ff288a12d2d77f"/>
+		<rom name="Siege of Avalon (Spain) (Track 05).bin" size="40405008" crc="3ace4de7" md5="25306be6156e8f8eec8495378f8a55f3" sha1="386f0d9bd76ca2af9041e3c28e94074c3de5778c"/>
+		<rom name="Siege of Avalon (Spain) (Track 06).bin" size="8262576" crc="afead04e" md5="ca0ab61259197c40c0d57d1bb7a303ba" sha1="8de9649b979a3093ab5d3d80f1d183bd320c50cc"/>
+		<rom name="Siege of Avalon (Spain) (Track 07).bin" size="17249568" crc="6e9c8f41" md5="5e4af8fd346a2ac91feb837f8b3cd15f" sha1="eef6405fa16ffc8ae62c33380bae083cc431d5b3"/>
+		<rom name="Siege of Avalon (Spain) (Track 08).bin" size="14159040" crc="19d969c4" md5="7cff4039931af54648dcf6103dab9670" sha1="597a5f6fdcc911f14218778cbc6d7a6cb81d603b"/>
+		<rom name="Siege of Avalon (Spain) (Track 09).bin" size="11743536" crc="a2bde9d1" md5="29f0e9ce00be70da1a1fb101ab0869aa" sha1="98815e7d9eb290a660d9b1262f3c8386afc4a380"/>
+		<rom name="Siege of Avalon (Spain) (Track 10).bin" size="26467056" crc="51856eee" md5="e5f4a398b5590f8f7631a275d5b5ee9e" sha1="ec7b7eaf1c76b1409275f27bbabfe9c1b18a5fc2"/>
+		<rom name="Siege of Avalon (Spain) (Track 11).bin" size="710304" crc="44b3fd29" md5="a8ac7ea8d7828cce5c6927797710ddda" sha1="5a8527f7e5f8b96d048375f234b9e62acde74fed"/>
+		<rom name="Siege of Avalon (Spain).cue" size="1257" crc="85bcd40f" md5="951970a725873867a3741c6e902ae456" sha1="0a289e8bb1f4b7a2dd2a5792993b25a7ca8de214"/>
 	</game>
 	<game name="Siege of Avalon - Chapter 4 (Germany) (En,De)" id="94797">
 		<category>Add-Ons</category>
@@ -173190,6 +173295,20 @@
 		<category>Games</category>
 		<description>Sins of a Solar Empire: Trinity (USA)</description>
 		<rom name="Sins of a Solar Empire - Trinity (USA).iso" size="1229498368" crc="da4c3e3a" md5="291c4d8ac602af77cfafa9c2ce1b3385" sha1="2bb7eee284f8cc64f2254e57c565ab33a7869e47"/>
+	</game>
+	<game name="Sintesoft - 7 Great Games (Argentina)" id="140711">
+		<category>Games</category>
+		<description>Sintesoft: 7 Great Games (Argentina)</description>
+		<serial>961217</serial>
+		<rom name="Sintesoft - 7 Great Games (Argentina).bin" size="71020992" crc="e9d24920" md5="2b5cd382d53c9f5bb26e369006b70890" sha1="869cf7d9c19875783e909e442edd37fb5e558e9a"/>
+		<rom name="Sintesoft - 7 Great Games (Argentina).cue" size="126" crc="1f86dc4a" md5="51078049b7d9403ef0cc5078d1a81fa2" sha1="ae32aa232226f01891e0523aa5cfe12f8df7cbb4"/>
+	</game>
+	<game name="Sintesoft Juegos Didacticos (Argentina)" id="140712">
+		<category>Educational</category>
+		<description>Sintesoft Juegos Didácticos (Argentina)</description>
+		<serial>970211</serial>
+		<rom name="Sintesoft Juegos Didacticos (Argentina).bin" size="9946608" crc="da7f33d8" md5="9e3e6b177bcf57a4f96f3470c91e6b70" sha1="0956f806db8a22218fc23d159c2992cda65a9fe4"/>
+		<rom name="Sintesoft Juegos Didacticos (Argentina).cue" size="128" crc="a0b404a1" md5="efa423fe8a23187d4608df28de853393" sha1="ddbe72ca613affe93aa59f9b11f0b41cf0d05fcc"/>
 	</game>
 	<game name="Sintesoft Rompecabezas Animado (Argentina) (En,Es,Pt)" id="124561">
 		<category>Games</category>
@@ -182558,6 +182677,11 @@
 		<version>1.3.1.0</version>
 		<rom name="Streets of Moscow (Spain).iso" size="1935343616" crc="f3999d4b" md5="ba19625350bcfd554be5109452d63c2b" sha1="51aa9d7b6605dcc0615c4e57f83c98eab2e672cb"/>
 	</game>
+	<game name="Streets of Rage 4 (Europe)" id="140710">
+		<category>Games</category>
+		<description>Streets of Rage 4 (Europe)</description>
+		<rom name="Streets of Rage 4 (Europe).iso" size="4913889280" crc="cd841672" md5="ac75a8c816b4dec99c1d8709e253a21b" sha1="6e0ddf88143fc267f01c3be73ae10af86a11a7d3"/>
+	</game>
 	<game name="Streets of SimCity (USA)" id="10378">
 		<category>Games</category>
 		<description>Streets of SimCity (USA)</description>
@@ -189732,6 +189856,12 @@
 		<rom name="Tie Break Tennis 2 (Germany) (Track 2).bin" size="128452128" crc="4692eadc" md5="e0632e6990e895f9a2337219318e22ba" sha1="48bd769b6a3224075c7826886c6c46ab725bc35b"/>
 		<rom name="Tie Break Tennis 2 (Germany) (Track 3).bin" size="127913520" crc="d5372e52" md5="96e304447fc04a58245231d9d291e709" sha1="e355a17bc5c21f1e7f4127e700ecd39ed94948d1"/>
 		<rom name="Tie Break Tennis 2 (Germany).cue" size="393" crc="2c5e300e" md5="49e0041ff3ca5ed9c3371a2e1df925d4" sha1="5cb52b65ddc4019b15f921007d2849fcc1890ca4"/>
+	</game>
+	<game name="Tie Your Shoes with Slipknot Sam (USA)" id="140758">
+		<category>Educational</category>
+		<description>Tie Your Shoes with Slipknot Sam (USA)</description>
+		<rom name="Tie Your Shoes with Slipknot Sam (USA).bin" size="33203184" crc="0cde4a82" md5="5d9b1cc8052f66b42bec61de1774d0c7" sha1="a4dc5d65caadb962a245d765913020927fad3824"/>
+		<rom name="Tie Your Shoes with Slipknot Sam (USA).cue" size="104" crc="328cdfd8" md5="9e75e19d4dea09646a5bd52619781612" sha1="df6f4fe02b14dfeb65c15552e32389c854036667"/>
 	</game>
 	<game name="Tiefflug (Germany)" id="100603">
 		<category>Games</category>
@@ -199041,7 +199171,7 @@
 		<category>Games</category>
 		<description>Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08)</description>
 		<serial>AM801R1</serial>
-		<version>1.0.0.1</version>
+		<version>1.05</version>
 		<rom name="Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08).bin" size="294613872" crc="94ae37c6" md5="019e783a9a639a985bfa242238f5318f" sha1="e7f2b15709d7102b90dda7f711201c13f96cf936"/>
 		<rom name="Ultimate Yahtzee (USA) (En,Fr,De) (General Mills) (2001-01-08).cue" size="128" crc="31451fc8" md5="379afeec08cddd64ab8888598878c849" sha1="7e7f64e8a6a3d6ba8977f7f9dda43ebfb14e5be4"/>
 	</game>
@@ -204039,6 +204169,13 @@
 		<rom name="Wakeboarding Unleashed featuring Shaun Murray (USA, Europe) (Disc 2) (Play Disc).bin" size="792515808" crc="e99a9b08" md5="ec852bea64bdf4bc1dfec29d9b0b3b2a" sha1="66e13c958629e736feb60a61febcbbafd72aa569"/>
 		<rom name="Wakeboarding Unleashed featuring Shaun Murray (USA, Europe) (Disc 2) (Play Disc).cue" size="146" crc="e908dd57" md5="46bd9a1a78c78398f5dac61706ee30b7" sha1="1caa9183ddc468e8c2c138a5645b7a5f827e2e4a"/>
 	</game>
+	<game name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It)" id="140715">
+		<category>Games</category>
+		<description>Waldmeister Sause: Edelweiß (Germany) (En,Fr,De,Es,It)</description>
+		<serial>Art.-Nr.: 5157</serial>
+		<rom name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It).bin" size="141122352" crc="f0701c20" md5="ccd3a8807675a164e9e9397ad48e89c3" sha1="7b00b34c2f6c35509d966f6e1bf08e3420d293e4"/>
+		<rom name="Waldmeister Sause - Edelweiss (Germany) (En,Fr,De,Es,It).cue" size="122" crc="d4e4148b" md5="0ad6295ad3c399fefc6f3810df61d767" sha1="4a1b2cc68b7b78186cec76e27c9a697313b03c09"/>
+	</game>
 	<game name="Walking Dead, The - A Telltale Game Series (USA)" id="138423">
 		<category>Games</category>
 		<description>Walking Dead, The: A Telltale Game Series (USA)</description>
@@ -207658,6 +207795,12 @@
 		<description>Windchaser: Nebesnyj strannik (Russia)</description>
 		<version>1.0.0</version>
 		<rom name="Windchaser - Nebesnyj strannik (Russia).iso" size="4532994048" crc="50fed2e1" md5="d9a13e389c56f925cf43e93f1c503217" sha1="d69af8ca23e071a54f5abd97afbde172d6644b9c"/>
+	</game>
+	<game name="Windows 95 Games 3 (Europe)" id="140755">
+		<category>Games</category>
+		<description>Windows 95 Games 3 (Europe)</description>
+		<rom name="Windows 95 Games 3 (Europe).bin" size="218016288" crc="6517fa21" md5="63b2a851f3f94fdc52e6b3ba0bc303a4" sha1="40a51e1988aefd84f1bf392c044a180101250f1b"/>
+		<rom name="Windows 95 Games 3 (Europe).cue" size="93" crc="7cf4eff2" md5="313be30276bf035a6064e3b1ec722690" sha1="9a3b88ebd0f94316b8dca0f966de40a232c5a5d4"/>
 	</game>
 	<game name="Windows Arcade Pack (USA)" id="75871">
 		<category>Games</category>
@@ -213462,6 +213605,11 @@
 		<description>Yamitsuki! Heroine Zen'in ni Semerareru H-Scene Tsuika Disc (Japan) (PC Game Bundle)</description>
 		<rom name="Yamitsuki! Heroine Zen'in ni Semerareru H-Scene Tsuika Disc (Japan) (PC Game Bundle).bin" size="31606176" crc="9af60749" md5="beb4c5b906ad3e5a18e85e636aac6301" sha1="62f3ad76f43a74a26d62490b9d27a839c6355d80"/>
 		<rom name="Yamitsuki! Heroine Zen'in ni Semerareru H-Scene Tsuika Disc (Japan) (PC Game Bundle).cue" size="150" crc="744b31d0" md5="fc1f51be2641c6dad18530f7d350d731" sha1="ac5b7b5b3731dc4e75f4d464aad592d4c092f9bb"/>
+	</game>
+	<game name="Yamizome Revenger (USA)" id="140726">
+		<category>Games</category>
+		<description>Yamizome Revenger (USA)</description>
+		<rom name="Yamizome Revenger (USA).iso" size="2968647680" crc="5fc3c84b" md5="a1a3d780568cdf9e084efba465d363f6" sha1="bfd7613e1c9e20e4dccea5ce4fbf838f530bd846"/>
 	</game>
 	<game name="Yanezutai no Kimi e (Japan)" id="129319">
 		<category>Games</category>

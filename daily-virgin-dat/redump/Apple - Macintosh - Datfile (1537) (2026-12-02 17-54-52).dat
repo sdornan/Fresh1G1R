@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Apple - Macintosh</name>
-		<description>Apple - Macintosh - Datfile (1536) (2026-12-01 16-47-35)</description>
-		<version>2026-12-01 16-47-35</version>
-		<date>2026-12-01 16-47-35</date>
+		<description>Apple - Macintosh - Datfile (1537) (2026-12-02 17-54-52)</description>
+		<version>2026-12-02 17-54-52</version>
+		<date>2026-12-02 17-54-52</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -10571,12 +10571,18 @@
 		<rom name="Super Tetris 2 + Bombliss (Japan).cue" size="122" crc="69224b8c" md5="6537bd9c009fc6416a30d34329f7bd02" sha1="1e647a3c386e2c1e6d3ec4e1de3a19c1d142737d"/>
 		<rom name="Super Tetris 2 + Bombliss (Japan).bin" size="46282656" crc="e1885357" md5="9ae748e91b8122d54ef88d8d5658fbd3" sha1="649af9ebb2cdfd568d0318314f2235b99863bf2a"/>
 	</game>
-	<game name="Super Wing Commander (USA)" id="134849">
+	<game name="Super Wing Commander (USA)" id="140748">
 		<category>Games</category>
-		<serial>EA 567907</serial>
 		<description>Super Wing Commander (USA)</description>
 		<rom name="Super Wing Commander (USA).cue" size="115" crc="6ce7d2d8" md5="cdf2e2e2956894c71a4d976138327469" sha1="dd48db5b3e01a91478998c7b146961398b3601e5"/>
-		<rom name="Super Wing Commander (USA).bin" size="759220896" crc="2d996785" md5="66922ec117dfa33f8ede69925ea8db15" sha1="6fcdafb0da7921c724b8cfc57b9f018c7027b7e4"/>
+		<rom name="Super Wing Commander (USA).bin" size="662683056" crc="882be50e" md5="b0722e5fc785a181d37f0a3cb004a1d1" sha1="33fbe01a46c579c361e15a7e8d3cdbed9a38af90"/>
+	</game>
+	<game name="Super Wing Commander (USA) (Rerelease)" id="134849">
+		<category>Games</category>
+		<serial>EA 567907</serial>
+		<description>Super Wing Commander (USA) (Rerelease)</description>
+		<rom name="Super Wing Commander (USA) (Rerelease).cue" size="127" crc="817fdf62" md5="3bfbf3012addfe34ee639958b560161d" sha1="61d90a9d8625060a7ec4baf0257b385b3ee5c2a1"/>
+		<rom name="Super Wing Commander (USA) (Rerelease).bin" size="759220896" crc="2d996785" md5="66922ec117dfa33f8ede69925ea8db15" sha1="6fcdafb0da7921c724b8cfc57b9f018c7027b7e4"/>
 	</game>
 	<game name="Superman N64 Packaging (USA) (Packaging Elements) (Assets)" id="135262">
 		<category>Multimedia</category>

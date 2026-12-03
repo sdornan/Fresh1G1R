@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 5 (Retool)</name>
-		<description>Sony - PlayStation 5 (405) (-y) [-aAbBcdkmMpPuv] (2026-11-24 21-39-10) (Retool)</description>
-		<version>2026-11-24 21-39-10</version>
-		<date>2026-12-01 19-14-27</date>
+		<description>Sony - PlayStation 5 (407) (-y) [-aAbBcdkmMpPuv] (2026-12-02 15-34-54) (Retool)</description>
+		<version>2026-12-02 15-34-54</version>
+		<date>2026-12-03 00-20-25</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -1949,6 +1949,13 @@
 		<version>01.00</version>
 		<rom name="Prince of Persia - The Lost Crown (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar,Fa).iso" size="40008351744" crc="ef7a1ce5" md5="33bb6d92d617f4ab65fdd4a4524bc41e" sha1="98e474f0b94b2d81a1c7551e0b703c6528ccece8"/>
 	</game>
+	<game name="Professional Baseball Spirits 2024-2025 (Japan)" id="140733">
+		<category>Games</category>
+		<description>Professional Baseball Spirits 2024-2025 (Japan)</description>
+		<serial>ELJM 30459</serial>
+		<version>01.01</version>
+		<rom name="Professional Baseball Spirits 2024-2025 (Japan).iso" size="40008351744" crc="67a7f36f" md5="e2d3c4ccf63a31aa6246350c96d09ff7" sha1="1180f7c7570aeee47391e4fbf1df41310bb3edea"/>
+	</game>
 	<game name="Puyo Puyo Tetris 2 (USA)" id="132332">
 		<category>Games</category>
 		<description>Puyo Puyo Tetris 2 (USA)</description>
@@ -2537,12 +2544,12 @@
 		<version>00.01</version>
 		<rom name="Them's Fightin' Herds (USA).iso" size="40008351744" crc="3d23202f" md5="505aff5cfb48896cc5bb6cf68cf6c6ec" sha1="252bfae54f1125cc4fbcf9eab58b39605eb56a96"/>
 	</game>
-	<game name="Thymesia (Europe)" id="107877">
+	<game name="Thymesia (Japan, Europe)" id="107877">
 		<category>Games</category>
-		<description>Thymesia (Europe)</description>
-		<serial>PPSA-05213</serial>
+		<description>Thymesia (Japan, Europe)</description>
+		<serial>PPSA-05213, ELJM 30187</serial>
 		<version>01.00</version>
-		<rom name="Thymesia (Europe).iso" size="40008351744" crc="332eb674" md5="87e6f7f7147572748ddb680777ca9640" sha1="b4ff00281186f3de2d4c0325137bc7a1f1850c4a"/>
+		<rom name="Thymesia (Japan, Europe).iso" size="40008351744" crc="332eb674" md5="87e6f7f7147572748ddb680777ca9640" sha1="b4ff00281186f3de2d4c0325137bc7a1f1850c4a"/>
 	</game>
 	<game name="Tides of Tomorrow (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru)" id="138299">
 		<category>Games</category>
@@ -2564,6 +2571,13 @@
 		<serial>PPSA-01492</serial>
 		<version>01.00</version>
 		<rom name="Tiny Tina's Wonderlands - Next-Level Edition (USA) (En,Ja,Fr,De,Es,Zh,Ko).iso" size="40008351744" crc="e7fc727d" md5="86ec599d09fc5b6297a5bbd11f742727" sha1="2816c87ed735e3eb9347be45896b3482191520b8"/>
+	</game>
+	<game name="Tokyo Xtreme Racer (Japan)" id="140732">
+		<category>Games</category>
+		<description>Tokyo Xtreme Racer (Japan)</description>
+		<serial>ELJM 30827</serial>
+		<version>02.00</version>
+		<rom name="Tokyo Xtreme Racer (Japan).iso" size="40008351744" crc="cba6a085" md5="2d43e9bc46ac37f1329ed0972a863797" sha1="a32a42bbcd7225614348fa27740dca9a1426c289"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Extraction (Europe)" id="108133">
 		<category>Games</category>
