@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62576) (2026-12-03 00-04-52)</description>
-		<version>2026-12-03 00-04-52</version>
-		<date>2026-12-03 00-04-52</date>
+		<description>IBM - PC compatible - Datfile (62583) (2026-12-03 18-51-35)</description>
+		<version>2026-12-03 18-51-35</version>
+		<date>2026-12-03 18-51-35</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -7200,7 +7200,7 @@
 		<category>Applications</category>
 		<version>1.01</version>
 		<description>Action Replay PSP Online (USA)</description>
-		<rom name="Action Replay PSP Online (USA).cue" size="96" crc="005029a0" md5="470a1c1896aacbaf3061b40e81c52ffa" sha1="5fecf41d6d5b1623182a48536650f7b44a5fcba5"/>
+		<rom name="Action Replay PSP Online (USA).cue" size="96" crc="137810d3" md5="94f7d4aef793bd6f98f32dfcef7ba6f0" sha1="ec399110c1bdd7888c970cc7bb39e41aa6d7b439"/>
 		<rom name="Action Replay PSP Online (USA).bin" size="8521296" crc="7734fc86" md5="0cb3a7289555a2762aed5423d82072ea" sha1="15c3c410d6f03c44fe0f00da42bfcf89fef77764"/>
 	</game>
 	<game name="Action SATS Learning Key Stage 1 Triple Pack 1 (UK)" id="54075">
@@ -28266,6 +28266,14 @@
 		<rom name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Pt).cue" size="265" crc="159c0b89" md5="d1a0722c72239fbfc9132528bcf3dfa5" sha1="53d8f266c26198f36f1a47d8762fb31ba10c3ba5"/>
 		<rom name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Pt) (Track 1).bin" size="24131520" crc="ea38fe90" md5="6d499a76c72d0bbc5c93c0f69714605d" sha1="27d3b260564e7afbc7f300ba7f578a244d2d704d"/>
 		<rom name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Pt) (Track 2).bin" size="4172448" crc="3ab97680" md5="8ee6e37d5b78ec71a62a79e75692cdf3" sha1="b2f35b307de45f97a21ab2ed52b43e92b7a0b1c2"/>
+	</game>
+	<game name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rerelease)" id="140769">
+		<category>Games</category>
+		<serial>HFOBEPC52FGDEIB/A</serial>
+		<version>1.00.000</version>
+		<description>Astérix &amp; Obélix (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rerelease)</description>
+		<rom name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rerelease).cue" size="132" crc="8f7cfa98" md5="a559aceebfb57847f3bfbe739f5229af" sha1="b61c5e0345877dae2af4ff82a87b4ad13f0b58d4"/>
+		<rom name="Asterix &amp; Obelix (Europe) (En,Fr,De,Es,It,Sv,No,Da,Fi) (Rerelease).bin" size="70609392" crc="e241b40d" md5="7a0a14ea2ddb0629229b3e5fd2d09709" sha1="1be2c390a203301579b05b6320770a8a791c3c7d"/>
 	</game>
 	<game name="Asterix &amp; Obelix (Netherlands) (En,Fr,De,Es,It,Pt)" id="36240">
 		<category>Games</category>
@@ -70235,6 +70243,13 @@
 		<rom name="Chouxiaoya Lixianji (China) (En,Zh).cue" size="101" crc="be36908e" md5="f53aa0f0b24664f8a8ee06a86be9829b" sha1="84dcd918f4b32a0e22e7c34cf98c0c3684549ec7"/>
 		<rom name="Chouxiaoya Lixianji (China) (En,Zh).bin" size="405298992" crc="ff9ddca5" md5="f137f39d40ece8e9796b81376f0f895e" sha1="59b26d9d93716c22706d088e5a4833b892c5dc03"/>
 	</game>
+	<game name="Chris Hulsbeck in the Mix (Germany) (Disc 2)" id="140771">
+		<category>Bonus Discs</category>
+		<serial>ZYX 20584D-2</serial>
+		<description>Chris Hülsbeck in the Mix (Germany) (Disc 2)</description>
+		<rom name="Chris Hulsbeck in the Mix (Germany) (Disc 2).cue" size="110" crc="0ff0fa81" md5="522f06b196f3306e2ab1cba708b8d45e" sha1="cf61d455ebf3beba905e68335b876b4fc89d5928"/>
+		<rom name="Chris Hulsbeck in the Mix (Germany) (Disc 2).bin" size="91605696" crc="94cd214d" md5="85faf333e5b5e2f47c454a32c89ff5ba" sha1="59d66545f594ca2fc9955f1dbcaf6cb345e81cb8"/>
+	</game>
 	<game name="Chris Sawyer's Locomotion (Europe) (En,Fr,De,Es,It)" id="35376">
 		<category>Games</category>
 		<serial>1015517</serial>
@@ -112014,7 +112029,7 @@
 	<game name="Disney - Pixar Toy Story 2 - Activity Center (USA)" id="59445">
 		<category>Multimedia</category>
 		<serial>E3445, E9226</serial>
-		<version>1.00.000</version>
+		<version>1.0.15</version>
 		<description>Disney · Pixar Toy Story 2: Activity Center (USA)</description>
 		<rom name="Disney - Pixar Toy Story 2 - Activity Center (USA).cue" size="116" crc="71010462" md5="970113874b6e1a39eebe4f62a9c470ef" sha1="6fa1a8ea6152a480ab9748dc240c37cc2b80d07d"/>
 		<rom name="Disney - Pixar Toy Story 2 - Activity Center (USA).bin" size="430105536" crc="d193cede" md5="f5aa4283cd7764ec6d9ab397c750e18c" sha1="9f4ef40e96961406e20d48fe46a2a4f779365883"/>
@@ -121620,6 +121635,12 @@
 		<description>Dragonsphere (USA)</description>
 		<rom name="Dragonsphere (USA).cue" size="107" crc="545f8cce" md5="4eb481e3d76acd2ceca6fe50a55471e9" sha1="46a6aa0cf0d91de54e68fa13acdf3bd8372d64be"/>
 		<rom name="Dragonsphere (USA).bin" size="187287408" crc="47e93094" md5="f029dc7c746257aff16051ee994bc406" sha1="5369eb9863e69eae46b78e2d948063aa6967441b"/>
+	</game>
+	<game name="DragonSpire (USA)" id="140774">
+		<category>Games</category>
+		<description>DragonSpire (USA)</description>
+		<rom name="DragonSpire (USA).cue" size="83" crc="8d666058" md5="d3a7529a3a4a5058f5913c072d874461" sha1="84ea7b2168d748cc7cdb8112c81e9a4cb176e47f"/>
+		<rom name="DragonSpire (USA).bin" size="61645920" crc="59cb83e8" md5="ac0e0b97781f103bc38f6ac37485e621" sha1="ee7259d32b8241004708c8bb39d487f34e68fc29"/>
 	</game>
 	<game name="Dragor le dragon (France)" id="134660">
 		<category>Games</category>
@@ -156732,6 +156753,12 @@
 		<description>Fritz 7 (Germany)</description>
 		<rom name="Fritz 7 (Germany).cue" size="83" crc="a95fb5f3" md5="f8c1cef35d1e1ea9711a04ea671378f1" sha1="6c344a7b548437d5eb5caf21ba92c9a234e111e7"/>
 		<rom name="Fritz 7 (Germany).bin" size="822343872" crc="9cba98e9" md5="37e08b53c827af770d927d1c7fa7d572" sha1="7355871b68dbc367ffdf25d8dd7e09abe149e254"/>
+	</game>
+	<game name="Fritz 7 (Germany) (Rerelease)" id="140768">
+		<category>Games</category>
+		<description>Fritz 7 (Germany) (Rerelease)</description>
+		<rom name="Fritz 7 (Germany) (Rerelease).cue" size="95" crc="245e8c9b" md5="949ee3d7398a9cf37f9fca8d7b27eb0b" sha1="4371f82c8041c848937da6fce23b1c09ddd5c4b5"/>
+		<rom name="Fritz 7 (Germany) (Rerelease).bin" size="817108320" crc="a9eba82a" md5="bab67b408b9b7f5555966b74818adb6c" sha1="08f8a7a38dadfe0ba3db91a5ce74d9f13fbbff59"/>
 	</game>
 	<game name="Fritz 8 (Germany) (Multimedia-CD)" id="48183">
 		<category>Bonus Discs</category>
@@ -245538,6 +245565,18 @@
 		<rom name="Living Books - Stellaluna (USA) (Track 6).bin" size="7954464" crc="c0a384d9" md5="f14b3e3415d0ad884082bacce71fe7a2" sha1="880db087506f3c6ee5906c03948af2243862c03d"/>
 		<rom name="Living Books - Stellaluna (USA) (Track 7).bin" size="8991696" crc="0b51b4d1" md5="4b6b3038f650501229aefad3f369b094" sha1="6e8f697e48eb513f6b3133b7f78dd9018d245245"/>
 	</game>
+	<game name="Living Books - Stellaluna (USA) (Alt)" id="140773">
+		<category>Educational</category>
+		<description>Living Books: Stellaluna (USA) (Alt)</description>
+		<rom name="Living Books - Stellaluna (USA) (Alt).cue" size="761" crc="dd6fc79f" md5="ca76f2addcf26dd573bfef981cbb9255" sha1="f3dea340d3ebb792a480540e91bc77db82cf017e"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 1).bin" size="200750256" crc="26419392" md5="9f67d0b66265128b1bacd791f710fdf0" sha1="37377ddee768ff035849f7ff8f584a64145cecde"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 2).bin" size="13150032" crc="6178df89" md5="e2b8a905253bf0439bdf98a2dde97977" sha1="7e98215522a50ace7a3cc35e3854796fec327f89"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 3).bin" size="9459744" crc="ac6f449b" md5="a40d1c22b5b01bcd5c99eb10b386f7aa" sha1="712663b7aba6a2d9bcae32430b4caa62b11938eb"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 4).bin" size="18881856" crc="28747c29" md5="c3d75e3212d66b79682b9e072d8c8cdd" sha1="71bb5a683734e17391a85c062eb3276e32f5f280"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 5).bin" size="6740832" crc="acf6bf82" md5="90374cebd83b3b799be06af8361a7c30" sha1="a525df7ec0a42139256c83b483b3a2c41418b576"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 6).bin" size="7954464" crc="83c6ba49" md5="4728cfd7f4fa670a0609da0d09f962ff" sha1="a5cd14cbaac083582c18e1ada1f6592e9bb9f12e"/>
+		<rom name="Living Books - Stellaluna (USA) (Alt) (Track 7).bin" size="8991696" crc="e072464a" md5="41e8c6356d8eb89557a9b846c1eddd0b" sha1="ff4d492a37fc44873e721dc01f05c74e5c65f7e4"/>
+	</game>
 	<game name="Living Books - The Berenstain Bears Get in a Fight (USA) (En,Es)" id="136805">
 		<category>Educational</category>
 		<description>Living Books: The Berenstain Bears Get in a Fight (USA) (En,Es)</description>
@@ -260482,6 +260521,12 @@
 		<description>Max Drive (Europe) (Disc 2) (PC Software Disc)</description>
 		<rom name="Max Drive (Europe) (Disc 2) (PC Software Disc).cue" size="112" crc="7dbde702" md5="8c5dd4d71cef25a67254b4e99f2277cc" sha1="eab903051d69acdb5f3641599fbcf5c51b7ce0d4"/>
 		<rom name="Max Drive (Europe) (Disc 2) (PC Software Disc).bin" size="4118352" crc="6564d979" md5="a2e977389954eefb2426d48ccc170b96" sha1="0a78ccccc8c29fc46d4c8babdeb4f40a303992ae"/>
+	</game>
+	<game name="Max Drive (Korea) (PC Software Disc)" id="140772">
+		<category>Applications</category>
+		<description>Max Drive (Korea) (PC Software Disc)</description>
+		<rom name="Max Drive (Korea) (PC Software Disc).cue" size="102" crc="d73e96f0" md5="06478225ab757be3ca37f2c675d0191d" sha1="df03c660f385585302125157f96b2a7e15b8623d"/>
+		<rom name="Max Drive (Korea) (PC Software Disc).bin" size="7794528" crc="cadcfda7" md5="cfa6584e6009c3d622e516d0fff7c34d" sha1="d4100ee3a9f8cb66d6acb87854d1ed5528f9b8bd"/>
 	</game>
 	<game name="Max Drive (USA) (PC Software Disc) (Gamecube)" id="71315">
 		<category>Applications</category>
@@ -498044,6 +498089,12 @@
 		<description>Xploder GameSaves Lite (UK)</description>
 		<rom name="Xploder GameSaves Lite (UK).cue" size="93" crc="6f31c7b3" md5="4066d3aa2008fc7e67172a85bdeddd6d" sha1="1baa3576f76f1c834b6ff04cf9fbc22e34283e9b"/>
 		<rom name="Xploder GameSaves Lite (UK).bin" size="18547872" crc="fac30580" md5="fcdf1f711097ecb33604c011269cd68e" sha1="181a199ae62c2ee29b1d97daf266be2f4bda8908"/>
+	</game>
+	<game name="Xplora 1 - Peter Gabriel's Secret World (USA)" id="140767">
+		<category>Multimedia</category>
+		<description>Xplora 1: Peter Gabriel's Secret World (USA)</description>
+		<rom name="Xplora 1 - Peter Gabriel's Secret World (USA).cue" size="134" crc="0b5a21a9" md5="4bd08ad60087ad70454c9d9bc771969e" sha1="68742ed5b7b562096d16208ea7e544efb9c99cd4"/>
+		<rom name="Xplora 1 - Peter Gabriel's Secret World (USA).bin" size="724775856" crc="58111213" md5="ecca4cad9abc4adac838202690abb4e3" sha1="44f5dfdfcb68687d57236780dace222a7f276f1c"/>
 	</game>
 	<game name="Xplorer - Xpansion CD (UK)" id="138555">
 		<category>Applications</category>

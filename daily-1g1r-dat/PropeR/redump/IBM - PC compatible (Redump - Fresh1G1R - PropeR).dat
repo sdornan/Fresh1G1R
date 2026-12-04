@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,362) (-y) [-aAbBcdkmMpPuv] (2026-12-03 00-04-52) (Retool)</description>
-		<version>2026-12-03 00-04-52</version>
-		<date>2026-12-03 00-19-58</date>
+		<description>IBM - PC compatible (27,364) (-y) [-aAbBcdkmMpPuv] (2026-12-03 18-51-35) (Retool)</description>
+		<version>2026-12-03 18-51-35</version>
+		<date>2026-12-04 03-18-56</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -31677,6 +31677,13 @@
 		<rom name="Chouxiaoya Lixianji (China) (En,Zh).bin" size="405298992" crc="ff9ddca5" md5="f137f39d40ece8e9796b81376f0f895e" sha1="59b26d9d93716c22706d088e5a4833b892c5dc03"/>
 		<rom name="Chouxiaoya Lixianji (China) (En,Zh).cue" size="101" crc="be36908e" md5="f53aa0f0b24664f8a8ee06a86be9829b" sha1="84dcd918f4b32a0e22e7c34cf98c0c3684549ec7"/>
 	</game>
+	<game name="Chris Hulsbeck in the Mix (Germany) (Disc 2)" id="140771">
+		<category>Bonus Discs</category>
+		<description>Chris Hülsbeck in the Mix (Germany) (Disc 2)</description>
+		<serial>ZYX 20584D-2</serial>
+		<rom name="Chris Hulsbeck in the Mix (Germany) (Disc 2).bin" size="91605696" crc="94cd214d" md5="85faf333e5b5e2f47c454a32c89ff5ba" sha1="59d66545f594ca2fc9955f1dbcaf6cb345e81cb8"/>
+		<rom name="Chris Hulsbeck in the Mix (Germany) (Disc 2).cue" size="110" crc="0ff0fa81" md5="522f06b196f3306e2ab1cba708b8d45e" sha1="cf61d455ebf3beba905e68335b876b4fc89d5928"/>
+	</game>
 	<game name="Chris Sawyer's Locomotion (USA) (Rev 1)" id="67513">
 		<category>Games</category>
 		<description>Chris Sawyer's Locomotion (USA) (Rev 1)</description>
@@ -51895,6 +51902,12 @@
 		<description>DragonHeart: Medieval Creativity Centre (USA)</description>
 		<rom name="DragonHeart - Medieval Creativity Centre (USA).bin" size="443396688" crc="6bff1e16" md5="f77ff97828036177ed1fb408fb536edd" sha1="f9a37d5aa58871804179d5f2410cf2a6d21c1700"/>
 		<rom name="DragonHeart - Medieval Creativity Centre (USA).cue" size="135" crc="c95f5ba9" md5="53d370feacb1d00181a31bd1a2be724c" sha1="e7940dc629c810ffd30b63a91f59be3d5706b09a"/>
+	</game>
+	<game name="DragonSpire (USA)" id="140774">
+		<category>Games</category>
+		<description>DragonSpire (USA)</description>
+		<rom name="DragonSpire (USA).bin" size="61645920" crc="59cb83e8" md5="ac0e0b97781f103bc38f6ac37485e621" sha1="ee7259d32b8241004708c8bb39d487f34e68fc29"/>
+		<rom name="DragonSpire (USA).cue" size="83" crc="8d666058" md5="d3a7529a3a4a5058f5913c072d874461" sha1="84ea7b2168d748cc7cdb8112c81e9a4cb176e47f"/>
 	</game>
 	<game name="Dragonblade - Klinok vozmezdiya (Russia) (Disc 1)" id="74771">
 		<category>Games</category>
