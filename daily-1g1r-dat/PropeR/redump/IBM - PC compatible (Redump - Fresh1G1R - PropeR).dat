@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,364) (-y) [-aAbBcdkmMpPuv] (2026-12-03 18-51-35) (Retool)</description>
-		<version>2026-12-03 18-51-35</version>
-		<date>2026-12-04 03-18-56</date>
+		<description>IBM - PC compatible (27,369) (-y) [-aAbBcdkmMpPuv] (2026-12-05 00-21-40) (Retool)</description>
+		<version>2026-12-05 00-21-40</version>
+		<date>2026-12-05 10-48-43</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -115202,6 +115202,16 @@
 		<rom name="Medicopter 117 2 - Jedes Leben zahlt - Add-On (Germany) (Track 4).bin" size="1063104" crc="7506103f" md5="4124fe7a254ce85b7ad5da7542fe0185" sha1="8a3b417f9be2192da5aa1ac9a03724283b5a58ea"/>
 		<rom name="Medicopter 117 2 - Jedes Leben zahlt - Add-On (Germany).cue" size="638" crc="e93f10b2" md5="87a244cda5bb609aa44cb1adec4de7b2" sha1="e8f5a51071ff47f0562217659625ca1e7cb22907"/>
 	</game>
+	<game name="Medicopter 117 3 - Jedes Leben zahlt (Germany)" id="140795">
+		<category>Games</category>
+		<description>Medicopter 117 3: Jedes Leben zählt (Germany)</description>
+		<version>1.00.000</version>
+		<rom name="Medicopter 117 3 - Jedes Leben zahlt (Germany) (Track 1).bin" size="576653952" crc="392a3722" md5="d599ff6da94eff9d46694cdff12d89d7" sha1="ace3611164debec487decce3522847242922071a"/>
+		<rom name="Medicopter 117 3 - Jedes Leben zahlt (Germany) (Track 2).bin" size="52858848" crc="a3564471" md5="3b9c46dbf2ab92a0baec2b53778a3feb" sha1="80f5b080e9319cc7086e17ef736dfbf2a2246cac"/>
+		<rom name="Medicopter 117 3 - Jedes Leben zahlt (Germany) (Track 3).bin" size="114424800" crc="e8395a40" md5="97b66d5d05e15cffad01c468ce603ed7" sha1="b493fa2547919698f73929d6c00bb34522eaf512"/>
+		<rom name="Medicopter 117 3 - Jedes Leben zahlt (Germany) (Track 4).bin" size="1063104" crc="7506103f" md5="4124fe7a254ce85b7ad5da7542fe0185" sha1="8a3b417f9be2192da5aa1ac9a03724283b5a58ea"/>
+		<rom name="Medicopter 117 3 - Jedes Leben zahlt (Germany).cue" size="602" crc="a91b59b8" md5="18d13c40b7bb95acbae697e2049073f3" sha1="328fb887170efcdf93eb418b32433625b15685f9"/>
+	</game>
 	<game name="Medieval - Total War (Europe) (En,De,Es,It)" id="79531">
 		<category>Games</category>
 		<description>Medieval: Total War (Europe) (En,De,Es,It)</description>
@@ -146121,6 +146131,24 @@
 		<rom name="ProTrain 6 - Lubeck - Puttgarden (Germany).bin" size="412569024" crc="e66e2427" md5="e0807c2a5355029e24dbde85c94c1a8b" sha1="bfac0e65a1a4b4bb561181fec1157d927cf61e08"/>
 		<rom name="ProTrain 6 - Lubeck - Puttgarden (Germany).cue" size="108" crc="9feaa5d8" md5="c95ec6aa6e696cf4e0a38624b004894e" sha1="fceb8733c31b843a3ff680678ec9bd193fd8cd3f"/>
 	</game>
+	<game name="ProTrain 7 - Frankfurt - Nuremberg (Germany)" id="140786">
+		<category>Add-Ons</category>
+		<description>ProTrain 7: Frankfurt - Nuremberg (Germany)</description>
+		<rom name="ProTrain 7 - Frankfurt - Nuremberg (Germany).bin" size="822927168" crc="ce8b9730" md5="acc56798d014adf3c5a4533e3ec1c662" sha1="8347712e1d4b4adab2a60183f21edd71b8f548be"/>
+		<rom name="ProTrain 7 - Frankfurt - Nuremberg (Germany).cue" size="110" crc="4ab9e610" md5="18f40ba5d9c578f03729d31c0eda16e9" sha1="02f630fd4564b3e3d4eee25b0dd750eb934c736b"/>
+	</game>
+	<game name="ProTrain 8 - Hanover - Berlin (Germany)" id="140787">
+		<category>Add-Ons</category>
+		<description>ProTrain 8: Hanover - Berlin (Germany)</description>
+		<rom name="ProTrain 8 - Hanover - Berlin (Germany).bin" size="662377296" crc="8b17d36a" md5="4bdb130e1710c1cf21412a52209525ad" sha1="83e23531a03185418325e6843119953d85aa47db"/>
+		<rom name="ProTrain 8 - Hanover - Berlin (Germany).cue" size="105" crc="39005892" md5="1417bc9264bebb2b09ebfcce46511548" sha1="e26fa5f573d52d4e69318ab48d14d02d6fc53508"/>
+	</game>
+	<game name="ProTrain 9 - Ostalgie - Berlin - Rostock (Germany)" id="140788">
+		<category>Add-Ons</category>
+		<description>ProTrain 9: Ostalgie: Berlin - Rostock (Germany)</description>
+		<rom name="ProTrain 9 - Ostalgie - Berlin - Rostock (Germany).bin" size="792840384" crc="da3bf1ce" md5="6d64a5ffd29619944fc66762a198e898" sha1="0f02fef6d2e643c55bc32bba5c1656329b59f22c"/>
+		<rom name="ProTrain 9 - Ostalgie - Berlin - Rostock (Germany).cue" size="116" crc="bd782342" md5="9043d168c02eec0d6dd40f204766d88f" sha1="8ac735ce3332dea6828230922320d508f81c4419"/>
+	</game>
 	<game name="ProTrain Perfect 2 - Der Eisenbahnsimulator (Germany)" id="112370">
 		<category>Games</category>
 		<description>ProTrain Perfect 2: Der Eisenbahnsimulator (Germany)</description>
@@ -156118,23 +156146,23 @@
 		<rom name="Riverdeep Bonus Pack Resource Disc (USA).bin" size="161721168" crc="e87e996d" md5="b02e98870d166a67df883393f347a502" sha1="9398b8980c059675b3a8eed86976dd410082335a"/>
 		<rom name="Riverdeep Bonus Pack Resource Disc (USA).cue" size="106" crc="483066fa" md5="decb7dba69c0085a7a152802cd77d2f4" sha1="efba91a7bb39e68eb37e986d3339a741d06db6f2"/>
 	</game>
-	<game name="Riverworld (Europe) (En,Fr,De)" id="81651">
+	<game name="Riverworld (Europe) (En,Fr,De) (Rev 1)" id="140796">
 		<category>Games</category>
-		<description>Riverworld (Europe) (En,Fr,De)</description>
+		<description>Riverworld (Europe) (En,Fr,De) (Rev 1)</description>
 		<serial>RIV-CD</serial>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 01).bin" size="301420560" crc="79043f86" md5="3b31e7f4e52302957f8f4f8601939891" sha1="4f237d3d46c46df4045ecb6969bddf15d65f4e58"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 02).bin" size="45873408" crc="9bc1d8f4" md5="a4e7aeb80cc1e34632b3fa33c71aeb02" sha1="fcb2956bab739d434d3e09bb511181aaabb93668"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 03).bin" size="50088192" crc="f128d1bf" md5="7589bba3ddc76892864e0116d857c68d" sha1="894f172f439a3f7db53a5d41f7d9726a1c561998"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 04).bin" size="44652720" crc="5eb54f5d" md5="8a2925f154842601361cf3a0c6d8f5d3" sha1="cabbd68c087c0e2ab89543df9309669cf16009a9"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 05).bin" size="49264992" crc="55b479a1" md5="f161e80444b4a4eba1950d361310bcf6" sha1="de64713703c739c0dacca8203644a4a3d3ce5b01"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 06).bin" size="54371184" crc="80a0c857" md5="988b99c9d09b1e3a47ba67720ec9bb2b" sha1="c73c97760efaa3d74cb8934db7a2b070a9a5a21b"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 07).bin" size="42644112" crc="64f3168a" md5="618f5a2aa6970b47b6f9a0a063c720d6" sha1="4af3e9af86290c603d1208f8a85e93aa26ec6c51"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 08).bin" size="62452656" crc="92a7ed17" md5="ea87e731f8b720fac79f2ff624951ae5" sha1="b3f3cc7229fa23e7ef21bdcf7b289af5ed39d0d1"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 09).bin" size="53674992" crc="d1ac5b87" md5="5ed31f8ec1df629686b6aeb627d7d04a" sha1="d41ea82b7dc7f875bdd2f6ee8a1dc3cb9863c0b5"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 10).bin" size="36599472" crc="8ab89433" md5="c886ad3d5cbead3c30cf440351109910" sha1="8bec4e79d69048d065e99dfb13cbb656a2c075e8"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 11).bin" size="55787088" crc="e07d3e8d" md5="5c4b43c34c3193810463cd95155c3a7b" sha1="187d1e8af1f1d1efe85dc479e85890ac90b80b15"/>
-		<rom name="Riverworld (Europe) (En,Fr,De) (Track 12).bin" size="47776176" crc="2ec91146" md5="e4198aa6f4bbe41df7ff16848d2f6793" sha1="be19c6a7c10acdef39a4be81f4f9371ff24aa2fd"/>
-		<rom name="Riverworld (Europe) (En,Fr,De).cue" size="1505" crc="615009e1" md5="344dc1e0e0511afbe2295230a97a59fe" sha1="aa30475ef79c745b79846761df12cc66e2145d3f"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 01).bin" size="301938000" crc="695795c3" md5="67790dc3fd4f50f21a882036fddbf841" sha1="d36bb6512546c82575b5b71fab41f5140e296b79"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 02).bin" size="45873408" crc="8604d5d4" md5="2c9af6bc44fdc97701a5f41893b28e85" sha1="e36db101d742bfa267e1f7d97d068458fb63738f"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 03).bin" size="50088192" crc="f21ca07e" md5="23c59b47220715366612ce83d615e08b" sha1="9c6344d5c06b0a6972d44870afe2105d6464043b"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 04).bin" size="44652720" crc="4c583f14" md5="5ee07c74948950102d3174e829b07262" sha1="ff38b666fe2c0811bc6810b780dd7fbd2babc8a7"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 05).bin" size="49264992" crc="d1aa9d17" md5="2f08c17f58d7e90df83bb22652b66ff3" sha1="7dc302b85addd6f8246625deaf3991152f7d3f4e"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 06).bin" size="54371184" crc="f08122df" md5="4fee2867bde876137aa90c28d0001cd2" sha1="4052251888aa27e581de8617d4c13e627b0168f3"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 07).bin" size="42644112" crc="44976c7b" md5="fe5745daf000e4cd2deedad9d0ee5edf" sha1="0d383a5f1f98d75d6a7f80ea8da89acf5c8a8821"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 08).bin" size="62452656" crc="a7a9f8c2" md5="937a768b115b00f5dfb33dd9726b281e" sha1="553afcabed9811ebbd50c91850037fb6764fc1fe"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 09).bin" size="53674992" crc="c8510bfc" md5="4617851f60e4bca1216270264c47662d" sha1="7aa55bc52fe9cc7355194628ce5167bb1ec94a62"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 10).bin" size="36599472" crc="4b67e2a1" md5="e13ef67d770c0d3048988bd19321b63b" sha1="370a63c9740de82853dc6572f7bd0ee92c321877"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 11).bin" size="55787088" crc="ce48cc32" md5="622be9907d30f07f0d0de1eab132b9a5" sha1="9daa766367cd8d6ce35c76d8de188d87fc59498b"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1) (Track 12).bin" size="47776176" crc="32db7565" md5="7c1c6ad9fe4834dd25a20f245c7321b5" sha1="07d9b886925f770b5446b31247f83a99e0be347e"/>
+		<rom name="Riverworld (Europe) (En,Fr,De) (Rev 1).cue" size="1601" crc="57e4d3dd" md5="8ea304852289434eb0347c6e93ea3c4d" sha1="7dcc899f67f145f157f884efacf83a14e8e7c751"/>
 	</game>
 	<game name="Road &amp; Track Presents - The Need for Speed (USA) (En,De)" id="64809">
 		<category>Games</category>
@@ -182479,6 +182507,13 @@
 		<version>1.0</version>
 		<rom name="Stranger (Russia) (Disc 2).bin" size="26455296" crc="385d3531" md5="172166cacde426bd63e7ddd347f1bfe1" sha1="0fde80329b4a3858724d9a2690c7e513fafa5774"/>
 		<rom name="Stranger (Russia) (Disc 2).cue" size="92" crc="31152795" md5="5384745ad306c267159974f44b2b6660" sha1="21da8e1991edb663f90044b559d0452b9be301ae"/>
+	</game>
+	<game name="Strano Caso del Dr. Jekyll e di Mr. Hyde, Lo (Italy)" id="140799">
+		<category>Educational</category>
+		<description>Strano Caso del Dr. Jekyll e di Mr. Hyde, Lo (Italy)</description>
+		<rom name="Strano Caso del Dr. Jekyll e di Mr. Hyde, Lo (Italy) (Track 1).bin" size="68932416" crc="624d9771" md5="d9cb12535778daf92db25ff995ed54f9" sha1="55a2a0be98a588e67901d784eec1a8f899286ea6"/>
+		<rom name="Strano Caso del Dr. Jekyll e di Mr. Hyde, Lo (Italy) (Track 2).bin" size="67384800" crc="559d5117" md5="97c830c11dde73872dc06025b1a31213" sha1="b21fcc07ffa0737ff6d2ee0ded927d3522ba71b0"/>
+		<rom name="Strano Caso del Dr. Jekyll e di Mr. Hyde, Lo (Italy).cue" size="288" crc="09de0dc9" md5="ed00052f93e25729b333f930780fb53a" sha1="1010c9884228954ae90264b476851eea09770e25"/>
 	</game>
 	<game name="Strassenbau &amp; Meisterei Simulator (Germany)" id="138626">
 		<category>Games</category>
