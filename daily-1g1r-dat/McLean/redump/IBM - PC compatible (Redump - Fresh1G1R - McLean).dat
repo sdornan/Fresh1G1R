@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,781) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-05 00-21-40) (Retool)</description>
-		<version>2026-12-05 00-21-40</version>
-		<date>2026-12-05 10-40-40</date>
+		<description>IBM - PC compatible (13,784) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-06 07-33-39) (Retool)</description>
+		<version>2026-12-06 07-33-39</version>
+		<date>2026-12-06 10-20-06</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -32651,6 +32651,14 @@
 		<rom name="F1 Challenge '99-'02 (Europe) (En,Fr,De,It).bin" size="732563328" crc="75b718b2" md5="30cbf2434f0d0f9fcbe8f8aa3052f212" sha1="51344ef41f4391a73f5deed1ff327e7d0a245d08"/>
 		<rom name="F1 Challenge '99-'02 (Europe) (En,Fr,De,It).cue" size="109" crc="e71f0150" md5="f3be3c7400dea1d311fb6c261458babd" sha1="dc7f8606cb56c2c3a9538c2622f7c0a27f1163ff"/>
 	</game>
+	<game name="F1 Championship Season 2000 (Europe) (En,Fr,De,Nl)" id="140802">
+		<category>Games</category>
+		<description>F1 Championship Season 2000 (Europe) (En,Fr,De,Nl)</description>
+		<serial>EAO8903309</serial>
+		<version>1.0</version>
+		<rom name="F1 Championship Season 2000 (Europe) (En,Fr,De,Nl).bin" size="723331728" crc="b10ebb86" md5="500a24f81ee5b60bd50321660c13dc29" sha1="2b7e17b93bd6514a3e4c747a5a2bb9e1ccd1f7ba"/>
+		<rom name="F1 Championship Season 2000 (Europe) (En,Fr,De,Nl).cue" size="116" crc="23da3b27" md5="4a36fa6284b0c6e0b6767fe6186a3396" sha1="4bc451322e3222fc8151ec683b97522c543f46e3"/>
+	</game>
 	<game name="F1 Manager (Europe) (En,Fr)" id="129950">
 		<category>Games</category>
 		<description>F1 Manager (Europe) (En,Fr)</description>
@@ -52161,309 +52169,6 @@
 		<rom name="L.E.D. Wars, The (USA) (Track 8).bin" size="34245120" crc="9c046d29" md5="02370c7d09df49fe610198c7ab33900c" sha1="7cabe396373ad45f946b7c1664fca8434ec421a2"/>
 		<rom name="L.E.D. Wars, The (USA).cue" size="841" crc="9c338ce5" md5="8d1153ef8bd56e5da2a25e4f07b3aef4" sha1="b6457bf53515fe6ef191e6714e76067370c5e5be"/>
 	</game>
-	<game name="LEGO Alpha Team (USA)" id="30046">
-		<category>Games</category>
-		<description>LEGO Alpha Team (USA)</description>
-		<serial>Part # 1033446</serial>
-		<version>1.0</version>
-		<rom name="LEGO Alpha Team (USA).bin" size="439854576" crc="e8b3ce7c" md5="0812bf8b759807e4f952fa28be75baea" sha1="88c3f72d1e618bed1faca1380150d3c8fb1c9cf1"/>
-		<rom name="LEGO Alpha Team (USA).cue" size="87" crc="9d557e4a" md5="3b6b8cfb1c4d184703b883cba1011393" sha1="10e90f131853e4c35d46f8bc66b7a294a3dc83c0"/>
-	</game>
-	<game name="LEGO Batman - The Videogame (USA) (En,Fr,Es)" id="49275">
-		<category>Games</category>
-		<description>LEGO Batman: The Videogame (USA) (En,Fr,Es)</description>
-		<version>1.0</version>
-		<rom name="LEGO Batman - The Videogame (USA) (En,Fr,Es).iso" size="4507729920" crc="81662bd5" md5="2439b14a02d895d04283a36942bcc6dd" sha1="3e1027d3ec33c054e6dda8d4f73420d8991e9440"/>
-	</game>
-	<game name="LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="49274">
-		<category>Games</category>
-		<description>LEGO Batman 2: DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<serial>5000138995</serial>
-		<version>1.0</version>
-		<rom name="LEGO Batman 2 - DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="4092592128" crc="63b0b9dc" md5="8dc488a4506f19d7cffa18047c728c28" sha1="ede1d2750e921d60c9daabdae2182d7e1b445da1"/>
-	</game>
-	<game name="LEGO Batman 3 - Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="75733">
-		<category>Games</category>
-		<description>LEGO Batman 3: Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<rom name="LEGO Batman 3 - Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7416739840" crc="d2025271" md5="dd42d4869d70e7bba13cffd14bdfa760" sha1="bedd5b6f15a8dd07655bd2cb2cbaeb510a52ac62"/>
-	</game>
-	<game name="LEGO Chess (USA)" id="112323">
-		<category>Games</category>
-		<description>LEGO Chess (USA)</description>
-		<rom name="LEGO Chess (USA).bin" size="593421360" crc="ea4dca9e" md5="91fb59d6e40d8b60ac3e37a2fe0cd1cb" sha1="9f35ca42ad721b85f87d5a9af568a0737add1409"/>
-		<rom name="LEGO Chess (USA).cue" size="82" crc="0548a61b" md5="2e3a832c0396f46262118a1ef0cf57fe" sha1="ad0156a12f7acd611a032d36df44f97395e52f5f"/>
-	</game>
-	<game name="LEGO Creator (USA) (1998-10-02)" id="35164">
-		<category>Games</category>
-		<description>LEGO Creator (USA) (1998-10-02)</description>
-		<serial>2200648</serial>
-		<version>1.00.12</version>
-		<rom name="LEGO Creator (USA) (1998-10-02).bin" size="398838048" crc="e8539d38" md5="38f1bf419cd9f755efd309abb8ad1928" sha1="80dafee56e40da08ff7cea418e7ea0374ae6c147"/>
-		<rom name="LEGO Creator (USA) (1998-10-02).cue" size="97" crc="38a74bae" md5="856cab0bef2dd38be70689854e65d9e7" sha1="efc925592d8af79c1fedddd81bd0a5ef4341de2d"/>
-	</game>
-	<game name="LEGO Creator (USA) (General Mills)" id="64154">
-		<category>Games</category>
-		<description>LEGO Creator (USA) (General Mills)</description>
-		<rom name="LEGO Creator (USA) (General Mills).bin" size="617955072" crc="2a80f6a9" md5="c4bb5dedf7a2eabf94a05f79e93dd990" sha1="3b0de1ac82b49e49ee74e465f0807f8880293280"/>
-		<rom name="LEGO Creator (USA) (General Mills).cue" size="100" crc="23d40c52" md5="0d214d75c2888ea8c9e2f689e72d6535" sha1="2d719125ec777c12c5bc609cee07cc7ee7d029c2"/>
-	</game>
-	<game name="LEGO Creator - Harry Potter (USA)" id="59229">
-		<category>Games</category>
-		<description>LEGO Creator: Harry Potter (USA)</description>
-		<serial>4166244</serial>
-		<version>0, 0, 59</version>
-		<rom name="LEGO Creator - Harry Potter (USA).bin" size="499200240" crc="b4086e12" md5="c2f4add16767b7f8c8837466298540b0" sha1="5b0ff612de40f2b45fa29ebd264e574e495c83f8"/>
-		<rom name="LEGO Creator - Harry Potter (USA).cue" size="99" crc="e3d0973b" md5="1f3dd9af306d624b40ec8dfb8aca9aca" sha1="190f7bc34c61a7b9bb5fc2898dcf6127547dad03"/>
-	</game>
-	<game name="LEGO Creator - Knights' Kingdom (USA)" id="95291">
-		<category>Games</category>
-		<description>LEGO Creator: Knights' Kingdom (USA)</description>
-		<serial>Part # 1033461</serial>
-		<rom name="LEGO Creator - Knights' Kingdom (USA).bin" size="431592000" crc="998523d6" md5="932d236a5748870f300ee61ca4568f31" sha1="37df3c6df66efad7c5df677faf9686e26f840082"/>
-		<rom name="LEGO Creator - Knights' Kingdom (USA).cue" size="103" crc="1c172ad3" md5="d8f2ab0db7a870d790cd700a0c22379d" sha1="5486f481aa793bbce84954beb649c7104e769042"/>
-	</game>
-	<game name="LEGO Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease)" id="66852">
-		<category>Games</category>
-		<description>LEGO Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease)</description>
-		<serial>DCG 904377, WL 904922, WL 904931</serial>
-		<version>1.0</version>
-		<rom name="LEGO Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease).bin" size="787456656" crc="34be85fd" md5="0cdbb8ee44df8ebd57b1d1a5815730d5" sha1="50bac0345e44d1f85c1129798262997ebd0b56dc"/>
-		<rom name="LEGO Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease).cue" size="132" crc="e0678e14" md5="470e2d0bbe7b8c28d75dd72412de90e2" sha1="4ec3dbe2c7fd7c98078690c8ff27fbaa0bebef3d"/>
-	</game>
-	<game name="LEGO Friends (Europe)" id="27231">
-		<category>Games</category>
-		<description>LEGO Friends (Europe)</description>
-		<serial>2299632 IB2G-FRI5.2</serial>
-		<version>1.0</version>
-		<rom name="LEGO Friends (Europe).bin" size="789241824" crc="de94ef0f" md5="0152585ef8a9b8a1009deacd620f70ae" sha1="a3193f3d19b6ffafe02eab6497440ab8bd824c1e"/>
-		<rom name="LEGO Friends (Europe).cue" size="87" crc="6da36aad" md5="c34f799311524542a95c0e0196ee9233" sha1="a4e59596d4635c36a368faf6f6fca7cc10bf418c"/>
-	</game>
-	<game name="LEGO Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease)" id="66853">
-		<category>Games</category>
-		<description>LEGO Galidor: Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease)</description>
-		<serial>WL 904914, WL 904924</serial>
-		<version>1.0</version>
-		<rom name="LEGO Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease).bin" size="515842992" crc="7aecfcaf" md5="3957ea8ab982b6dbe35236eae6b7f09a" sha1="74af9485ea31d24cb240a6f7de571eddf5b2e5ed"/>
-		<rom name="LEGO Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease).cue" size="148" crc="42be435d" md5="6bfb71d2d8b5951b28fd6ba5eb2efd50" sha1="36011ae91dec53d1f04612f1540fbe0229d2776a"/>
-	</game>
-	<game name="LEGO Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da)" id="49276">
-		<category>Games</category>
-		<description>LEGO Harry Potter: Years 1-4 (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>5000075579</serial>
-		<version>1.0</version>
-		<rom name="LEGO Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da).iso" size="6282182656" crc="8b01d714" md5="571682c08232838651d61beb2f1430b2" sha1="6318ee89b6082fc6ebb73107a49fc946813cc9de"/>
-	</game>
-	<game name="LEGO Harry Potter - Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da)" id="49277">
-		<category>Games</category>
-		<description>LEGO Harry Potter: Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da)</description>
-		<serial>5000128876</serial>
-		<version>1.0</version>
-		<rom name="LEGO Harry Potter - Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da).iso" size="7976779776" crc="140a4395" md5="1f4463801b70fc6204d86fdb1439e30d" sha1="106ae413bb01cbeb35678ba109481efde63e384f"/>
-	</game>
-	<game name="LEGO Indiana Jones - The Original Adventures (USA) (En,Fr,De,Es,It,Da)" id="49278">
-		<category>Games</category>
-		<description>LEGO Indiana Jones: The Original Adventures (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>3331830</serial>
-		<version>1.0</version>
-		<rom name="LEGO Indiana Jones - The Original Adventures (USA) (En,Fr,De,Es,It,Da).iso" size="3963559936" crc="a7501c4c" md5="d285cb0408d408c3dc394bf70959301d" sha1="6027ba97fbdb484d418391ed7811bcb66c1963fa"/>
-	</game>
-	<game name="LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,De,Es,It,Da)" id="35185">
-		<category>Games</category>
-		<description>LEGO Indiana Jones 2: The Adventure Continues (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>3391830</serial>
-		<version>1.0</version>
-		<rom name="LEGO Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,De,Es,It,Da).iso" size="4916871168" crc="3f5ad2c1" md5="c4a49291bd527a73f37d238cf7ad6971" sha1="c2a0e5dcea4d2a0b5ea4fc7c09f4524b50bc7406"/>
-	</game>
-	<game name="LEGO Island (USA)" id="50464">
-		<category>Games</category>
-		<description>LEGO Island (USA)</description>
-		<serial>2210410-590002/1087ac</serial>
-		<version>1.1</version>
-		<rom name="LEGO Island (USA).bin" size="670336464" crc="375d2711" md5="b8bf88d1a5d2ad06138d4e76bdc650c6" sha1="a418a15e6011667f861731509d34b9beea5dacfd"/>
-		<rom name="LEGO Island (USA).cue" size="106" crc="fc4e1860" md5="cd40ae7b0fbf355a738918bcb16e8431" sha1="f54eefabf76516f4884435dd5fb3e3c1b2777b9d"/>
-	</game>
-	<game name="LEGO Island 2 - The Brickster's Revenge (USA)" id="30048">
-		<category>Games</category>
-		<description>LEGO Island 2: The Brickster's Revenge (USA)</description>
-		<serial>Part # 2298607</serial>
-		<rom name="LEGO Island 2 - The Brickster's Revenge (USA).bin" size="511296576" crc="9cf2e036" md5="71cdd4b95f55b4e019f89cd180b964e6" sha1="643d9226c753ca471876ff35bffb6a12e75658ec"/>
-		<rom name="LEGO Island 2 - The Brickster's Revenge (USA).cue" size="111" crc="872d0a42" md5="297da6ccd3754e4ef7902b22fc7b6301" sha1="ea659dfbc1b3c79bea815de1c44fa51bae5902df"/>
-	</game>
-	<game name="LEGO Island Plus LEGO Print Creator (UK)" id="123627">
-		<category>Games</category>
-		<description>LEGO Island Plus LEGO Print Creator (UK)</description>
-		<serial>0775A</serial>
-		<version>1.1</version>
-		<rom name="LEGO Island Plus LEGO Print Creator (UK).bin" size="740400192" crc="bf9cb429" md5="c1f6342b3ea3e2ff1f6da6aaeb5ad033" sha1="9caa8788ed734f8317c5ab3dde15c890424a512d"/>
-		<rom name="LEGO Island Plus LEGO Print Creator (UK).cue" size="106" crc="74fa71a9" md5="d295708986094427e6ff70cf17d1a845" sha1="2ac1446fa98f75863521d211db1e0b86b8cbf0e0"/>
-	</game>
-	<game name="LEGO Island Xtreme Stunts (UK) (En,De,Es,It)" id="135748">
-		<category>Games</category>
-		<description>LEGO Island Xtreme Stunts (UK) (En,De,Es,It)</description>
-		<serial>ESS478</serial>
-		<version>0.43</version>
-		<rom name="LEGO Island Xtreme Stunts (UK) (En,De,Es,It).bin" size="688726752" crc="dfaab747" md5="62bacebae65a836610dc7b90d4a4f0cf" sha1="5e19f04fa1282e0962ccec32a10a494c66a6aa03"/>
-		<rom name="LEGO Island Xtreme Stunts (UK) (En,De,Es,It).cue" size="110" crc="04ec89b4" md5="cd997f9447f8555adc61fbfec5e717d7" sha1="8be57e1246fa760b4e4549ae12d1246da47dd1f1"/>
-	</game>
-	<game name="LEGO Legoland (USA)" id="78285">
-		<category>Games</category>
-		<description>LEGO Legoland (USA)</description>
-		<serial>IB2G-LANP05.2</serial>
-		<rom name="LEGO Legoland (USA).bin" size="491410416" crc="14ccad0e" md5="89693a94671168903c8c88062efca7e3" sha1="e651803a3703c37d2264e958ad535f75d435f84d"/>
-		<rom name="LEGO Legoland (USA).cue" size="85" crc="f43c0f49" md5="1bb358a3477046f2cee52cf6e31a2603" sha1="882ae7ae9b2546d10d159e45ef884a3298b756d2"/>
-	</game>
-	<game name="LEGO Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)" id="40405">
-		<category>Games</category>
-		<description>LEGO Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)</description>
-		<serial>IB2G-LOCGE5, IB2G-LOCIT5</serial>
-		<version>1.0.18.2</version>
-		<rom name="LEGO Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da).bin" size="316621536" crc="9c773b51" md5="162bf5aa2dc94e0cef37fdd90f7b0bd7" sha1="17dbbe31b86f436b7f7bf932b0573139d5105be4"/>
-		<rom name="LEGO Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da).cue" size="118" crc="0c8daef7" md5="676421008f8709d62c5ed1a3e20b4977" sha1="5b8241fe4e782186859af9227e2f64b0827ec931"/>
-	</game>
-	<game name="LEGO Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="131125">
-		<category>Games</category>
-		<description>LEGO Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<serial>5000163976</serial>
-		<rom name="LEGO Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="6193039360" crc="6ee0c793" md5="e8884d1c839e1104ad623a797505019a" sha1="9fcc92366f78b3ba6fae66bdffb48a73f1751b3a"/>
-	</game>
-	<game name="LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)" id="103394">
-		<category>Games</category>
-		<description>LEGO Movie, The: Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<serial>2000096081 / 7000060192</serial>
-		<rom name="LEGO Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7493056512" crc="a2561510" md5="977a128ef24f2932d2cbaf90c662fc63" sha1="8d618ca6ee3edad59267e24417ab04b23137ea55"/>
-	</game>
-	<game name="LEGO My World - First Steps (USA) (Rerelease)" id="55155">
-		<category>Games</category>
-		<description>LEGO My World: First Steps (USA) (Rerelease)</description>
-		<serial>10573-CD4</serial>
-		<version>1.0</version>
-		<rom name="LEGO My World - First Steps (USA) (Rerelease).bin" size="202264944" crc="38c741fc" md5="72e7e6d4103b6de8a3065026cf919842" sha1="83523a41bd8ba98a08e50ed9c479222170b0ad9c"/>
-		<rom name="LEGO My World - First Steps (USA) (Rerelease).cue" size="111" crc="a3d07e69" md5="fda3d8c33b06973e3375b1c764a42075" sha1="2976f41a405ec13e553fb89b9456ed41cd659487"/>
-	</game>
-	<game name="LEGO Pirates of the Caribbean - The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da)" id="49279">
-		<category>Games</category>
-		<description>LEGO Pirates of the Caribbean: The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da)</description>
-		<serial>8021994</serial>
-		<version>1.0</version>
-		<rom name="LEGO Pirates of the Caribbean - The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da).iso" size="8293974016" crc="374e76ff" md5="a988ac712f06d54f87a6eb25254d8598" sha1="2bc5ef42a2664460c2e9e08227af65448c77f4f7"/>
-	</game>
-	<game name="LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18)" id="43617">
-		<category>Games</category>
-		<description>LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18)</description>
-		<serial>1243207</serial>
-		<version>1.000</version>
-		<rom name="LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18).bin" size="262669008" crc="c883f26a" md5="bbc8fa455adc66055497a35ad2b2a9f3" sha1="2b74c178d1514258fc11685d5020031cf3f57b00"/>
-		<rom name="LEGO Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18).cue" size="163" crc="968a6b6d" md5="fc4c5369bf14043e95c3b67d21e03c57" sha1="1d785a6a3807c2d6ac2c9a71e53ea0e3c0d43017"/>
-	</game>
-	<game name="LEGO Racers 2 (USA, Europe) (Rerelease)" id="15770">
-		<category>Games</category>
-		<description>LEGO Racers 2 (USA, Europe) (Rerelease)</description>
-		<serial>2298538, ESS476, PFC013/D</serial>
-		<rom name="LEGO Racers 2 (USA, Europe) (Rerelease).bin" size="564505872" crc="5a895e18" md5="ac77f696b5d12a5bb4c421efb3219ab4" sha1="81449132e550156ac01b1f8206869eaa6c9ae941"/>
-		<rom name="LEGO Racers 2 (USA, Europe) (Rerelease).cue" size="105" crc="26e14fb8" md5="465b22ba643338a87ba7dd65f68a4bcd" sha1="d9b86309fd83f200670ef9c91fb515a499be8b22"/>
-	</game>
-	<game name="LEGO Rock Raiders (USA)" id="28708">
-		<category>Games</category>
-		<description>LEGO Rock Raiders (USA)</description>
-		<serial>Part # 2299691</serial>
-		<rom name="LEGO Rock Raiders (USA) (Track 1).bin" size="644057568" crc="b242792f" md5="685253138cebfaf77fa4470372a97092" sha1="33195219e688c03ea2fb584c6ba709709ef17c43"/>
-		<rom name="LEGO Rock Raiders (USA) (Track 2).bin" size="32624592" crc="5bda117c" md5="0a94ccf43ca3363ced3a248ade942dee" sha1="647b0196e5043b64f9fb4d7e2544a6ac158c0d38"/>
-		<rom name="LEGO Rock Raiders (USA) (Track 3).bin" size="37335648" crc="8608a254" md5="b4ba3066260d2a105e7aab9f841727a5" sha1="3f066968e0cf74a276b0db576977db13681ab417"/>
-		<rom name="LEGO Rock Raiders (USA) (Track 4).bin" size="32923296" crc="da150735" md5="cd8105674605aec08a262079f7a61033" sha1="6bedc5b7c414ad184b2c007272510eca69d89551"/>
-		<rom name="LEGO Rock Raiders (USA).cue" size="404" crc="d242daed" md5="517915ec7073cabc31ae494c4d32c2ef" sha1="36b872dd87df5cfd08b1228e11836c0a12a3777b"/>
-	</game>
-	<game name="LEGO Soccer Mania (USA)" id="106530">
-		<category>Games</category>
-		<description>LEGO Soccer Mania (USA)</description>
-		<serial>9473489C</serial>
-		<rom name="LEGO Soccer Mania (USA).bin" size="580374816" crc="716504f5" md5="65c5d1bd58ace117a821dc4d091af6fb" sha1="26c96918f1774f9e3e41060b3dd9c96f074ea4e7"/>
-		<rom name="LEGO Soccer Mania (USA).cue" size="89" crc="ba9f617b" md5="9acdd8ea113583e7bfb6b80daac9adfc" sha1="b921e93bd978a6ea8d19c2bea397e36aee09473b"/>
-	</game>
-	<game name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1)" id="56510">
-		<category>Games</category>
-		<description>LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1)</description>
-		<serial>4209606</serial>
-		<rom name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1).bin" size="352974048" crc="b0a72b30" md5="8910b2c62709dcd1eb24e5349686faee" sha1="1d8b250a7d072cd91b0215235ab7867b075be1cc"/>
-		<rom name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1).cue" size="129" crc="55b66803" md5="f9490e451fb3bc14b216a7ee7167f3b4" sha1="c0f58b91f43b81ddd89705e3dfba0824ba8a3d12"/>
-	</game>
-	<game name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2)" id="56511">
-		<category>Games</category>
-		<description>LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2)</description>
-		<serial>4209604</serial>
-		<rom name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2).bin" size="352976400" crc="df389f76" md5="8504a3e430bfd4f3a40575680db5c2f1" sha1="db303b167e31340808fa7250b3045f816e3d42d8"/>
-		<rom name="LEGO Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2).cue" size="129" crc="54eb4ed2" md5="2b5e6b96c24e899ba4ed42a3b132ef51" sha1="4446f921ae48891581a5ace38c256f85dfa38da0"/>
-	</game>
-	<game name="LEGO Star Wars - The Complete Saga (USA) (En,Fr,De,Es,It,Da)" id="26770">
-		<category>Games</category>
-		<description>LEGO Star Wars: The Complete Saga (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>3301830</serial>
-		<version>1.0</version>
-		<rom name="LEGO Star Wars - The Complete Saga (USA) (En,Fr,De,Es,It,Da).iso" size="4699095040" crc="10f0f752" md5="1a8a2fd941c5b4d0419eea5368406165" sha1="dc5db10e2ad2892ba40015d3856d1d29dc55893a"/>
-	</game>
-	<game name="LEGO Star Wars - The Video Game (USA)" id="20163">
-		<category>Games</category>
-		<description>LEGO Star Wars: The Video Game (USA)</description>
-		<serial>MLEGOPUS01</serial>
-		<version>1.00</version>
-		<rom name="LEGO Star Wars - The Video Game (USA).bin" size="548921520" crc="f65e2ff3" md5="fb7cd3494bfe3a8a38bc2ff20d0982bd" sha1="095a529b2900bedae6adbb66a0177ee18bc72ecf"/>
-		<rom name="LEGO Star Wars - The Video Game (USA).cue" size="103" crc="d607b241" md5="880eafa408cb7aed9413ca0e1f14db64" sha1="dd5e27e6005cd7ebf9638e5a15413ac67577ddd3"/>
-	</game>
-	<game name="LEGO Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1)" id="22281">
-		<category>Games</category>
-		<description>LEGO Star Wars II: The Original Trilogy (USA) (En,Fr) (v1.1)</description>
-		<serial>3291830R V.1.1.CD1</serial>
-		<version>1.1</version>
-		<rom name="LEGO Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1).bin" size="708257760" crc="7c51cb31" md5="5b040ab65545592faafde24972bc2996" sha1="73ea6bd58b5ce7f1de91b225b78763f3da66df80"/>
-		<rom name="LEGO Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1).cue" size="127" crc="9fe0fe97" md5="396126b209e8eeef06cd98e9b8359698" sha1="76f13f019e2936a689ff5b2e90376b1f27ed1f05"/>
-	</game>
-	<game name="LEGO Star Wars III - The Clone Wars (USA) (En,Fr,De,Es,It,Da)" id="42471">
-		<category>Games</category>
-		<description>LEGO Star Wars III: The Clone Wars (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>3421830</serial>
-		<version>1.0.0.0</version>
-		<rom name="LEGO Star Wars III - The Clone Wars (USA) (En,Fr,De,Es,It,Da).iso" size="7624622080" crc="b9b4d6da" md5="ee2720bb2a56cfeec3a927f2fe759187" sha1="ced77f138649114e4c3b515e761a6dfb51fe341b"/>
-	</game>
-	<game name="LEGO Stunt Rally (USA)" id="69909">
-		<category>Games</category>
-		<description>LEGO Stunt Rally (USA)</description>
-		<serial>Part # 1033446</serial>
-		<rom name="LEGO Stunt Rally (USA).bin" size="395676960" crc="01a93366" md5="181fa3f2c33b42016ac3e27c492e57a4" sha1="0816729c8c6d6c13696d3908e718e895849c16aa"/>
-		<rom name="LEGO Stunt Rally (USA).cue" size="88" crc="68d9aedc" md5="7fab897d69049507ee41cf3764b53a5f" sha1="569699056f0d33210166f3f4cb4d0bf0c34dce6b"/>
-	</game>
-	<game name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1)" id="77438">
-		<category>Games</category>
-		<description>LEGO Technic 8428: Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1)</description>
-		<version>1.0</version>
-		<rom name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1).bin" size="556017504" crc="08cae909" md5="d896aa83c350c831d1f0fbaa850d699e" sha1="d4234a137530207ba9924548278e825bce0c75da"/>
-		<rom name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1).cue" size="143" crc="73a70518" md5="1b6442a8b44f666c4e824bc68d3168ca" sha1="79902755766c1835c141981252f1f9b1153f63d4"/>
-	</game>
-	<game name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2)" id="77439">
-		<category>Games</category>
-		<description>LEGO Technic 8428: Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2)</description>
-		<version>1.0</version>
-		<rom name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2).bin" size="779062368" crc="3e645268" md5="e25d728ba4ed528be2b6ae380aea2793" sha1="8b5269cf83fb13710574f7ea500329f664a4bfc0"/>
-		<rom name="LEGO Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2).cue" size="166" crc="0f6a766c" md5="49557c24f269447080c1385311adaf92" sha1="1da6075a5fa2e5ecee68406db0aa611b7f2f3510"/>
-	</game>
-	<game name="LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="97553">
-		<category>Games</category>
-		<description>LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<serial>2000096996, 7000060571</serial>
-		<rom name="LEGO The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7997204480" crc="e35984bb" md5="dfb6a2f1fc2a6274420db897a9d6f928" sha1="616d2f93f1815e4ceb8cb9531b77cd0d2e3c0202"/>
-	</game>
-	<game name="LEGO The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="49280">
-		<category>Games</category>
-		<description>LEGO The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
-		<serial>5000140159</serial>
-		<version>1.0</version>
-		<rom name="LEGO The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="6279692288" crc="31e33cf1" md5="f3600abd7ca6141d2102caf644ed3205" sha1="0891d247f4c9219c3678dbfe0b9595c18f92748a"/>
-	</game>
-	<game name="LEGO Universe (USA)" id="48821">
-		<category>Games</category>
-		<description>LEGO Universe (USA)</description>
-		<serial>4609161, 5000089665 4609161</serial>
-		<version>1.0.4478</version>
-		<rom name="LEGO Universe (USA).iso" size="2961313792" crc="7c9a300f" md5="3e338ad91fd7262c90925b42757bd4b6" sha1="e03ccba9b2fb6cf73ae560a9611fdf931a63ae2e"/>
-	</game>
 	<game name="LMA Manager 2007 (Europe)" id="97949">
 		<category>Games</category>
 		<description>LMA Manager 2007 (Europe)</description>
@@ -53504,6 +53209,207 @@
 		<rom name="Legion Arena - Gold Edition (Europe) (En,Fr,De,Es,It) (Disc 2).bin" size="501420528" crc="31a961e7" md5="895acfe5b8a4f7f75e34be84b51df2ff" sha1="80e2722d4be80e27b5e73a0e763ccd57ed716f8c"/>
 		<rom name="Legion Arena - Gold Edition (Europe) (En,Fr,De,Es,It) (Disc 2).cue" size="128" crc="991c8b36" md5="b3e57a27822f86ace11243d3e3fbe422" sha1="6ffe38b7d50d2596348a2de8d8801be78362f19f"/>
 	</game>
+	<game name="Lego Alpha Team (USA)" id="30046">
+		<category>Games</category>
+		<description>Lego Alpha Team (USA)</description>
+		<serial>Part # 1033446</serial>
+		<version>1.0</version>
+		<rom name="Lego Alpha Team (USA).bin" size="439854576" crc="e8b3ce7c" md5="0812bf8b759807e4f952fa28be75baea" sha1="88c3f72d1e618bed1faca1380150d3c8fb1c9cf1"/>
+		<rom name="Lego Alpha Team (USA).cue" size="87" crc="08c71b37" md5="1ea3b2997cd229a2463c67970916c396" sha1="d3ba56b0b5a16fe440499227af41a4eabbe68d6f"/>
+	</game>
+	<game name="Lego Batman - The Videogame (USA) (En,Fr,Es)" id="49275">
+		<category>Games</category>
+		<description>Lego Batman: The Videogame (USA) (En,Fr,Es)</description>
+		<version>1.0</version>
+		<rom name="Lego Batman - The Videogame (USA) (En,Fr,Es).iso" size="4507729920" crc="81662bd5" md5="2439b14a02d895d04283a36942bcc6dd" sha1="3e1027d3ec33c054e6dda8d4f73420d8991e9440"/>
+	</game>
+	<game name="Lego Batman 2 - DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="49274">
+		<category>Games</category>
+		<description>Lego Batman 2: DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<serial>5000138995</serial>
+		<version>1.0</version>
+		<rom name="Lego Batman 2 - DC Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="4092592128" crc="63b0b9dc" md5="8dc488a4506f19d7cffa18047c728c28" sha1="ede1d2750e921d60c9daabdae2182d7e1b445da1"/>
+	</game>
+	<game name="Lego Batman 3 - Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="75733">
+		<category>Games</category>
+		<description>Lego Batman 3: Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<rom name="Lego Batman 3 - Beyond Gotham (Australia) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7416739840" crc="d2025271" md5="dd42d4869d70e7bba13cffd14bdfa760" sha1="bedd5b6f15a8dd07655bd2cb2cbaeb510a52ac62"/>
+	</game>
+	<game name="Lego Chess (USA)" id="112323">
+		<category>Games</category>
+		<description>Lego Chess (USA)</description>
+		<rom name="Lego Chess (USA).bin" size="593421360" crc="ea4dca9e" md5="91fb59d6e40d8b60ac3e37a2fe0cd1cb" sha1="9f35ca42ad721b85f87d5a9af568a0737add1409"/>
+		<rom name="Lego Chess (USA).cue" size="82" crc="29f79b0b" md5="1e36a59772116ce63e27e4679c7fb39b" sha1="803c563fbe15190ea3916c7408d0d71d9dca52f3"/>
+	</game>
+	<game name="Lego Creator (USA) (1998-10-02)" id="35164">
+		<category>Games</category>
+		<description>Lego Creator (USA) (1998-10-02)</description>
+		<serial>2200648</serial>
+		<version>1.00.12</version>
+		<rom name="Lego Creator (USA) (1998-10-02).bin" size="398838048" crc="e8539d38" md5="38f1bf419cd9f755efd309abb8ad1928" sha1="80dafee56e40da08ff7cea418e7ea0374ae6c147"/>
+		<rom name="Lego Creator (USA) (1998-10-02).cue" size="97" crc="fdb16b7a" md5="dcad2d11fa100d3322bd67c87be31471" sha1="a06e724136361306c32722f23e26bae16db47dc9"/>
+	</game>
+	<game name="Lego Creator (USA) (General Mills)" id="64154">
+		<category>Games</category>
+		<description>Lego Creator (USA) (General Mills)</description>
+		<rom name="Lego Creator (USA) (General Mills).bin" size="617955072" crc="2a80f6a9" md5="c4bb5dedf7a2eabf94a05f79e93dd990" sha1="3b0de1ac82b49e49ee74e465f0807f8880293280"/>
+		<rom name="Lego Creator (USA) (General Mills).cue" size="100" crc="c8040088" md5="577a5abc01f23581b337f5b3bd5b24d4" sha1="7912ddffd9ab68ea2e5a97e54df3dbd82de83093"/>
+	</game>
+	<game name="Lego Creator - Harry Potter (USA)" id="59229">
+		<category>Games</category>
+		<description>Lego Creator: Harry Potter (USA)</description>
+		<serial>4166244</serial>
+		<version>0, 0, 59</version>
+		<rom name="Lego Creator - Harry Potter (USA).bin" size="499200240" crc="b4086e12" md5="c2f4add16767b7f8c8837466298540b0" sha1="5b0ff612de40f2b45fa29ebd264e574e495c83f8"/>
+		<rom name="Lego Creator - Harry Potter (USA).cue" size="99" crc="3dea72fe" md5="43efd1360190c449a2ab77a1c61cdca8" sha1="bbc45943749bfae115f09bed0c00aee330518c57"/>
+	</game>
+	<game name="Lego Creator - Knights' Kingdom (USA)" id="95291">
+		<category>Games</category>
+		<description>Lego Creator: Knights' Kingdom (USA)</description>
+		<serial>Part # 1033461</serial>
+		<rom name="Lego Creator - Knights' Kingdom (USA).bin" size="431592000" crc="998523d6" md5="932d236a5748870f300ee61ca4568f31" sha1="37df3c6df66efad7c5df677faf9686e26f840082"/>
+		<rom name="Lego Creator - Knights' Kingdom (USA).cue" size="103" crc="b66f0706" md5="7fbb279bb8d26b3b48a47a6d6766b010" sha1="b0a1f59762c176c5671fc9e15581e92f064e7650"/>
+	</game>
+	<game name="Lego Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease)" id="66852">
+		<category>Games</category>
+		<description>Lego Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease)</description>
+		<serial>DCG 904377, WL 904922, WL 904931</serial>
+		<version>1.0</version>
+		<rom name="Lego Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease).bin" size="787456656" crc="34be85fd" md5="0cdbb8ee44df8ebd57b1d1a5815730d5" sha1="50bac0345e44d1f85c1129798262997ebd0b56dc"/>
+		<rom name="Lego Football Mania (Europe) (En,Fr,De,Es,It,Nl,Sv,Da) (Rerelease).cue" size="132" crc="eaa827b9" md5="6042fae6b888d0cc8cbb5b72d4ce7826" sha1="3ecdbcdf860867a9d87170ab0108f90faf707f21"/>
+	</game>
+	<game name="Lego Friends (Europe)" id="27231">
+		<category>Games</category>
+		<description>Lego Friends (Europe)</description>
+		<serial>2299632 IB2G-FRI5.2</serial>
+		<version>1.0</version>
+		<rom name="Lego Friends (Europe).bin" size="789241824" crc="de94ef0f" md5="0152585ef8a9b8a1009deacd620f70ae" sha1="a3193f3d19b6ffafe02eab6497440ab8bd824c1e"/>
+		<rom name="Lego Friends (Europe).cue" size="87" crc="f8310fd0" md5="ef831c7de7deb38f3323ab429ed80b8d" sha1="725a17405d36b1d87e2987c53d6a22eaa0fa11e8"/>
+	</game>
+	<game name="Lego Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease)" id="66853">
+		<category>Games</category>
+		<description>Lego Galidor: Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease)</description>
+		<serial>WL 904914, WL 904924</serial>
+		<version>1.0</version>
+		<rom name="Lego Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease).bin" size="515842992" crc="7aecfcaf" md5="3957ea8ab982b6dbe35236eae6b7f09a" sha1="74af9485ea31d24cb240a6f7de571eddf5b2e5ed"/>
+		<rom name="Lego Galidor - Defenders of the Outer Dimension (Europe) (En,Fr,De,Da) (Rerelease).cue" size="148" crc="1e078404" md5="8db45cd9e10df9ba0da668c852885278" sha1="000e3de1b2f0452db57a85f979dfcdf4ec5dca1d"/>
+	</game>
+	<game name="Lego Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da)" id="49276">
+		<category>Games</category>
+		<description>Lego Harry Potter: Years 1-4 (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>5000075579</serial>
+		<version>1.0</version>
+		<rom name="Lego Harry Potter - Years 1-4 (USA) (En,Fr,De,Es,It,Da).iso" size="6282182656" crc="8b01d714" md5="571682c08232838651d61beb2f1430b2" sha1="6318ee89b6082fc6ebb73107a49fc946813cc9de"/>
+	</game>
+	<game name="Lego Harry Potter - Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da)" id="49277">
+		<category>Games</category>
+		<description>Lego Harry Potter: Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da)</description>
+		<serial>5000128876</serial>
+		<version>1.0</version>
+		<rom name="Lego Harry Potter - Years 5-7 (USA) (En,Fr,De,Es,It,Nl,Pt,Da).iso" size="7976779776" crc="140a4395" md5="1f4463801b70fc6204d86fdb1439e30d" sha1="106ae413bb01cbeb35678ba109481efde63e384f"/>
+	</game>
+	<game name="Lego Indiana Jones - The Original Adventures (USA) (En,Fr,De,Es,It,Da)" id="49278">
+		<category>Games</category>
+		<description>Lego Indiana Jones: The Original Adventures (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>3331830</serial>
+		<version>1.0</version>
+		<rom name="Lego Indiana Jones - The Original Adventures (USA) (En,Fr,De,Es,It,Da).iso" size="3963559936" crc="a7501c4c" md5="d285cb0408d408c3dc394bf70959301d" sha1="6027ba97fbdb484d418391ed7811bcb66c1963fa"/>
+	</game>
+	<game name="Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,De,Es,It,Da)" id="35185">
+		<category>Games</category>
+		<description>Lego Indiana Jones 2: The Adventure Continues (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>3391830</serial>
+		<version>1.0</version>
+		<rom name="Lego Indiana Jones 2 - The Adventure Continues (USA) (En,Fr,De,Es,It,Da).iso" size="4916871168" crc="3f5ad2c1" md5="c4a49291bd527a73f37d238cf7ad6971" sha1="c2a0e5dcea4d2a0b5ea4fc7c09f4524b50bc7406"/>
+	</game>
+	<game name="Lego Island (USA)" id="50464">
+		<category>Games</category>
+		<description>Lego Island (USA)</description>
+		<serial>2210410-590002/1087ac</serial>
+		<version>1.1</version>
+		<rom name="Lego Island (USA).bin" size="670336464" crc="375d2711" md5="b8bf88d1a5d2ad06138d4e76bdc650c6" sha1="a418a15e6011667f861731509d34b9beea5dacfd"/>
+		<rom name="Lego Island (USA).cue" size="106" crc="e1d5b739" md5="af1b9e43e85f120c1d06e78dda20f7fb" sha1="e7abae4465b97650c5213a85867114ab022bbed8"/>
+	</game>
+	<game name="Lego Island 2 - The Brickster's Revenge (USA)" id="30048">
+		<category>Games</category>
+		<description>Lego Island 2: The Brickster's Revenge (USA)</description>
+		<serial>Part # 2298607</serial>
+		<rom name="Lego Island 2 - The Brickster's Revenge (USA).bin" size="511296576" crc="9cf2e036" md5="71cdd4b95f55b4e019f89cd180b964e6" sha1="643d9226c753ca471876ff35bffb6a12e75658ec"/>
+		<rom name="Lego Island 2 - The Brickster's Revenge (USA).cue" size="111" crc="ba5c22fd" md5="a194f7a1deaae6aef1df6b0df8445f05" sha1="5a723bd0c4dc0fd73f5bfa8cac37e276931cf4fa"/>
+	</game>
+	<game name="Lego Island Plus Lego Print Creator (UK)" id="123627">
+		<category>Games</category>
+		<description>Lego Island Plus Lego Print Creator (UK)</description>
+		<serial>0775A</serial>
+		<version>1.1</version>
+		<rom name="Lego Island Plus Lego Print Creator (UK).bin" size="740400192" crc="bf9cb429" md5="c1f6342b3ea3e2ff1f6da6aaeb5ad033" sha1="9caa8788ed734f8317c5ab3dde15c890424a512d"/>
+		<rom name="Lego Island Plus Lego Print Creator (UK).cue" size="106" crc="260522c7" md5="e8c3714469c2e628cf0fcf8b92f39bb9" sha1="cd22da22b1ecb3f0eb81c5e70b13f001fe4bb455"/>
+	</game>
+	<game name="Lego Island Xtreme Stunts (UK) (En,De,Es,It)" id="135748">
+		<category>Games</category>
+		<description>Lego Island Xtreme Stunts (UK) (En,De,Es,It)</description>
+		<serial>ESS478</serial>
+		<version>0.43</version>
+		<rom name="Lego Island Xtreme Stunts (UK) (En,De,Es,It).bin" size="688726752" crc="dfaab747" md5="62bacebae65a836610dc7b90d4a4f0cf" sha1="5e19f04fa1282e0962ccec32a10a494c66a6aa03"/>
+		<rom name="Lego Island Xtreme Stunts (UK) (En,De,Es,It).cue" size="110" crc="ad51e1d1" md5="154e51d7578f3d9348e8dc0c40df1a03" sha1="e97763fe6d0d110d05acc8da476d72b8b53b8b91"/>
+	</game>
+	<game name="Lego Legoland (USA)" id="78285">
+		<category>Games</category>
+		<description>Lego Legoland (USA)</description>
+		<serial>IB2G-LANP05.2</serial>
+		<rom name="Lego Legoland (USA).bin" size="491410416" crc="14ccad0e" md5="89693a94671168903c8c88062efca7e3" sha1="e651803a3703c37d2264e958ad535f75d435f84d"/>
+		<rom name="Lego Legoland (USA).cue" size="85" crc="d92c4ab6" md5="c363e529d2c031bf8978921f06431445" sha1="d09fb038237ebc8d6a4486ec25f48b560c2e25fe"/>
+	</game>
+	<game name="Lego Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)" id="40405">
+		<category>Games</category>
+		<description>Lego Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da)</description>
+		<serial>IB2G-LOCGE5, IB2G-LOCIT5</serial>
+		<version>1.0.18.2</version>
+		<rom name="Lego Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da).bin" size="316621536" crc="9c773b51" md5="162bf5aa2dc94e0cef37fdd90f7b0bd7" sha1="17dbbe31b86f436b7f7bf932b0573139d5105be4"/>
+		<rom name="Lego Loco (USA, Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da).cue" size="118" crc="f7bcffe6" md5="02fb67016a8458bae8fff7dff87c94b1" sha1="45fa6d7f832de8db4652fe62a37c9210068c5e30"/>
+	</game>
+	<game name="Lego Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="131125">
+		<category>Games</category>
+		<description>Lego Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<serial>5000163976</serial>
+		<rom name="Lego Marvel Super Heroes (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="6193039360" crc="6ee0c793" md5="e8884d1c839e1104ad623a797505019a" sha1="9fcc92366f78b3ba6fae66bdffb48a73f1751b3a"/>
+	</game>
+	<game name="Lego Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)" id="103394">
+		<category>Games</category>
+		<description>Lego Movie, The: Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<serial>2000096081 / 7000060192</serial>
+		<rom name="Lego Movie, The - Videogame (Europe) (En,Fr,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7493056512" crc="a2561510" md5="977a128ef24f2932d2cbaf90c662fc63" sha1="8d618ca6ee3edad59267e24417ab04b23137ea55"/>
+	</game>
+	<game name="Lego My World - First Steps (USA) (Rerelease)" id="55155">
+		<category>Games</category>
+		<description>Lego My World: First Steps (USA) (Rerelease)</description>
+		<serial>10573-CD4</serial>
+		<version>1.0</version>
+		<rom name="Lego My World - First Steps (USA) (Rerelease).bin" size="202264944" crc="38c741fc" md5="72e7e6d4103b6de8a3065026cf919842" sha1="83523a41bd8ba98a08e50ed9c479222170b0ad9c"/>
+		<rom name="Lego My World - First Steps (USA) (Rerelease).cue" size="111" crc="9ea156d6" md5="03199743ed6a443a9ce25fd4b6157506" sha1="deee16ffff9e3e52ec1931af23fb6b31cfb47392"/>
+	</game>
+	<game name="Lego Pirates of the Caribbean - The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da)" id="49279">
+		<category>Games</category>
+		<description>Lego Pirates of the Caribbean: The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da)</description>
+		<serial>8021994</serial>
+		<version>1.0</version>
+		<rom name="Lego Pirates of the Caribbean - The Video Game (USA, Argentina) (En,Fr,De,Es,It,Nl,Pt,Da).iso" size="8293974016" crc="374e76ff" md5="a988ac712f06d54f87a6eb25254d8598" sha1="2bc5ef42a2664460c2e9e08227af65448c77f4f7"/>
+	</game>
+	<game name="Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18)" id="43617">
+		<category>Games</category>
+		<description>Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18)</description>
+		<serial>1243207</serial>
+		<version>1.000</version>
+		<rom name="Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18).bin" size="262669008" crc="c883f26a" md5="bbc8fa455adc66055497a35ad2b2a9f3" sha1="2b74c178d1514258fc11685d5020031cf3f57b00"/>
+		<rom name="Lego Racers (USA) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (Rerelease) (2002-02-18).cue" size="163" crc="dfffbb4d" md5="b988e803a20f703a24619b8b49d2b62f" sha1="d5d6e26f3e037e5243d3333f8c415134b153380d"/>
+	</game>
+	<game name="Lego Racers 2 (USA, Europe) (Rerelease)" id="15770">
+		<category>Games</category>
+		<description>Lego Racers 2 (USA, Europe) (Rerelease)</description>
+		<serial>2298538, ESS476, PFC013/D</serial>
+		<rom name="Lego Racers 2 (USA, Europe) (Rerelease).bin" size="564505872" crc="5a895e18" md5="ac77f696b5d12a5bb4c421efb3219ab4" sha1="81449132e550156ac01b1f8206869eaa6c9ae941"/>
+		<rom name="Lego Racers 2 (USA, Europe) (Rerelease).cue" size="105" crc="9f7188ef" md5="ac5449383b1dcf9dec191fd1de81ffa2" sha1="a084cac64f2357835394dddd77aba7eb544eb6b0"/>
+	</game>
 	<game name="Lego Racers 2002 (Europe) (En,Fr,De,Pt,Sv,No,Da,Fi) (Disc 1)" id="87700">
 		<category>Games</category>
 		<description>Lego Racers 2002 (Europe) (En,Fr,De,Pt,Sv,No,Da,Fi) (Disc 1)</description>
@@ -53515,6 +53421,108 @@
 		<description>Lego Racers 2002 (Europe) (En,Fr,De,Pt,Sv,No,Da,Fi) (Disc 2)</description>
 		<rom name="Lego Racers 2002 (Europe) (En,Fr,De,Pt,Sv,No,Da,Fi) (Disc 2).bin" size="512131536" crc="e76ae37a" md5="f39ca7a9044939c3affae4ad5bdf43fd" sha1="d12349ff946e95126d47cae3a8bc5ebe1ad6e42a"/>
 		<rom name="Lego Racers 2002 (Europe) (En,Fr,De,Pt,Sv,No,Da,Fi) (Disc 2).cue" size="126" crc="b3c3676e" md5="d99d52d5890260410cb73de8b1a97aca" sha1="2f0b25e47a29db53cd7ffc202329183f6afb0638"/>
+	</game>
+	<game name="Lego Rock Raiders (USA)" id="28708">
+		<category>Games</category>
+		<description>Lego Rock Raiders (USA)</description>
+		<serial>Part # 2299691</serial>
+		<rom name="Lego Rock Raiders (USA) (Track 1).bin" size="644057568" crc="b242792f" md5="685253138cebfaf77fa4470372a97092" sha1="33195219e688c03ea2fb584c6ba709709ef17c43"/>
+		<rom name="Lego Rock Raiders (USA) (Track 2).bin" size="32624592" crc="5bda117c" md5="0a94ccf43ca3363ced3a248ade942dee" sha1="647b0196e5043b64f9fb4d7e2544a6ac158c0d38"/>
+		<rom name="Lego Rock Raiders (USA) (Track 3).bin" size="37335648" crc="8608a254" md5="b4ba3066260d2a105e7aab9f841727a5" sha1="3f066968e0cf74a276b0db576977db13681ab417"/>
+		<rom name="Lego Rock Raiders (USA) (Track 4).bin" size="32923296" crc="da150735" md5="cd8105674605aec08a262079f7a61033" sha1="6bedc5b7c414ad184b2c007272510eca69d89551"/>
+		<rom name="Lego Rock Raiders (USA).cue" size="404" crc="bc36f3e7" md5="be3055aef7e116b82e88b28b241fcdde" sha1="b629a4ef45a26ac0ba7a69ad8ffd028caf8d73bc"/>
+	</game>
+	<game name="Lego Soccer Mania (USA)" id="106530">
+		<category>Games</category>
+		<description>Lego Soccer Mania (USA)</description>
+		<serial>9473489C</serial>
+		<rom name="Lego Soccer Mania (USA).bin" size="580374816" crc="716504f5" md5="65c5d1bd58ace117a821dc4d091af6fb" sha1="26c96918f1774f9e3e41060b3dd9c96f074ea4e7"/>
+		<rom name="Lego Soccer Mania (USA).cue" size="89" crc="1dd66685" md5="e147a2b466164c3f69168a03449d2d46" sha1="36c6e391c63fc01b92ce05fa5f6f2314f329a94a"/>
+	</game>
+	<game name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1)" id="56510">
+		<category>Games</category>
+		<description>Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1)</description>
+		<serial>4209606</serial>
+		<rom name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1).bin" size="352974048" crc="b0a72b30" md5="8910b2c62709dcd1eb24e5349686faee" sha1="1d8b250a7d072cd91b0215235ab7867b075be1cc"/>
+		<rom name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 1).cue" size="129" crc="f75342f3" md5="84de0881802b0474a651d43e06c948a7" sha1="6d83d11dc5c9f4dc00219d0b006bca9b04f8205f"/>
+	</game>
+	<game name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2)" id="56511">
+		<category>Games</category>
+		<description>Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2)</description>
+		<serial>4209604</serial>
+		<rom name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2).bin" size="352976400" crc="df389f76" md5="8504a3e430bfd4f3a40575680db5c2f1" sha1="db303b167e31340808fa7250b3045f816e3d42d8"/>
+		<rom name="Lego Sports 2003 (Europe) (En,Fr,De,Es,Nl,Sv,No,Da,Fi) (Disc 2).cue" size="129" crc="f60e6422" md5="b5fdef676f5003bedba98d697215d054" sha1="5b415276c789d27ab175e1c72f096f11fb64c78a"/>
+	</game>
+	<game name="Lego Star Wars - The Complete Saga (USA) (En,Fr,De,Es,It,Da)" id="26770">
+		<category>Games</category>
+		<description>Lego Star Wars: The Complete Saga (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>3301830</serial>
+		<version>1.0</version>
+		<rom name="Lego Star Wars - The Complete Saga (USA) (En,Fr,De,Es,It,Da).iso" size="4699095040" crc="10f0f752" md5="1a8a2fd941c5b4d0419eea5368406165" sha1="dc5db10e2ad2892ba40015d3856d1d29dc55893a"/>
+	</game>
+	<game name="Lego Star Wars - The Video Game (USA)" id="20163">
+		<category>Games</category>
+		<description>Lego Star Wars: The Video Game (USA)</description>
+		<serial>MLEGOPUS01</serial>
+		<version>1.00</version>
+		<rom name="Lego Star Wars - The Video Game (USA).bin" size="548921520" crc="f65e2ff3" md5="fb7cd3494bfe3a8a38bc2ff20d0982bd" sha1="095a529b2900bedae6adbb66a0177ee18bc72ecf"/>
+		<rom name="Lego Star Wars - The Video Game (USA).cue" size="103" crc="7c7f9f94" md5="22b09951b3bb50582a67f9d19a8c02d2" sha1="de92adbafe7ca7794c13594c18ace4a480bcebaf"/>
+	</game>
+	<game name="Lego Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1)" id="22281">
+		<category>Games</category>
+		<description>Lego Star Wars II: The Original Trilogy (USA) (En,Fr) (v1.1)</description>
+		<serial>3291830R V.1.1.CD1</serial>
+		<version>1.1</version>
+		<rom name="Lego Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1).bin" size="708257760" crc="7c51cb31" md5="5b040ab65545592faafde24972bc2996" sha1="73ea6bd58b5ce7f1de91b225b78763f3da66df80"/>
+		<rom name="Lego Star Wars II - The Original Trilogy (USA) (En,Fr) (v1.1).cue" size="127" crc="cc961cc1" md5="696ad5106fc7f6ae19a74449b501041a" sha1="570a32b6e511e70321ec4b26e0a40242e6f68918"/>
+	</game>
+	<game name="Lego Star Wars III - The Clone Wars (USA) (En,Fr,De,Es,It,Da)" id="42471">
+		<category>Games</category>
+		<description>Lego Star Wars III: The Clone Wars (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>3421830</serial>
+		<version>1.0.0.0</version>
+		<rom name="Lego Star Wars III - The Clone Wars (USA) (En,Fr,De,Es,It,Da).iso" size="7624622080" crc="b9b4d6da" md5="ee2720bb2a56cfeec3a927f2fe759187" sha1="ced77f138649114e4c3b515e761a6dfb51fe341b"/>
+	</game>
+	<game name="Lego Stunt Rally (USA)" id="69909">
+		<category>Games</category>
+		<description>Lego Stunt Rally (USA)</description>
+		<serial>Part # 1033446</serial>
+		<rom name="Lego Stunt Rally (USA).bin" size="395676960" crc="01a93366" md5="181fa3f2c33b42016ac3e27c492e57a4" sha1="0816729c8c6d6c13696d3908e718e895849c16aa"/>
+		<rom name="Lego Stunt Rally (USA).cue" size="88" crc="46f83138" md5="ba3c1744859a3561d5bef58979482204" sha1="34133c97f701e97cf69c865909fc257a324ee775"/>
+	</game>
+	<game name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1)" id="77438">
+		<category>Games</category>
+		<description>Lego Technic 8428: Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1)</description>
+		<version>1.0</version>
+		<rom name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1).bin" size="556017504" crc="08cae909" md5="d896aa83c350c831d1f0fbaa850d699e" sha1="d4234a137530207ba9924548278e825bce0c75da"/>
+		<rom name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 1).cue" size="143" crc="eabd031d" md5="eeb5e97b5f5203189327d11bac7f0ea6" sha1="7ec94dfbe783d8cea57af9ac1a5c20fac6982aed"/>
+	</game>
+	<game name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2)" id="77439">
+		<category>Games</category>
+		<description>Lego Technic 8428: Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2)</description>
+		<version>1.0</version>
+		<rom name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2).bin" size="779062368" crc="3e645268" md5="e25d728ba4ed528be2b6ae380aea2793" sha1="8b5269cf83fb13710574f7ea500329f664a4bfc0"/>
+		<rom name="Lego Technic 8428 - Turbo Command (Europe) (En,Fr,De,It,Nl,Sv,Da,Fi) (Disc 2).cue" size="166" crc="96707069" md5="9bd2eb6b5d0ee9be79ef728859b59615" sha1="2cf688d615385c24b9b016a533e0c105d5586ef4"/>
+	</game>
+	<game name="Lego The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="97553">
+		<category>Games</category>
+		<description>Lego The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<serial>2000096996, 7000060571</serial>
+		<rom name="Lego The Hobbit (Europe) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="7997204480" crc="e35984bb" md5="dfb6a2f1fc2a6274420db897a9d6f928" sha1="616d2f93f1815e4ceb8cb9531b77cd0d2e3c0202"/>
+	</game>
+	<game name="Lego The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)" id="49280">
+		<category>Games</category>
+		<description>Lego The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru)</description>
+		<serial>5000140159</serial>
+		<version>1.0</version>
+		<rom name="Lego The Lord of the Rings (USA) (En,Fr,De,Es,It,Nl,Pt,Da,Pl,Ru).iso" size="6279692288" crc="31e33cf1" md5="f3600abd7ca6141d2102caf644ed3205" sha1="0891d247f4c9219c3678dbfe0b9595c18f92748a"/>
+	</game>
+	<game name="Lego Universe (USA)" id="48821">
+		<category>Games</category>
+		<description>Lego Universe (USA)</description>
+		<serial>4609161, 5000089665 4609161</serial>
+		<version>1.0.4478</version>
+		<rom name="Lego Universe (USA).iso" size="2961313792" crc="7c9a300f" md5="3e338ad91fd7262c90925b42757bd4b6" sha1="e03ccba9b2fb6cf73ae560a9611fdf931a63ae2e"/>
 	</game>
 	<game name="Leif and the American Viking (Sweden)" id="128519">
 		<category>Games</category>
@@ -65054,6 +65062,12 @@
 		<category>Games</category>
 		<description>NBA 2K13 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="NBA 2K13 (Europe) (En,Fr,De,Es,It).iso" size="7368638464" crc="d93b651c" md5="47479bc611034a47215f1ee2873aefe0" sha1="4e5952ce632c9ca7093e93b8ff718b2ddfd9d0bf"/>
+	</game>
+	<game name="NBA 2K14 (Taiwan) (En,Zh)" id="140808">
+		<category>Games</category>
+		<description>NBA 2K14 (Taiwan) (En,Zh)</description>
+		<serial>41350-1</serial>
+		<rom name="NBA 2K14 (Taiwan) (En,Zh).iso" size="7487848448" crc="a68c8e06" md5="86cff3337356582c540209479045dd40" sha1="989ef012c6985fd94cff5145c48a7e5745d49259"/>
 	</game>
 	<game name="NBA 2K9 (USA) (En,Fr,De,Es,It)" id="91255">
 		<category>Games</category>
@@ -102480,11 +102494,11 @@
 		<description>Unreal Tournament III (Europe) (En,Fr,De,Es,It) (Disc 1) (Sold Out Software)</description>
 		<rom name="Unreal Tournament III (Europe) (En,Fr,De,Es,It) (Disc 1) (Sold Out Software).iso" size="7451344896" crc="7a720cf7" md5="34c71127eb476b68b19c1fef8979c6f9" sha1="6d527ead3b69a9dee6f04dec130fe50a36a1fae8"/>
 	</game>
-	<game name="Unreal Tournament III (USA, Canada) (En,Fr,De,Es,It)" id="23784">
+	<game name="Unreal Tournament III (USA, Taiwan) (En,Fr,De,Es,It)" id="23784">
 		<category>Games</category>
-		<description>Unreal Tournament III (USA, Canada) (En,Fr,De,Es,It)</description>
+		<description>Unreal Tournament III (USA, Taiwan) (En,Fr,De,Es,It)</description>
 		<version>1.0</version>
-		<rom name="Unreal Tournament III (USA, Canada) (En,Fr,De,Es,It).iso" size="7368441856" crc="65b30e3d" md5="886db95bfd3b0e45739c91ef447565e6" sha1="d591124299fe8f4f450e461149b3674907c8576d"/>
+		<rom name="Unreal Tournament III (USA, Taiwan) (En,Fr,De,Es,It).iso" size="7368441856" crc="65b30e3d" md5="886db95bfd3b0e45739c91ef447565e6" sha1="d591124299fe8f4f450e461149b3674907c8576d"/>
 	</game>
 	<game name="Untold Secrets - Lost in Time (USA)" id="82502">
 		<category>Games</category>
@@ -104116,6 +104130,13 @@
 		<version>1.1A</version>
 		<rom name="Virus - The Game (USA).bin" size="549939936" crc="2c5f3def" md5="192de9bd82aa4c89242328107c10a240" sha1="76ddafa1e5a355d083a1f8086b9b27e3c7140bd5"/>
 		<rom name="Virus - The Game (USA).cue" size="88" crc="28d1c83f" md5="b21a1366060daea0db911fd81e34125e" sha1="dfafee3640d577b27afa4ffb31aed3e22bed8eca"/>
+	</game>
+	<game name="Vital Shell (USA) (En,Ja,De,Es,It,Pt,Zh,Ko,Ru,Tr)" id="140800">
+		<category>Games</category>
+		<description>Vital Shell (USA) (En,Ja,De,Es,It,Pt,Zh,Ko,Ru,Tr)</description>
+		<version>1.2.0.5</version>
+		<rom name="Vital Shell (USA) (En,Ja,De,Es,It,Pt,Zh,Ko,Ru,Tr).bin" size="459486720" crc="077a9521" md5="98d30cfdf201fa9785d8d2b9dc7b0b67" sha1="39ef2e547840ef26b8fe13a2e04f3a01d46ae06e"/>
+		<rom name="Vital Shell (USA) (En,Ja,De,Es,It,Pt,Zh,Ko,Ru,Tr).cue" size="115" crc="eb68cb3e" md5="87ef237691af7347ef87ac8756d9c4d4" sha1="05c32f0dae23982ea39b8ec2ade2bec0f5d429d7"/>
 	</game>
 	<game name="Viva Adventure Anthology, The (USA)" id="126343">
 		<category>Games</category>

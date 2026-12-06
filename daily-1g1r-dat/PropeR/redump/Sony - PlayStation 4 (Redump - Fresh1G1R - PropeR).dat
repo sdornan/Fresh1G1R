@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4 (Retool)</name>
-		<description>Sony - PlayStation 4 (1,982) (-y) [-aAbBcdkmMpPuv] (2026-12-03 08-31-36) (Retool)</description>
-		<version>2026-12-03 08-31-36</version>
-		<date>2026-12-05 10-47-03</date>
+		<description>Sony - PlayStation 4 (1,983) (-y) [-aAbBcdkmMpPuv] (2026-12-06 05-44-13) (Retool)</description>
+		<version>2026-12-06 05-44-13</version>
+		<date>2026-12-06 10-25-10</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3269,7 +3269,7 @@
 	<game name="Dipingxian - Ling zhi Shuguang (China)" id="133794">
 		<category>Games</category>
 		<description>Dipingxian: Ling zhi Shuguang (China)</description>
-		<serial>PCCS 75013</serial>
+		<serial>PCCS 75013, PCCS 75003</serial>
 		<version>01.01</version>
 		<rom name="Dipingxian - Ling zhi Shuguang (China).iso" size="45317226496" crc="2e118b44" md5="94557a638bc7e066a00ba428cc3df9a1" sha1="d4719fbc9c3216b0fbe0a89aca2f7ee0eccaffba"/>
 	</game>
@@ -6925,153 +6925,6 @@
 		<version>01.01</version>
 		<rom name="L.A. Noire (USA) (En,Fr,De,Es,It).iso" size="18872664064" crc="b097f782" md5="7f1895e05af20cb21340bcb4b908cd0e" sha1="8323c85d44416d936adde9546a08b61cba0bc1d2"/>
 	</game>
-	<game name="LEGO 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)" id="106548">
-		<category>Games</category>
-		<description>LEGO 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)</description>
-		<serial>CUSA-28525</serial>
-		<version>01.00</version>
-		<rom name="LEGO 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th).iso" size="25024331776" crc="87e7330f" md5="45bc07c2e781672329357b67c372d33a" sha1="9efb77d242a944f9be132604d36e88dd13a21aa8"/>
-	</game>
-	<game name="LEGO Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt)" id="39381">
-		<category>Games</category>
-		<description>LEGO Batman 3: Beyond Gotham (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-00580</serial>
-		<version>01.00</version>
-		<rom name="LEGO Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt).iso" size="8436318208" crc="f3a1983b" md5="07eed4365d49d3f9ebfcfe5b92fb06ed" sha1="2e936839ec7de2ec2b60e848373118168e4d17bd"/>
-	</game>
-	<game name="LEGO Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)" id="102705">
-		<category>Games</category>
-		<description>LEGO Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)</description>
-		<serial>CUSA-32778</serial>
-		<version>01.02</version>
-		<rom name="LEGO Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr).iso" size="2982215680" crc="cb2d0050" md5="2ae26c9ecc37f8c68f05d31a19f814da" sha1="0b93cd9d7754684ce24f8b69fc5531d6f7c035cf"/>
-	</game>
-	<game name="LEGO City Undercover (USA) (En,Fr,Es,Pt,Zh)" id="42261">
-		<category>Games</category>
-		<description>LEGO City Undercover (USA) (En,Fr,Es,Pt,Zh)</description>
-		<serial>CUSA-06549</serial>
-		<version>01.00</version>
-		<rom name="LEGO City Undercover (USA) (En,Fr,Es,Pt,Zh).iso" size="12083462144" crc="990a3b49" md5="9abd230cc30de2b0604660a15cc2381a" sha1="9b0bba3123581ed41f98c6262c67d5a4da333fc7"/>
-	</game>
-	<game name="LEGO DC Super-Villains (USA) (En,Fr,Es,Pt)" id="62248">
-		<category>Games</category>
-		<description>LEGO DC Super-Villains (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-11542</serial>
-		<version>01.00</version>
-		<rom name="LEGO DC Super-Villains (USA) (En,Fr,Es,Pt).iso" size="17133076480" crc="20a8d30e" md5="13112c5c1354bcb43ee3ffeebdde0698" sha1="57e40d4cfc942fdc87116f3af28da31b56c4bc62"/>
-	</game>
-	<game name="LEGO Dimensions (USA) (En,Fr,Es)" id="42083">
-		<category>Games</category>
-		<description>LEGO Dimensions (USA) (En,Fr,Es)</description>
-		<serial>CUSA-00935</serial>
-		<version>01.00</version>
-		<rom name="LEGO Dimensions (USA) (En,Fr,Es).iso" size="17000235008" crc="88fc5337" md5="fa6912dd68b81918ff4271b46d75d8c3" sha1="56879b769c124af056a382df4e75c035c10d1d2e"/>
-	</game>
-	<game name="LEGO Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)" id="41738">
-		<category>Games</category>
-		<description>LEGO Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)</description>
-		<serial>CUSA-05954</serial>
-		<version>01.00</version>
-		<rom name="LEGO Harry Potter Collection (USA) (En,Fr,De,Es,It,Da).iso" size="25024331776" crc="e5f6e2bb" md5="590198fa1b3abcff0edc203a25b5f45c" sha1="8aab9d513e71116c5a2d1be12f6caeae1b3644c0"/>
-	</game>
-	<game name="LEGO Jurassic World (USA) (En,Fr,Es,Pt)" id="38382">
-		<category>Games</category>
-		<description>LEGO Jurassic World (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-01513</serial>
-		<version>01.00</version>
-		<rom name="LEGO Jurassic World (USA) (En,Fr,Es,Pt).iso" size="13961658368" crc="b48eb9df" md5="a1470edb9e4d80d7d55853c58b1c7a88" sha1="4e4f2c2b2919910e8c13145cbcd808b983d40b5c"/>
-	</game>
-	<game name="LEGO Marvel Avengers (USA) (En,Fr,Es,Pt)" id="39628">
-		<category>Games</category>
-		<description>LEGO Marvel Avengers (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-02107</serial>
-		<version>01.00</version>
-		<rom name="LEGO Marvel Avengers (USA) (En,Fr,Es,Pt).iso" size="14478278656" crc="b04181ba" md5="29d1d287b4205e399e412dbeeca52662" sha1="f7dab1190ab26cfd8c21d3944401f26fb0a8b8bc"/>
-	</game>
-	<game name="LEGO Marvel Collection (USA) (En,Fr,Es,Pt)" id="67974">
-		<category>Games</category>
-		<description>LEGO Marvel Collection (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-14478</serial>
-		<version>01.00</version>
-		<rom name="LEGO Marvel Collection (USA) (En,Fr,Es,Pt).iso" size="45943357440" crc="85bbfc50" md5="a21b71f74828073be187eeea39d1b689" sha1="f612bad6ea44a21d176da7a6d30327b4e4e080f9"/>
-	</game>
-	<game name="LEGO Marvel Super Heroes (USA) (En,Fr,Es,Pt)" id="39685">
-		<category>Games</category>
-		<description>LEGO Marvel Super Heroes (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-00083</serial>
-		<version>01.00</version>
-		<rom name="LEGO Marvel Super Heroes (USA) (En,Fr,Es,Pt).iso" size="7452033024" crc="80d8b5ff" md5="00b0c47f4d4c8be7a287d02d8f1f8af1" sha1="5c269e9e24cfafc0bfaf18a15e355788f0347982"/>
-	</game>
-	<game name="LEGO Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt)" id="47425">
-		<category>Games</category>
-		<description>LEGO Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-08469</serial>
-		<version>01.00</version>
-		<rom name="LEGO Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt).iso" size="19202113536" crc="59793679" md5="a42ac17d9c2f393b125cf1a211e8e4df" sha1="929d9ea677addc202055352d2d31170be53cca5b"/>
-	</game>
-	<game name="LEGO Movie 2, The - Videogame (USA) (En,Fr,Es,Pt)" id="62249">
-		<category>Games</category>
-		<description>LEGO Movie 2, The: Videogame (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-13504</serial>
-		<version>01.00</version>
-		<rom name="LEGO Movie 2, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="8628600832" crc="7e353ce7" md5="15da49ea36b499023d87074055876be2" sha1="d38fa249560a9efd40ad607be0deaf14e77c553b"/>
-	</game>
-	<game name="LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt)" id="41403">
-		<category>Games</category>
-		<description>LEGO Movie, The: Videogame (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-00084</serial>
-		<version>01.00</version>
-		<rom name="LEGO Movie, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="7891845120" crc="e414de9f" md5="e4792c09b7a03d99245501052797694f" sha1="bc11ab6b9b864c93885c96be083fd8a5fc3f47db"/>
-	</game>
-	<game name="LEGO Ninjago Movie, The - The Game (Japan) (En,Ja)" id="102707">
-		<category>Games</category>
-		<description>LEGO Ninjago Movie, The: The Game (Japan) (En,Ja)</description>
-		<serial>PLJM 80256</serial>
-		<version>01.00</version>
-		<rom name="LEGO Ninjago Movie, The - The Game (Japan) (En,Ja).iso" size="18180669440" crc="3e51130e" md5="c8fc155f35ca04820c0f952514c42333" sha1="63245015aa29954747229e99f74f0b57f61c3b9b"/>
-	</game>
-	<game name="LEGO Ninjago Movie, The - Videogame (USA) (En,Fr,Es,Pt)" id="47310">
-		<category>Games</category>
-		<description>LEGO Ninjago Movie, The: Videogame (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-07739</serial>
-		<version>01.00</version>
-		<rom name="LEGO Ninjago Movie, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="19014025216" crc="a76ddbd9" md5="3ad7713cafcba23ded89e3801f685668" sha1="4d09907b6ac19398777d6cd38e955bada5e31204"/>
-	</game>
-	<game name="LEGO Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)" id="39256">
-		<category>Games</category>
-		<description>LEGO Star Wars: The Force Awakens (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-03372</serial>
-		<version>01.00</version>
-		<rom name="LEGO Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt).iso" size="15800401920" crc="d7727b53" md5="a7aedc63f325b453b1d522f057e5c84a" sha1="9841f2c0b7cdc5a2e7f9a0415edcc958e36fdbb8"/>
-	</game>
-	<game name="LEGO Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt)" id="92048">
-		<category>Games</category>
-		<description>LEGO Star Wars: The Skywalker Saga (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-13794</serial>
-		<version>01.00</version>
-		<rom name="LEGO Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt).iso" size="41051226112" crc="cd2b2306" md5="5096d3c09ebe4c7111fca583a920a159" sha1="de10cbd8980a73bc81629db8ffe29e0b6f221d1e"/>
-	</game>
-	<game name="LEGO The Hobbit (USA) (En,Fr,Es,Pt)" id="38381">
-		<category>Games</category>
-		<description>LEGO The Hobbit (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-00348</serial>
-		<version>01.00</version>
-		<rom name="LEGO The Hobbit (USA) (En,Fr,Es,Pt).iso" size="9757327360" crc="0e5347f6" md5="d11fc4c24ae8a2c48e991f4e0fb118bd" sha1="6135528900bb2ce777a88841ddde246afeb47e25"/>
-	</game>
-	<game name="LEGO The Incredibles (USA) (En,Fr,Es,Pt)" id="62250">
-		<category>Games</category>
-		<description>LEGO The Incredibles (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-09878</serial>
-		<version>01.00</version>
-		<rom name="LEGO The Incredibles (USA) (En,Fr,Es,Pt).iso" size="15025963008" crc="2d2c5df2" md5="335f36c0f85ed5fd4ae394f9066b3fbe" sha1="a29f24ec8a399b1316b43414e68171e6f3bfb0b7"/>
-	</game>
-	<game name="LEGO Worlds (USA) (En,Fr,Es,Pt)" id="41780">
-		<category>Games</category>
-		<description>LEGO Worlds (USA) (En,Fr,Es,Pt)</description>
-		<serial>CUSA-02985</serial>
-		<version>01.00</version>
-		<rom name="LEGO Worlds (USA) (En,Fr,Es,Pt).iso" size="2885681152" crc="2c708e41" md5="dc2781d65e394979a9e0a10a51bc2829" sha1="5b239ea085dc5be72a27b6f205526d698b7ca0b9"/>
-	</game>
 	<game name="Labyrinth of Refrain - Coven of Dusk (USA) (En,Fr)" id="63095">
 		<category>Games</category>
 		<description>Labyrinth of Refrain: Coven of Dusk (USA) (En,Fr)</description>
@@ -7197,6 +7050,153 @@
 		<serial>CUSA-19637</serial>
 		<version>01.01</version>
 		<rom name="Legend of Heroes, The - Trails of Cold Steel IV (USA).iso" size="42802610176" crc="9a8db3a2" md5="9ce344cb60bf4b4a5b72e8011041d073" sha1="b5bd47c9f73d887ab7e4955aaef5f517427d92c6"/>
+	</game>
+	<game name="Lego 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)" id="106548">
+		<category>Games</category>
+		<description>Lego 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th)</description>
+		<serial>CUSA-28525</serial>
+		<version>01.00</version>
+		<rom name="Lego 2K Drive (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Th).iso" size="25024331776" crc="87e7330f" md5="45bc07c2e781672329357b67c372d33a" sha1="9efb77d242a944f9be132604d36e88dd13a21aa8"/>
+	</game>
+	<game name="Lego Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt)" id="39381">
+		<category>Games</category>
+		<description>Lego Batman 3: Beyond Gotham (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-00580</serial>
+		<version>01.00</version>
+		<rom name="Lego Batman 3 - Beyond Gotham (USA) (En,Fr,Es,Pt).iso" size="8436318208" crc="f3a1983b" md5="07eed4365d49d3f9ebfcfe5b92fb06ed" sha1="2e936839ec7de2ec2b60e848373118168e4d17bd"/>
+	</game>
+	<game name="Lego Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)" id="102705">
+		<category>Games</category>
+		<description>Lego Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr)</description>
+		<serial>CUSA-32778</serial>
+		<version>01.02</version>
+		<rom name="Lego Brawls (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Ar,Tr).iso" size="2982215680" crc="cb2d0050" md5="2ae26c9ecc37f8c68f05d31a19f814da" sha1="0b93cd9d7754684ce24f8b69fc5531d6f7c035cf"/>
+	</game>
+	<game name="Lego City Undercover (USA) (En,Fr,Es,Pt,Zh)" id="42261">
+		<category>Games</category>
+		<description>Lego City Undercover (USA) (En,Fr,Es,Pt,Zh)</description>
+		<serial>CUSA-06549</serial>
+		<version>01.00</version>
+		<rom name="Lego City Undercover (USA) (En,Fr,Es,Pt,Zh).iso" size="12083462144" crc="990a3b49" md5="9abd230cc30de2b0604660a15cc2381a" sha1="9b0bba3123581ed41f98c6262c67d5a4da333fc7"/>
+	</game>
+	<game name="Lego DC Super-Villains (USA) (En,Fr,Es,Pt)" id="62248">
+		<category>Games</category>
+		<description>Lego DC Super-Villains (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-11542</serial>
+		<version>01.00</version>
+		<rom name="Lego DC Super-Villains (USA) (En,Fr,Es,Pt).iso" size="17133076480" crc="20a8d30e" md5="13112c5c1354bcb43ee3ffeebdde0698" sha1="57e40d4cfc942fdc87116f3af28da31b56c4bc62"/>
+	</game>
+	<game name="Lego Dimensions (USA) (En,Fr,Es)" id="42083">
+		<category>Games</category>
+		<description>Lego Dimensions (USA) (En,Fr,Es)</description>
+		<serial>CUSA-00935</serial>
+		<version>01.00</version>
+		<rom name="Lego Dimensions (USA) (En,Fr,Es).iso" size="17000235008" crc="88fc5337" md5="fa6912dd68b81918ff4271b46d75d8c3" sha1="56879b769c124af056a382df4e75c035c10d1d2e"/>
+	</game>
+	<game name="Lego Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)" id="41738">
+		<category>Games</category>
+		<description>Lego Harry Potter Collection (USA) (En,Fr,De,Es,It,Da)</description>
+		<serial>CUSA-05954</serial>
+		<version>01.00</version>
+		<rom name="Lego Harry Potter Collection (USA) (En,Fr,De,Es,It,Da).iso" size="25024331776" crc="e5f6e2bb" md5="590198fa1b3abcff0edc203a25b5f45c" sha1="8aab9d513e71116c5a2d1be12f6caeae1b3644c0"/>
+	</game>
+	<game name="Lego Jurassic World (USA) (En,Fr,Es,Pt)" id="38382">
+		<category>Games</category>
+		<description>Lego Jurassic World (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-01513</serial>
+		<version>01.00</version>
+		<rom name="Lego Jurassic World (USA) (En,Fr,Es,Pt).iso" size="13961658368" crc="b48eb9df" md5="a1470edb9e4d80d7d55853c58b1c7a88" sha1="4e4f2c2b2919910e8c13145cbcd808b983d40b5c"/>
+	</game>
+	<game name="Lego Marvel Avengers (USA) (En,Fr,Es,Pt)" id="39628">
+		<category>Games</category>
+		<description>Lego Marvel Avengers (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-02107</serial>
+		<version>01.00</version>
+		<rom name="Lego Marvel Avengers (USA) (En,Fr,Es,Pt).iso" size="14478278656" crc="b04181ba" md5="29d1d287b4205e399e412dbeeca52662" sha1="f7dab1190ab26cfd8c21d3944401f26fb0a8b8bc"/>
+	</game>
+	<game name="Lego Marvel Collection (USA) (En,Fr,Es,Pt)" id="67974">
+		<category>Games</category>
+		<description>Lego Marvel Collection (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-14478</serial>
+		<version>01.00</version>
+		<rom name="Lego Marvel Collection (USA) (En,Fr,Es,Pt).iso" size="45943357440" crc="85bbfc50" md5="a21b71f74828073be187eeea39d1b689" sha1="f612bad6ea44a21d176da7a6d30327b4e4e080f9"/>
+	</game>
+	<game name="Lego Marvel Super Heroes (USA) (En,Fr,Es,Pt)" id="39685">
+		<category>Games</category>
+		<description>Lego Marvel Super Heroes (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-00083</serial>
+		<version>01.00</version>
+		<rom name="Lego Marvel Super Heroes (USA) (En,Fr,Es,Pt).iso" size="7452033024" crc="80d8b5ff" md5="00b0c47f4d4c8be7a287d02d8f1f8af1" sha1="5c269e9e24cfafc0bfaf18a15e355788f0347982"/>
+	</game>
+	<game name="Lego Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt)" id="47425">
+		<category>Games</category>
+		<description>Lego Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-08469</serial>
+		<version>01.00</version>
+		<rom name="Lego Marvel Super Heroes 2 (USA) (En,Fr,Es,Pt).iso" size="19202113536" crc="59793679" md5="a42ac17d9c2f393b125cf1a211e8e4df" sha1="929d9ea677addc202055352d2d31170be53cca5b"/>
+	</game>
+	<game name="Lego Movie 2, The - Videogame (USA) (En,Fr,Es,Pt)" id="62249">
+		<category>Games</category>
+		<description>Lego Movie 2, The: Videogame (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-13504</serial>
+		<version>01.00</version>
+		<rom name="Lego Movie 2, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="8628600832" crc="7e353ce7" md5="15da49ea36b499023d87074055876be2" sha1="d38fa249560a9efd40ad607be0deaf14e77c553b"/>
+	</game>
+	<game name="Lego Movie, The - Videogame (USA) (En,Fr,Es,Pt)" id="41403">
+		<category>Games</category>
+		<description>Lego Movie, The: Videogame (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-00084</serial>
+		<version>01.00</version>
+		<rom name="Lego Movie, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="7891845120" crc="e414de9f" md5="e4792c09b7a03d99245501052797694f" sha1="bc11ab6b9b864c93885c96be083fd8a5fc3f47db"/>
+	</game>
+	<game name="Lego Ninjago Movie, The - The Game (Japan) (En,Ja)" id="102707">
+		<category>Games</category>
+		<description>Lego Ninjago Movie, The: The Game (Japan) (En,Ja)</description>
+		<serial>PLJM 80256</serial>
+		<version>01.00</version>
+		<rom name="Lego Ninjago Movie, The - The Game (Japan) (En,Ja).iso" size="18180669440" crc="3e51130e" md5="c8fc155f35ca04820c0f952514c42333" sha1="63245015aa29954747229e99f74f0b57f61c3b9b"/>
+	</game>
+	<game name="Lego Ninjago Movie, The - Videogame (USA) (En,Fr,Es,Pt)" id="47310">
+		<category>Games</category>
+		<description>Lego Ninjago Movie, The: Videogame (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-07739</serial>
+		<version>01.00</version>
+		<rom name="Lego Ninjago Movie, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="19014025216" crc="a76ddbd9" md5="3ad7713cafcba23ded89e3801f685668" sha1="4d09907b6ac19398777d6cd38e955bada5e31204"/>
+	</game>
+	<game name="Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)" id="39256">
+		<category>Games</category>
+		<description>Lego Star Wars: The Force Awakens (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-03372</serial>
+		<version>01.00</version>
+		<rom name="Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt).iso" size="15800401920" crc="d7727b53" md5="a7aedc63f325b453b1d522f057e5c84a" sha1="9841f2c0b7cdc5a2e7f9a0415edcc958e36fdbb8"/>
+	</game>
+	<game name="Lego Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt)" id="92048">
+		<category>Games</category>
+		<description>Lego Star Wars: The Skywalker Saga (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-13794</serial>
+		<version>01.00</version>
+		<rom name="Lego Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt).iso" size="41051226112" crc="cd2b2306" md5="5096d3c09ebe4c7111fca583a920a159" sha1="de10cbd8980a73bc81629db8ffe29e0b6f221d1e"/>
+	</game>
+	<game name="Lego The Hobbit (USA) (En,Fr,Es,Pt)" id="38381">
+		<category>Games</category>
+		<description>Lego The Hobbit (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-00348</serial>
+		<version>01.00</version>
+		<rom name="Lego The Hobbit (USA) (En,Fr,Es,Pt).iso" size="9757327360" crc="0e5347f6" md5="d11fc4c24ae8a2c48e991f4e0fb118bd" sha1="6135528900bb2ce777a88841ddde246afeb47e25"/>
+	</game>
+	<game name="Lego The Incredibles (USA) (En,Fr,Es,Pt)" id="62250">
+		<category>Games</category>
+		<description>Lego The Incredibles (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-09878</serial>
+		<version>01.00</version>
+		<rom name="Lego The Incredibles (USA) (En,Fr,Es,Pt).iso" size="15025963008" crc="2d2c5df2" md5="335f36c0f85ed5fd4ae394f9066b3fbe" sha1="a29f24ec8a399b1316b43414e68171e6f3bfb0b7"/>
+	</game>
+	<game name="Lego Worlds (USA) (En,Fr,Es,Pt)" id="41780">
+		<category>Games</category>
+		<description>Lego Worlds (USA) (En,Fr,Es,Pt)</description>
+		<serial>CUSA-02985</serial>
+		<version>01.00</version>
+		<rom name="Lego Worlds (USA) (En,Fr,Es,Pt).iso" size="2885681152" crc="2c708e41" md5="dc2781d65e394979a9e0a10a51bc2829" sha1="5b239ea085dc5be72a27b6f205526d698b7ca0b9"/>
 	</game>
 	<game name="Leisure Suit Larry - Wet Dreams Dry Twice (Europe)" id="138950">
 		<category>Games</category>
@@ -12677,6 +12677,13 @@
 		<serial>CUSA-12235</serial>
 		<version>01.00</version>
 		<rom name="Truck Driver (USA).iso" size="25024331776" crc="7a75ff45" md5="f5b806963307538653e3ae5cef305975" sha1="5d53fe5d5188f12114337e9681fcefcd915fd75d"/>
+	</game>
+	<game name="Tsukihime - A Piece of Blue Glass Moon (Japan)" id="140805">
+		<category>Games</category>
+		<description>Tsukihime: A Piece of Blue Glass Moon (Japan)</description>
+		<serial>PLJM 16864</serial>
+		<version>01.01</version>
+		<rom name="Tsukihime - A Piece of Blue Glass Moon (Japan).iso" size="42723115008" crc="2f59bb20" md5="c37f049b34c1adf4196b7cc4dfa79ab7" sha1="62e9608d12ab2044adf1fbd1f98283c31f1fd1a3"/>
 	</game>
 	<game name="Turrican - Flashback (Europe)" id="93530">
 		<category>Games</category>

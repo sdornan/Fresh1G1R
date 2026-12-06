@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 5 (Retool)</name>
-		<description>Sony - PlayStation 5 (408) (-y) [-aAbBcefkmMoprv] (2026-12-03 08-31-37) (Retool)</description>
-		<version>2026-12-03 08-31-37</version>
-		<date>2026-12-05 10-32-18</date>
+		<description>Sony - PlayStation 5 (409) (-y) [-aAbBcefkmMoprv] (2026-12-06 05-44-14) (Retool)</description>
+		<version>2026-12-06 05-44-14</version>
+		<date>2026-12-06 10-12-45</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -304,6 +304,13 @@
 		<serial>PPSA-09955</serial>
 		<version>01.00</version>
 		<rom name="Bluey - The Videogame (USA).iso" size="40008351744" crc="9309540d" md5="cb3b2e3a39d7ecc071ee508f031287f6" sha1="34667ff45b1159439aef197b438f967ce9c83071"/>
+	</game>
+	<game name="Bomb Rush Cyberfunk (Europe)" id="140803">
+		<category>Games</category>
+		<description>Bomb Rush Cyberfunk (Europe)</description>
+		<serial>PPSA-06690</serial>
+		<version>01.00</version>
+		<rom name="Bomb Rush Cyberfunk (Europe).iso" size="40008351744" crc="98b903cf" md5="27168559b9b7e5c2bf7083b2e4a91389" sha1="a09a7b0f755a570f84d44e0c5d0f5bff95fea70e"/>
 	</game>
 	<game name="Borderlands 4 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko)" id="133367">
 		<category>Games</category>
@@ -1390,41 +1397,6 @@
 		<version>01.00</version>
 		<rom name="Kyoto Xanadu - Ouka Genbu (Japan).iso" size="40008351744" crc="ec681e83" md5="6f8139431e3219e92251746c7bde5bc7" sha1="cba36726f705264d497493c2e7a1ddccc9a69eda"/>
 	</game>
-	<game name="LEGO 2K Drive (USA)" id="106727">
-		<category>Games</category>
-		<description>LEGO 2K Drive (USA)</description>
-		<serial>PPSA-04048</serial>
-		<version>01.00</version>
-		<rom name="LEGO 2K Drive (USA).iso" size="40008351744" crc="09bbdeaf" md5="6afe04ee4468cd541572fe2036bea968" sha1="baeff0420294dbc4d73278b62e990bfffd25c840"/>
-	</game>
-	<game name="LEGO Batman - Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)" id="134264">
-		<category>Games</category>
-		<description>LEGO Batman: Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)</description>
-		<serial>PPSA-16833/US, PPSA-16833/EU, ELJM 30877</serial>
-		<version>01.00</version>
-		<rom name="LEGO Batman - Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar).iso" size="40008351744" crc="b170da4d" md5="c7e08cd9b9a2afc6cb48db0826bb1afd" sha1="89f74e62744acd628ff504b19389776ca7b70ce2"/>
-	</game>
-	<game name="LEGO Brawls (USA)" id="102539">
-		<category>Games</category>
-		<description>LEGO Brawls (USA)</description>
-		<serial>PPSA-06625</serial>
-		<version>01.02</version>
-		<rom name="LEGO Brawls (USA).iso" size="40008351744" crc="21a30733" md5="5db921e2f30bc85af8bb7483f7931fec" sha1="eab0c21327e8bb7523f9461b5f0ceb2de247f2ea"/>
-	</game>
-	<game name="LEGO Horizon Adventures (USA, Japan)" id="119992">
-		<category>Games</category>
-		<description>LEGO Horizon Adventures (USA, Japan)</description>
-		<serial>PPSA-14632/US, ECJS 00044</serial>
-		<version>01.01</version>
-		<rom name="LEGO Horizon Adventures (USA, Japan).iso" size="40008351744" crc="e8712bd0" md5="94e4c7629dfb34ef3ce264a327d4fe28" sha1="bff16e65754b0a7d3526c052249942e44c630f84"/>
-	</game>
-	<game name="LEGO Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt)" id="101378">
-		<category>Games</category>
-		<description>LEGO Star Wars: The Skywalker Saga (USA) (En,Fr,Es,Pt)</description>
-		<serial>PPSA-01864</serial>
-		<version>01.00</version>
-		<rom name="LEGO Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt).iso" size="40332754944" crc="92f8e70e" md5="e591877e411434b66b0ee058d308248a" sha1="d03d901ce014c858645e4861730b785029841c19"/>
-	</game>
 	<game name="Last Worker, The (USA)" id="132635">
 		<category>Games</category>
 		<description>Last Worker, The (USA)</description>
@@ -1452,6 +1424,41 @@
 		<serial>PPSA-18152/EU</serial>
 		<version>02.01</version>
 		<rom name="Legacy of Kain - Soul Reaver 1 &amp; 2 Remastered (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ru).iso" size="40008351744" crc="cbaa8b90" md5="438ff7318bd71c995c36819458e92255" sha1="e847e2ba6a2615e40c88e55ca754a4438daf6f92"/>
+	</game>
+	<game name="Lego 2K Drive (USA)" id="106727">
+		<category>Games</category>
+		<description>Lego 2K Drive (USA)</description>
+		<serial>PPSA-04048</serial>
+		<version>01.00</version>
+		<rom name="Lego 2K Drive (USA).iso" size="40008351744" crc="09bbdeaf" md5="6afe04ee4468cd541572fe2036bea968" sha1="baeff0420294dbc4d73278b62e990bfffd25c840"/>
+	</game>
+	<game name="Lego Batman - Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)" id="134264">
+		<category>Games</category>
+		<description>Lego Batman: Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar)</description>
+		<serial>PPSA-16833/US, PPSA-16833/EU, ELJM 30877</serial>
+		<version>01.00</version>
+		<rom name="Lego Batman - Legacy of the Dark Knight (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Da,Zh,Ko,Pl,Ru,Ar).iso" size="40008351744" crc="b170da4d" md5="c7e08cd9b9a2afc6cb48db0826bb1afd" sha1="89f74e62744acd628ff504b19389776ca7b70ce2"/>
+	</game>
+	<game name="Lego Brawls (USA)" id="102539">
+		<category>Games</category>
+		<description>Lego Brawls (USA)</description>
+		<serial>PPSA-06625</serial>
+		<version>01.02</version>
+		<rom name="Lego Brawls (USA).iso" size="40008351744" crc="21a30733" md5="5db921e2f30bc85af8bb7483f7931fec" sha1="eab0c21327e8bb7523f9461b5f0ceb2de247f2ea"/>
+	</game>
+	<game name="Lego Horizon Adventures (USA, Japan)" id="119992">
+		<category>Games</category>
+		<description>Lego Horizon Adventures (USA, Japan)</description>
+		<serial>PPSA-14632/US, ECJS 00044</serial>
+		<version>01.01</version>
+		<rom name="Lego Horizon Adventures (USA, Japan).iso" size="40008351744" crc="e8712bd0" md5="94e4c7629dfb34ef3ce264a327d4fe28" sha1="bff16e65754b0a7d3526c052249942e44c630f84"/>
+	</game>
+	<game name="Lego Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt)" id="101378">
+		<category>Games</category>
+		<description>Lego Star Wars: The Skywalker Saga (USA) (En,Fr,Es,Pt)</description>
+		<serial>PPSA-01864</serial>
+		<version>01.00</version>
+		<rom name="Lego Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt).iso" size="40332754944" crc="92f8e70e" md5="e591877e411434b66b0ee058d308248a" sha1="d03d901ce014c858645e4861730b785029841c19"/>
 	</game>
 	<game name="Like a Dragon - Infinite Wealth (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru)" id="132458">
 		<category>Games</category>
