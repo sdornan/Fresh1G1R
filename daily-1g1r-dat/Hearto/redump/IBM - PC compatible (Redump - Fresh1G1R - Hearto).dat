@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,796) (-y) [-aAbBcefkmMoprv] (2026-12-06 07-33-39) (Retool)</description>
-		<version>2026-12-06 07-33-39</version>
-		<date>2026-12-06 10-13-39</date>
+		<description>IBM - PC compatible (26,796) (-y) [-aAbBcefkmMoprv] (2026-12-07 04-43-38) (Retool)</description>
+		<version>2026-12-07 04-43-38</version>
+		<date>2026-12-07 11-19-41</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -111317,12 +111317,11 @@
 		<version>1.0.75.0</version>
 		<rom name="Medal of Honor (USA) (En,Fr).iso" size="7686324224" crc="5a45e0ad" md5="fdef600e8f286c558d54baf833794141" sha1="ce32de800ed238d93ee8862f8d4560d16508097a"/>
 	</game>
-	<game name="Medal of Honor - Airborne (USA)" id="13213">
+	<game name="Medal of Honor - Airborne (USA, Canada) (Alt)" id="89818">
 		<category>Games</category>
-		<description>Medal of Honor: Airborne (USA)</description>
-		<serial>1528407</serial>
-		<version>1.0.1030.0</version>
-		<rom name="Medal of Honor - Airborne (USA).iso" size="6845956096" crc="48d12c37" md5="f721c5d4698e8e8c26f84e114493cc4b" sha1="f4c7e090d859a095cd6e0ca5c6441ddba67409fd"/>
+		<description>Medal of Honor: Airborne (USA, Canada) (Alt)</description>
+		<serial>1682967</serial>
+		<rom name="Medal of Honor - Airborne (USA, Canada) (Alt).iso" size="6845956096" crc="46737327" md5="391761cb1fb9872e6bc6484366f0f8e4" sha1="5152aa84984ae1a94c6deb93f9ef7c9b94d548d4"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault (Australia) (Disc 3) (Manual CD)" id="14652">
 		<category>Games</category>
@@ -141631,6 +141630,12 @@
 		<rom name="ProTrain 3 (Germany).bin" size="616456848" crc="7da55d33" md5="9da305b631d7ba3df197949e7d08dc38" sha1="fb950ddd97a737b8d6a938eb932c723eacb26755"/>
 		<rom name="ProTrain 3 (Germany).cue" size="86" crc="8f14ea75" md5="342eb51d6096ae02ae55b4bc26c7a95d" sha1="7d705479688a00dfe3a808cd3a1e4d97ec4ffcc2"/>
 	</game>
+	<game name="ProTrain 31 - Marburg - Erndtebruck (Germany)" id="140821">
+		<category>Add-Ons</category>
+		<description>ProTrain 31: Marburg - Erndtebrück (Germany)</description>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).bin" size="437620176" crc="adf6b755" md5="456e3ed6f6475d8aaee1e3397bd2afec" sha1="51ebe60b9a8fa846dd8ed28eeb68130c846a74b8"/>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).cue" size="111" crc="8f6bd522" md5="4028d8a787e8de5b569cbce04ba4fdcc" sha1="adfbfbabf09aabfa7ced15e6472b4781cd8655cb"/>
+	</game>
 	<game name="ProTrain 4 - Hamburg - Berlin (Germany)" id="137859">
 		<category>Add-Ons</category>
 		<description>ProTrain 4: Hamburg - Berlin (Germany)</description>
@@ -170156,14 +170161,6 @@
 		<serial>1654A, SEGA-PC033, SEGA-PC033-UK</serial>
 		<rom name="Sonic Mega Collection Plus (World) (En,Fr,De,Es,It).iso" size="3462070272" crc="14877b47" md5="ba80a9d72c1c38f197cd55ac0b280482" sha1="3416e84e13d2c294e967af5ea0641528e319ffd8"/>
 	</game>
-	<game name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)" id="47792">
-		<category>Games</category>
-		<description>Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)</description>
-		<serial>1946A2</serial>
-		<version>2004 Rerelease</version>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).bin" size="751386384" crc="d7b823d2" md5="60c64cec926460d177daf9c2f9b59b46" sha1="7077e2b8a821e3387412d396c51a3590a8c164f3"/>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).cue" size="118" crc="f73d2953" md5="672b6e2af59aa6080129e2d132f2b0d8" sha1="368909fe55770e63c35b48d9e727e6d38b8a7cc6"/>
-	</game>
 	<game name="Sonic R (USA)" id="42151">
 		<category>Games</category>
 		<description>Sonic R (USA)</description>
@@ -192284,10 +192281,10 @@
 		<rom name="Type da Puyo Puyo (Japan).bin" size="130133808" crc="3355e72e" md5="89314af9047d0cf732eac025b9edc085" sha1="0781344f586500659f4f756978e4bc825297a83e"/>
 		<rom name="Type da Puyo Puyo (Japan).cue" size="91" crc="2b821681" md5="14d2ea3f5cc50cf4370d0dd52f7a3253" sha1="80aa11b16a86d010b46a2b6e8dd75651ae9be99f"/>
 	</game>
-	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="107587">
+	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="140823">
 		<category>Games</category>
 		<description>Typing Ichinen Sensou: Zaku-da (Japan)</description>
-		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="678723696" crc="c9f08f4e" md5="1dfb3278f0931794b468425b65545d64" sha1="03480a96558804c366f2869a690fa31734a4c034"/>
+		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="711628176" crc="bdc3e6f4" md5="15801729b9da6284404f2a67bf73cabb" sha1="7f025cda781c5e412b7a6ebe7b72ed8b56256357"/>
 		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).cue" size="105" crc="10702ac2" md5="46280a0dff25499f0385547370ac3df7" sha1="3fb61176e8dc5e395590a76922f242b112531a21"/>
 	</game>
 	<game name="Typing Ougi - Hokuto no Ken Gekiuchi SE (Japan)" id="116814">

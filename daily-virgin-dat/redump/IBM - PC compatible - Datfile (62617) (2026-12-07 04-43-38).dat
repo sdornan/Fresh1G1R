@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62610) (2026-12-06 07-33-39)</description>
-		<version>2026-12-06 07-33-39</version>
-		<date>2026-12-06 07-33-39</date>
+		<description>IBM - PC compatible - Datfile (62617) (2026-12-07 04-43-38)</description>
+		<version>2026-12-07 04-43-38</version>
+		<date>2026-12-07 04-43-38</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -147341,6 +147341,12 @@
 		<rom name="FIFA 06 (Korea) (En,Ko) (Disc 4).cue" size="98" crc="5d5df680" md5="5dbc35eb30bd853dfd50852acc8276b0" sha1="1335d9bda2b04410c716510029d05b2051b0ab65"/>
 		<rom name="FIFA 06 (Korea) (En,Ko) (Disc 4).bin" size="715586592" crc="aef68d62" md5="48259c14d2491fa1aeb6850f0b26f6a9" sha1="088810085fa5a5d28eedc79c7abe64b81df76bf2"/>
 	</game>
+	<game name="FIFA 06 (Portugal) (Es,Pt)" id="140822">
+		<category>Games</category>
+		<serial>EAS07704784D, 92449</serial>
+		<description>FIFA 06 (Portugal) (Es,Pt)</description>
+		<rom name="FIFA 06 (Portugal) (Es,Pt).iso" size="2895675392" crc="0d9efb3f" md5="2381f1bdade15e1702e579dc7eb4b59a" sha1="fa7dfd3721ba0114596a1694ee3419fc11fd37d1"/>
+	</game>
 	<game name="FIFA 06 (Sweden) (En,Sv,No,Da)" id="114125">
 		<category>Games</category>
 		<serial>EAY07704784D</serial>
@@ -266546,11 +266552,11 @@
 		<description>Medal of Honor: Airborne (USA) (Alt 2)</description>
 		<rom name="Medal of Honor - Airborne (USA) (Alt 2).iso" size="6845956096" crc="a85660ca" md5="d37196b6a8f620b0a57fdd8075a6371b" sha1="1f58721552b1bb11b3a3462b8e616dd5a4b1d22d"/>
 	</game>
-	<game name="Medal of Honor - Airborne (USA) (Alt)" id="89818">
+	<game name="Medal of Honor - Airborne (USA, Canada) (Alt)" id="89818">
 		<category>Games</category>
 		<serial>1682967</serial>
-		<description>Medal of Honor: Airborne (USA) (Alt)</description>
-		<rom name="Medal of Honor - Airborne (USA) (Alt).iso" size="6845956096" crc="46737327" md5="391761cb1fb9872e6bc6484366f0f8e4" sha1="5152aa84984ae1a94c6deb93f9ef7c9b94d548d4"/>
+		<description>Medal of Honor: Airborne (USA, Canada) (Alt)</description>
+		<rom name="Medal of Honor - Airborne (USA, Canada) (Alt).iso" size="6845956096" crc="46737327" md5="391761cb1fb9872e6bc6484366f0f8e4" sha1="5152aa84984ae1a94c6deb93f9ef7c9b94d548d4"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault (Australia) (Disc 1)" id="14650">
 		<category>Games</category>
@@ -266875,13 +266881,6 @@
 		<rom name="Medal of Honor - Allied Assault (Thailand) (Disc 2).cue" size="117" crc="e90d6228" md5="1d7b848ace03a49f58dd244c64aab2f3" sha1="38e323b2281e453a311adfc71a847975d5b07ed3"/>
 		<rom name="Medal of Honor - Allied Assault (Thailand) (Disc 2).bin" size="771016176" crc="9bf813e6" md5="90a2c3ef83171b0f5fefcd7c550dcb15" sha1="ee8907b990f91822739fde55134eb3aaa96ede35"/>
 	</game>
-	<game name="Medal of Honor - Allied Assault (USA) (Bonus CD)" id="56327">
-		<category>Bonus Discs</category>
-		<serial>1476207</serial>
-		<description>Medal of Honor: Allied Assault (USA) (Bonus CD)</description>
-		<rom name="Medal of Honor - Allied Assault (USA) (Bonus CD).cue" size="114" crc="9c8e5996" md5="cb7c5b6af7b67ab9f54acba7e7c2a26b" sha1="afe077dc51f99222331d0aed1470e1c8cd8ede7f"/>
-		<rom name="Medal of Honor - Allied Assault (USA) (Bonus CD).bin" size="615664224" crc="353e0fd6" md5="fd3ea76e006e8a22982b714eaa6a91df" sha1="544a8db1951d059e1bb84c8186fecdf4884cd532"/>
-	</game>
 	<game name="Medal of Honor - Allied Assault (USA) (Bonus Disc)" id="35336">
 		<category>Bonus Discs</category>
 		<serial>1462307</serial>
@@ -266964,6 +266963,13 @@
 		<rom name="Medal of Honor - Allied Assault (USA) (Disc 2) (Rerelease) (Alt).cue" size="130" crc="ea15f943" md5="d79fd30f2f7be95dffcaea0ffd5827a2" sha1="8562ced673bdde97756cd666ebab1b358244e217"/>
 		<rom name="Medal of Honor - Allied Assault (USA) (Disc 2) (Rerelease) (Alt).bin" size="770663376" crc="f9535509" md5="89eff9af6890b37bc1cfc7f878aeb1d5" sha1="e9b4cbcb8f65e763aa5ae4dcb544323640990d5e"/>
 	</game>
+	<game name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD)" id="56327">
+		<category>Bonus Discs</category>
+		<serial>1476207, 1682947</serial>
+		<description>Medal of Honor: Allied Assault (USA, Canada) (Bonus CD)</description>
+		<rom name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD).cue" size="122" crc="5e55899c" md5="5f31b501f801f0407cad1fb177566bf3" sha1="ccb3ce455afb2b7aa14eff11f1a212d7fd73af18"/>
+		<rom name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD).bin" size="615664224" crc="353e0fd6" md5="fd3ea76e006e8a22982b714eaa6a91df" sha1="544a8db1951d059e1bb84c8186fecdf4884cd532"/>
+	</game>
 	<game name="Medal of Honor - Allied Assault - Breakthrough (Europe)" id="10405">
 		<category>Add-Ons</category>
 		<serial>DWE08904082D</serial>
@@ -267033,6 +267039,13 @@
 		<description>Medal of Honor: Allied Assault: Breakthrough (USA) (Alt)</description>
 		<rom name="Medal of Honor - Allied Assault - Breakthrough (USA) (Alt).cue" size="124" crc="b4bc3477" md5="e041788ff17a03ef9ca40e74cba2f77c" sha1="4dc0e145df1ffd9ba7b88cee555aea830a958aeb"/>
 		<rom name="Medal of Honor - Allied Assault - Breakthrough (USA) (Alt).bin" size="831069792" crc="6233a7ae" md5="789d17e8cd98a7ac8a43b56c9f6fc29b" sha1="69e5d53070c7c3a907241bc45277e0bdbd9fd862"/>
+	</game>
+	<game name="Medal of Honor - Allied Assault - Spearhead (Canada)" id="140812">
+		<category>Add-Ons</category>
+		<serial>1682927</serial>
+		<description>Medal of Honor: Allied Assault: Spearhead (Canada)</description>
+		<rom name="Medal of Honor - Allied Assault - Spearhead (Canada).cue" size="118" crc="eeda9e42" md5="244c408c964ec2d6fa2f7c319ad41193" sha1="dddc8eddb6f9b65633a424be3330c642b16ae395"/>
+		<rom name="Medal of Honor - Allied Assault - Spearhead (Canada).bin" size="787261440" crc="c86ea567" md5="dd3005a3099a73ea3abe1417f9893205" sha1="17842533f024d5a19518fe49369e5b024f525e12"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault - Spearhead (Europe)" id="10404">
 		<category>Add-Ons</category>
@@ -343945,6 +343958,13 @@
 		<rom name="Premier Manager Ninety Nine (Europe).cue" size="102" crc="4701459f" md5="fbb2adae7e600c2fe7bd5efc9cc6f5c8" sha1="45b8348fc400037c1ecbc0aa9ba295c209237504"/>
 		<rom name="Premier Manager Ninety Nine (Europe).bin" size="709607808" crc="84c51eb4" md5="87515bc4e6426b4ebfdb1000744bac01" sha1="94d60071aa66ed8c069e58c90902727f7beacf14"/>
 	</game>
+	<game name="Premiere (UK)" id="140819">
+		<category>Multimedia</category>
+		<serial>830-0179-50</serial>
+		<description>Première (UK)</description>
+		<rom name="Premiere (UK).cue" size="79" crc="9ad8fb7b" md5="5331a529479680daaf38e5de3e538db9" sha1="60e877a4a495e1027417298277b26fbd4604e8db"/>
+		<rom name="Premiere (UK).bin" size="633480624" crc="799d1cc7" md5="b34dc3d8ce51986fb1652954801e0e59" sha1="88b7a0d6ff21b356ac2fc86665a0a4cb44d378ab"/>
+	</game>
 	<game name="Premium Arcade Games (USA)" id="95631">
 		<category>Games</category>
 		<serial>663701.101.US</serial>
@@ -347820,6 +347840,12 @@
 		<description>ProTrain 3 (Germany)</description>
 		<rom name="ProTrain 3 (Germany).cue" size="86" crc="8f14ea75" md5="342eb51d6096ae02ae55b4bc26c7a95d" sha1="7d705479688a00dfe3a808cd3a1e4d97ec4ffcc2"/>
 		<rom name="ProTrain 3 (Germany).bin" size="616456848" crc="7da55d33" md5="9da305b631d7ba3df197949e7d08dc38" sha1="fb950ddd97a737b8d6a938eb932c723eacb26755"/>
+	</game>
+	<game name="ProTrain 31 - Marburg - Erndtebruck (Germany)" id="140821">
+		<category>Add-Ons</category>
+		<description>ProTrain 31: Marburg - Erndtebrück (Germany)</description>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).cue" size="111" crc="8f6bd522" md5="4028d8a787e8de5b569cbce04ba4fdcc" sha1="adfbfbabf09aabfa7ced15e6472b4781cd8655cb"/>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).bin" size="437620176" crc="adf6b755" md5="456e3ed6f6475d8aaee1e3397bd2afec" sha1="51ebe60b9a8fa846dd8ed28eeb68130c846a74b8"/>
 	</game>
 	<game name="ProTrain 4 - Hamburg - Berlin (Germany)" id="137859">
 		<category>Add-Ons</category>
@@ -410299,6 +410325,37 @@
 		<rom name="Sonic 3D Blast (China) (Alt) (Track 24).bin" size="3577392" crc="962abd43" md5="27a09eab87e239416ab737d856489bd4" sha1="cc5af4d172422b971224eb3a13666a5785c300eb"/>
 		<rom name="Sonic 3D Blast (China) (Alt) (Track 25).bin" size="32205936" crc="0dd5d668" md5="9ac575a29df29f4a1a080c14351b1670" sha1="5f8c40171b7d96b7041ae004fb8bb492d134bb60"/>
 	</game>
+	<game name="Sonic 3D Blast (Korea)" id="140814">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>Sonic 3D Blast (Korea)</description>
+		<rom name="Sonic 3D Blast (Korea).cue" size="2907" crc="95c2f32c" md5="fe032c0ac0e5e12fb5b71897d64e21ce" sha1="26612a0c3ff217be88725dae7346e6369a04d6a3"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 01).bin" size="106576176" crc="f8ba9186" md5="665b3519beb5e37b44b5eb45ed72afa8" sha1="a409dabdeaa26921c4b2d495e68064fd18e2a271"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 02).bin" size="9894864" crc="e080b590" md5="661bfdd90fb4c759054875f20debc578" sha1="be1844ab6295b88f7e9dc519d41d7e9840f00b56"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 03).bin" size="1942752" crc="149d1082" md5="76bf068c9be4ee0371127a45617c7547" sha1="67384ee589aced0420f32dd90fdbd849d83f61b3"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 04).bin" size="26605824" crc="396f8671" md5="d085b26b3474f9a101812449677fa13d" sha1="538b2dc457e0ccdb298cf205ef412b2278c8b196"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 05).bin" size="33680640" crc="c33317a5" md5="cdd0f62d82911d689162cb885a327354" sha1="6f3abd082d9d80fcb7ea5147a7aa10d8b8ba230a"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 06).bin" size="35014224" crc="a33f6086" md5="cd45ffafa9549b1dd0bc18984620d561" sha1="417e77ebf25c54a886475414d30d3e58bb09429c"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 07).bin" size="36314880" crc="cd8f6ccd" md5="f09f0ecf90ac110d6f952074b9ecae3a" sha1="9fc34cde07c2cc59c96079da1993038aa562b493"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 08).bin" size="33595968" crc="68c05222" md5="a2de1ec23d83d3330397cfd9794800c0" sha1="40854c0913d1e2d8f0c40ce1b459d3c77b48bd20"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 09).bin" size="29531712" crc="ff29f97f" md5="5367b91d017bd863d00b390e028a00c9" sha1="a9ac0cbfeb52080abc2e32f57415e49e0e60d8ac"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 10).bin" size="37476768" crc="9caf26ee" md5="df5670b2ad28cf9e743a35d03aa4a081" sha1="154b5e68afa7125e1a0e11e78bb0224356e8571d"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 11).bin" size="27245568" crc="f3c17e92" md5="59d02f827ba8c60d5e9c9c0388f147e8" sha1="08ed34d2c1b70632fd21b78f6dfe8e040daa3bcf"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 12).bin" size="33605376" crc="b9bec688" md5="6f8c743decd9c48eb65b7edf83ace8bd" sha1="d83dbfa5c62800de49ca7cf8509a25776a6b4a78"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 13).bin" size="30681840" crc="bea012a5" md5="73362778e567fa843f60a3d4032e982e" sha1="6b0e6a5b3a2de39dbbc799f3a56522ef942bc2db"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 14).bin" size="33047952" crc="aab60bac" md5="e10fc0c8ad18cd676f35cdf017001390" sha1="a649347af5295971d20326cf382331a6fd391b8d"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 15).bin" size="31046400" crc="3bb9bd4b" md5="f6fb0d4a10e2347cbb6e1d5a7e3a2585" sha1="017640ce7912a9491754bcc5490097b97524fd06"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 16).bin" size="29860992" crc="e481310a" md5="7a14fa7c4c699badba5b8e5a668060f6" sha1="ff9740829dd4256801ccddf7becf0592e4c29889"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 17).bin" size="30644208" crc="eb7349e4" md5="c0cfc2d9af1a69ad3c02d56b72734fe3" sha1="9720d87907d06e51e05212cc1aa6c18233fe5525"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 18).bin" size="29875104" crc="054ca5e2" md5="4697337dee3f6cfd7a1fb667942dc605" sha1="03a66d2b44dd97b9ee9a7dd0e3402c180b7f800b"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 19).bin" size="26194224" crc="6b805cd6" md5="c733709815556cb837fdb6aee1777ad7" sha1="caad9f43d79b7427feaf74879d655c75e40b2476"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 20).bin" size="30387840" crc="d761aa07" md5="25db2460378621f4fd80fb1d495f591b" sha1="99462fac2916a246968f5f633aac5c74b51a451e"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 21).bin" size="4880400" crc="3e122733" md5="d295cd437371ac9572c4d2fd1976025a" sha1="9fda0b446fc3eced1de72511144230883df31aa6"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 22).bin" size="4765152" crc="1fb65759" md5="cf52d8128bf6dae19c7ad6d6cf1c3c6c" sha1="37c07942a7d6c116a9d54bc0e4afb7868203555a"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 23).bin" size="1378272" crc="c88f37de" md5="1dbf5b7aa089835e8375f390231d3583" sha1="cf9cd94765b45e698fc64037e684e1a4688878d1"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 24).bin" size="3572688" crc="691dfcbb" md5="e02d3cb3da48ba5833a3dc1be6a8acf9" sha1="149067d97febf989661d81f2f62828d70559cdf7"/>
+		<rom name="Sonic 3D Blast (Korea) (Track 25).bin" size="32210640" crc="8c94cc0e" md5="0e409e65894b9706671da14be5918334" sha1="e39df291a78987e3779c6136d2f29ae15ee431a7"/>
+	</game>
 	<game name="Sonic 3D Blast (USA)" id="44472">
 		<category>Games</category>
 		<serial>85064</serial>
@@ -411313,13 +411370,12 @@
 		<rom name="Sonic P.R. Assets (Australia).cue" size="95" crc="70dab601" md5="8796d751a6845e5f785b805c5be8ba1b" sha1="2afeea5d17da430c7f3b515db188842eb130d190"/>
 		<rom name="Sonic P.R. Assets (Australia).bin" size="515570160" crc="f863b434" md5="300638d11e18c87845f704a4f4aa9af6" sha1="a9e23f509aae2ac81453e3efd44dbd79cb255c6a"/>
 	</game>
-	<game name="Sonic R (Australia) (En,Fr,De,Es,It) (2004)" id="67716">
+	<game name="Sonic R (Australia) (En,Fr,De,Es,It)" id="67716">
 		<category>Games</category>
 		<serial>THQ70415.101</serial>
-		<version>2004 Rerelease</version>
-		<description>Sonic R (Australia) (En,Fr,De,Es,It) (2004)</description>
-		<rom name="Sonic R (Australia) (En,Fr,De,Es,It) (2004).cue" size="109" crc="af9855cc" md5="57cf1d07931d116f69e27b204944ea4e" sha1="6b6d0ef9d5576c1c4c2e3775a2d339d1b1d4c3a0"/>
-		<rom name="Sonic R (Australia) (En,Fr,De,Es,It) (2004).bin" size="751386384" crc="8017c155" md5="0d5f8bd1f49cf3b5ea4476b6e5327b7f" sha1="5eaf269449adf4802eb6d5ea073fd0fb53102600"/>
+		<description>Sonic R (Australia) (En,Fr,De,Es,It)</description>
+		<rom name="Sonic R (Australia) (En,Fr,De,Es,It).cue" size="102" crc="52c357f3" md5="bbfb18a4ef21e77f7f550659d3708de9" sha1="60db2327a3dda257cdd198ae2111b04da5a81bea"/>
+		<rom name="Sonic R (Australia) (En,Fr,De,Es,It).bin" size="751386384" crc="8017c155" md5="0d5f8bd1f49cf3b5ea4476b6e5327b7f" sha1="5eaf269449adf4802eb6d5ea073fd0fb53102600"/>
 	</game>
 	<game name="Sonic R (China) (En,Fr,De,Es,It)" id="62359">
 		<category>Games</category>
@@ -411374,13 +411430,12 @@
 		<rom name="Sonic R (Europe) (Track 20).bin" size="1858080" crc="24f2a95d" md5="ebb60f3bc20f321d4047a3f4a03258f6" sha1="37be5e58dc62f0f9dde2cc7588458dc105b44e63"/>
 		<rom name="Sonic R (Europe) (Track 21).bin" size="900816" crc="8c823750" md5="3ce1dfabe3a7208bde92bdeedd3d1ed6" sha1="15c5efc48b2c56e39fa9cb2f5567d892147002d8"/>
 	</game>
-	<game name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)" id="47792">
+	<game name="Sonic R (Europe) (En,Fr,De,Es,It) (Rerelease) (2008-01-07)" id="47792">
 		<category>Games</category>
 		<serial>1946A2</serial>
-		<version>2004 Rerelease</version>
-		<description>Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)</description>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).cue" size="118" crc="f73d2953" md5="672b6e2af59aa6080129e2d132f2b0d8" sha1="368909fe55770e63c35b48d9e727e6d38b8a7cc6"/>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).bin" size="751386384" crc="d7b823d2" md5="60c64cec926460d177daf9c2f9b59b46" sha1="7077e2b8a821e3387412d396c51a3590a8c164f3"/>
+		<description>Sonic R (Europe) (En,Fr,De,Es,It) (Rerelease) (2008-01-07)</description>
+		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (Rerelease) (2008-01-07).cue" size="124" crc="8ba4b42c" md5="35aa2999cd0ad9fe214e3e4e6f50cf3e" sha1="6a7b78ebb789f214a37a299056f62ca10952a913"/>
+		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (Rerelease) (2008-01-07).bin" size="751386384" crc="d7b823d2" md5="60c64cec926460d177daf9c2f9b59b46" sha1="7077e2b8a821e3387412d396c51a3590a8c164f3"/>
 	</game>
 	<game name="Sonic R (Europe) (Xplosiv) (2001-01-17)" id="110693">
 		<category>Games</category>
@@ -411470,12 +411525,11 @@
 		<rom name="Sonic R (France) (En,Fr,De,Es,It) (Xplosiv) (Track 20).bin" size="2827104" crc="5e04b97f" md5="551bf8434569c86d26196938cecb9a94" sha1="babcfa8a23bb28f48e7c9d276bccddadc54410b7"/>
 		<rom name="Sonic R (France) (En,Fr,De,Es,It) (Xplosiv) (Track 21).bin" size="1945104" crc="12483ee6" md5="0efc37a8ecbbc14f8bca6aabd4c8b84a" sha1="d37d14239054df906275d3f615c1a6249176da90"/>
 	</game>
-	<game name="Sonic R (Germany) (En,Fr,De,Es,It) (2004)" id="56920">
+	<game name="Sonic R (Germany) (En,Fr,De,Es,It) (Rerelease) (2004-11-01)" id="56920">
 		<category>Games</category>
-		<version>2004 Rerelease</version>
-		<description>Sonic R (Germany) (En,Fr,De,Es,It) (2004)</description>
-		<rom name="Sonic R (Germany) (En,Fr,De,Es,It) (2004).cue" size="107" crc="f900150e" md5="31a13d57f469c5d37913bc96198ee72d" sha1="ab96e7a84461811b88019495c3b50095b210c295"/>
-		<rom name="Sonic R (Germany) (En,Fr,De,Es,It) (2004).bin" size="751388736" crc="1873f52d" md5="7b84f8fa5aaa45029d5227e63bbd775e" sha1="1ec7d61be1a17678d17fd9bf7585f033d062a1af"/>
+		<description>Sonic R (Germany) (En,Fr,De,Es,It) (Rerelease) (2004-11-01)</description>
+		<rom name="Sonic R (Germany) (En,Fr,De,Es,It) (Rerelease) (2004-11-01).cue" size="125" crc="2b0be739" md5="103bb9bf340c7e06f85a9448e526cd61" sha1="25daa40a627437aa2f92acd4de0e9d32770c15bc"/>
+		<rom name="Sonic R (Germany) (En,Fr,De,Es,It) (Rerelease) (2004-11-01).bin" size="751388736" crc="1873f52d" md5="7b84f8fa5aaa45029d5227e63bbd775e" sha1="1ec7d61be1a17678d17fd9bf7585f033d062a1af"/>
 	</game>
 	<game name="Sonic R (Germany) (Rerelease)" id="56097">
 		<category>Games</category>
@@ -411530,6 +411584,32 @@
 		<rom name="Sonic R (Japan) (Track 19).bin" size="2130912" crc="4fc32e09" md5="0babfe5e7625d88564296c9912e5c4de" sha1="af70fa2c0ed8dc04aeb9beeecee5b86e0bd79345"/>
 		<rom name="Sonic R (Japan) (Track 20).bin" size="2563680" crc="09f2e3ef" md5="ffa9c4839cc04da75b6fe476142f7054" sha1="df6c7c32a6e614748e14e591f67713c85bb9c405"/>
 		<rom name="Sonic R (Japan) (Track 21).bin" size="1604064" crc="0fd6e825" md5="dad734398af665d59e586335c1fca40d" sha1="06f4956ff9d11a1174144ceee8ce576ac65a0105"/>
+	</game>
+	<game name="Sonic R (Korea)" id="140813">
+		<category>Games</category>
+		<description>Sonic R (Korea)</description>
+		<rom name="Sonic R (Korea).cue" size="1901" crc="ba9f11f6" md5="4b875db4e7cdcda2d32fa2ffcc0f55ca" sha1="770af50ce92b9be81ebb592d4e79c990ded6a10a"/>
+		<rom name="Sonic R (Korea) (Track 01).bin" size="121160928" crc="5cfa6f26" md5="ad3ea3b5360fe012217f24b37f027187" sha1="51b23be5afa6c9dd342da689ac1e36ff97a68a11"/>
+		<rom name="Sonic R (Korea) (Track 02).bin" size="9756096" crc="29da24c7" md5="9c15f4e06045852334c219d41473fdd4" sha1="101deb7f59b4c4dea01a47148b27bcfe89fc7693"/>
+		<rom name="Sonic R (Korea) (Track 03).bin" size="3012912" crc="c70fc621" md5="c8e352a954e68d7354636b0d09f727d1" sha1="912c33c7f595642097250d8861e5b86b36b492e7"/>
+		<rom name="Sonic R (Korea) (Track 04).bin" size="3570336" crc="82b38baf" md5="b5f5d946368f01cfd96cd8f61148c221" sha1="44cf791167edaf1324f37b8f8c9108b29ec344ae"/>
+		<rom name="Sonic R (Korea) (Track 05).bin" size="11494224" crc="b68771a7" md5="2b964da5fbe9727920f99e4dae7958d5" sha1="b8bdd07047e914743b1f3c7684c4b10d5b809ed1"/>
+		<rom name="Sonic R (Korea) (Track 06).bin" size="55634208" crc="4dd5036d" md5="e972a2fb93b907f40a2f4e76f40777a3" sha1="8d62051da354370392ad6d219fdcee427f945acf"/>
+		<rom name="Sonic R (Korea) (Track 07).bin" size="51859248" crc="3416bcd2" md5="39c92664ad716a78eb5a9a7a136a9720" sha1="4c6ed3d4bd432a80e0edc6b89329016973f20273"/>
+		<rom name="Sonic R (Korea) (Track 08).bin" size="49490784" crc="dc25e5dd" md5="aa66a0c40bb1296de68c66c73a74d1aa" sha1="c90960b6e05a09536802d67a287ded519617512c"/>
+		<rom name="Sonic R (Korea) (Track 09).bin" size="50772624" crc="602f5250" md5="6ef232fc221b7dd9f9bb12efacc7b958" sha1="580f7b6460ea71f5c9ac840e52cd40891d8fe966"/>
+		<rom name="Sonic R (Korea) (Track 10).bin" size="53837280" crc="3ba6fe72" md5="5b21de477f861c4eea2b41eaa181c233" sha1="b3507789e023dd2f423ce79774a4848f416669d9"/>
+		<rom name="Sonic R (Korea) (Track 11).bin" size="44455152" crc="688dc663" md5="a02d8a79d49846056e96e9f83751aaf2" sha1="b37df431bdeaa2554760c97b1838f27962f709c2"/>
+		<rom name="Sonic R (Korea) (Track 12).bin" size="44283456" crc="0d27f942" md5="257f114507e6d04fa7bc9fdb48eecbf0" sha1="5cef406665043f57902cc5bab209c4209e1f7c6a"/>
+		<rom name="Sonic R (Korea) (Track 13).bin" size="30757104" crc="f620c3d3" md5="24371d145510a0b5652def877014f1eb" sha1="0fdb3e74bbcb3ad9d096a1234665734519f51250"/>
+		<rom name="Sonic R (Korea) (Track 14).bin" size="38638656" crc="60bfcbb9" md5="ad1b65a5552b60ea87be1b224df87703" sha1="fd9caf1164d148871f298134f501018c302b1f31"/>
+		<rom name="Sonic R (Korea) (Track 15).bin" size="38902080" crc="72c77d30" md5="8a3b7d280aeb37df344d167c050a2acb" sha1="fa701b9a451afb168c7b8e32460fe471fef1bb76"/>
+		<rom name="Sonic R (Korea) (Track 16).bin" size="37413264" crc="66d6ec21" md5="541f70644fd3978fc6a1c0cba383dc37" sha1="4af87f5349d45b35de7d19588c7d4017281d647f"/>
+		<rom name="Sonic R (Korea) (Track 17).bin" size="38829168" crc="5421fe62" md5="ba0279caf04789fcf661eaab8da4a630" sha1="48dee8609f05a5f5ea14a9e67a20152e0dd2776f"/>
+		<rom name="Sonic R (Korea) (Track 18).bin" size="43787184" crc="b6ef9c40" md5="3f17619dc5ddf357d35c975dd60e8b8f" sha1="f75dda1237c5e0f22b11f30b9cde92cea681ba32"/>
+		<rom name="Sonic R (Korea) (Track 19).bin" size="2483712" crc="e10d05ae" md5="02571ae445a6968d4933b7ccb3176a9a" sha1="ef21ce1ee7fadb297cabb1e12ca60fc003afb217"/>
+		<rom name="Sonic R (Korea) (Track 20).bin" size="2916480" crc="92aadcb1" md5="8053879023f67ba93e08658ef35198da" sha1="44841facbc5cd4687c146f4ee29a765754751545"/>
+		<rom name="Sonic R (Korea) (Track 21).bin" size="1251264" crc="56fdf520" md5="8904871a4b75b2c3b90812f59e3a67a9" sha1="87349e603ea61744fc6cbeb2513085cffad24216"/>
 	</game>
 	<game name="Sonic R (Scandinavia)" id="127394">
 		<category>Games</category>
@@ -465802,11 +465882,17 @@
 		<rom name="Typing Hyakuretsuken - Hokuto no Ken Gekiuchi 3 (Japan).cue" size="121" crc="aee488d5" md5="09a0d99b6ced0e6084c9c0d0da7c920b" sha1="de3e79dde05f143538723e27ae508b69d77b31e5"/>
 		<rom name="Typing Hyakuretsuken - Hokuto no Ken Gekiuchi 3 (Japan).bin" size="736688736" crc="cf35b878" md5="0d99dd82055343d14f0824f5b338bb1c" sha1="b80fe5a698f9afb6b962d2e6eb5d1923d2d78981"/>
 	</game>
-	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="107587">
+	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="140823">
 		<category>Games</category>
 		<description>Typing Ichinen Sensou: Zaku-da (Japan)</description>
 		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).cue" size="105" crc="10702ac2" md5="46280a0dff25499f0385547370ac3df7" sha1="3fb61176e8dc5e395590a76922f242b112531a21"/>
-		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="678723696" crc="c9f08f4e" md5="1dfb3278f0931794b468425b65545d64" sha1="03480a96558804c366f2869a690fa31734a4c034"/>
+		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="711628176" crc="bdc3e6f4" md5="15801729b9da6284404f2a67bf73cabb" sha1="7f025cda781c5e412b7a6ebe7b72ed8b56256357"/>
+	</game>
+	<game name="Typing Ichinen Sensou - Zaku-da (Japan) (Rerelease)" id="107587">
+		<category>Games</category>
+		<description>Typing Ichinen Sensou: Zaku-da (Japan) (Rerelease)</description>
+		<rom name="Typing Ichinen Sensou - Zaku-da (Japan) (Rerelease).cue" size="117" crc="61b0ff87" md5="0eecb47a9a14ee8f60f2284634c4c083" sha1="406bf2a380fb7121d619b0161abc3943fc2132a6"/>
+		<rom name="Typing Ichinen Sensou - Zaku-da (Japan) (Rerelease).bin" size="678723696" crc="c9f08f4e" md5="1dfb3278f0931794b468425b65545d64" sha1="03480a96558804c366f2869a690fa31734a4c034"/>
 	</game>
 	<game name="Typing Instructor Deluxe (USA)" id="79990">
 		<category>Educational</category>

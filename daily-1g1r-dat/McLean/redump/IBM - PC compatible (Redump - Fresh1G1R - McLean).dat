@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,784) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-06 07-33-39) (Retool)</description>
-		<version>2026-12-06 07-33-39</version>
-		<date>2026-12-06 10-20-06</date>
+		<description>IBM - PC compatible (13,783) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-07 04-43-38) (Retool)</description>
+		<version>2026-12-07 04-43-38</version>
+		<date>2026-12-07 11-28-09</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -59370,12 +59370,11 @@
 		<version>1.0.75.0</version>
 		<rom name="Medal of Honor (USA) (En,Fr).iso" size="7686324224" crc="5a45e0ad" md5="fdef600e8f286c558d54baf833794141" sha1="ce32de800ed238d93ee8862f8d4560d16508097a"/>
 	</game>
-	<game name="Medal of Honor - Airborne (USA)" id="13213">
+	<game name="Medal of Honor - Airborne (USA, Canada) (Alt)" id="89818">
 		<category>Games</category>
-		<description>Medal of Honor: Airborne (USA)</description>
-		<serial>1528407</serial>
-		<version>1.0.1030.0</version>
-		<rom name="Medal of Honor - Airborne (USA).iso" size="6845956096" crc="48d12c37" md5="f721c5d4698e8e8c26f84e114493cc4b" sha1="f4c7e090d859a095cd6e0ca5c6441ddba67409fd"/>
+		<description>Medal of Honor: Airborne (USA, Canada) (Alt)</description>
+		<serial>1682967</serial>
+		<rom name="Medal of Honor - Airborne (USA, Canada) (Alt).iso" size="6845956096" crc="46737327" md5="391761cb1fb9872e6bc6484366f0f8e4" sha1="5152aa84984ae1a94c6deb93f9ef7c9b94d548d4"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault (Australia) (Disc 3) (Manual CD)" id="14652">
 		<category>Games</category>
@@ -88341,14 +88340,6 @@
 		<description>Sonic Mega Collection Plus (World) (En,Fr,De,Es,It)</description>
 		<serial>1654A, SEGA-PC033, SEGA-PC033-UK</serial>
 		<rom name="Sonic Mega Collection Plus (World) (En,Fr,De,Es,It).iso" size="3462070272" crc="14877b47" md5="ba80a9d72c1c38f197cd55ac0b280482" sha1="3416e84e13d2c294e967af5ea0641528e319ffd8"/>
-	</game>
-	<game name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)" id="47792">
-		<category>Games</category>
-		<description>Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)</description>
-		<serial>1946A2</serial>
-		<version>2004 Rerelease</version>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).bin" size="751386384" crc="d7b823d2" md5="60c64cec926460d177daf9c2f9b59b46" sha1="7077e2b8a821e3387412d396c51a3590a8c164f3"/>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).cue" size="118" crc="f73d2953" md5="672b6e2af59aa6080129e2d132f2b0d8" sha1="368909fe55770e63c35b48d9e727e6d38b8a7cc6"/>
 	</game>
 	<game name="Sonic R (USA)" id="42151">
 		<category>Games</category>

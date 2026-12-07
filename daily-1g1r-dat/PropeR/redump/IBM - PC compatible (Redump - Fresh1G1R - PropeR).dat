@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,373) (-y) [-aAbBcdkmMpPuv] (2026-12-06 07-33-39) (Retool)</description>
-		<version>2026-12-06 07-33-39</version>
-		<date>2026-12-06 10-26-07</date>
+		<description>IBM - PC compatible (27,373) (-y) [-aAbBcdkmMpPuv] (2026-12-07 04-43-38) (Retool)</description>
+		<version>2026-12-07 04-43-38</version>
+		<date>2026-12-07 11-36-09</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -114992,12 +114992,11 @@
 		<version>1.0.75.0</version>
 		<rom name="Medal of Honor (USA) (En,Fr).iso" size="7686324224" crc="5a45e0ad" md5="fdef600e8f286c558d54baf833794141" sha1="ce32de800ed238d93ee8862f8d4560d16508097a"/>
 	</game>
-	<game name="Medal of Honor - Airborne (USA)" id="13213">
+	<game name="Medal of Honor - Airborne (USA, Canada) (Alt)" id="89818">
 		<category>Games</category>
-		<description>Medal of Honor: Airborne (USA)</description>
-		<serial>1528407</serial>
-		<version>1.0.1030.0</version>
-		<rom name="Medal of Honor - Airborne (USA).iso" size="6845956096" crc="48d12c37" md5="f721c5d4698e8e8c26f84e114493cc4b" sha1="f4c7e090d859a095cd6e0ca5c6441ddba67409fd"/>
+		<description>Medal of Honor: Airborne (USA, Canada) (Alt)</description>
+		<serial>1682967</serial>
+		<rom name="Medal of Honor - Airborne (USA, Canada) (Alt).iso" size="6845956096" crc="46737327" md5="391761cb1fb9872e6bc6484366f0f8e4" sha1="5152aa84984ae1a94c6deb93f9ef7c9b94d548d4"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault (Australia) (Disc 3) (Manual CD)" id="14652">
 		<category>Games</category>
@@ -115027,13 +115026,6 @@
 		<rom name="Medal of Honor - Allied Assault (Sweden) (Sv,No,Da,Fi) (Disc 3) (Documents Disc).bin" size="52586016" crc="d6d67496" md5="36a0287f44ac21142710fd6354b8cb11" sha1="ac90b89e6314cc6b9e3a218377c300ae6a215b05"/>
 		<rom name="Medal of Honor - Allied Assault (Sweden) (Sv,No,Da,Fi) (Disc 3) (Documents Disc).cue" size="146" crc="026e8291" md5="d2b0b10aac74348ad273a6fb285a8382" sha1="df9b11e081c2bff59a36d0ad13a7e0117ccaeab9"/>
 	</game>
-	<game name="Medal of Honor - Allied Assault (USA) (Bonus CD)" id="56327">
-		<category>Bonus Discs</category>
-		<description>Medal of Honor: Allied Assault (USA) (Bonus CD)</description>
-		<serial>1476207</serial>
-		<rom name="Medal of Honor - Allied Assault (USA) (Bonus CD).bin" size="615664224" crc="353e0fd6" md5="fd3ea76e006e8a22982b714eaa6a91df" sha1="544a8db1951d059e1bb84c8186fecdf4884cd532"/>
-		<rom name="Medal of Honor - Allied Assault (USA) (Bonus CD).cue" size="114" crc="9c8e5996" md5="cb7c5b6af7b67ab9f54acba7e7c2a26b" sha1="afe077dc51f99222331d0aed1470e1c8cd8ede7f"/>
-	</game>
 	<game name="Medal of Honor - Allied Assault (USA) (Bonus Disc)" id="35336">
 		<category>Bonus Discs</category>
 		<description>Medal of Honor: Allied Assault (USA) (Bonus Disc)</description>
@@ -115056,6 +115048,13 @@
 		<version>1.0</version>
 		<rom name="Medal of Honor - Allied Assault (USA) (Disc 2).bin" size="771016176" crc="52c1e289" md5="c3d7e2ae74b4a0657b1ba269593a5f6a" sha1="11e5cd240d8cea57b50689ff234233f44c8c1d5d"/>
 		<rom name="Medal of Honor - Allied Assault (USA) (Disc 2).cue" size="112" crc="0e13f33a" md5="6945e7504feead790f5c2528df89d1f7" sha1="55b1d19ca354d8f0e95a230e4089ea404e1cc3d3"/>
+	</game>
+	<game name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD)" id="56327">
+		<category>Bonus Discs</category>
+		<description>Medal of Honor: Allied Assault (USA, Canada) (Bonus CD)</description>
+		<serial>1476207, 1682947</serial>
+		<rom name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD).bin" size="615664224" crc="353e0fd6" md5="fd3ea76e006e8a22982b714eaa6a91df" sha1="544a8db1951d059e1bb84c8186fecdf4884cd532"/>
+		<rom name="Medal of Honor - Allied Assault (USA, Canada) (Bonus CD).cue" size="122" crc="5e55899c" md5="5f31b501f801f0407cad1fb177566bf3" sha1="ccb3ce455afb2b7aa14eff11f1a212d7fd73af18"/>
 	</game>
 	<game name="Medal of Honor - Allied Assault - Breakthrough (USA)" id="2991">
 		<category>Add-Ons</category>
@@ -146120,6 +146119,12 @@
 		<rom name="ProTrain 3 (Germany).bin" size="616456848" crc="7da55d33" md5="9da305b631d7ba3df197949e7d08dc38" sha1="fb950ddd97a737b8d6a938eb932c723eacb26755"/>
 		<rom name="ProTrain 3 (Germany).cue" size="86" crc="8f14ea75" md5="342eb51d6096ae02ae55b4bc26c7a95d" sha1="7d705479688a00dfe3a808cd3a1e4d97ec4ffcc2"/>
 	</game>
+	<game name="ProTrain 31 - Marburg - Erndtebruck (Germany)" id="140821">
+		<category>Add-Ons</category>
+		<description>ProTrain 31: Marburg - Erndtebrück (Germany)</description>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).bin" size="437620176" crc="adf6b755" md5="456e3ed6f6475d8aaee1e3397bd2afec" sha1="51ebe60b9a8fa846dd8ed28eeb68130c846a74b8"/>
+		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).cue" size="111" crc="8f6bd522" md5="4028d8a787e8de5b569cbce04ba4fdcc" sha1="adfbfbabf09aabfa7ced15e6472b4781cd8655cb"/>
+	</game>
 	<game name="ProTrain 4 - Hamburg - Berlin (Germany)" id="137859">
 		<category>Add-Ons</category>
 		<description>ProTrain 4: Hamburg - Berlin (Germany)</description>
@@ -175981,14 +175986,6 @@
 		<rom name="Sonic Mega Collection Plus - Plyta Dodatkowa (Poland).bin" size="38986752" crc="62e15f98" md5="183c27792281769b6e535545e4382665" sha1="bfafe5aea329de83b532a996edfbb93b7d06f20c"/>
 		<rom name="Sonic Mega Collection Plus - Plyta Dodatkowa (Poland).cue" size="119" crc="ef5afb86" md5="7da81eeb149e18019d14bdbbe459279c" sha1="9eef72bfd575b23718366093ebec4f4b33bdd124"/>
 	</game>
-	<game name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)" id="47792">
-		<category>Games</category>
-		<description>Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease)</description>
-		<serial>1946A2</serial>
-		<version>2004 Rerelease</version>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).bin" size="751386384" crc="d7b823d2" md5="60c64cec926460d177daf9c2f9b59b46" sha1="7077e2b8a821e3387412d396c51a3590a8c164f3"/>
-		<rom name="Sonic R (Europe) (En,Fr,De,Es,It) (2004) (Rerelease).cue" size="118" crc="f73d2953" md5="672b6e2af59aa6080129e2d132f2b0d8" sha1="368909fe55770e63c35b48d9e727e6d38b8a7cc6"/>
-	</game>
 	<game name="Sonic R (USA)" id="42151">
 		<category>Games</category>
 		<description>Sonic R (USA)</description>
@@ -197613,10 +197610,10 @@
 		<rom name="Typing Hyakuretsuken - Hokuto no Ken Gekiuchi 3 (Japan).bin" size="736688736" crc="cf35b878" md5="0d99dd82055343d14f0824f5b338bb1c" sha1="b80fe5a698f9afb6b962d2e6eb5d1923d2d78981"/>
 		<rom name="Typing Hyakuretsuken - Hokuto no Ken Gekiuchi 3 (Japan).cue" size="121" crc="aee488d5" md5="09a0d99b6ced0e6084c9c0d0da7c920b" sha1="de3e79dde05f143538723e27ae508b69d77b31e5"/>
 	</game>
-	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="107587">
+	<game name="Typing Ichinen Sensou - Zaku-da (Japan)" id="140823">
 		<category>Games</category>
 		<description>Typing Ichinen Sensou: Zaku-da (Japan)</description>
-		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="678723696" crc="c9f08f4e" md5="1dfb3278f0931794b468425b65545d64" sha1="03480a96558804c366f2869a690fa31734a4c034"/>
+		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).bin" size="711628176" crc="bdc3e6f4" md5="15801729b9da6284404f2a67bf73cabb" sha1="7f025cda781c5e412b7a6ebe7b72ed8b56256357"/>
 		<rom name="Typing Ichinen Sensou - Zaku-da (Japan).cue" size="105" crc="10702ac2" md5="46280a0dff25499f0385547370ac3df7" sha1="3fb61176e8dc5e395590a76922f242b112531a21"/>
 	</game>
 	<game name="Typing Instructor Deluxe (USA)" id="79990">
