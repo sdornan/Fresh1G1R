@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62617) (2026-12-07 04-43-38)</description>
-		<version>2026-12-07 04-43-38</version>
-		<date>2026-12-07 04-43-38</date>
+		<description>IBM - PC compatible - Datfile (62665) (2026-12-08 11-23-38)</description>
+		<version>2026-12-08 11-23-38</version>
+		<date>2026-12-08 11-23-38</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -8330,6 +8330,14 @@
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).cue" size="140" crc="69d75510" md5="7aa840bbf8b7bbc7e5f329f599c61110" sha1="55ee07ce7b0ee2cb477cf025632dcf63398e0337"/>
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).bin" size="812684208" crc="8f80f8cf" md5="3af5eb6e7f3f8e0f9ff745bd22c83cd7" sha1="bcb6ba5260ead529b1629f62a5b04cbfd5bbe987"/>
 	</game>
+	<game name="Advanced Civilization (USA)" id="140824">
+		<category>Games</category>
+		<serial>4083759</serial>
+		<version>1.00</version>
+		<description>Advanced Civilization (USA)</description>
+		<rom name="Advanced Civilization (USA).cue" size="116" crc="b517ad88" md5="0e342ed84d3c5b7a2d50ff85fc152841" sha1="b760980b7953d205fbd02e7e1cc966ab9e3e8c85"/>
+		<rom name="Advanced Civilization (USA).bin" size="66126480" crc="7825b98c" md5="c37bbd03d262f99a07ec74a14a376f7d" sha1="62a349c13877db509a33938325bfb4c755471b53"/>
+	</game>
 	<game name="Advanced Civilization - Bunmei no Akatsuki (Japan)" id="119016">
 		<category>Games</category>
 		<serial>GLA-00470</serial>
@@ -8632,6 +8640,11 @@
 		<serial>DVD569CD SNY 1.0</serial>
 		<description>Adventure Collection: Volume One (USA) (Disc 2)</description>
 		<rom name="Adventure Collection - Volume One (USA) (Disc 2).iso" size="2960621568" crc="ad89878e" md5="7bef1ad993e2622d3a9db4481973e0b0" sha1="7691fcce9d99e91888d5ecdc7995113a88f51f0c"/>
+	</game>
+	<game name="Adventure Collection 4 - Crime &amp; Mystery (Germany)" id="140878">
+		<category>Games</category>
+		<description>Adventure Collection 4: Crime &amp; Mystery (Germany)</description>
+		<rom name="Adventure Collection 4 - Crime &amp; Mystery (Germany).iso" size="8526036992" crc="94624666" md5="ace63803b20fcad1add46755dfcfa515" sha1="c4868c72dfd9c469bf7e5b16b6f5fb47b1525417"/>
 	</game>
 	<game name="Adventure Collection, The (USA)" id="79967">
 		<category>Games</category>
@@ -13001,6 +13014,11 @@
 		<description>AGON: A Rejtélyes Kódex (Hungary) (Rerelease)</description>
 		<rom name="AGON - A Rejtelyes Kodex (Hungary) (Rerelease).cue" size="112" crc="93143a4c" md5="6ca80564b4c1d33de7d1782d6044843f" sha1="d09b169a934807fc1f652b73505382a6a92a51d1"/>
 		<rom name="AGON - A Rejtelyes Kodex (Hungary) (Rerelease).bin" size="836333568" crc="4d9a3aff" md5="54a2c61cb206436109cbefd8be55022b" sha1="ffa9db5a08fc3817c61d1a0be23a1b098a61702c"/>
+	</game>
+	<game name="AGON - Collectors Edition (Germany)" id="140877">
+		<category>Games</category>
+		<description>AGON: Collectors Edition (Germany)</description>
+		<rom name="AGON - Collectors Edition (Germany).iso" size="1699250176" crc="3884c562" md5="6522f0644b1f6754bbf5d4feeeb68411" sha1="e8c1c21002adbeac43f1e252b3c7e87328b8b90d"/>
 	</game>
 	<game name="Agon - Poteryannyj mech (Russia)" id="128225">
 		<category>Games</category>
@@ -25206,6 +25224,14 @@
 		<rom name="Arcade Mania (Canada).cue" size="110" crc="9b4f13fc" md5="a5ea3eb1b726c600d7e131516b080635" sha1="4254bb3ccdf6f1babe92c338801d80ab088feffe"/>
 		<rom name="Arcade Mania (Canada).bin" size="27974688" crc="7e3b9a52" md5="772adeaf8a00101dbd5933aa8308f419" sha1="37b939bab3ff3f88dae8520c520cf795dcc641ea"/>
 	</game>
+	<game name="Arcade Master (USA)" id="140825">
+		<category>Games</category>
+		<serial>14-7203-10</serial>
+		<version>1.0</version>
+		<description>Arcade Master (USA)</description>
+		<rom name="Arcade Master (USA).cue" size="85" crc="b8b6ab13" md5="6e9bc0bd2c2a65aa8d39b202ee4d90eb" sha1="940568df953f2ef3824423ee3dbcf2eb49660076"/>
+		<rom name="Arcade Master (USA).bin" size="550763136" crc="80560de3" md5="537ccc63dd7266e08ef2432ea1c8d343" sha1="e608cb5f7cbb83b38133e4199100386a8ee7e346"/>
+	</game>
 	<game name="Arcade Pinball (USA)" id="123800">
 		<category>Games</category>
 		<serial>03035</serial>
@@ -34379,6 +34405,13 @@
 		<rom name="Baphomets Fluch (Germany) (Disc 2) (Sold Out Software).cue" size="120" crc="84734a92" md5="2f80becf2d863ac1388b93e5e957f7bd" sha1="d0d4ad5db339613970749be1a73969df0cea6b00"/>
 		<rom name="Baphomets Fluch (Germany) (Disc 2) (Sold Out Software).bin" size="680812272" crc="80fe52eb" md5="e6044081b5dc46a52e456d0a4ab23230" sha1="d2bb97a8ba1c342ca9449515ddfb4f3e2ca312b9"/>
 	</game>
+	<game name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)" id="140857">
+		<category>Games</category>
+		<serial>4005209093019</serial>
+		<version>1.0</version>
+		<description>Baphomets Fluch: Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)</description>
+		<rom name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM).iso" size="3281813504" crc="534269da" md5="e6d3d454711ff2a555970b9f6dafa712" sha1="f656585c2c3471caef3f3e6245ad951fde3fa791"/>
+	</game>
 	<game name="Baphomets Fluch - Der Schlafende Drache (Germany) (Disc 1)" id="67044">
 		<category>Games</category>
 		<serial>4005209043717</serial>
@@ -34887,6 +34920,13 @@
 		<description>Barbie e La Magia di Pegaso: CD Promozionale (Italy) (En,It)</description>
 		<rom name="Barbie e La Magia di Pegaso - CD Promozionale (Italy) (En,It).cue" size="127" crc="d2be9455" md5="977f6a179da512702b070af83b936367" sha1="ad1e7fd0fce2f4bf53924cff08efc8b54bd2eed0"/>
 		<rom name="Barbie e La Magia di Pegaso - CD Promozionale (Italy) (En,It).bin" size="311621184" crc="db377633" md5="08a72a7f0b04aa015acf7f83e76f3253" sha1="10f247ef8e12eca939e23e07e5aee10891153292"/>
+	</game>
+	<game name="Barbie en de Magie van Pegasus (Netherlands)" id="140851">
+		<category>Games</category>
+		<version>1.0c</version>
+		<description>Barbie en de Magie van Pegasus (Netherlands)</description>
+		<rom name="Barbie en de Magie van Pegasus (Netherlands).cue" size="110" crc="7c600c70" md5="7f9340c486a11f1c17f27c9f77c8207c" sha1="8c405df25f120aba04d25ea5c6f215117bd97750"/>
+		<rom name="Barbie en de Magie van Pegasus (Netherlands).bin" size="593710656" crc="5d071a8a" md5="6f62f3696f09d1a204f06b1e96ea0359" sha1="dee7a9319c63b1df2681d071d1c964d8a954b6d7"/>
 	</game>
 	<game name="Barbie Fashion Boutique (Italy)" id="103767">
 		<category>Games</category>
@@ -55390,6 +55430,13 @@
 		<description>Brothers in Arms: Road to Hill 30 (USA) (En,Fr,De,Es,It)</description>
 		<rom name="Brothers in Arms - Road to Hill 30 (USA) (En,Fr,De,Es,It).iso" size="3121250304" crc="940639cd" md5="b7e7e1bf23ff3125dda8a0f9412ebc2b" sha1="c41db37dda866aa23276ab52444f0e1c6d68d5ad"/>
 	</game>
+	<game name="Browning Duck Hunter (USA)" id="140826">
+		<category>Games</category>
+		<version>1.01a</version>
+		<description>Browning Duck Hunter (USA)</description>
+		<rom name="Browning Duck Hunter (USA).cue" size="115" crc="9a71d72b" md5="71980af03cc310baea4ba3ef0f4837e7" sha1="a924982e96e0682592e273a095a9ce0a062b51e4"/>
+		<rom name="Browning Duck Hunter (USA).bin" size="89244288" crc="aea98595" md5="428cfe002e2519af303a7d4c6d9bfc18" sha1="8ad3267a4caaed64ebde616e7ec2c9667d3105fc"/>
+	</game>
 	<game name="Browning, The - Elk Hunter (USA)" id="85837">
 		<category>Games</category>
 		<version>1.0</version>
@@ -63817,6 +63864,12 @@
 		<description>CD Review Mega Demo 120 Giochi (Italy)</description>
 		<rom name="CD Review Mega Demo 120 Giochi (Italy).cue" size="104" crc="70ea2a6b" md5="e70fde8ab2b30f6bca67efbba9c4f66c" sha1="d2662d1cec02c71f62cfed401013c0ea136133f0"/>
 		<rom name="CD Review Mega Demo 120 Giochi (Italy).bin" size="750257424" crc="84e44605" md5="3385359e811369249122dff7a7dd2a56" sha1="74faa5c319beed240a4c62c0071aaba70b9dc495"/>
+	</game>
+	<game name="CD Schoolhouse (USA)" id="140827">
+		<category>Educational</category>
+		<description>CD Schoolhouse (USA)</description>
+		<rom name="CD Schoolhouse (USA).cue" size="109" crc="42ece036" md5="81761ae817130b91abf88172c0279d3c" sha1="b29f54bd2672c28ab487dc271babffdea119b562"/>
+		<rom name="CD Schoolhouse (USA).bin" size="236538288" crc="5350fe8d" md5="3e8702254e6b2e919357c68d075c1c45" sha1="20ab69268345617e9bbd26325ccda19894f46268"/>
 	</game>
 	<game name="CD Total 2-2008 (Poland)" id="87905">
 		<category>Coverdiscs</category>
@@ -75831,6 +75884,12 @@
 		<description>Codename: Panzers: Phase Two (Europe)</description>
 		<rom name="Codename - Panzers - Phase Two (Europe).iso" size="4299161600" crc="cc668a98" md5="e6d3a3fbea5a56fd1d3372a9b5a6ed19" sha1="784459b18282d14bccd0effc69a77e197cb54d04"/>
 	</game>
+	<game name="Codename - Panzers - Phase Two (Germany)" id="140872">
+		<category>Games</category>
+		<version>1.06</version>
+		<description>Codename: Panzers: Phase Two (Germany)</description>
+		<rom name="Codename - Panzers - Phase Two (Germany).iso" size="3119218688" crc="3267ca17" md5="58ec87bbce07eba20af21ae7360e1366" sha1="1f5ed5a5b240166c5451846c0c6017eee0d40b62"/>
+	</game>
 	<game name="Codename - Panzers - Phase Two (Germany) (En,De)" id="10349">
 		<category>Games</category>
 		<version>1.03</version>
@@ -80173,17 +80232,38 @@
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 1).cue" size="113" crc="fd0ce8fb" md5="5cac5f015beb438300bbe555ee1b5b6f" sha1="afd37b2daae2f304bf16af5ac8f3ef71a4e94f90"/>
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 1).bin" size="783627600" crc="52ed39f6" md5="b2ada6a9a5c9e083ab78dea474007bf3" sha1="b157c41e84e756509231bee178448c1f55f9627f"/>
 	</game>
+	<game name="Commandos 2 - Men of Courage (Germany) (Disc 1) (Rerelease)" id="140865">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Commandos 2: Men of Courage (Germany) (Disc 1) (Rerelease)</description>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 1) (Rerelease).cue" size="125" crc="36f96509" md5="ac7ce5466845918f6ada53ee5df0e8fc" sha1="ba4d99c03a14a5edee3ef4ece2654db1860cb4fe"/>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 1) (Rerelease).bin" size="783627600" crc="b3834039" md5="24047b6d3fc8a7174c5023411862b924" sha1="6e2b7d97e914553c531162b2c85d3fc871ec254f"/>
+	</game>
 	<game name="Commandos 2 - Men of Courage (Germany) (Disc 2)" id="43963">
 		<category>Games</category>
 		<description>Commandos 2: Men of Courage (Germany) (Disc 2)</description>
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 2).cue" size="113" crc="fc51ce2a" md5="97621eec5960ab0a85a498d64dc5da9d" sha1="738c8742d4571396c9de565256832f5f726cd82b"/>
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 2).bin" size="456951264" crc="6e39bbcc" md5="de5287b27996489e3b3456a7278001c7" sha1="072ce53d254c269df05608e40370de5c85cc937f"/>
 	</game>
+	<game name="Commandos 2 - Men of Courage (Germany) (Disc 2) (Rerelease)" id="140866">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Commandos 2: Men of Courage (Germany) (Disc 2) (Rerelease)</description>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 2) (Rerelease).cue" size="125" crc="c45840a5" md5="dbcf6f6dbcfc77fb39cfe40538149964" sha1="ad24aa528f8eefd1370a56660147f2b8c52e779f"/>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 2) (Rerelease).bin" size="456951264" crc="1bf6f61f" md5="e4c19bf6b47e85e3a60d42c6715946b6" sha1="273bbdc693228730bdce186130010fd27c35d8bf"/>
+	</game>
 	<game name="Commandos 2 - Men of Courage (Germany) (Disc 3)" id="43964">
 		<category>Games</category>
 		<description>Commandos 2: Men of Courage (Germany) (Disc 3)</description>
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 3).cue" size="113" crc="4a4a2e5a" md5="035bdd84207b11ff838300cb27519817" sha1="4f50a9be379ca67e1cefdf7bf1c23121637148a8"/>
 		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 3).bin" size="718119696" crc="bd70d8ac" md5="becba843239c79e9f16e778ded988e7e" sha1="77955e104906d141c8dc1eda1323affb7c38a55a"/>
+	</game>
+	<game name="Commandos 2 - Men of Courage (Germany) (Disc 3) (Rerelease)" id="140867">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Commandos 2: Men of Courage (Germany) (Disc 3) (Rerelease)</description>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 3) (Rerelease).cue" size="125" crc="2317a1fe" md5="168ea65cffeca9a961e882369f130679" sha1="2ff7623fea86a87230cbe28362b8ebc6ea8a8e62"/>
+		<rom name="Commandos 2 - Men of Courage (Germany) (Disc 3) (Rerelease).bin" size="703958304" crc="4f7057fd" md5="f2e8906654857abe26bb1157e8632fcc" sha1="daabdcf3c0c1b460fc5855b33194356e1c700f4f"/>
 	</game>
 	<game name="Commandos 2 - Men of Courage (Italy) (Disc 1) (Covermount)" id="77362">
 		<category>Games</category>
@@ -93526,6 +93606,14 @@
 		<description>Cuban Missile Crisis (Europe) (Rerelease)</description>
 		<rom name="Cuban Missile Crisis (Europe) (Rerelease).iso" size="1379270656" crc="bb08df08" md5="b96a4532f3d0e76bbda7009fbd2d8d1f" sha1="8226741b5029a4822052cb04aeaa6a398b6acc30"/>
 	</game>
+	<game name="Cube Hopper (USA)" id="140828">
+		<category>Games</category>
+		<serial>11-0206-10 Version 1.1</serial>
+		<version>1.0</version>
+		<description>Cube Hopper (USA)</description>
+		<rom name="Cube Hopper (USA).cue" size="83" crc="067e114d" md5="3cb2d763a924c4767fdff67d38329c02" sha1="8f416d2cd82f21bcd9f3fd7bdfc51bb6d1c9d877"/>
+		<rom name="Cube Hopper (USA).bin" size="18300912" crc="2453b86f" md5="08da6229aa50cd280a6ecbc677bf8f39" sha1="d0dbd7ced5e257d26aa16380a473bab0c0dff5c4"/>
+	</game>
 	<game name="Cubis Gold 2 (USA)" id="82907">
 		<category>Games</category>
 		<version>1.03</version>
@@ -93593,6 +93681,12 @@
 		<description>Cult Akazukin Chacha (Japan)</description>
 		<rom name="Cult Akazukin Chacha (Japan).cue" size="94" crc="06ee25fb" md5="5617e7910900d05bdc33f9c3c2d8f9f9" sha1="26c1547f0cc13cfb8be4a2fb8b516003071d6742"/>
 		<rom name="Cult Akazukin Chacha (Japan).bin" size="552480096" crc="088994f9" md5="a25c631efd5e3ff8f926233a19df5aa1" sha1="f5f44759598663bff98da8fba14b11bbfa42b0fb"/>
+	</game>
+	<game name="Cultic (USA) (En,Fr,De,Es,Pt)" id="140854">
+		<category>Games</category>
+		<version>2.1</version>
+		<description>Cultic (USA) (En,Fr,De,Es,Pt)</description>
+		<rom name="Cultic (USA) (En,Fr,De,Es,Pt).iso" size="1660766208" crc="8494dbc7" md5="bf415242faf8c6f2ca9e10578fafe581" sha1="59c93d8329cc8adbae33ab15a4d446665d0c543c"/>
 	</game>
 	<game name="Cultures (Europe)" id="81653">
 		<category>Games</category>
@@ -99998,6 +100092,53 @@
 		<rom name="Dark Sun - Wake of the Ravager (USA) (Track 40).bin" size="6009360" crc="819e72b2" md5="47c3d952f86a6b97ec32769925046622" sha1="78417c334dcebb33b095562e606527ae1d6518d6"/>
 		<rom name="Dark Sun - Wake of the Ravager (USA) (Track 41).bin" size="28367472" crc="a315475b" md5="27347fc26a09478bd2572e0cf629ad2b" sha1="956d17f4eadba79e3372af37d44d5a765ca15208"/>
 	</game>
+	<game name="Dark Sun - Wake of the Ravager (USA) (Rerelease)" id="140829">
+		<category>Games</category>
+		<version>1.1</version>
+		<description>Dark Sun: Wake of the Ravager (USA) (Rerelease)</description>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease).cue" size="4971" crc="f29b5757" md5="0f2754b3c6ba97526e9a9490f6b74989" sha1="a54b940dfd1015b73d0742bc90b77c9441807c99"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 01).bin" size="128684976" crc="7eda5a99" md5="5e8a4cf71c6015d08ed558dfdafce27d" sha1="a191827c0632f5132955a09f37725c2e735689c9"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 02).bin" size="20786976" crc="b991f332" md5="5f725c2b33d4e80de03ba0e2126710a6" sha1="64c9f1be92a640878cc3e5c69559e8ae265b09ac"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 03).bin" size="21076272" crc="e48ed04f" md5="44911232bf8417f42aa9f793befc271e" sha1="2ed4ee07109d51007f5d0c168c37b22ae9cc0053"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 04).bin" size="18663120" crc="9ea89aab" md5="907a5bdfbaf6d9c3239543c1e2c2d6b9" sha1="afd4706584fbe57a840a652a775f17d38a207845"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 05).bin" size="29200080" crc="9a9f9a27" md5="4c2ebcbde27c53e00019993157750de0" sha1="b9c02ff4c45764dced0ddd793f77d2136e374b93"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 06).bin" size="30959376" crc="1061b55c" md5="6d94a4c241dff94b34ee22bbe60671f9" sha1="efbd90ea7f58842bea2ab8845412f64f74cc8587"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 07).bin" size="26925696" crc="af87b68e" md5="44b1fd72812e1eed2d44517557f1876b" sha1="faf0ed5de2c7c4707dc79af21b3e3acfb6e7e352"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 08).bin" size="21104496" crc="ffad5146" md5="963cb1bbbed27d236b2f431cbfbef03b" sha1="ce1d18eb5d196f299b57800d21a62f9195b80d9b"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 09).bin" size="23188368" crc="e260cfe9" md5="b3c3bbd0d17b30303de78314805c4447" sha1="4e6b30969fd6573c6e1d7d1567fe5b7539ae2928"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 10).bin" size="20568240" crc="73fb5f59" md5="96b38a72b85ba60670347ee46f87aace" sha1="ed0a824aba33449b193a7daf28c68966eb26e2f1"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 11).bin" size="18679584" crc="1f4afc13" md5="fd79833917d1b36c8dc028d14048c09e" sha1="97fb6d89c1d95c3311c3c8301478ace3d1df40d0"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 12).bin" size="19159392" crc="c4107b45" md5="e297c6309f11a23c18ad45c7d4a681de" sha1="e5ec54f51507592bdf8a6d78e926fe681c9511c3"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 13).bin" size="18246816" crc="85257660" md5="14f51d20c3c85a89b52c63a072054fc7" sha1="53bf9ee6ecc01d80922a3835ea5750fb16cca1e1"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 14).bin" size="16682736" crc="da433018" md5="48e9b73328ecc44e2903842c7a8ced51" sha1="b6b3e9f3b9f7c4891b7b4c0bef7c6a1d011b1f0c"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 15).bin" size="16647456" crc="f54e8a65" md5="e18377e9434337114b75843d88e5864f" sha1="f156e8019d4fe7fc858f8f2630c1c894f425cf3f"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 16).bin" size="17289552" crc="7b42b561" md5="570e1e304110043f318f469d357a6979" sha1="1c630915b31c2af67c5d4759298abec19cf45966"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 17).bin" size="18728976" crc="5d56ace9" md5="d388d4f9b6d1effb57113c44b51f439c" sha1="d3f55fb0c4b9b3d964b58424d955670695fa1532"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 18).bin" size="13905024" crc="3581b758" md5="9a8ad95ca029c0fde0be84eda2980ef9" sha1="94271de9cad374194c4053ab9685490a6a16fb82"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 19).bin" size="20925744" crc="1f62aec6" md5="e63eff42bf778d72f41f1b45477ae275" sha1="677e01ccdfccaf0bce79967d202973d961461b41"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 20).bin" size="20123712" crc="f3ba0d40" md5="f268b09911efe40b674069f96bab1c7d" sha1="079c9927856a1db0e7b2e31a1e3d2c6b7936e32d"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 21).bin" size="19211136" crc="bca2b413" md5="97424bd49322b0040d8dfa9517e21157" sha1="9e46bb448bfc63f7602af37f193100c6e3e03380"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 22).bin" size="10588704" crc="d5f39499" md5="741f665f934511fbffb28b2ffafe14db" sha1="3db000dcdb87781144235e8aa171bc92dba5326d"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 23).bin" size="10586352" crc="4d772f26" md5="f6d1be4d1ca31c725b97215d49193edc" sha1="fa05aa808b25245f97eea03db6c3c076f176e23e"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 24).bin" size="10586352" crc="c9dd01c4" md5="549a0a1d9df4610b157e96923874fa84" sha1="71c5a104af94d45d22c21ba840e93eda784e710a"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 25).bin" size="10586352" crc="65bd21af" md5="cba4cf89300a52f473d054aca46ba18d" sha1="23da306abe4c25a3e69b4efe65a151ff94fbb01a"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 26).bin" size="10584000" crc="8d3f6c0d" md5="95e47587ec2fc073ee14efa8e8e0265e" sha1="13d57b60d42c6f60f692bc3616a9740c4f9e3579"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 27).bin" size="10588704" crc="7bc922ed" md5="8e95784cc0c1920ad53273dd708abc58" sha1="68ced3cc9a0ee0a51f08173321364bd0b0d78439"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 28).bin" size="10586352" crc="2acb01f0" md5="ed35157a9489763dcd57e0f9dbc91a8d" sha1="f905d45bd895187f86ad0ca5709788f6abb3d009"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 29).bin" size="10586352" crc="1c135af9" md5="fd37e39b00c235adf3b6daf07cbdc749" sha1="94f835872eb5cbab5332ef4b417b18258d5388f9"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 30).bin" size="10586352" crc="ae145bfc" md5="28fbe39cde15616c32f1899daa3482d0" sha1="ca3a2e6903a0e4bbefe44b3c61592a913c76a084"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 31).bin" size="11616528" crc="84120794" md5="b69b780ab6f8a9b8ac6c4b1216e55a82" sha1="f7996041c6dc672c6f16b6fc1af429dc68e137eb"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 32).bin" size="11562432" crc="f7c57574" md5="61594c6c3f47e48130e9e86d5f774d32" sha1="2cfb1830b7c784e5b4df8ec36230eeae7ad88d57"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 33).bin" size="10584000" crc="44e1b9b7" md5="f8a26e0a92562e968e315cd17be4bede" sha1="3fdcca205a6d612ef8e6ae59091e64780e58c9d1"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 34).bin" size="10586352" crc="a1924396" md5="b2e070ff90d5b2663356b0c38209468a" sha1="ec2ca8944ffeb65d8c4575ce336497e039f7a4ad"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 35).bin" size="10586352" crc="c9791e04" md5="d111e0ffff211c109d3aa9386e28364b" sha1="2d076961a35feb74da1c46ace5c7c581d3ed7f3b"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 36).bin" size="10586352" crc="8a2d3866" md5="22bcf8b9c6c1c4c7a6117af272aa6e9f" sha1="078a9d11b39e27afa07f3c3ed6e99425f71447f6"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 37).bin" size="22640352" crc="6cbcd531" md5="b0a8938a0af31c0e8e8b91ddad9f0128" sha1="b5bbadd86ca551d10732b73914bf354d78c18439"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 38).bin" size="6900768" crc="a405247f" md5="5aba7a3709532ccf1b3b671a979ecddd" sha1="9a6f3e259f6bc1f5fd713427f52bdf76b4d06a8e"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 39).bin" size="11792928" crc="ebc51d05" md5="884c6878d408d8ea0108972b6a6e85b3" sha1="5118f5527f08e28897254580b46a94ed78d0ec83"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 40).bin" size="6009360" crc="26387a4c" md5="ee6a86f0953e2d471177dd998e1ffeea" sha1="a1359d21e9fac087f7fd56c87458f983cc57c4f0"/>
+		<rom name="Dark Sun - Wake of the Ravager (USA) (Rerelease) (Track 41).bin" size="28720272" crc="c1fdbd14" md5="e103205d4f94c8f8f0352552944da3ea" sha1="afbb8f7738165b00758f97fab469b49d5984ef37"/>
+	</game>
 	<game name="Dark Tales - Edgar Allan Poe's Murders in the Rue Morgue (USA) (Collector's Edition)" id="83059">
 		<category>Games</category>
 		<serial>35805101US</serial>
@@ -100281,6 +100422,20 @@
 		<version>1.02</version>
 		<description>Darkness Within: In Pursuit of Loath Nolder (Europe) (En,Fr,De,Pl,Ru)</description>
 		<rom name="Darkness Within - In Pursuit of Loath Nolder (Europe) (En,Fr,De,Pl,Ru).iso" size="1262059520" crc="2578bf0b" md5="ebec8d9b26352d6fbd30edb23111ca12" sha1="20c79730c91ee8b181619422cde28782102fdf72"/>
+	</game>
+	<game name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1)" id="140862">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Darkness Within: In Pursuit of Loath Nolder (Germany) (Disc 1)</description>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1).cue" size="129" crc="8717f56f" md5="584cfbecce97570a390b8170e55467eb" sha1="cb14be3bb7bb839eb2433bd53daef64c77c8c0bd"/>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1).bin" size="783549984" crc="ec793c4a" md5="d836eb8674a10bec1c09d35ac002a8d5" sha1="008ae7d46d93800e47ada9ed7615d48cdfca5b5d"/>
+	</game>
+	<game name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2)" id="140863">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Darkness Within: In Pursuit of Loath Nolder (Germany) (Disc 2)</description>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2).cue" size="129" crc="864ad3be" md5="66a4fe492d1384365237ac0072280315" sha1="42ad927fa7541b9d9c21035f62739700f5df9193"/>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2).bin" size="592755744" crc="9117be40" md5="0da9aa2641a54efec94ce42dd3402cf5" sha1="ac515c915bcc7b6846ec16c981610299b0cdc253"/>
 	</game>
 	<game name="Darkness Within - In Pursuit of Loath Nolder (Russia)" id="105769">
 		<category>Games</category>
@@ -108493,6 +108648,13 @@
 		<rom name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21).cue" size="138" crc="51b03d37" md5="aa4f4694ccce817a9d8603963b0ab1cd" sha1="9172ed524ec97b1ee7d19f8dca92f33f85a59f9c"/>
 		<rom name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21).bin" size="637533120" crc="7c734ab1" md5="147c61d21e4dbd9f739a46290ea506c8" sha1="2ca4afe23a3abf3505b7a64a7080ff591d14ddf5"/>
 	</game>
+	<game name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21) (Alt)" id="140849">
+		<category>Games</category>
+		<serial>S0020828</serial>
+		<description>Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21) (Alt)</description>
+		<rom name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21) (Alt).cue" size="144" crc="1f86652b" md5="2954880279cb18b94ee59522c316da4c" sha1="41ae51cece88703f866fefb21f4c87907c390243"/>
+		<rom name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-08-21) (Alt).bin" size="637533120" crc="87a9d0e8" md5="92ff0a097bd9b6495815682ed66d9811" sha1="342e9c3aabfb848950b2acb85fa7b0ab75444ee6"/>
+	</game>
 	<game name="Diablo II (Germany) (Disc 1) (Installations-CD) (Rerelease) (2004-11-05)" id="85043">
 		<category>Games</category>
 		<serial>S0020828</serial>
@@ -109006,6 +109168,13 @@
 		<description>Diablo II: Lord of Destruction (Expansion Set) (Germany) (Rerelease)</description>
 		<rom name="Diablo II - Lord of Destruction (Expansion Set) (Germany) (Rerelease).cue" size="135" crc="b4ae7aa0" md5="b0c966888b3446b659bfec2291c90fe9" sha1="b78400911da1771f71a2865b133056235c2644e3"/>
 		<rom name="Diablo II - Lord of Destruction (Expansion Set) (Germany) (Rerelease).bin" size="649518912" crc="d8c702d2" md5="7d02d1c1b2db10a3244cfb689997c10d" sha1="f7de498777956d6cdbb8b11c83850dc1e9d68aac"/>
+	</game>
+	<game name="Diablo II - Lord of Destruction (Expansion Set) (Germany) (Rerelease) (Alt)" id="140850">
+		<category>Add-Ons</category>
+		<serial>S0027705</serial>
+		<description>Diablo II: Lord of Destruction (Expansion Set) (Germany) (Rerelease) (Alt)</description>
+		<rom name="Diablo II - Lord of Destruction (Expansion Set) (Germany) (Rerelease) (Alt).cue" size="141" crc="ead9f56e" md5="778b2e5948ddf72098c94838910d117c" sha1="c5948cdafdbb4c60c297eae940d31d21d9545342"/>
+		<rom name="Diablo II - Lord of Destruction (Expansion Set) (Germany) (Rerelease) (Alt).bin" size="649518912" crc="f2e8a43a" md5="ca47066d860f7fc2084cb6682764934a" sha1="3971e0461a9f60e0b698c4e4f7ce56b6b2820a20"/>
 	</game>
 	<game name="Diablo II - Lord of Destruction (Expansion Set) (Italy)" id="53139">
 		<category>Add-Ons</category>
@@ -109968,6 +110137,13 @@
 		<description>Die Hard Trilogy 2: Viva Las Vegas (USA)</description>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).cue" size="107" crc="f5657919" md5="2c570792cea744cd5dd29e02f2d5ffed" sha1="e1183deaf929773721d4d2092df5f707a97958f2"/>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).bin" size="788886672" crc="638cfd63" md5="457face1b3a9650bd0b6c193bb199ec5" sha1="7046633549d6dd3435c5fbff7dce11d18088b44b"/>
+	</game>
+	<game name="Die Unglaublichen - Bei Anruf Gefahr! (Germany)" id="140861">
+		<category>Games</category>
+		<version>1.0.0.1</version>
+		<description>Die Unglaublichen: Bei Anruf Gefahr! (Germany)</description>
+		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).cue" size="113" crc="13a144ec" md5="0ad166d54ade7a70bda72aeef67f2958" sha1="599df153b38811b080bdfc721ab3565cb9733e31"/>
+		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).bin" size="605647056" crc="248c0698" md5="6bbc7b8e4fce62a4b2d000b9743bc386" sha1="2edc1caf5d0d21246b7efeba1cc342ff11570d0b"/>
 	</game>
 	<game name="Dies Irae - Amantes Amentes (USA)" id="136455">
 		<category>Games</category>
@@ -147432,6 +147608,13 @@
 		<description>FIFA 08 (Korea) (En,Ko)</description>
 		<rom name="FIFA 08 (Korea) (En,Ko).iso" size="2861406208" crc="1cfc592e" md5="82268ab1b45650522c50b23d1b13bb1a" sha1="0d37939346c858ffedd527cc4f0e5fcd601a95d6"/>
 	</game>
+	<game name="FIFA 08 (Portugal) (Es,Pt)" id="140852">
+		<category>Games</category>
+		<serial>EAY07705825D, 104209</serial>
+		<version>1.0.1.1</version>
+		<description>FIFA 08 (Portugal) (Es,Pt)</description>
+		<rom name="FIFA 08 (Portugal) (Es,Pt).iso" size="2952331264" crc="283a3e07" md5="ac23a01e1540bfca50d57a53b993ea21" sha1="ced2f0a54dcb6d94b5262779b276a61154b7858b"/>
+	</game>
 	<game name="FIFA 08 (Russia) (En,Pl,Ru,Cs,Hu)" id="118376">
 		<category>Games</category>
 		<serial>EAP07705825D</serial>
@@ -160730,6 +160913,14 @@
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease).cue" size="154" crc="8dbcd390" md5="04d793719eb3796ce01f063c1a5ae150" sha1="093f940765226c62847289d95707f541dd3f4af6"/>
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease).bin" size="822452064" crc="78706b14" md5="77e6dd1ca2aa3930b37693cff355b51b" sha1="6cc503ed4150aa6c80ad822235db2eeabddb7612"/>
 	</game>
+	<game name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease) (2005-04-11)" id="140868">
+		<category>Games</category>
+		<serial>DCG 903059</serial>
+		<version>1.0</version>
+		<description>Gabriel Knight 3: Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease) (2005-04-11)</description>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease) (2005-04-11).cue" size="167" crc="3ac411e0" md5="dd3a19ea4d2a0c4c8c7103513047ee76" sha1="217ea6c421e2b0f80fa5bb74cca1310ec8b03a2c"/>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rerelease) (2005-04-11).bin" size="822129840" crc="64f6e00d" md5="5dc34fd50e19bc36a9b7435bef4affc7" sha1="ff99100f7f4aa04a684a5568886d1b4ef72d7e5d"/>
+	</game>
 	<game name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 1) (Rev 1)" id="100664">
 		<category>Games</category>
 		<serial>S0023162</serial>
@@ -160753,6 +160944,14 @@
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease).cue" size="154" crc="7f1df63c" md5="fe45367fdf08278f215c357bcf93a885" sha1="1b5b412d55e52deac8018682ded2b9938b52acc2"/>
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease).bin" size="658331856" crc="11bc578a" md5="e9259ac2a373c876aef77a322211b341" sha1="680bec95c235ec9c5f5c098dce461e469df78c3b"/>
 	</game>
+	<game name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease) (2005-04-12)" id="140869">
+		<category>Games</category>
+		<serial>DCG 903059</serial>
+		<version>1.0</version>
+		<description>Gabriel Knight 3: Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease) (2005-04-12)</description>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease) (2005-04-12).cue" size="167" crc="16ef75ec" md5="78b7a790d04d9f79ba522ea415359986" sha1="50d70406169c77dcdee16db2d785c6421b1915bc"/>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 2) (Rerelease) (2005-04-12).bin" size="650069280" crc="4724b88f" md5="0d262f425232c4088e70b6065d320e2b" sha1="b9324d42dd3cbd4a068b6a744be7395d8fa18c82"/>
+	</game>
 	<game name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3)" id="50191">
 		<category>Games</category>
 		<serial>S0015902, S0024877</serial>
@@ -160767,6 +160966,14 @@
 		<description>Gabriel Knight 3: Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Alt)</description>
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Alt).cue" size="148" crc="5f26a7c4" md5="33c24b2a1cac413d34e51e7e5ca983ab" sha1="8e14e0a9550c3d6ccd6544e1f77d4c75bc30590c"/>
 		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Alt).bin" size="718209072" crc="215f3d21" md5="3b6770d7d5704fb18579ad12642d735e" sha1="1477c86628cf442f1d2a356ae18bb74cea3f8f01"/>
+	</game>
+	<game name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Rerelease) (2005-04-12)" id="140870">
+		<category>Games</category>
+		<serial>DCG 903059</serial>
+		<version>1.0</version>
+		<description>Gabriel Knight 3: Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Rerelease) (2005-04-12)</description>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Rerelease) (2005-04-12).cue" size="167" crc="bb124998" md5="54d0cca15e02715494ec37826bce34f0" sha1="0d02f365062379031ebf060c99505f8bfbd4ae85"/>
+		<rom name="Gabriel Knight 3 - Blut der Heiligen, Blut der Verdammten (Germany) (Disc 3) (Rerelease) (2005-04-12).bin" size="717872736" crc="affefe19" md5="740a60d4cd15be55fd1921198b62ac61" sha1="fe5d915ea218bd0154ee71b9579ffef01e0a0276"/>
 	</game>
 	<game name="Gabriel Knight 3 - Enigme en Pays Cathare (Canada) (Disc 1)" id="83495">
 		<category>Games</category>
@@ -179168,6 +179375,13 @@
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).cue" size="112" crc="7e432d4e" md5="3fa6798f4e496b7fda309d7db175200f" sha1="c35f50af4e0709905c1747848b4dae70f5442bca"/>
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).bin" size="23496480" crc="a57874a0" md5="962c26d8cdf8d02526de2f3771dcc9c3" sha1="4cc10ab385ad34bec0e334e9ad8db3068ea38aac"/>
 	</game>
+	<game name="Grand Slam Bridge II (USA)" id="140830">
+		<category>Games</category>
+		<serial>7599</serial>
+		<description>Grand Slam Bridge II (USA)</description>
+		<rom name="Grand Slam Bridge II (USA).cue" size="115" crc="f72d0743" md5="95723c21b76136f60b38860375089949" sha1="8d9140ff3d794e30a85c41620d2fcad34f287068"/>
+		<rom name="Grand Slam Bridge II (USA).bin" size="6757296" crc="4e8b71f0" md5="ab395546fc3ce7ef3ca52bd5b05c5b4f" sha1="c93c8f4bda6fc139678bb82574ab43fd5dda1414"/>
+	</game>
 	<game name="Grand Slam Turkey Hunt (USA)" id="67919">
 		<category>Games</category>
 		<serial>P/N 04-17014CDSL</serial>
@@ -182285,6 +182499,14 @@
 		<rom name="Ground Control II - Operation Exodus (Europe) (Demo).cue" size="118" crc="d2cc59b6" md5="e93d2ba9edbce301e219c3fdb84b36d3" sha1="6f5e23cf3f566e66e5ed105336b9b68b2a4d8f15"/>
 		<rom name="Ground Control II - Operation Exodus (Europe) (Demo).bin" size="245882784" crc="2c7b1830" md5="58bc85c24c734861207f68c8d35a0fc8" sha1="d29fc6e50ce1c723e834e5b174f802d89ca2d364"/>
 	</game>
+	<game name="Ground Control II - Operation Exodus (France)" id="140859">
+		<category>Games</category>
+		<serial>S1001157</serial>
+		<version>1.0.0.6</version>
+		<description>Ground Control II: Operation Exodus (France)</description>
+		<rom name="Ground Control II - Operation Exodus (France).cue" size="111" crc="0d40cc09" md5="dda69f2d1f092386c22c37e5a4bacd26" sha1="a7b68bac54e28dea06358e0efedcf7731269380a"/>
+		<rom name="Ground Control II - Operation Exodus (France).bin" size="778476720" crc="15f182bd" md5="720d976047556ad1a211e7064b2329a3" sha1="25137921c479a2cc2dc3b2ba865f28ceb7ff8298"/>
+	</game>
 	<game name="Ground Control II - Operation Exodus (Germany)" id="97595">
 		<category>Games</category>
 		<serial>S1001153</serial>
@@ -183388,6 +183610,12 @@
 		<version>1.0.0.0</version>
 		<description>GT Legends (Russia)</description>
 		<rom name="GT Legends (Russia).iso" size="4603576320" crc="e18cd0e4" md5="43251d81004f89f453959d1b7a1a6db5" sha1="65cbec50043fef6718741a427aa1bc2befec5b8d"/>
+	</game>
+	<game name="GT Legends (USA) (En,Fr,De,Es,It)" id="140831">
+		<category>Games</category>
+		<version>1.1.0.0</version>
+		<description>GT Legends (USA) (En,Fr,De,Es,It)</description>
+		<rom name="GT Legends (USA) (En,Fr,De,Es,It).iso" size="4660199424" crc="e49cbee1" md5="6d6ad1d8569bc783728698a62c3a08a4" sha1="8e2ad687c705242691f76d7fd4ac0c098eb3996a"/>
 	</game>
 	<game name="GT Legends (USA) (En,Fr,De,Es,It) (Disc 1)" id="66405">
 		<category>Games</category>
@@ -184889,6 +185117,25 @@
 		<rom name="Gunman Chronicles (Europe) (Track 10).bin" size="10569888" crc="1aaf0ec5" md5="d3e2bb4e9b8dc57ea9689c47bb921a2f" sha1="03d6f12c94790e5e341c4eaeae1244bf4841938f"/>
 		<rom name="Gunman Chronicles (Europe) (Track 11).bin" size="12557328" crc="73a54bda" md5="2a2ccb03757016dbb536cb4f4e5233f7" sha1="186689f283280ec382e18bd27dee368f4e2014a8"/>
 		<rom name="Gunman Chronicles (Europe) (Track 12).bin" size="39156096" crc="49e32f1d" md5="1c0457c20d7eca7902bc28d0977c5701" sha1="050dc37fa6205a93ebff8333e4bec88f2fb35b9a"/>
+	</game>
+	<game name="Gunman Chronicles (Europe) (Alt)" id="140864">
+		<category>Games</category>
+		<serial>S0021788</serial>
+		<version>1.0.0.0</version>
+		<description>Gunman Chronicles (Europe) (Alt)</description>
+		<rom name="Gunman Chronicles (Europe) (Alt).cue" size="1506" crc="5bcd083c" md5="21ae6f1248b9b759c65708ff74af1785" sha1="fe031d2824d28fc0e6e5d0687995325707072b67"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 01).bin" size="516503904" crc="5c515eed" md5="a819c3ca4040c5f6b296cff67f3a32d7" sha1="476b7fdfae801e2ac5250d16486394e500417988"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 02).bin" size="4621680" crc="f2c3e9aa" md5="d27a48c38113c48b4a074716f4dfd587" sha1="5395e785337b9dfefe480b5aa14d0205dab66a47"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 03).bin" size="6590304" crc="3187b13f" md5="b944dc7ec30c2f8bfbd1f818af4d0c4e" sha1="7afc12304345d2ac61fdec6408472a864232b478"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 04).bin" size="11414256" crc="41fce8ec" md5="9d4b503ba9fdb5f983e77be394b6ecb3" sha1="2e5433fa924209afe74e62ffada001a047320cdf"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 05).bin" size="14069664" crc="bf04e17c" md5="6146292f732bd05148b491e536edbb6d" sha1="16b9f8f1ecc294b00e5b32939cb432c6d70e2ce5"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 06).bin" size="9678480" crc="638fc398" md5="a8b16070018b8ec9be9335b2089ad1e6" sha1="d7758d9c4697595f0d1e9913115ee637d18d80a4"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 07).bin" size="5745936" crc="f989173c" md5="dfee9d725179eeadd8bea7469b31c81e" sha1="16a5b5e1b655da88445de569be2291e7012abdd3"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 08).bin" size="29096592" crc="e2a7a37b" md5="b10fb9e417758b95d6991bbb5befd69c" sha1="02609ee4e5c2e3efe739b4581f101f78b7c699ba"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 09).bin" size="13709808" crc="4687e62b" md5="a0f7e9a726fb13f507b5e89be8eac756" sha1="a86ba6681a834c33f137d7674555feddce9d6d84"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 10).bin" size="10569888" crc="69daf024" md5="ac318432f80943d070470b475cb781ac" sha1="1a9ff18f0a22bd50f55a74f085922f03f5469e29"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 11).bin" size="12557328" crc="c951961c" md5="012bca926f93f15ee3eafce65da7ce88" sha1="68b9a97d823278e3b9abed1e1be646647211479a"/>
+		<rom name="Gunman Chronicles (Europe) (Alt) (Track 12).bin" size="38808000" crc="fac88f43" md5="5ee0ac82a5d21675a62974a121f82019" sha1="f4ce72b9551eeff01711fb18e00ba0debdf5d4dc"/>
 	</game>
 	<game name="Gunman Chronicles (Europe) (Rerelease)" id="8632">
 		<category>Games</category>
@@ -190009,12 +190256,33 @@
 		<rom name="Hardline (Italy) (Disc 3).cue" size="91" crc="6456a55b" md5="0377dee8092e9f0b3009e1b46feeb07f" sha1="4f594f3b88db9f95dccb3374d35541a756135206"/>
 		<rom name="Hardline (Italy) (Disc 3).bin" size="561330672" crc="9617c8de" md5="750c815bd76800a0356e864f40eb190f" sha1="24c87a27635d2cf5a3d5ea507196832ab3c91e92"/>
 	</game>
-	<game name="Hardline (USA) (Disc 1)" id="107805">
+	<game name="Hardline (USA) (Disc 1)" id="140833">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Hardline (USA) (Disc 1)</description>
+		<rom name="Hardline (USA) (Disc 1).cue" size="112" crc="fd1517bf" md5="b8dfd9019b45360f982caaf5fd12baa6" sha1="df45c570eee65cde46aaa7895bd7c07c6a00130e"/>
+		<rom name="Hardline (USA) (Disc 1).bin" size="651837984" crc="3c457152" md5="80f809ffeed8bf3b6fb91c43ae2f6d34" sha1="4451a2566db08255f8e2b9da576cfbece6ed81a1"/>
+	</game>
+	<game name="Hardline (USA) (Disc 1) (Rerelease)" id="107805">
 		<category>Games</category>
 		<serial>CD-C95-1064-0</serial>
-		<description>Hardline (USA) (Disc 1)</description>
-		<rom name="Hardline (USA) (Disc 1).cue" size="89" crc="b2116619" md5="44f69cb0aad2356cb7eb4179f1958c56" sha1="5168f04cb1b2103cb4ec5b4deaaccc3ea8cec148"/>
-		<rom name="Hardline (USA) (Disc 1).bin" size="749027328" crc="c81d4903" md5="4c0359b806c110f2bf19cc761153b0b3" sha1="985d9d190ac11dffe67e3b0677ba8f57813e6484"/>
+		<description>Hardline (USA) (Disc 1) (Rerelease)</description>
+		<rom name="Hardline (USA) (Disc 1) (Rerelease).cue" size="101" crc="64bb2069" md5="ad3e2b1dc151bd2c31c2fefdd8517d13" sha1="53f04224f92e29f1b54abe81353204b4f4772c59"/>
+		<rom name="Hardline (USA) (Disc 1) (Rerelease).bin" size="749027328" crc="c81d4903" md5="4c0359b806c110f2bf19cc761153b0b3" sha1="985d9d190ac11dffe67e3b0677ba8f57813e6484"/>
+	</game>
+	<game name="Hardline (USA) (Disc 2)" id="140832">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Hardline (USA) (Disc 2)</description>
+		<rom name="Hardline (USA) (Disc 2).cue" size="112" crc="fc48316e" md5="dc18e6200e6380991ca0921368e52bbe" sha1="236782731ce150f045f3423157a9a26292276698"/>
+		<rom name="Hardline (USA) (Disc 2).bin" size="677110224" crc="e61b85b5" md5="84c7dfb734804aebd5e37f8e7f0daa32" sha1="ecef43ed8c3a41cd4a53e1f393aa096d5140c5f4"/>
+	</game>
+	<game name="Hardline (USA) (Disc 3)" id="140834">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Hardline (USA) (Disc 3)</description>
+		<rom name="Hardline (USA) (Disc 3).cue" size="89" crc="0557a0b8" md5="8bf6bae2dffe04dec442fdb2ac94a251" sha1="32d937e089e740beea999672f9929fe8e7652513"/>
+		<rom name="Hardline (USA) (Disc 3).bin" size="592059552" crc="3d5450f7" md5="7723fce4f5f66975abddc9129a5dde4a" sha1="b1772b7d462d66c2a68bee6e22c328f71b7ae279"/>
 	</game>
 	<game name="Hardwar (Europe) (Disc 1)" id="36555">
 		<category>Games</category>
@@ -200228,6 +200496,14 @@
 		<description>Homeworld 2 (France) (Rerelease) (2004-08-24)</description>
 		<rom name="Homeworld 2 (France) (Rerelease) (2004-08-24).cue" size="111" crc="c7279753" md5="7cf540e245aee55ed94cc32add0656d6" sha1="702c9f7ab2780b606241d43d8a614dd6c0a172d6"/>
 		<rom name="Homeworld 2 (France) (Rerelease) (2004-08-24).bin" size="802836384" crc="726eb497" md5="2a0e28aa6da874cd9b75ee43d353a4b6" sha1="5952b26aafdc44218990a231e0c19fb9b8481266"/>
+	</game>
+	<game name="Homeworld 2 (Germany)" id="140858">
+		<category>Games</category>
+		<serial>S0028875</serial>
+		<version>1.0</version>
+		<description>Homeworld 2 (Germany)</description>
+		<rom name="Homeworld 2 (Germany).cue" size="87" crc="78095204" md5="52231ad83ac96c32a3f069f308c8f372" sha1="1fa99462065615610fef92d8b7da80a71bee4374"/>
+		<rom name="Homeworld 2 (Germany).bin" size="749914032" crc="eedb236c" md5="b0dc14a910558bf1ca654ec201342897" sha1="e0446696470964a76845ca2265c6332814244f91"/>
 	</game>
 	<game name="Homeworld 2 (Italy) (Covermount)" id="129892">
 		<category>Games</category>
@@ -225021,13 +225297,6 @@
 		<description>Keltsti Kralove: Punske Valky (Czechia)</description>
 		<rom name="Keltsti Kralove - Punske Valky (Czechia).cue" size="106" crc="112ffab1" md5="d161188e0352b778947794d44beffffa" sha1="c40025f60c20a94f2ff04c47a5a1cf659514025f"/>
 		<rom name="Keltsti Kralove - Punske Valky (Czechia).bin" size="685596240" crc="1d4850c8" md5="25bb393dc4cca88163f65927d5238bfb" sha1="ccc05e55011a714b2dc4d9c6cbd5688170010988"/>
-	</game>
-	<game name="Kelyje-II (Lithuania)" id="84739">
-		<category>Games</category>
-		<version>7.3</version>
-		<description>Kelyje-II (Lithuania)</description>
-		<rom name="Kelyje-II (Lithuania).cue" size="87" crc="886ccde3" md5="d00d8fd7fc461bcedbdde009e8947a1a" sha1="333c71a514ef78331fa3e7055709da05a5f80c07"/>
-		<rom name="Kelyje-II (Lithuania).bin" size="782863200" crc="d0464f21" md5="622b04803dac6fd3b7cea9cce0c73533" sha1="5a65707b61af100e0d4264d9ca2c96100838c502"/>
 	</game>
 	<game name="Kemono Ou no Kuni (Japan) (Trial Version)" id="124011">
 		<category>Demos</category>
@@ -300050,6 +300319,12 @@
 		<rom name="NHRA Pro Stock Cars &amp; Trucks (USA).cue" size="100" crc="aa84b77f" md5="ec5f72e9f8cb7f03970a74da2ac4a152" sha1="0c9ddd4275a2fc18b35c23549a13d0d48d0fcdc4"/>
 		<rom name="NHRA Pro Stock Cars &amp; Trucks (USA).bin" size="780388896" crc="9bb4fec4" md5="0e4457c4b394402947a9295391356486" sha1="2cd772ed52104f3fa747a44aade5571498c3efcf"/>
 	</game>
+	<game name="Ni-Bi-Ru - Der Bote der Gotter (Germany) (Rerelease)" id="140876">
+		<category>Games</category>
+		<version>1.2</version>
+		<description>Ni-Bi-Ru: Der Bote der Götter (Germany) (Rerelease)</description>
+		<rom name="Ni-Bi-Ru - Der Bote der Gotter (Germany) (Rerelease).iso" size="1031567360" crc="58efd723" md5="049306196ae8f4123aba8e6d21c7cdd6" sha1="d2b9ab2d1fb3f9a262e6a29d7ef29ad1b0fd5f6f"/>
+	</game>
 	<game name="Ni-Bi-Ru - Der Bote der Gotter - Special Edition (Germany)" id="131176">
 		<category>Games</category>
 		<description>Ni-Bi-Ru: Der Bote der Götter: Special Edition (Germany)</description>
@@ -344029,6 +344304,13 @@
 		<description>Prey (Europe) (En,Fr,De,Es,It) (Alt)</description>
 		<rom name="Prey (Europe) (En,Fr,De,Es,It) (Alt).iso" size="1740472320" crc="1dcf9663" md5="c12d8fbd0b8796101d84588ba87a2d4d" sha1="c3145876767ab39e610aac5a003d12560e65e62b"/>
 	</game>
+	<game name="Prey (Europe) (En,Fr,De,Es,It) (Rerelease)" id="140855">
+		<category>Games</category>
+		<serial>EI006</serial>
+		<version>1.0</version>
+		<description>Prey (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
+		<rom name="Prey (Europe) (En,Fr,De,Es,It) (Rerelease).iso" size="1865613312" crc="59a0773c" md5="fe762398f6b911f1611c2582f48e6863" sha1="99ad0265889156ab6d6888d3f51665f127cb6f46"/>
+	</game>
 	<game name="Prey (Europe) (En,Fr,De,Es,It) (Sold Out Software)" id="56512">
 		<category>Games</category>
 		<version>1.0</version>
@@ -347847,6 +348129,35 @@
 		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).cue" size="111" crc="8f6bd522" md5="4028d8a787e8de5b569cbce04ba4fdcc" sha1="adfbfbabf09aabfa7ced15e6472b4781cd8655cb"/>
 		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).bin" size="437620176" crc="adf6b755" md5="456e3ed6f6475d8aaee1e3397bd2afec" sha1="51ebe60b9a8fa846dd8ed28eeb68130c846a74b8"/>
 	</game>
+	<game name="ProTrain 32 - Stuttgart - Munich (Germany)" id="140881">
+		<category>Add-Ons</category>
+		<description>ProTrain 32: Stuttgart - Munich (Germany)</description>
+		<rom name="ProTrain 32 - Stuttgart - Munich (Germany).iso" size="831324160" crc="89b2f234" md5="76fd2d4bef40b6e6a504f1583897c9e2" sha1="9ad6753ec04db31ea5ecef8c487b91e35d32b753"/>
+	</game>
+	<game name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany)" id="140882">
+		<category>Add-Ons</category>
+		<description>ProTrain 33: Frankfurt (Oder) - Cottbus (Germany)</description>
+		<rom name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany).cue" size="116" crc="1eab8a3e" md5="c03ed07b1c1b79ea00326f12e4279d87" sha1="fe7b280d791713145ce436a7a3b329ef7b77d68a"/>
+		<rom name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany).bin" size="518655984" crc="715424bd" md5="564e3e9c7a354c2d1423ec8915c50acc" sha1="ff0f41cd5c646541b75f0e3d7e656a696a2b41ef"/>
+	</game>
+	<game name="ProTrain 34 - Fulda - Wurzburg (Germany)" id="140883">
+		<category>Add-Ons</category>
+		<description>ProTrain 34: Fulda - Würzburg (Germany)</description>
+		<rom name="ProTrain 34 - Fulda - Wurzburg (Germany).cue" size="106" crc="5703e145" md5="39357f145530d17cffb71dc7dfd6f869" sha1="03ed1c18081699b6f8a1e1ba19cca1b3a7c15d69"/>
+		<rom name="ProTrain 34 - Fulda - Wurzburg (Germany).bin" size="499642416" crc="dc759dd7" md5="246fc92864a2790f2f86172010fe50a7" sha1="cce44c1a655e4b22287f4bbe5dc7f164f3a620c1"/>
+	</game>
+	<game name="ProTrain 35 - Erfurt - Halle (Germany)" id="140884">
+		<category>Add-Ons</category>
+		<description>ProTrain 35: Erfurt - Halle (Germany)</description>
+		<rom name="ProTrain 35 - Erfurt - Halle (Germany).cue" size="104" crc="1c728904" md5="bc5ea259d001fb4fe6c7e5ffa03c0032" sha1="57f7058fe91ad54e3453d846b8242f46f554d726"/>
+		<rom name="ProTrain 35 - Erfurt - Halle (Germany).bin" size="510054720" crc="c3265ea5" md5="e783b4d3af207663c7288de79d22c896" sha1="24b307929609a9f8efcf858a7d0f54ffe363a3fa"/>
+	</game>
+	<game name="ProTrain 36 - Hannover - Berlin (Germany)" id="140885">
+		<category>Add-Ons</category>
+		<description>ProTrain 36: Hannover - Berlin (Germany)</description>
+		<rom name="ProTrain 36 - Hannover - Berlin (Germany).cue" size="107" crc="ca9159f2" md5="de661949bc9341b307b7ecb71389b0b9" sha1="715ad9f2c707da854f6e625bb49e1f55971bcc20"/>
+		<rom name="ProTrain 36 - Hannover - Berlin (Germany).bin" size="844699632" crc="3c537da6" md5="b2a6325ea93c3f91cfc6e9f1a35e9702" sha1="d8d57d12d4f246de11d6c28ac546f0a3f3d57279"/>
+	</game>
 	<game name="ProTrain 4 - Hamburg - Berlin (Germany)" id="137859">
 		<category>Add-Ons</category>
 		<description>ProTrain 4: Hamburg - Berlin (Germany)</description>
@@ -347888,6 +348199,12 @@
 		<version>3.3 (44663)</version>
 		<description>ProTrain Perfect 2: Der Eisenbahnsimulator (Germany)</description>
 		<rom name="ProTrain Perfect 2 - Der Eisenbahnsimulator (Germany).iso" size="1228767232" crc="b9e667c5" md5="c2e4808922f1e9c8240999450bb952fc" sha1="6caf69d02176b020c5e7b68c730baef10dc0ac8f"/>
+	</game>
+	<game name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany)" id="140886">
+		<category>Add-Ons</category>
+		<description>ProTrain Perfect 2: Nord-Süd: Aufgbenpack 1 (Germany)</description>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany).cue" size="121" crc="737051fd" md5="8b7c627785db70f883c2158db4c89bf6" sha1="95d4873bb7aff3d3fd663c792f20dfcfc9ac2d96"/>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany).bin" size="284582592" crc="e62c1b55" md5="8ba6c60bd47ab0594b9f9e9e2fe70d19" sha1="790c3ea38868b3d636f44d8939e7f77951db672e"/>
 	</game>
 	<game name="Provincial'nyj igrok (Russia)" id="110918">
 		<category>Games</category>
@@ -355017,6 +355334,14 @@
 		<description>Rally Trophy (Europe) (En,De)</description>
 		<rom name="Rally Trophy (Europe) (En,De).cue" size="95" crc="72e14682" md5="bb8c273dd6d4ce4b42e66ca9b05bbb67" sha1="e605f7e0341517df49141e0b4447045e9466c0dc"/>
 		<rom name="Rally Trophy (Europe) (En,De).bin" size="733873392" crc="9d0a7fe9" md5="b7dde11a7dadd4496025192d33fc527a" sha1="05d2ffdd17ad886a791ca57299e4242f54af862b"/>
+	</game>
+	<game name="Rally Trophy (Germany) (En,De)" id="140860">
+		<category>Games</category>
+		<serial>00150303 - 01, ECD000780D</serial>
+		<version>1.01</version>
+		<description>Rally Trophy (Germany) (En,De)</description>
+		<rom name="Rally Trophy (Germany) (En,De).cue" size="96" crc="211695b2" md5="c2190402fd2f9f9e8d2ad16d9faa25da" sha1="3937b4dc775a6aa415576d73a15418e78d999480"/>
+		<rom name="Rally Trophy (Germany) (En,De).bin" size="734038032" crc="e2deae4b" md5="33e477c639852379f92aa71f8fce5f31" sha1="1453d0066845b5ea9733e5f3e960946bab336cd8"/>
 	</game>
 	<game name="Rally Trophy (Germany) (En,De) (Rerelease)" id="49919">
 		<category>Games</category>
@@ -413184,17 +413509,29 @@
 		<rom name="Space Colony (Europe, Australia).cue" size="98" crc="4779b5ff" md5="70004e58108af56d4a57b77d838840fe" sha1="86a34444e73c801db1cc9854668dc674ec0fdee2"/>
 		<rom name="Space Colony (Europe, Australia).bin" size="795549888" crc="d04f0697" md5="65887f2ecb15928463222f02703eacd4" sha1="87f6bb6fcd3941d7d1b71c3d62224e82b917a89c"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Install)" id="114423">
+	<game name="Space Colony (Germany) (En,De) (Install) (Rerelease)" id="114423">
 		<category>Games</category>
-		<description>Space Colony (Germany) (En,De) (Install)</description>
-		<rom name="Space Colony (Germany) (En,De) (Install).cue" size="106" crc="4c92a845" md5="536876ee8d9f2ef6a665d2e62c9b5849" sha1="fea1d7733c77d9870847d6050d37879155e28792"/>
-		<rom name="Space Colony (Germany) (En,De) (Install).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
+		<description>Space Colony (Germany) (En,De) (Install) (Rerelease)</description>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).cue" size="118" crc="fd139a98" md5="4e40fb7f8d1205a662e78ff93aa02da3" sha1="d36c5a84e2a15ab8bdd3fe20c592248973d493f1"/>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Play)" id="114424">
+	<game name="Space Colony (Germany) (En,De) (Play)" id="140879">
 		<category>Games</category>
 		<description>Space Colony (Germany) (En,De) (Play)</description>
 		<rom name="Space Colony (Germany) (En,De) (Play).cue" size="103" crc="210da469" md5="c4e8f183a1d776c12f241a2fb82e083b" sha1="49b687671bc44926baa2e4d220b1b95165662c4e"/>
-		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="402624768" crc="493e5ba5" md5="e71b13d8f507907e37b232d3d4b7fb16" sha1="e6400882c501bca59a1ba0d5379728150743a316"/>
+		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="391118784" crc="948883b7" md5="b7e2db363287dac3444e09edf4e72d96" sha1="6d9628e47dd858a2446edb561f8fb059bc5df700"/>
+	</game>
+	<game name="Space Colony (Germany) (En,De) (Play) (Rerelease)" id="114424">
+		<category>Games</category>
+		<description>Space Colony (Germany) (En,De) (Play) (Rerelease)</description>
+		<rom name="Space Colony (Germany) (En,De) (Play) (Rerelease).cue" size="115" crc="77be2bb1" md5="f117473f513692fdfcfb4c037d1d6652" sha1="50f31d9b2cb9e8c50a887a094bd9c883c5fafd0a"/>
+		<rom name="Space Colony (Germany) (En,De) (Play) (Rerelease).bin" size="402624768" crc="493e5ba5" md5="e71b13d8f507907e37b232d3d4b7fb16" sha1="e6400882c501bca59a1ba0d5379728150743a316"/>
+	</game>
+	<game name="Space Colony (Germany) (Install)" id="140880">
+		<category>Games</category>
+		<description>Space Colony (Germany) (Install)</description>
+		<rom name="Space Colony (Germany) (Install).cue" size="98" crc="75584494" md5="47d659e9d97c8bdce1e4d2cb45738106" sha1="42163a02fb8e681413ce83ab45a4d600bc251638"/>
+		<rom name="Space Colony (Germany) (Install).bin" size="785081136" crc="6605a607" md5="c7e5ae0f4444f5b917be223c7baeb20c" sha1="8ca0e76f97abe726f3a50a50a74972a4953e7cc7"/>
 	</game>
 	<game name="Space Colony (Italy) (En,It) (Disc 1) (Instalacion)" id="77418">
 		<category>Games</category>
@@ -431501,6 +431838,13 @@
 		<rom name="Sum of All Fears, The (Scandinavia).cue" size="101" crc="5f870eed" md5="eae9347744f909b25d726e80f39e13c7" sha1="c6b7a627517f527104f5413ed1d200815c373615"/>
 		<rom name="Sum of All Fears, The (Scandinavia).bin" size="642265344" crc="84adb39e" md5="76ae09f7592f9ae4e9dedc8a89ccf7d8" sha1="8f9a931b2234017b9062f598fe76a5ba22d5bbbb"/>
 	</game>
+	<game name="Sum of All Fears, The (Spain)" id="140853">
+		<category>Games</category>
+		<version>1.1.1.0</version>
+		<description>Sum of All Fears, The (Spain)</description>
+		<rom name="Sum of All Fears, The (Spain).cue" size="95" crc="325627ca" md5="100687972d3730786dfe8a21da427d0c" sha1="2ff3d97cbc70c22a100fd91e555c7bc17246b074"/>
+		<rom name="Sum of All Fears, The (Spain).bin" size="634830672" crc="6c7eaf6a" md5="a12226607e63e453aafff9de626bdb88" sha1="9e7e15af77d49802812b496d3d54a26bd18bb2f4"/>
+	</game>
 	<game name="Sum of All Fears, The (USA)" id="26210">
 		<category>Games</category>
 		<serial>650362-CD</serial>
@@ -443390,6 +443734,12 @@
 		<description>Thief: Deadly Shadows (Europe) (En,Fr,De,It) (Sold Out Software)</description>
 		<rom name="Thief - Deadly Shadows (Europe) (En,Fr,De,It) (Sold Out Software).iso" size="2006581248" crc="0b9f35da" md5="8cd273e50f31ff83c080123235f37133" sha1="775a40b7908b5d21186d4637771be575bd3f09be"/>
 	</game>
+	<game name="Thief - Deadly Shadows (Germany) (En,Fr,De,It) (Rerelease)" id="140856">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Thief: Deadly Shadows (Germany) (En,Fr,De,It) (Rerelease)</description>
+		<rom name="Thief - Deadly Shadows (Germany) (En,Fr,De,It) (Rerelease).iso" size="1918959616" crc="0f47b5cc" md5="b787f759727af169a8ddfdea7e2a4df8" sha1="501beecea360e4131ee45f01bbc4e9c579d9f8bd"/>
+	</game>
 	<game name="Thief - Deadly Shadows (Germany) (OEM)" id="139092">
 		<category>Games</category>
 		<description>Thief: Deadly Shadows (Germany) (OEM)</description>
@@ -443859,6 +444209,13 @@
 		<description>Thing, The (Germany) (Rerelease)</description>
 		<rom name="Thing, The (Germany) (Rerelease).cue" size="98" crc="0e1caa0c" md5="9333d6ddb94f50fefe4743fd2479fdef" sha1="193f7bad3504ed603a9645e7ed312184a833daa6"/>
 		<rom name="Thing, The (Germany) (Rerelease).bin" size="287978880" crc="fca91f1b" md5="b42604666750c3014cb413a56cb33855" sha1="8e51a82fbc436926b8f5fc291192020416c2f916"/>
+	</game>
+	<game name="Thing, The (Germany) (Rerelease) (2004-02-02)" id="140874">
+		<category>Games</category>
+		<serial>S0026646</serial>
+		<description>Thing, The (Germany) (Rerelease) (2004-02-02)</description>
+		<rom name="Thing, The (Germany) (Rerelease) (2004-02-02).cue" size="111" crc="62db9773" md5="33177842c9a6c8f339f1fac7a4672088" sha1="aa5b218c511e44450453a465104a27911fb1d733"/>
+		<rom name="Thing, The (Germany) (Rerelease) (2004-02-02).bin" size="288094128" crc="48198be2" md5="b9379bbd65f758806d7782bc0f3601be" sha1="24c0ec5836c79e7ea28ae27e89ec9995fc6970de"/>
 	</game>
 	<game name="Thing, The (USA)" id="62090">
 		<category>Games</category>
@@ -448921,27 +449278,49 @@
 		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Track 15).bin" size="7660464" crc="216a68bf" md5="be4fa1c42446d3d0ca5263e7ad27b3b6" sha1="cf671d49e9f94e03043bdccb96093b5d063124bd"/>
 		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Track 16).bin" size="6700848" crc="90909a91" md5="2f242ba48307cb9fe030f2465f0f4580" sha1="efe68a7aaea1565dd212bfec84d5a1a4696b7fbd"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt)" id="52997">
+	<game name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1)" id="52997">
 		<category>Games</category>
 		<version>1.04</version>
-		<description>Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt)</description>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt).cue" size="2334" crc="e85b7e37" md5="7c35df3feeee41e085895f1d1c200ae1" sha1="e52f01c0a79307b4c5f759ac1780715ff52c2617"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 01).bin" size="459851280" crc="c0ff7485" md5="2ae248858c02b07e04715572019cc663" sha1="c21c656955211e08a999adf7eaed7fdcab37a129"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 02).bin" size="16734480" crc="653fdc12" md5="4d5c644d8e5c834d4583d6e810314bc4" sha1="1ddbc0e46cfece328bc67852b89316a6859252d0"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 03).bin" size="4993296" crc="4df05703" md5="05f6160ac1ccb9595c93bd2f906e4d67" sha1="f826eefe955c2b524f7e11496a2e6d26ce87e885"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 04).bin" size="5764752" crc="85509ad7" md5="d54d066c27b20ce060726c493d313a7e" sha1="716896bd921c4db38101144f7bac149f06dbbb7e"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 05).bin" size="6552672" crc="172ac18f" md5="fc85eea7f028625c2a64656f07378b9f" sha1="4ba27f89e010543e28a6a8b8cbdcfec123e89a54"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 06).bin" size="5743584" crc="5064955c" md5="615b2af0534324728d8830a6854164e2" sha1="35c6dc4be3787601082e14efa7771d05b104079c"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 07).bin" size="24300864" crc="9ca66984" md5="2e3019226ea181f81caa42dd2bd89407" sha1="c4b2a9d8b5bb32cfe26d029fb074986cc0f70457"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 08).bin" size="23562336" crc="46aaecf7" md5="86b1612bf099c3b876c8349ecdd25470" sha1="2c1a34d48b8bf0ff779012476098cad12e870337"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 09).bin" size="21897120" crc="c64c4903" md5="dea0f638f7d85164320a8bbd3b64f005" sha1="f781391ec274119121d32aa00b7c0724b9a4700c"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 10).bin" size="24672480" crc="acaa8644" md5="157d85d8f9188628e0a04e4b0be8e9d3" sha1="48ebfb6b8fe81d5cb34cc38ebe087f15382f429b"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 11).bin" size="25824960" crc="a8cca027" md5="9a9786fa15283e86d6c2044fe7fb6ede" sha1="26278c1cc10ac6cca855fb090ffdbaccbf205833"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 12).bin" size="6190464" crc="1b1ddcfe" md5="bc2d6135beb5ec661f18f06f53ac4f36" sha1="4bab523de7fb4b3950564c8ca0cf9af43a320a31"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 13).bin" size="4195968" crc="ef242a43" md5="0b7c3f10db0f9fde2fa27b57fde1ad14" sha1="3af5eab7ce6556271b5ed6afad09c82724dc1869"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 14).bin" size="5244960" crc="862c8ace" md5="555ee2b92b16ef534acd171eb93acf8d" sha1="8b44ef6fa53f79663483b150f25e89a259fdafd8"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 15).bin" size="7660464" crc="95023652" md5="b1de7341ede4b1aaa3856429c7f5b2c1" sha1="f35f6cf448f3554a2f0a898fb02b4226bcfe7610"/>
-		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt) (Track 16).bin" size="6700848" crc="bd9456ad" md5="1a4a28d6b3ee4df5a10b8c2ae6346842" sha1="79dfd91f51760f6fb1f16804286795f6ab215e35"/>
+		<description>Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1)</description>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1).cue" size="2366" crc="d7ad944b" md5="c56e0be9f0839658e99290eb58d95471" sha1="c0bc5fcd6917d776da26a03eff7d795225771d5e"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 01).bin" size="459851280" crc="c0ff7485" md5="2ae248858c02b07e04715572019cc663" sha1="c21c656955211e08a999adf7eaed7fdcab37a129"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 02).bin" size="16734480" crc="653fdc12" md5="4d5c644d8e5c834d4583d6e810314bc4" sha1="1ddbc0e46cfece328bc67852b89316a6859252d0"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 03).bin" size="4993296" crc="4df05703" md5="05f6160ac1ccb9595c93bd2f906e4d67" sha1="f826eefe955c2b524f7e11496a2e6d26ce87e885"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 04).bin" size="5764752" crc="85509ad7" md5="d54d066c27b20ce060726c493d313a7e" sha1="716896bd921c4db38101144f7bac149f06dbbb7e"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 05).bin" size="6552672" crc="172ac18f" md5="fc85eea7f028625c2a64656f07378b9f" sha1="4ba27f89e010543e28a6a8b8cbdcfec123e89a54"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 06).bin" size="5743584" crc="5064955c" md5="615b2af0534324728d8830a6854164e2" sha1="35c6dc4be3787601082e14efa7771d05b104079c"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 07).bin" size="24300864" crc="9ca66984" md5="2e3019226ea181f81caa42dd2bd89407" sha1="c4b2a9d8b5bb32cfe26d029fb074986cc0f70457"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 08).bin" size="23562336" crc="46aaecf7" md5="86b1612bf099c3b876c8349ecdd25470" sha1="2c1a34d48b8bf0ff779012476098cad12e870337"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 09).bin" size="21897120" crc="c64c4903" md5="dea0f638f7d85164320a8bbd3b64f005" sha1="f781391ec274119121d32aa00b7c0724b9a4700c"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 10).bin" size="24672480" crc="acaa8644" md5="157d85d8f9188628e0a04e4b0be8e9d3" sha1="48ebfb6b8fe81d5cb34cc38ebe087f15382f429b"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 11).bin" size="25824960" crc="a8cca027" md5="9a9786fa15283e86d6c2044fe7fb6ede" sha1="26278c1cc10ac6cca855fb090ffdbaccbf205833"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 12).bin" size="6190464" crc="1b1ddcfe" md5="bc2d6135beb5ec661f18f06f53ac4f36" sha1="4bab523de7fb4b3950564c8ca0cf9af43a320a31"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 13).bin" size="4195968" crc="ef242a43" md5="0b7c3f10db0f9fde2fa27b57fde1ad14" sha1="3af5eab7ce6556271b5ed6afad09c82724dc1869"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 14).bin" size="5244960" crc="862c8ace" md5="555ee2b92b16ef534acd171eb93acf8d" sha1="8b44ef6fa53f79663483b150f25e89a259fdafd8"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 15).bin" size="7660464" crc="95023652" md5="b1de7341ede4b1aaa3856429c7f5b2c1" sha1="f35f6cf448f3554a2f0a898fb02b4226bcfe7610"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 1) (Track 16).bin" size="6700848" crc="bd9456ad" md5="1a4a28d6b3ee4df5a10b8c2ae6346842" sha1="79dfd91f51760f6fb1f16804286795f6ab215e35"/>
+	</game>
+	<game name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2)" id="140875">
+		<category>Games</category>
+		<version>1.03A</version>
+		<description>Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2)</description>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2).cue" size="2320" crc="fcdb0184" md5="27fd212db18b1ec54e55072032964ac6" sha1="99ad8487db3fe0a29efeb5c61b62b21549745a5b"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 01).bin" size="459846576" crc="2186abf7" md5="a86c4da73ca6aaf83921a44d3075c8d2" sha1="66c307b63f2492013c98ac8bc7b346dd2bceeeb1"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 02).bin" size="16729776" crc="8d68f172" md5="3f6fe69f69b6442d29e80c06a5b0cf91" sha1="421667e537dbead4ca04c9b4941cf1e81573b35c"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 03).bin" size="4995648" crc="dde4cf57" md5="1d121dc806fcd2750b8b2fd895c6f230" sha1="3b970c0f11543b33e2a5c56a4a0965599a671c63"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 04).bin" size="5762400" crc="d56b488f" md5="2b49a53047022ee8179a60b2e5c805a2" sha1="b946a483ae3256beba8cd7d039dc416a9a8e5c0a"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 05).bin" size="6557376" crc="a651a7c0" md5="7b8423d60f83d0adf2a3e2d95205f107" sha1="206c12e1f4da6c8dfd10f3676d088731c2c290c0"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 06).bin" size="5738880" crc="1aef2876" md5="4b3a382d5052da0f1e9ca1bfd20b7741" sha1="c8b9025b232feca9644e82bab53151ce78036d99"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 07).bin" size="24303216" crc="b0440840" md5="39f59636226895730290456939bf5ee0" sha1="ae6ebf4dbfc47afeabf66d7e56f03f36a5ac08c4"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 08).bin" size="23564688" crc="41007624" md5="8eaaf5e006d962a1335eb7b87e5b3e8e" sha1="aaf76fb8c1f87528af68aa2a64ee7cc34217be23"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 09).bin" size="21897120" crc="91baf65e" md5="3339c28dab7921be00364a9037dcb7fc" sha1="a90277c975b2014e90e4d46cebe2a41df707cdab"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 10).bin" size="24672480" crc="4b5f2283" md5="bdffb78792119c0823cf89b3cf3f0541" sha1="5327ede9429d0b5da1d86a9f6629528e61b3dcf4"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 11).bin" size="26175408" crc="814fa81a" md5="1776925767705cfca357e8429cf0ce6a" sha1="f602f8bea28435c6fe0de975d287739cc174eb04"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 12).bin" size="5840016" crc="5e6c7b4e" md5="55d56f8b25a1a0e02fdcc56b4c82ee34" sha1="8066137f3236e5be042a66cb6e62134a512e39e6"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 13).bin" size="4193616" crc="660aa2fa" md5="2e98fc1bab6bbfa7fce88e8b6182f476" sha1="b421142ca35debc2e560d3ca587d9c009c031d89"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 14).bin" size="5244960" crc="3f2ad7b6" md5="3dc148c3ba6d719d810cc6aca5dbecfb" sha1="7910397db86e0ba04152ed194889d6907d2b5901"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 15).bin" size="8093232" crc="5b7bf8e5" md5="3659eab4dfb92c2f0dee35ded4e27bcf" sha1="090fbfeb88c45fe32d14a41f5f3f7765c69f593f"/>
+		<rom name="Tom Clancy's Rainbow Six (Germany) (Rerelease) (Alt 2) (Track 16).bin" size="6270432" crc="74fa6933" md5="c61b1fe9ef34fdabeeac623528367d1a" sha1="f3509c89fce17c6c3cf2bffb8a58bb83b83eda0c"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six (Italy)" id="70483">
 		<category>Games</category>
@@ -462850,6 +463229,13 @@
 		<description>Tropico 2: Die Pirateninsel (Germany) (Disc 1)</description>
 		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1).cue" size="113" crc="fbdf6a66" md5="ef6cc28290b8d40411f1c40aebbe4338" sha1="825f6c2ea522d79374081e3789fd903282c3b411"/>
 		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1).bin" size="806848896" crc="b70c100a" md5="b0bdac4e96cc1fcbbbeee8f268555ada" sha1="7fe5d542a1fc7441d772647632efeae306b8c321"/>
+	</game>
+	<game name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease)" id="140873">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>Tropico 2: Die Pirateninsel (Germany) (Disc 1) (Rerelease)</description>
+		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease).cue" size="125" crc="2c382765" md5="088746e4e3f2a0d096086bbdff3af48b" sha1="8290c6b3792f3c2ede6f13d8ba05b79c2a90e6e9"/>
+		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease).bin" size="835108176" crc="06fa13c6" md5="61342bb76b334c1a524c27a3df5e6e0d" sha1="7013356b96fcbab5422f3e67aec24d2ae75dced4"/>
 	</game>
 	<game name="Tropico 2 - Die Pirateninsel (Germany) (Disc 2)" id="84652">
 		<category>Games</category>
@@ -502021,6 +502407,14 @@
 		<version>1.0.0.1</version>
 		<description>Zavtra vojna: Faktor K (Russia)</description>
 		<rom name="Zavtra vojna - Faktor K (Russia).iso" size="4639948800" crc="01c549b2" md5="ea83de50be666a29eb3d7464e9eaccd1" sha1="47b940110f5d2010251f099917ee4314e3b63ce0"/>
+	</game>
+	<game name="Zax - The Alien Hunter (Germany)" id="140871">
+		<category>Games</category>
+		<serial>ROZAX00004LAB</serial>
+		<version>1.0</version>
+		<description>Zax: The Alien Hunter (Germany)</description>
+		<rom name="Zax - The Alien Hunter (Germany).cue" size="98" crc="1af9c48b" md5="2474ff549302361894e011aa7634efd6" sha1="98d3248541fb9b07bb7e970ae8be68c2d6dba37a"/>
+		<rom name="Zax - The Alien Hunter (Germany).bin" size="558774048" crc="bf4b4e75" md5="dd00946f6e16ac1847aead7fe228ea1f" sha1="dcf5e7aeb6e724874df17d0d176871422a0f3c5d"/>
 	</game>
 	<game name="Zax - The Alien Hunter (Spain)" id="127443">
 		<category>Games</category>

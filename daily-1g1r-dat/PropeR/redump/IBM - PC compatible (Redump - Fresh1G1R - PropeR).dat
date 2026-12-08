@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,373) (-y) [-aAbBcdkmMpPuv] (2026-12-07 04-43-38) (Retool)</description>
-		<version>2026-12-07 04-43-38</version>
-		<date>2026-12-07 11-36-09</date>
+		<description>IBM - PC compatible (27,395) (-y) [-aAbBcdkmMpPuv] (2026-12-08 11-23-38) (Retool)</description>
+		<version>2026-12-08 11-23-38</version>
+		<date>2026-12-08 13-24-01</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3404,6 +3404,11 @@
 		<description>AGEOD's Military Strategies: Battles of 1750-1918 (Europe) (En,Fr)</description>
 		<rom name="AGEOD's Military Strategies - Battles of 1750-1918 (Europe) (En,Fr).iso" size="2140635136" crc="dcab95f4" md5="edf9ab340701d3a5f49e8add5ef527bb" sha1="c0c33fb71f8a3095c4dc1c3a7e7420dfca0a375d"/>
 	</game>
+	<game name="AGON - Collectors Edition (Germany)" id="140877">
+		<category>Games</category>
+		<description>AGON: Collectors Edition (Germany)</description>
+		<rom name="AGON - Collectors Edition (Germany).iso" size="1699250176" crc="3884c562" md5="6522f0644b1f6754bbf5d4feeeb68411" sha1="e8c1c21002adbeac43f1e252b3c7e87328b8b90d"/>
+	</game>
 	<game name="AGON - The Lost Sword of Toledo (Europe)" id="20465">
 		<category>Games</category>
 		<description>AGON: The Lost Sword of Toledo (Europe)</description>
@@ -4670,6 +4675,14 @@
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).bin" size="812684208" crc="8f80f8cf" md5="3af5eb6e7f3f8e0f9ff745bd22c83cd7" sha1="bcb6ba5260ead529b1629f62a5b04cbfd5bbe987"/>
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).cue" size="140" crc="69d75510" md5="7aa840bbf8b7bbc7e5f329f599c61110" sha1="55ee07ce7b0ee2cb477cf025632dcf63398e0337"/>
 	</game>
+	<game name="Advanced Civilization (USA)" id="140824">
+		<category>Games</category>
+		<description>Advanced Civilization (USA)</description>
+		<serial>4083759</serial>
+		<version>1.00</version>
+		<rom name="Advanced Civilization (USA).bin" size="66126480" crc="7825b98c" md5="c37bbd03d262f99a07ec74a14a376f7d" sha1="62a349c13877db509a33938325bfb4c755471b53"/>
+		<rom name="Advanced Civilization (USA).cue" size="116" crc="b517ad88" md5="0e342ed84d3c5b7a2d50ff85fc152841" sha1="b760980b7953d205fbd02e7e1cc966ab9e3e8c85"/>
+	</game>
 	<game name="Advanced Daisenryaku 5 (Japan)" id="108396">
 		<category>Games</category>
 		<description>Advanced Daisenryaku 5 (Japan)</description>
@@ -4921,6 +4934,11 @@
 		<description>Adventure Collection: Volume One (USA) (Disc 2)</description>
 		<serial>DVD569CD SNY 1.0</serial>
 		<rom name="Adventure Collection - Volume One (USA) (Disc 2).iso" size="2960621568" crc="ad89878e" md5="7bef1ad993e2622d3a9db4481973e0b0" sha1="7691fcce9d99e91888d5ecdc7995113a88f51f0c"/>
+	</game>
+	<game name="Adventure Collection 4 - Crime &amp; Mystery (Germany)" id="140878">
+		<category>Games</category>
+		<description>Adventure Collection 4: Crime &amp; Mystery (Germany)</description>
+		<rom name="Adventure Collection 4 - Crime &amp; Mystery (Germany).iso" size="8526036992" crc="94624666" md5="ace63803b20fcad1add46755dfcfa515" sha1="c4868c72dfd9c469bf7e5b16b6f5fb47b1525417"/>
 	</game>
 	<game name="Adventure Collection, The (USA)" id="79967">
 		<category>Games</category>
@@ -12455,6 +12473,14 @@
 		<rom name="Arcade Magic (USA).bin" size="139520640" crc="7ead8086" md5="3e273d3ce337de8e3bae85c75c7b3caa" sha1="8adf054f20345be88e467c224fa63c70280e3c48"/>
 		<rom name="Arcade Magic (USA).cue" size="107" crc="29801289" md5="73f9801ff526b2a2bc31322d8caf7a31" sha1="22a0682ae92b6a3c6daa97346f04b8caac2e206b"/>
 	</game>
+	<game name="Arcade Master (USA)" id="140825">
+		<category>Games</category>
+		<description>Arcade Master (USA)</description>
+		<serial>14-7203-10</serial>
+		<version>1.0</version>
+		<rom name="Arcade Master (USA).bin" size="550763136" crc="80560de3" md5="537ccc63dd7266e08ef2432ea1c8d343" sha1="e608cb5f7cbb83b38133e4199100386a8ee7e346"/>
+		<rom name="Arcade Master (USA).cue" size="85" crc="b8b6ab13" md5="6e9bc0bd2c2a65aa8d39b202ee4d90eb" sha1="940568df953f2ef3824423ee3dbcf2eb49660076"/>
+	</game>
 	<game name="Arcade Pinball (USA)" id="123800">
 		<category>Games</category>
 		<description>Arcade Pinball (USA)</description>
@@ -17367,6 +17393,13 @@
 		<rom name="Baphomets Fluch (Germany) (Disc 2) (Sold Out Software).bin" size="680812272" crc="80fe52eb" md5="e6044081b5dc46a52e456d0a4ab23230" sha1="d2bb97a8ba1c342ca9449515ddfb4f3e2ca312b9"/>
 		<rom name="Baphomets Fluch (Germany) (Disc 2) (Sold Out Software).cue" size="120" crc="84734a92" md5="2f80becf2d863ac1388b93e5e957f7bd" sha1="d0d4ad5db339613970749be1a73969df0cea6b00"/>
 	</game>
+	<game name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)" id="140857">
+		<category>Games</category>
+		<description>Baphomets Fluch: Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)</description>
+		<serial>4005209093019</serial>
+		<version>1.0</version>
+		<rom name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM).iso" size="3281813504" crc="534269da" md5="e6d3d454711ff2a555970b9f6dafa712" sha1="f656585c2c3471caef3f3e6245ad951fde3fa791"/>
+	</game>
 	<game name="Baphomets Fluch - Der Schlafende Drache (Germany) (Disc 1)" id="67044">
 		<category>Games</category>
 		<description>Baphomets Fluch: Der Schlafende Drache (Germany) (Disc 1)</description>
@@ -17767,6 +17800,13 @@
 		<rom name="Barbie as Sleeping Beauty (USA) (Track 3).bin" size="9189264" crc="f39499d7" md5="fbe52714de73abc322d7945aa07cb0ab" sha1="849ab32fd19d6535aae3b179a67030b4bf8ab42a"/>
 		<rom name="Barbie as Sleeping Beauty (USA) (Track 4).bin" size="5811792" crc="5a6ef735" md5="1646e46330a0ca622872fd6ffc5ade2e" sha1="8acad7daae02a5030e8b78298c55061452eb3f54"/>
 		<rom name="Barbie as Sleeping Beauty (USA).cue" size="482" crc="e92632a7" md5="a67bf910f6385cbd0bb66ba08f745eb4" sha1="751021d1115d0295df9c698ebfb172a327b6b7e9"/>
+	</game>
+	<game name="Barbie en de Magie van Pegasus (Netherlands)" id="140851">
+		<category>Games</category>
+		<description>Barbie en de Magie van Pegasus (Netherlands)</description>
+		<version>1.0c</version>
+		<rom name="Barbie en de Magie van Pegasus (Netherlands).bin" size="593710656" crc="5d071a8a" md5="6f62f3696f09d1a204f06b1e96ea0359" sha1="dee7a9319c63b1df2681d071d1c964d8a954b6d7"/>
+		<rom name="Barbie en de Magie van Pegasus (Netherlands).cue" size="110" crc="7c600c70" md5="7f9340c486a11f1c17f27c9f77c8207c" sha1="8c405df25f120aba04d25ea5c6f215117bd97750"/>
 	</game>
 	<game name="Barbie in het Zwanenmeer - Het Toverbos (Belgium, Netherlands)" id="120520">
 		<category>Games</category>
@@ -25639,6 +25679,13 @@
 		<version>1.0</version>
 		<rom name="Brothers in Arms - Road to Hill 30 (USA) (En,Fr,De,Es,It).iso" size="3121250304" crc="940639cd" md5="b7e7e1bf23ff3125dda8a0f9412ebc2b" sha1="c41db37dda866aa23276ab52444f0e1c6d68d5ad"/>
 	</game>
+	<game name="Browning Duck Hunter (USA)" id="140826">
+		<category>Games</category>
+		<description>Browning Duck Hunter (USA)</description>
+		<version>1.01a</version>
+		<rom name="Browning Duck Hunter (USA).bin" size="89244288" crc="aea98595" md5="428cfe002e2519af303a7d4c6d9bfc18" sha1="8ad3267a4caaed64ebde616e7ec2c9667d3105fc"/>
+		<rom name="Browning Duck Hunter (USA).cue" size="115" crc="9a71d72b" md5="71980af03cc310baea4ba3ef0f4837e7" sha1="a924982e96e0682592e273a095a9ce0a062b51e4"/>
+	</game>
 	<game name="Browning, The - Elk Hunter (USA)" id="85837">
 		<category>Games</category>
 		<description>Browning, The: Elk Hunter (USA)</description>
@@ -26851,6 +26898,12 @@
 		<description>CD Compendium: Summer Challenge: Winter Challenge (Europe)</description>
 		<rom name="CD Compendium - Summer Challenge - Winter Challenge (Europe).bin" size="6131664" crc="bd58987b" md5="777c1f12bf76e6f89d6eec98e1c9a93b" sha1="44b36091b22f3ae520f011bb60a652a775f63a82"/>
 		<rom name="CD Compendium - Summer Challenge - Winter Challenge (Europe).cue" size="149" crc="4024d194" md5="ce198577b335005c19884a6a2816830a" sha1="5a075744b5835b7c6907dbacaa156cc81ecd1c96"/>
+	</game>
+	<game name="CD Schoolhouse (USA)" id="140827">
+		<category>Educational</category>
+		<description>CD Schoolhouse (USA)</description>
+		<rom name="CD Schoolhouse (USA).bin" size="236538288" crc="5350fe8d" md5="3e8702254e6b2e919357c68d075c1c45" sha1="20ab69268345617e9bbd26325ccda19894f46268"/>
+		<rom name="CD Schoolhouse (USA).cue" size="109" crc="42ece036" md5="81761ae817130b91abf88172c0279d3c" sha1="b29f54bd2672c28ab487dc271babffdea119b562"/>
 	</game>
 	<game name="CD World Volume 7 - Starship &amp; 15 Intense Adventure Games (USA)" id="115275">
 		<category>Games</category>
@@ -38484,6 +38537,14 @@
 		<serial>GDL244</serial>
 		<rom name="Cuban Missile Crisis (Europe) (Rerelease).iso" size="1379270656" crc="bb08df08" md5="b96a4532f3d0e76bbda7009fbd2d8d1f" sha1="8226741b5029a4822052cb04aeaa6a398b6acc30"/>
 	</game>
+	<game name="Cube Hopper (USA)" id="140828">
+		<category>Games</category>
+		<description>Cube Hopper (USA)</description>
+		<serial>11-0206-10 Version 1.1</serial>
+		<version>1.0</version>
+		<rom name="Cube Hopper (USA).bin" size="18300912" crc="2453b86f" md5="08da6229aa50cd280a6ecbc677bf8f39" sha1="d0dbd7ced5e257d26aa16380a473bab0c0dff5c4"/>
+		<rom name="Cube Hopper (USA).cue" size="83" crc="067e114d" md5="3cb2d763a924c4767fdff67d38329c02" sha1="8f416d2cd82f21bcd9f3fd7bdfc51bb6d1c9d877"/>
+	</game>
 	<game name="Cubis Gold 2 (USA)" id="82907">
 		<category>Games</category>
 		<description>Cubis Gold 2 (USA)</description>
@@ -38518,6 +38579,12 @@
 		<description>Cult Akazukin Chacha (Japan)</description>
 		<rom name="Cult Akazukin Chacha (Japan).bin" size="552480096" crc="088994f9" md5="a25c631efd5e3ff8f926233a19df5aa1" sha1="f5f44759598663bff98da8fba14b11bbfa42b0fb"/>
 		<rom name="Cult Akazukin Chacha (Japan).cue" size="94" crc="06ee25fb" md5="5617e7910900d05bdc33f9c3c2d8f9f9" sha1="26c1547f0cc13cfb8be4a2fb8b516003071d6742"/>
+	</game>
+	<game name="Cultic (USA) (En,Fr,De,Es,Pt)" id="140854">
+		<category>Games</category>
+		<description>Cultic (USA) (En,Fr,De,Es,Pt)</description>
+		<version>2.1</version>
+		<rom name="Cultic (USA) (En,Fr,De,Es,Pt).iso" size="1660766208" crc="8494dbc7" md5="bf415242faf8c6f2ca9e10578fafe581" sha1="59c93d8329cc8adbae33ab15a4d446665d0c543c"/>
 	</game>
 	<game name="Cultures (Poland) (Instrukcja)" id="37857">
 		<category>Bonus Discs</category>
@@ -41521,6 +41588,20 @@
 		<description>Darkness Within: In Pursuit of Loath Nolder (Europe) (En,Fr,De,Pl,Ru)</description>
 		<version>1.02</version>
 		<rom name="Darkness Within - In Pursuit of Loath Nolder (Europe) (En,Fr,De,Pl,Ru).iso" size="1262059520" crc="2578bf0b" md5="ebec8d9b26352d6fbd30edb23111ca12" sha1="20c79730c91ee8b181619422cde28782102fdf72"/>
+	</game>
+	<game name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1)" id="140862">
+		<category>Games</category>
+		<description>Darkness Within: In Pursuit of Loath Nolder (Germany) (Disc 1)</description>
+		<version>1.0</version>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1).bin" size="783549984" crc="ec793c4a" md5="d836eb8674a10bec1c09d35ac002a8d5" sha1="008ae7d46d93800e47ada9ed7615d48cdfca5b5d"/>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 1).cue" size="129" crc="8717f56f" md5="584cfbecce97570a390b8170e55467eb" sha1="cb14be3bb7bb839eb2433bd53daef64c77c8c0bd"/>
+	</game>
+	<game name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2)" id="140863">
+		<category>Games</category>
+		<description>Darkness Within: In Pursuit of Loath Nolder (Germany) (Disc 2)</description>
+		<version>1.0</version>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2).bin" size="592755744" crc="9117be40" md5="0da9aa2641a54efec94ce42dd3402cf5" sha1="ac515c915bcc7b6846ec16c981610299b0cdc253"/>
+		<rom name="Darkness Within - In Pursuit of Loath Nolder (Germany) (Disc 2).cue" size="129" crc="864ad3be" md5="66a4fe492d1384365237ac0072280315" sha1="42ad927fa7541b9d9c21035f62739700f5df9193"/>
 	</game>
 	<game name="Darkness Within 2 - The Dark Lineage (Russia)" id="105821">
 		<category>Games</category>
@@ -45585,6 +45666,13 @@
 		<version>1.0</version>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).bin" size="788886672" crc="638cfd63" md5="457face1b3a9650bd0b6c193bb199ec5" sha1="7046633549d6dd3435c5fbff7dce11d18088b44b"/>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).cue" size="107" crc="f5657919" md5="2c570792cea744cd5dd29e02f2d5ffed" sha1="e1183deaf929773721d4d2092df5f707a97958f2"/>
+	</game>
+	<game name="Die Unglaublichen - Bei Anruf Gefahr! (Germany)" id="140861">
+		<category>Games</category>
+		<description>Die Unglaublichen: Bei Anruf Gefahr! (Germany)</description>
+		<version>1.0.0.1</version>
+		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).bin" size="605647056" crc="248c0698" md5="6bbc7b8e4fce62a4b2d000b9743bc386" sha1="2edc1caf5d0d21246b7efeba1cc342ff11570d0b"/>
+		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).cue" size="113" crc="13a144ec" md5="0ad166d54ade7a70bda72aeef67f2958" sha1="599df153b38811b080bdfc721ab3565cb9733e31"/>
 	</game>
 	<game name="Die by the Sword (Czechia) (En,Fr,De,Es,It) (Covermount)" id="75949">
 		<category>Games</category>
@@ -69705,18 +69793,18 @@
 		<rom name="GSR - Ekstremalne Wyscigi Samochodowe (Poland).bin" size="297142272" crc="7a34ab61" md5="be9e832837f086c269123b5e239c53e1" sha1="c95aac1583ec7e7a77d0956388df1983789504aa"/>
 		<rom name="GSR - Ekstremalne Wyscigi Samochodowe (Poland).cue" size="112" crc="2974ef4e" md5="483dd2812082840a9bcf8dfbc261e30a" sha1="76de6ad8aac0aafb723e2c48069984219816bf73"/>
 	</game>
-	<game name="GT Legends (Europe) (En,Fr,De,Es,It)" id="19900">
-		<category>Games</category>
-		<description>GT Legends (Europe) (En,Fr,De,Es,It)</description>
-		<version>1.0.0.0</version>
-		<rom name="GT Legends (Europe) (En,Fr,De,Es,It).iso" size="4606656512" crc="ad43bda7" md5="76adeec8258e20fe4e8fb2e3780e765c" sha1="77991030b44b96346231793d19105928112cb07d"/>
-	</game>
 	<game name="GT Legends (Poland) (Patch PL)" id="126961">
 		<category>Add-Ons</category>
 		<description>GT Legends (Poland) (Patch PL)</description>
 		<serial>CENEGA 549/PC CD-ROM/2007</serial>
 		<rom name="GT Legends (Poland) (Patch PL).bin" size="118865376" crc="1d97eedd" md5="49af2070699724a87eb7976745424f02" sha1="ce9b853d4df5f5d2454017e8ac7f8dd08db20adc"/>
 		<rom name="GT Legends (Poland) (Patch PL).cue" size="96" crc="c018757a" md5="1f8b06e4c98d438ffdcf9f457b715331" sha1="5af20891d04217ae439927c2145d10fb629698f6"/>
+	</game>
+	<game name="GT Legends (USA) (En,Fr,De,Es,It)" id="140831">
+		<category>Games</category>
+		<description>GT Legends (USA) (En,Fr,De,Es,It)</description>
+		<version>1.1.0.0</version>
+		<rom name="GT Legends (USA) (En,Fr,De,Es,It).iso" size="4660199424" crc="e49cbee1" md5="6d6ad1d8569bc783728698a62c3a08a4" sha1="8e2ad687c705242691f76d7fd4ac0c098eb3996a"/>
 	</game>
 	<game name="GT Legends (USA) (En,Fr,De,Es,It) (Disc 1)" id="66405">
 		<category>Games</category>
@@ -75476,6 +75564,13 @@
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).bin" size="23496480" crc="a57874a0" md5="962c26d8cdf8d02526de2f3771dcc9c3" sha1="4cc10ab385ad34bec0e334e9ad8db3068ea38aac"/>
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).cue" size="112" crc="7e432d4e" md5="3fa6798f4e496b7fda309d7db175200f" sha1="c35f50af4e0709905c1747848b4dae70f5442bca"/>
 	</game>
+	<game name="Grand Slam Bridge II (USA)" id="140830">
+		<category>Games</category>
+		<description>Grand Slam Bridge II (USA)</description>
+		<serial>7599</serial>
+		<rom name="Grand Slam Bridge II (USA).bin" size="6757296" crc="4e8b71f0" md5="ab395546fc3ce7ef3ca52bd5b05c5b4f" sha1="c93c8f4bda6fc139678bb82574ab43fd5dda1414"/>
+		<rom name="Grand Slam Bridge II (USA).cue" size="115" crc="f72d0743" md5="95723c21b76136f60b38860375089949" sha1="8d9140ff3d794e30a85c41620d2fcad34f287068"/>
+	</game>
 	<game name="Grand Slam Turkey Hunt (USA)" id="67919">
 		<category>Games</category>
 		<description>Grand Slam Turkey Hunt (USA)</description>
@@ -79282,24 +79377,26 @@
 		<rom name="Hardcore 4x4 (USA).bin" size="185408160" crc="fed3a9f2" md5="23b51141024723f3799385e96b1e0117" sha1="352ab0b54ba79ffe9bae31a7efd907d01602bcc8"/>
 		<rom name="Hardcore 4x4 (USA).cue" size="84" crc="aca412d1" md5="1c4b353f16c92c9ab275ce00c861329d" sha1="095733379fe943c63f39ad84286af6348acd1051"/>
 	</game>
-	<game name="Hardline (Italy) (Disc 2)" id="75608">
-		<category>Games</category>
-		<description>Hardline (Italy) (Disc 2)</description>
-		<rom name="Hardline (Italy) (Disc 2).bin" size="677782896" crc="318dc921" md5="1976bac898874c2d3bc37ebf7f8f3a4b" sha1="fe20c651d107d50633dbc2b5cbec4e2ee5733960"/>
-		<rom name="Hardline (Italy) (Disc 2).cue" size="91" crc="d24d452b" md5="8851ab6d4e78a059c0ad16b714fbbcf9" sha1="ebe3b7e1de1e21c2ac49e629591fb51b52758a1f"/>
-	</game>
-	<game name="Hardline (Italy) (Disc 3)" id="75609">
-		<category>Games</category>
-		<description>Hardline (Italy) (Disc 3)</description>
-		<rom name="Hardline (Italy) (Disc 3).bin" size="561330672" crc="9617c8de" md5="750c815bd76800a0356e864f40eb190f" sha1="24c87a27635d2cf5a3d5ea507196832ab3c91e92"/>
-		<rom name="Hardline (Italy) (Disc 3).cue" size="91" crc="6456a55b" md5="0377dee8092e9f0b3009e1b46feeb07f" sha1="4f594f3b88db9f95dccb3374d35541a756135206"/>
-	</game>
-	<game name="Hardline (USA) (Disc 1)" id="107805">
+	<game name="Hardline (USA) (Disc 1)" id="140833">
 		<category>Games</category>
 		<description>Hardline (USA) (Disc 1)</description>
-		<serial>CD-C95-1064-0</serial>
-		<rom name="Hardline (USA) (Disc 1).bin" size="749027328" crc="c81d4903" md5="4c0359b806c110f2bf19cc761153b0b3" sha1="985d9d190ac11dffe67e3b0677ba8f57813e6484"/>
-		<rom name="Hardline (USA) (Disc 1).cue" size="89" crc="b2116619" md5="44f69cb0aad2356cb7eb4179f1958c56" sha1="5168f04cb1b2103cb4ec5b4deaaccc3ea8cec148"/>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 1).bin" size="651837984" crc="3c457152" md5="80f809ffeed8bf3b6fb91c43ae2f6d34" sha1="4451a2566db08255f8e2b9da576cfbece6ed81a1"/>
+		<rom name="Hardline (USA) (Disc 1).cue" size="112" crc="fd1517bf" md5="b8dfd9019b45360f982caaf5fd12baa6" sha1="df45c570eee65cde46aaa7895bd7c07c6a00130e"/>
+	</game>
+	<game name="Hardline (USA) (Disc 2)" id="140832">
+		<category>Games</category>
+		<description>Hardline (USA) (Disc 2)</description>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 2).bin" size="677110224" crc="e61b85b5" md5="84c7dfb734804aebd5e37f8e7f0daa32" sha1="ecef43ed8c3a41cd4a53e1f393aa096d5140c5f4"/>
+		<rom name="Hardline (USA) (Disc 2).cue" size="112" crc="fc48316e" md5="dc18e6200e6380991ca0921368e52bbe" sha1="236782731ce150f045f3423157a9a26292276698"/>
+	</game>
+	<game name="Hardline (USA) (Disc 3)" id="140834">
+		<category>Games</category>
+		<description>Hardline (USA) (Disc 3)</description>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 3).bin" size="592059552" crc="3d5450f7" md5="7723fce4f5f66975abddc9129a5dde4a" sha1="b1772b7d462d66c2a68bee6e22c328f71b7ae279"/>
+		<rom name="Hardline (USA) (Disc 3).cue" size="89" crc="0557a0b8" md5="8bf6bae2dffe04dec442fdb2ac94a251" sha1="32d937e089e740beea999672f9929fe8e7652513"/>
 	</game>
 	<game name="Hardwar (USA) (Disc 1)" id="60463">
 		<category>Games</category>
@@ -129937,6 +130034,12 @@
 		<serial>PAM-0030P</serial>
 		<rom name="Ne~Tsuma - Happy Life &amp; H Lesson (Japan).iso" size="1283379200" crc="142fc920" md5="eb3267e9636df002990e750a28a31e7b" sha1="890aca7a6751f5df14e8ec0d84fa534bf4466006"/>
 	</game>
+	<game name="Ni-Bi-Ru - Der Bote der Gotter (Germany) (Rerelease)" id="140876">
+		<category>Games</category>
+		<description>Ni-Bi-Ru: Der Bote der Götter (Germany) (Rerelease)</description>
+		<version>1.2</version>
+		<rom name="Ni-Bi-Ru - Der Bote der Gotter (Germany) (Rerelease).iso" size="1031567360" crc="58efd723" md5="049306196ae8f4123aba8e6d21c7cdd6" sha1="d2b9ab2d1fb3f9a262e6a29d7ef29ad1b0fd5f6f"/>
+	</game>
 	<game name="Ni-Bi-Ru - Der Bote der Gotter - Special Edition (Germany)" id="131176">
 		<category>Games</category>
 		<description>Ni-Bi-Ru: Der Bote der Götter: Special Edition (Germany)</description>
@@ -146125,6 +146228,35 @@
 		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).bin" size="437620176" crc="adf6b755" md5="456e3ed6f6475d8aaee1e3397bd2afec" sha1="51ebe60b9a8fa846dd8ed28eeb68130c846a74b8"/>
 		<rom name="ProTrain 31 - Marburg - Erndtebruck (Germany).cue" size="111" crc="8f6bd522" md5="4028d8a787e8de5b569cbce04ba4fdcc" sha1="adfbfbabf09aabfa7ced15e6472b4781cd8655cb"/>
 	</game>
+	<game name="ProTrain 32 - Stuttgart - Munich (Germany)" id="140881">
+		<category>Add-Ons</category>
+		<description>ProTrain 32: Stuttgart - Munich (Germany)</description>
+		<rom name="ProTrain 32 - Stuttgart - Munich (Germany).iso" size="831324160" crc="89b2f234" md5="76fd2d4bef40b6e6a504f1583897c9e2" sha1="9ad6753ec04db31ea5ecef8c487b91e35d32b753"/>
+	</game>
+	<game name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany)" id="140882">
+		<category>Add-Ons</category>
+		<description>ProTrain 33: Frankfurt (Oder) - Cottbus (Germany)</description>
+		<rom name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany).bin" size="518655984" crc="715424bd" md5="564e3e9c7a354c2d1423ec8915c50acc" sha1="ff0f41cd5c646541b75f0e3d7e656a696a2b41ef"/>
+		<rom name="ProTrain 33 - Frankfurt (Oder) - Cottbus (Germany).cue" size="116" crc="1eab8a3e" md5="c03ed07b1c1b79ea00326f12e4279d87" sha1="fe7b280d791713145ce436a7a3b329ef7b77d68a"/>
+	</game>
+	<game name="ProTrain 34 - Fulda - Wurzburg (Germany)" id="140883">
+		<category>Add-Ons</category>
+		<description>ProTrain 34: Fulda - Würzburg (Germany)</description>
+		<rom name="ProTrain 34 - Fulda - Wurzburg (Germany).bin" size="499642416" crc="dc759dd7" md5="246fc92864a2790f2f86172010fe50a7" sha1="cce44c1a655e4b22287f4bbe5dc7f164f3a620c1"/>
+		<rom name="ProTrain 34 - Fulda - Wurzburg (Germany).cue" size="106" crc="5703e145" md5="39357f145530d17cffb71dc7dfd6f869" sha1="03ed1c18081699b6f8a1e1ba19cca1b3a7c15d69"/>
+	</game>
+	<game name="ProTrain 35 - Erfurt - Halle (Germany)" id="140884">
+		<category>Add-Ons</category>
+		<description>ProTrain 35: Erfurt - Halle (Germany)</description>
+		<rom name="ProTrain 35 - Erfurt - Halle (Germany).bin" size="510054720" crc="c3265ea5" md5="e783b4d3af207663c7288de79d22c896" sha1="24b307929609a9f8efcf858a7d0f54ffe363a3fa"/>
+		<rom name="ProTrain 35 - Erfurt - Halle (Germany).cue" size="104" crc="1c728904" md5="bc5ea259d001fb4fe6c7e5ffa03c0032" sha1="57f7058fe91ad54e3453d846b8242f46f554d726"/>
+	</game>
+	<game name="ProTrain 36 - Hannover - Berlin (Germany)" id="140885">
+		<category>Add-Ons</category>
+		<description>ProTrain 36: Hannover - Berlin (Germany)</description>
+		<rom name="ProTrain 36 - Hannover - Berlin (Germany).bin" size="844699632" crc="3c537da6" md5="b2a6325ea93c3f91cfc6e9f1a35e9702" sha1="d8d57d12d4f246de11d6c28ac546f0a3f3d57279"/>
+		<rom name="ProTrain 36 - Hannover - Berlin (Germany).cue" size="107" crc="ca9159f2" md5="de661949bc9341b307b7ecb71389b0b9" sha1="715ad9f2c707da854f6e625bb49e1f55971bcc20"/>
+	</game>
 	<game name="ProTrain 4 - Hamburg - Berlin (Germany)" id="137859">
 		<category>Add-Ons</category>
 		<description>ProTrain 4: Hamburg - Berlin (Germany)</description>
@@ -146166,6 +146298,12 @@
 		<description>ProTrain Perfect 2: Der Eisenbahnsimulator (Germany)</description>
 		<version>3.3 (44663)</version>
 		<rom name="ProTrain Perfect 2 - Der Eisenbahnsimulator (Germany).iso" size="1228767232" crc="b9e667c5" md5="c2e4808922f1e9c8240999450bb952fc" sha1="6caf69d02176b020c5e7b68c730baef10dc0ac8f"/>
+	</game>
+	<game name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany)" id="140886">
+		<category>Add-Ons</category>
+		<description>ProTrain Perfect 2: Nord-Süd: Aufgbenpack 1 (Germany)</description>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany).bin" size="284582592" crc="e62c1b55" md5="8ba6c60bd47ab0594b9f9e9e2fe70d19" sha1="790c3ea38868b3d636f44d8939e7f77951db672e"/>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany).cue" size="121" crc="737051fd" md5="8b7c627785db70f883c2158db4c89bf6" sha1="95d4873bb7aff3d3fd663c792f20dfcfc9ac2d96"/>
 	</game>
 	<game name="Produzent, Der &amp; Kick Off 97 (Germany)" id="39048">
 		<category>Games</category>
@@ -176822,16 +176960,16 @@
 		<rom name="Space Clash - The Last Frontier (Europe) (Sold Out Software).bin" size="802897536" crc="a56b82d5" md5="8e36514da0ebbbed34b18a0e3a3dca2e" sha1="7ca3c57ff10eae2271cafbd7f1aff470a275da88"/>
 		<rom name="Space Clash - The Last Frontier (Europe) (Sold Out Software).cue" size="126" crc="adfaaa37" md5="8095419da3b1fe4cb533953d3a8aeac4" sha1="122ffab7feff170891862f1f19245031127a757a"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Install)" id="114423">
+	<game name="Space Colony (Germany) (En,De) (Install) (Rerelease)" id="114423">
 		<category>Games</category>
-		<description>Space Colony (Germany) (En,De) (Install)</description>
-		<rom name="Space Colony (Germany) (En,De) (Install).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
-		<rom name="Space Colony (Germany) (En,De) (Install).cue" size="106" crc="4c92a845" md5="536876ee8d9f2ef6a665d2e62c9b5849" sha1="fea1d7733c77d9870847d6050d37879155e28792"/>
+		<description>Space Colony (Germany) (En,De) (Install) (Rerelease)</description>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).cue" size="118" crc="fd139a98" md5="4e40fb7f8d1205a662e78ff93aa02da3" sha1="d36c5a84e2a15ab8bdd3fe20c592248973d493f1"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Play)" id="114424">
+	<game name="Space Colony (Germany) (En,De) (Play)" id="140879">
 		<category>Games</category>
 		<description>Space Colony (Germany) (En,De) (Play)</description>
-		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="402624768" crc="493e5ba5" md5="e71b13d8f507907e37b232d3d4b7fb16" sha1="e6400882c501bca59a1ba0d5379728150743a316"/>
+		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="391118784" crc="948883b7" md5="b7e2db363287dac3444e09edf4e72d96" sha1="6d9628e47dd858a2446edb561f8fb059bc5df700"/>
 		<rom name="Space Colony (Germany) (En,De) (Play).cue" size="103" crc="210da469" md5="c4e8f183a1d776c12f241a2fb82e083b" sha1="49b687671bc44926baa2e4d220b1b95165662c4e"/>
 	</game>
 	<game name="Space Colony (Italy) (En,It) (Disc 1) (Instalacion)" id="77418">
@@ -196264,6 +196402,13 @@
 		<description>Tropico: Paradise Island (USA)</description>
 		<rom name="Tropico - Paradise Island (USA).bin" size="468414912" crc="7da7913b" md5="7d642f960be09691fb3ca4f8dc63636c" sha1="27057b7e7502be39e5a9ddb26b001784f8cd7fe0"/>
 		<rom name="Tropico - Paradise Island (USA).cue" size="97" crc="55681462" md5="4e85d04a5ff73642adaccfb0ad6b70ca" sha1="650a10ab1223fe32af4c25109b58a990d5da2b3b"/>
+	</game>
+	<game name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease)" id="140873">
+		<category>Games</category>
+		<description>Tropico 2: Die Pirateninsel (Germany) (Disc 1) (Rerelease)</description>
+		<version>1.00</version>
+		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease).bin" size="835108176" crc="06fa13c6" md5="61342bb76b334c1a524c27a3df5e6e0d" sha1="7013356b96fcbab5422f3e67aec24d2ae75dced4"/>
+		<rom name="Tropico 2 - Die Pirateninsel (Germany) (Disc 1) (Rerelease).cue" size="125" crc="2c382765" md5="088746e4e3f2a0d096086bbdff3af48b" sha1="8290c6b3792f3c2ede6f13d8ba05b79c2a90e6e9"/>
 	</game>
 	<game name="Tropico 2 - Il Covo dei Pirati (Italy) (Disc 1)" id="81685">
 		<category>Games</category>

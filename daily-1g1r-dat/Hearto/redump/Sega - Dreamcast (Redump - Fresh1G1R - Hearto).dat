@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sega - Dreamcast (Retool)</name>
-		<description>Sega - Dreamcast (826) (-y) [-aAbBcefkmMoprv] (2026-12-07 01-33-38) (Retool)</description>
-		<version>2026-12-07 01-33-38</version>
-		<date>2026-12-07 11-20-10</date>
+		<description>Sega - Dreamcast (826) (-y) [-aAbBcefkmMoprv] (2026-12-07 20-53-38) (Retool)</description>
+		<version>2026-12-07 20-53-38</version>
+		<date>2026-12-08 13-08-36</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -4743,6 +4743,16 @@
 		<rom name="Jissen Pachi-Slot Hisshouhou! @ VP@CHI - Kongdom (Japan) (Track 3).bin" size="1185760800" crc="fa1575b1" md5="cf94d6775a19ed857458c92e1a98730d" sha1="ba8f731e82fc79daca7e37b371e66bddcd7d05db"/>
 		<rom name="Jissen Pachi-Slot Hisshouhou! @ VP@CHI - Kongdom (Japan).cue" size="462" crc="04a5d320" md5="30eb56133427e2bf60a774fca2f5298e" sha1="24ceaec7a4ffc24a1601e4e30a715331e43e1a08"/>
 	</game>
+	<game name="JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban)" id="72972">
+		<category>Demos</category>
+		<description>JoJo no Kimyou na Bouken: Mirai e no Isan (Japan) (Tentou Taikenban)</description>
+		<serial>610-7357</serial>
+		<version>1.002</version>
+		<rom name="JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 1).bin" size="1232448" crc="d00865a7" md5="18137b517358c88c869be29414304883" sha1="b9bf279801dcfc2e81a350a06f2d282d498641be"/>
+		<rom name="JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 2).bin" size="2088576" crc="eb586a4d" md5="ff73a55540d3be460299323edf333645" sha1="ebf5d451f58332d603fc71090fa55bb3d04d460a"/>
+		<rom name="JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 3).bin" size="1185760800" crc="25c9c128" md5="05884f9ab1020cad793c318ccaef2795" sha1="21f3e0c0dec80c97d9eacb9d32e306229debc308"/>
+		<rom name="JoJo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban).cue" size="501" crc="affcf788" md5="8222c818c722da6382382269701aecff" sha1="804dc7f526be9bc200d20ecdd9313494bda87fbb"/>
+	</game>
 	<game name="JoJo's Bizarre Adventure (USA)" id="22124">
 		<category>Games</category>
 		<description>JoJo's Bizarre Adventure (USA)</description>
@@ -4752,16 +4762,6 @@
 		<rom name="JoJo's Bizarre Adventure (USA) (Track 2).bin" size="1589952" crc="8557fcaa" md5="824ff123fbce45b5883962eb3fa43cab" sha1="a3705cb0ce53c7adf906c5af76887406984de6a9"/>
 		<rom name="JoJo's Bizarre Adventure (USA) (Track 3).bin" size="1185760800" crc="d147a55e" md5="2bf40ecf5f0ac9a90fe97d09d0071798" sha1="23c31f10e3be528476b9a1778cb467a502a5f506"/>
 		<rom name="JoJo's Bizarre Adventure (USA).cue" size="384" crc="8645bc75" md5="5c74fa48056da0dc0634d86a14f65cc2" sha1="243db50ec6724697ce979e0850b54ceefa3121b8"/>
-	</game>
-	<game name="Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban)" id="72972">
-		<category>Demos</category>
-		<description>Jojo no Kimyou na Bouken: Mirai e no Isan (Japan) (Tentou Taikenban)</description>
-		<serial>610-7357</serial>
-		<version>1.002</version>
-		<rom name="Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 1).bin" size="1232448" crc="d00865a7" md5="18137b517358c88c869be29414304883" sha1="b9bf279801dcfc2e81a350a06f2d282d498641be"/>
-		<rom name="Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 2).bin" size="2088576" crc="eb586a4d" md5="ff73a55540d3be460299323edf333645" sha1="ebf5d451f58332d603fc71090fa55bb3d04d460a"/>
-		<rom name="Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban) (Track 3).bin" size="1185760800" crc="25c9c128" md5="05884f9ab1020cad793c318ccaef2795" sha1="21f3e0c0dec80c97d9eacb9d32e306229debc308"/>
-		<rom name="Jojo no Kimyou na Bouken - Mirai e no Isan (Japan) (Tentou Taikenban).cue" size="501" crc="f2e0e02b" md5="721153d2d1151f6324d6ec0f3ea5a7a0" sha1="2fb97010aefb750edeae095e720436d1a026635d"/>
 	</game>
 	<game name="July (Japan) (Rev A)" id="38452">
 		<category>Games</category>

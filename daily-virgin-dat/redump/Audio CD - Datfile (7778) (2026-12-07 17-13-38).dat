@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Audio CD</name>
-		<description>Audio CD - Datfile (7766) (2026-12-07 11-13-38)</description>
-		<version>2026-12-07 11-13-38</version>
-		<date>2026-12-07 11-13-38</date>
+		<description>Audio CD - Datfile (7778) (2026-12-07 17-13-38)</description>
+		<version>2026-12-07 17-13-38</version>
+		<date>2026-12-07 17-13-38</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -26683,6 +26683,25 @@
 		<rom name="Commandos 3 - Destination Berlin (China) (PC Game Bundle) (Track 25).bin" size="13709808" crc="c09a4d1b" md5="5a08f063c8cb02efed8d2da7982933c1" sha1="c8b8e15a3ccb9aa516cbcb0e27fa1a961489406d"/>
 		<rom name="Commandos 3 - Destination Berlin (China) (PC Game Bundle) (Track 26).bin" size="98652288" crc="fbfbad5d" md5="a88cc8b49c9d49bcd694c8f379c13697" sha1="3d28352697b65c5b28ec9560e0d28a7e6ded9fbb"/>
 	</game>
+	<game name="Commodore 64 Vocally (Sweden)" id="140837">
+		<category>Audio</category>
+		<serial>VISA RÖSTER CD-03</serial>
+		<description>Commodore 64 Vocally (Sweden)</description>
+		<rom name="Commodore 64 Vocally (Sweden).cue" size="1612" crc="68a1dc98" md5="e3b9cabeac377ebba1fd03febb3bcc60" sha1="04cfc2c614cb4d90fd2ea6afd5155d70b0c7be58"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 01).bin" size="41470464" crc="a0bb5de6" md5="e5463c3259817f8a5a441198b1a98c2b" sha1="aa02bfc5923cae91b5cec04e60db1123bdbbed6b"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 02).bin" size="32967984" crc="90da55c5" md5="49d3474e04ecb14128d695a168d5b0e9" sha1="bd009ccde7a7b6416cffc052834eab8657f49a87"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 03).bin" size="29813952" crc="1b0212dd" md5="57860486cccb1e201fd353140b730efa" sha1="1be09712b6ee2323aefe1f74ee996b00314b5e4e"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 04).bin" size="22344000" crc="e044e535" md5="e887fbac24404846e534733943294715" sha1="63f51ee95badc59283bdc0873e3cdf693595d2d4"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 05).bin" size="10480512" crc="5a6116f7" md5="8e376365578e4524e1f5d54244caa6a7" sha1="6fcaa8c433d9b96b55f1d656635eabb99e033b04"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 06).bin" size="19512192" crc="65db5320" md5="3d81173989ea4f0d1876528e68b43760" sha1="b7ba34b4d4bf069b4366bf75a5c4aed8e91cc621"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 07).bin" size="23903376" crc="8a223463" md5="6902911ac5d1b0ddd61239f141aa55db" sha1="e0213ea28cfa5d09f894491b4b54dae97252b142"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 08).bin" size="45445344" crc="175a872c" md5="9e918f72cc2de95a4519f4c0e8d32d80" sha1="7d84b07588ab8806566fffe102efa31226623c72"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 09).bin" size="51593472" crc="8d48398e" md5="cd1f830a1f7e1ee6a8e875c5923f33bc" sha1="101f6445092b6c939d0317daff52966b46bff9e0"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 10).bin" size="48293616" crc="01cc10e9" md5="5c2d9045a1cffe718d89be29d83bda47" sha1="d74e6af725f67a67ee0d662adffe28f1789412e9"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 11).bin" size="60145344" crc="1d4abcb2" md5="36f928022162eae8cb971973fe216437" sha1="04e9a92386af0ff559aed41bc0c19fa78758e1fe"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 12).bin" size="38027136" crc="8f57082b" md5="651e23abef5f9f197d1efeca5f633f97" sha1="04f85cbb9ece49d2152012d0dc6ce3f40ba4e8e2"/>
+		<rom name="Commodore 64 Vocally (Sweden) (Track 13).bin" size="43109808" crc="45093987" md5="1fd38366a6e6a153b50cd552c2a96b04" sha1="bebb0b8f0a8f8c8af1f1a5dc119e759a2a7e2ba3"/>
+	</game>
 	<game name="Competition - Sega Rally Championship Complete (Japan)" id="96955">
 		<category>Audio</category>
 		<serial>TYCY-5484</serial>
@@ -32253,6 +32272,93 @@
 		<rom name="Dariusburst Another Chronicle - Original Sound Track (Japan) (Track 10).bin" size="7067760" crc="9b5ff9e6" md5="e04bceb61da96eb2cb5453782dbc37a6" sha1="d2348ea77799cc52a57b07ee0d0bc4d6da8c64bd"/>
 		<rom name="Dariusburst Another Chronicle - Original Sound Track (Japan) (Track 11).bin" size="38810352" crc="f1b076d5" md5="3ae885317e72626dccbafa79215c8bec" sha1="ac49b5305a64b27c4de46fa605e815dc31e8c091"/>
 	</game>
+	<game name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1)" id="140838">
+		<category>Audio</category>
+		<description>Dark Chronicle Original Sound Tracks (Japan) (Disc 1)</description>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1).cue" size="7686" crc="1b985d1e" md5="5c21e1b8ca4128104b5cdbebf896d50b" sha1="d55ad63b56b930a5a87be052d2ce356ce1bc925e"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 01).bin" size="18303264" crc="cf056018" md5="225dcd213eeb3f99750e5511a1b4c6c9" sha1="df0e7891cd9b66ca7ef126d62401e7515410483d"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 02).bin" size="14660016" crc="a1d20ebc" md5="ed4542601babc538b5b83ea8694c3435" sha1="f5ca1e7d5a10d47df0a07378c30dc69119581f37"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 03).bin" size="5586000" crc="6399c0f4" md5="6f84ff6c604a3b286a01c5ea151a0ef6" sha1="2b97debf3ce57d575582ce2d2d9c4e898a623ea2"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 04).bin" size="13928544" crc="cc85b111" md5="fa5e3f00188f36b38e222d11392ed8d2" sha1="ff522679365023eaac324caa0f7dcf64d301a9c8"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 05).bin" size="9913680" crc="609273d3" md5="a7565f6e8c499a001bab0d936d0c4623" sha1="69b0d3b4053d479a46c6a864f8e1abf7fdaf3987"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 06).bin" size="12872496" crc="c235cadc" md5="5f3c5faaee6721a16bc75a4d96b805da" sha1="adbe98a88a1cbd5968efb710f4071181c3af6420"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 07).bin" size="9012864" crc="de983f24" md5="de9356c8dbfaff7ea3ae0e2b055782b7" sha1="7f5d96a04fc5f6b568ee286750bdcd1629870eab"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 08).bin" size="14076720" crc="ac76fa0b" md5="84f05515de7bbb9eecca790c5aef78f7" sha1="a0fb100133860000914e4b3b3c9993b5dd1871f1"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 09).bin" size="9702000" crc="77458898" md5="ab5c8b13aba18cb98c56146eeb789051" sha1="4ad09837bfe8a02ba33bce764129005bd16e4958"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 10).bin" size="19933200" crc="433dcb8e" md5="a0f3988c15b9f7abdda4362c1f579e38" sha1="f38523752584ef37bef6784d282531f9eca33724"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 11).bin" size="9490320" crc="05a54a3e" md5="75ba90cded5924c77d97fdb6493a0b55" sha1="6dfb0dff536bd2f85d81b5b8e73be72cd693ca61"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 12).bin" size="9438576" crc="489e51c2" md5="e0f607d772cb0f7a2aefb50138f0d62a" sha1="e59478b02fa83a55dfd7020ae830b04c6ac94463"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 13).bin" size="9988944" crc="666ce58d" md5="3283dc20ef726215aafc9eef3b02cf6f" sha1="a8a62d762b1819653578b78642926b743e26b480"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 14).bin" size="9085776" crc="ef98c072" md5="b29c58be6fbe4e7f4854988726bdc195" sha1="88307bc35afc5e4e87a6ecbe4577912a21e1f104"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 15).bin" size="10019520" crc="d0db2777" md5="469d3b7f05b5db85614d165778482f8c" sha1="a70a804aefc735e4583212ea77bbdbf6d9e7f75a"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 16).bin" size="20043744" crc="dbdd3466" md5="bf98ec1eed0420919abd5fc534a96bd3" sha1="079d92257dd77c62e1b6faf46d4157d5a2ac13ae"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 17).bin" size="8784720" crc="43712837" md5="8bc143cfcf92f060c5c0d0db37649269" sha1="794e7e73322bacc09114b5c1f590a158690ecbec"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 18).bin" size="12736080" crc="4eedecd4" md5="93827031aef1ae6fe4f191683f85359e" sha1="46b8ea6f980b66ae970dfcdc4971b88bbf365b1c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 19).bin" size="8667120" crc="89d6b3bc" md5="d84040589946fe680a96df2efe28d8dc" sha1="a0d67fe03b1b86fe1a1d52ca553ae515c798d546"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 20).bin" size="8843520" crc="f3a016bf" md5="b09527ef422c34341e9f5a578ed92171" sha1="e9641ae74b268803a4d39cc5fb82e289c434c6bd"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 21).bin" size="19556880" crc="7706384f" md5="0bd77c9ea6f11b699a5af61b182085f2" sha1="c122f7cd737b58e971bc6b7f26706387dd46f1c8"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 22).bin" size="14048496" crc="0573caf6" md5="b12825fdb06fe6b0d6765063ba919c66" sha1="f1914f5617ef9bfb70402a00aaa68893a323293f"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 23).bin" size="9165744" crc="f4f10cc6" md5="8f2f6bf08f74621e316dd1c2d200088e" sha1="33c057f551688d42518c2765c909c05185458abd"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 24).bin" size="11524800" crc="34c00f60" md5="9f3cb9b4e5e8b3fa759d1175795dedd4" sha1="724eb73b0aab1e72f1cb1101369f96da68205e18"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 25).bin" size="14260176" crc="4c05042f" md5="97880c216f809694b4efdbdf63a2fc6d" sha1="a7bb4f224992e6b921f8e6447f96409146202130"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 26).bin" size="12253920" crc="e89fed8b" md5="ab9572a4efa95dd55f12e6e158f1dc41" sha1="815a81930c50e85611e503569fa610198a226c2f"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 27).bin" size="17075520" crc="57d9793c" md5="feffa19acde9e56623c919f2de93ecba" sha1="2f5b9383cf30538253fb1addc6fe29fb84edeeee"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 28).bin" size="4473504" crc="4678605c" md5="29a727ea7035cf1a37a7857f876471b5" sha1="539eeeaf11f19f20bdd03d638710ce16908d1ffc"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 29).bin" size="17040240" crc="e323a5b1" md5="97573e4c9e8ddf2cf89bbbdf33b67229" sha1="ef7f23125bd8236144f89420912d4a27dfd1fe42"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 30).bin" size="11966976" crc="2ebfc2ac" md5="9a30c1c85c8c1298355aefaa64a2eb88" sha1="eee9495f6022cdae0468d5365fa3df17920efd12"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 31).bin" size="8742384" crc="4dae7482" md5="9feb5b77c581b0ce80e9fa03c2ea5d87" sha1="1ebeb629ce459e556eec449c0a37c32c3f8f1515"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 32).bin" size="21986496" crc="707f0b19" md5="0ada2113f68387445fc55b00a462bcb8" sha1="c1e09abbc7e6ec3e70c70bda816d5c1e58c6a7ad"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 33).bin" size="19451040" crc="c5d29c78" md5="803d6eb83da4724bb94923797a221629" sha1="a63efa9d699e63b208006e8e4511b58b2accabfb"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 34).bin" size="16127664" crc="135aaced" md5="af116c300b659889e14605a4395f0e1b" sha1="b20cae6ace70f4e2a0ace82cfb4de657abc4e891"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 35).bin" size="17275440" crc="1f7c6c79" md5="1dafa1d3bbe4b77b49077f5bbcc84a46" sha1="1c4435551ed686665e455ddf474cc442b45927f9"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 36).bin" size="15440880" crc="b432e892" md5="2a653f10f83537df786b5bd698287cd4" sha1="9e7e2000fd1735ccfb463f6182b9d6da4c11d169"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 37).bin" size="14017920" crc="afec74a8" md5="f4e729d10ab6f30f400eb9e9f57f8be1" sha1="df211c3ba4f545c747e5c7ae906a188d53691f66"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 38).bin" size="9878400" crc="4959119f" md5="2c3135b1c187d58d84a3c0e627028cd3" sha1="a1b95d7a51e564bf5bd4a4c2937dcf387b449ce5"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 39).bin" size="14554176" crc="5ed76678" md5="d103dd053b89994a09efe000453e341e" sha1="168cc755c12798a2e989c5c11ac75344d4c30f56"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 40).bin" size="13987344" crc="94aeff7d" md5="951bfdbf3dfc34aa0af74ca487ac9498" sha1="f0a27131730223d741a47e2312d5d5235eaf0739"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 41).bin" size="9450336" crc="7900e3b3" md5="e30082f2113f00826fab38580d71fac2" sha1="798c170da52a2381130d31f1a6e526026cd7512e"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 42).bin" size="12253920" crc="90268ee9" md5="e470d48d1f9f8cd6b6b810215263f3d7" sha1="e03ad73e682271751bab96268b7ee853fc0df919"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 43).bin" size="20838720" crc="65de113f" md5="9f56c60c0f18f9d20693a08afb549d09" sha1="83353ff3d62f57bfbdef4e10aa32a0180714852e"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 44).bin" size="20984544" crc="96315455" md5="c972758160115ab195f922ac748bae16" sha1="7bd7cc8890154ed68316eb8bf2cabf449f476809"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 45).bin" size="12251568" crc="6dbf267b" md5="34241ddaa006537867252807eef03a7b" sha1="731f4d903428a6358369722be1d8a64e6aa7b392"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 46).bin" size="13662768" crc="d28c10d4" md5="b9643e0bcd15d9a3b4fccc541f9e3aa7" sha1="fd47d7dcafd4b6550e7ce8d00d2cf5f4922fc4d3"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 47).bin" size="12936000" crc="fe60bb6f" md5="06450af47f41c9ea92a987a63d628410" sha1="803180e50b3292f137911ac14939aedb66dea5d4"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 1) (Track 48).bin" size="51362976" crc="8e3bec43" md5="66b8d06d8eeef3f4e1a31b5e8f0118e3" sha1="d893062f4ecd9ca4f67ccf022715836d8bf74c6d"/>
+	</game>
+	<game name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2)" id="140839">
+		<category>Audio</category>
+		<description>Dark Chronicle Original Sound Tracks (Japan) (Disc 2)</description>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2).cue" size="4681" crc="7991a5d7" md5="665ec4578e5bc8771431b71e56ccae28" sha1="f1f4cc3f89c7dc7cee091d2effbc2b71b193b88b"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 01).bin" size="11948160" crc="51c4c228" md5="f66dee19fe09fde520e602727c6656d9" sha1="005958c44fe78f94779da4328377b827fd96b84a"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 02).bin" size="10271184" crc="f67fcd21" md5="f54fa4a5824b8e548e489209d65cc628" sha1="197deaab497558de0cfabc15c470131a393f5f91"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 03).bin" size="13448736" crc="803bc885" md5="fe27dc4583375b4eb596a29eca7ce1c3" sha1="86cb7b0b0722f9d69efb48076d6a2701de870854"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 04).bin" size="12411504" crc="4d9ebf5d" md5="c8221717cba2c479fb7d1f4ca6dcc9b6" sha1="8f97f5f2ec8d342c66967f3711e0fa536737b19c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 05).bin" size="10520496" crc="b8593d41" md5="07315f7b56654120ef2ae0f5b984b92b" sha1="5edbdd97a3a17ba383213478c5df3c7f38e7c31b"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 06).bin" size="18733680" crc="ebdf6273" md5="1a6c7d331ed18cd750d25cd876cb5f2a" sha1="7b5b71bcffb8e26776ff6d90350d6738fa08849c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 07).bin" size="15088080" crc="7970a134" md5="65d9fbacf39cf0ad3c83ea06fe22e129" sha1="9b7e519ae2877968c62911057814aafd90175541"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 08).bin" size="16656864" crc="c99733de" md5="1296d78ac646da3c29073ce84c2e08a3" sha1="1aeb3708b75574812ff06f31f7d833a9f6fcc2b0"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 09).bin" size="18275040" crc="6b359dea" md5="06944e8962673a5bb3ea4e6d2e6b91f0" sha1="af15a90c79b54ca04cbc5e2621053876256b1ab6"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 10).bin" size="13730976" crc="ee7f007e" md5="d56d7496d28eedf4910295b8c8b800d4" sha1="6ca9575c9df57270d3d9257daeea87f6e46edeb7"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 11).bin" size="17839920" crc="86e95325" md5="9ef75771ef761aa7a1de54c9a4e666e6" sha1="7ac269e853af52a2b4381e14c5c9fed0eb050692"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 12).bin" size="19514544" crc="88045af0" md5="ab2d87bea9404ee3134fe35d9fcbedc5" sha1="373dac258c3880c1a86a750813dbcf7be3adc28c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 13).bin" size="15358560" crc="50955dff" md5="91f523d7df05ead1d91689c2f2260289" sha1="111e9696715cbfccdb199f89adc9066702c51f47"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 14).bin" size="18028080" crc="b256271e" md5="d28b3fdf86958f9ef2ce2dcd3233a63b" sha1="54935cc8daed6d72f076b15054f29d4d1f7ee063"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 15).bin" size="30336096" crc="bba4c793" md5="65f1eafa7307adf3486c26971479e1ea" sha1="9f36f057b619963fd54c98c3077bc931883f004f"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 16).bin" size="19737984" crc="23129ad5" md5="3d08c47f487755593a237d9beb8eb4db" sha1="e9e80b219e9eeb263d3a81e0cd86c91124918a9c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 17).bin" size="21979440" crc="3d1ecdc9" md5="6d52de31fc27d40cc0881e120d9f4b4a" sha1="5ca7ff6f8e6dc925836b929c1ec3469966d98b15"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 18).bin" size="23743440" crc="1ea4b0ea" md5="29f01bc41606930cd5200118bc25f55e" sha1="d51ecbad0049e213c3ca51adf3e228701b604705"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 19).bin" size="13277040" crc="dd60027a" md5="7c2fd7157d5b66e9689cef3587419220" sha1="d356c7d18c5dbb5bb7341ec6484d7a4ab1a4e9c4"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 20).bin" size="14166096" crc="6e3aee68" md5="7e04b2a2880b531021706d98d633280f" sha1="27ed4095bd6d72ad471ab3c854881b87d4ced3c0"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 21).bin" size="36190224" crc="aeb21767" md5="9193a5c5f03d23aa0a3231848446ed91" sha1="f5de9804993daab9e813d6d7b460ab60704d88bf"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 22).bin" size="20826960" crc="9f3067ba" md5="6d3c41d9426c28b5fa8a43b04182b173" sha1="9fe173efd1b8d1381b476db9a19ed521f713c502"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 23).bin" size="20003760" crc="5e9f9c09" md5="625a830b5179eafebaad07b2974484e6" sha1="d2efe7781dd9b995e596ebe5c06eda1226d860b3"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 24).bin" size="28753200" crc="5627d8cc" md5="55a29a2945c5e5011e33ce3158899e79" sha1="8f3bac863eb493f033e8cece0ba2720093c9772c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 25).bin" size="17141376" crc="ba3b5335" md5="b950f3efd9008b48caab8ba1a414afeb" sha1="9a39888060bf78257f41f0bd526579b2dd901a6c"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 26).bin" size="17745840" crc="daf97590" md5="71a76f4863153a1db4503eb1685628fd" sha1="dfb738dad2aec6182880c8b5aec4cec99f55d5d4"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 27).bin" size="38043600" crc="34652df0" md5="5f9668a49598517f967d63655b95990b" sha1="2298f54382bec6533d4c1a1bf5d1fbc1c2d01e92"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 28).bin" size="51231264" crc="422465b3" md5="39dca42b917ba6308c708f214d1228db" sha1="1e779194f837f917f7b9e1e7e4bd94fd3a0d0647"/>
+		<rom name="Dark Chronicle Original Sound Tracks (Japan) (Disc 2) (Track 29).bin" size="51776928" crc="6db73316" md5="79e72320da34113e2e06e822331187f0" sha1="6ff386b6dba1df4fda5b344102e468160db482f4"/>
+	</game>
 	<game name="Dark Fall Soundtrack CD (UK)" id="77007">
 		<category>Audio</category>
 		<description>Dark Fall Soundtrack CD (UK)</description>
@@ -33230,6 +33336,35 @@
 		<rom name="Darksiders - The Original Musical Score (Korea) (Track 21).bin" size="37575552" crc="2f9bf2b2" md5="06ee757008ee5b8a46444847af40365c" sha1="99c0a37b6afbabaec40c67acbf088d071fca665d"/>
 		<rom name="Darksiders - The Original Musical Score (Korea) (Track 22).bin" size="14954016" crc="dd9b6ad1" md5="9e66845a5c4b1c3d28eb259bbfea909f" sha1="07a55f62d0b10c527d6a4e9abbc3a5d597f4ef62"/>
 		<rom name="Darksiders - The Original Musical Score (Korea) (Track 23).bin" size="13674528" crc="adf014ae" md5="6356208da6df44efcd374534e7e3da72" sha1="2eda3aa8e90bb73845d6a824b03c217444e57129"/>
+	</game>
+	<game name="Darksiders - Wrath of War - Official Soundtrack (Germany)" id="140840">
+		<category>Audio</category>
+		<description>Darksiders: Wrath of War: Official Soundtrack (Germany)</description>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany).cue" size="5503" crc="077a587f" md5="bb3e919770e4553a39c642d3eb09f0fc" sha1="bb894c0cbe2ee719fac43f7a0bb1049909e973e4"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 01).bin" size="26507040" crc="2ddd4995" md5="a4312fbd77435d609e0f4b276dc1b13e" sha1="8a429aad6249d56645680e41c9bb4556104e5b50"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 02).bin" size="22532160" crc="9ca67830" md5="14f8082f0e78d54ea00ab465eb9aff76" sha1="b38b578b62b061bdb24cee90e0ce85034b7d156a"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 03).bin" size="28242816" crc="454fae34" md5="c373f321ebe8ce9bd26ead507040dde1" sha1="abe16dbf535695cbcbf1b85f32764eb5aedeac3a"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 04).bin" size="3951360" crc="6ac1a985" md5="b455adf04fc25a5763ad9ef408284b01" sha1="4078c5cd75cfe477dd4088f29d3e88a12ebe98d8"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 05).bin" size="19455744" crc="d82daf23" md5="eab9f1c28d615bb21392a6d4943360f3" sha1="9366e1c7b9439f4ba80a933e304aef565556a1d4"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 06).bin" size="27454896" crc="2422ecbc" md5="1d7c08071269effbd3c5171bacc28fc8" sha1="32b4597c7ef247126cd29f2d156d70650162b126"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 07).bin" size="26467056" crc="fcc6f3d0" md5="094672a9f1d63f21cd859c49092f6c3a" sha1="d3b6c8c02b1a154328611cb27a9c430d03c0eb81"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 08).bin" size="11835264" crc="1720c987" md5="361a96d3e85209978feed76220207521" sha1="38d1651d128255415148ef6996b729a6af58b8b4"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 09).bin" size="15349152" crc="27e08a39" md5="7ca0251e27f040f96bb7458baa737ad7" sha1="cbd92cb14ca23ef84e72211ef470a193f036c9dd"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 10).bin" size="17583552" crc="8f785b3e" md5="8fe64efac6c573a240921bcb33a5327d" sha1="655aeb8aa9bb10c4ccdcc8d25144d90b6f7aa772"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 11).bin" size="17444784" crc="32e7c7e5" md5="3d83e9f3d6b91e88df6b16ed15627b6a" sha1="cb8355f72ada270344fd675995374417f3e40101"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 12).bin" size="19578048" crc="d6114964" md5="db05fbede21f7aa336f8a5ee50a516b6" sha1="d7a9122b1ed85d62c694daa3cc3454da5f51aa3e"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 13).bin" size="23035488" crc="f88ea8f6" md5="ae7bd9eef5931b2de0b68ec5c08069ec" sha1="51e38c5f650ec24a1d255f6920b1e1526c903e08"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 14).bin" size="26173056" crc="6d112489" md5="f0359b4a471a644e6f4271232657e72a" sha1="364d7639bcc7a95c8de7be7c0cf4029507b3b614"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 15).bin" size="16332288" crc="d6161041" md5="584e34fd2fe24bc4797d5fb9bb37041b" sha1="ffa3cf0b531f7a1bc2e6464d37046b3ba0813fcf"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 16).bin" size="26829264" crc="bc066f42" md5="28a967a84b4563633ea67913b8f98800" sha1="5de0bfe5aa3ae3ccd03c5c63eaa9357f4ebb89d2"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 17).bin" size="18917136" crc="945c4cb1" md5="7477ac5dafb4bd3f741678c38c83f462" sha1="2388ceebc37b9b2d2f3c79ed03cb0c244e8f5850"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 18).bin" size="20189568" crc="e4068286" md5="43ef0f6927e599848ae029ee0f371a49" sha1="455837ae685327af82069fce1cecf6e6c528d5ef"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 19).bin" size="22663872" crc="3518c148" md5="c1317704d3791eab0d1c6bf93b28373f" sha1="7739011a816de21b35117a7a35ebc9528f258deb"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 20).bin" size="25342800" crc="3dcf01ca" md5="dd2786199af79bec02d41ca831ed7f9d" sha1="9a7254f440c3f6b589828fbcb0edef60026442b2"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 21).bin" size="26215392" crc="a2044f18" md5="a1353bdcd984975139f1b0592ea082ed" sha1="5d064e2394e2071abc0839edd972b40f33d0998d"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 22).bin" size="14057904" crc="c23d3fa7" md5="2c7558731be78c4a6e7532f27157bf10" sha1="bda50a92634e0b019d9a4725c3fe68977d4a1d85"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 23).bin" size="18587856" crc="144b45a3" md5="0357fda6edf3479ea5378a1be51294df" sha1="a28f4901911c141c1bb2a5fa4f9c678238c91e97"/>
+		<rom name="Darksiders - Wrath of War - Official Soundtrack (Germany) (Track 24).bin" size="44735040" crc="ce666f56" md5="04a61d36fc6accd5c7829075323b10e0" sha1="359d55fa149ca7c3d4b230f50385194af80658be"/>
 	</game>
 	<game name="DarkStar - Musical Score from the Interactive Movie (Europe) (Disc 1) (PC Game Bundle)" id="120495">
 		<category>Bonus Discs</category>
@@ -46072,6 +46207,29 @@
 		<rom name="Ever After - Music from Tsukihime Reproduction (Japan) (Tsukihime - Complete Disc) (Track 36).bin" size="22666224" crc="e966aa06" md5="4d05c6bacd42b036123ec8efd33c7c43" sha1="c9cecc733878662945fe737519564da5bd373a9f"/>
 		<rom name="Ever After - Music from Tsukihime Reproduction (Japan) (Tsukihime - Complete Disc) (Track 37).bin" size="21904176" crc="0b6d41b9" md5="4d504e7e7bacabb57d854bd46d4cc2df" sha1="1f5823c7b0776480cdbbed7d022386967a71c5d9"/>
 		<rom name="Ever After - Music from Tsukihime Reproduction (Japan) (Tsukihime - Complete Disc) (Track 38).bin" size="25582704" crc="46350953" md5="237f1bac070079f31a0a2d068148f94e" sha1="0a42486b6c56b3899cc0dc02e5c728db0863bd90"/>
+	</game>
+	<game name="Evergrace - Original Soundtrack (Japan)" id="140836">
+		<category>Audio</category>
+		<serial>ABCA-66</serial>
+		<description>Evergrace: Original Soundtrack (Japan)</description>
+		<rom name="Evergrace - Original Soundtrack (Japan).cue" size="2600" crc="9649fdf0" md5="fa1112c975a4d22f394860b4e9722144" sha1="68a2a08abdb66c2a81a72304e93067880be7059e"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 01).bin" size="16732128" crc="a61988ec" md5="931ced457932eee9d4c9e369b0a05671" sha1="8110b9429ebfae57ebf37652a9031c5c4d2f273c"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 02).bin" size="44083536" crc="21e35617" md5="cbd30de6b5c8e5bf005109d4797082fb" sha1="6eba48629d1144b18aa994e3e55fa38153e74341"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 03).bin" size="47684448" crc="9c40f17d" md5="5bab4c42380f0ba50527a568a828979f" sha1="da3b5dce8a7caf1c8e8a1d72fa4bc8503cbef3bb"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 04).bin" size="33316080" crc="c1e43129" md5="b766192fa3ea3da62c8bcfa13209fff2" sha1="9050b295f0f39bea347d43946adfe285ef911e6b"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 05).bin" size="39064368" crc="3fc0bdb1" md5="3ddb7bd9e7a4abd7a3d7c0250cb3684a" sha1="48fc985e7d9f880d00bceee249f64ed8a7a8c291"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 06).bin" size="42578256" crc="7689bcb3" md5="fe0a4bfdad8b3a4e1f60baa298c0c20d" sha1="666ad593af6409128798b18cd91c0fd37c91315a"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 07).bin" size="45746400" crc="99ba1436" md5="cc2ed218bfe961b1013541e9be26afa6" sha1="9956c67bb224d3869289db7fd4afb2f7e4c619c3"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 08).bin" size="27920592" crc="bf50ed0a" md5="1418ee9796670d9d7a99bca77f368f55" sha1="a5c7bca861bd968dc7e1e0f76d62e4b9d3f08ad9"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 09).bin" size="42484176" crc="05bccb20" md5="dbe2e6946837f1ca12209fe70a381556" sha1="a19d126bd0329549c57abf767e070c2bddfc7743"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 10).bin" size="34884864" crc="00c4a9b9" md5="48477de363572585d1f58860b2212572" sha1="603df30ac57f83ff83d00073a41f80263f451be0"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 11).bin" size="36881712" crc="159afb4b" md5="bc73535dd84487b996888f0224cb0073" sha1="599586bec320e08b5b00b707725dc5301ec44921"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 12).bin" size="43156848" crc="7ea04cde" md5="f74382dc66533fc8af3ca9d9dff1a9ac" sha1="e0dcf692b2d7788686cdbda2e9047f30e5a85ec1"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 13).bin" size="40870704" crc="08c18c98" md5="6d842086f0901a565c95fe9e8a2fc3e8" sha1="bc4f4d91fad5e35a03e69325347289a404557c4e"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 14).bin" size="22031184" crc="ee729327" md5="cebbb29ae7d4ad01b0b10e03654797b5" sha1="3a3c7848647f773266db1a296465a65725d0d2e9"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 15).bin" size="35559888" crc="e1b7a3f5" md5="0756e97667e0b7d9d2174ca61c66d8c3" sha1="b493295cdb00474206d7c79f7b541457112dc794"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 16).bin" size="40579056" crc="d8933e21" md5="d80a3c47669f508c16da99bccfdce9af" sha1="c4d6053f170c15e54416c00c6a49d3cc5699758e"/>
+		<rom name="Evergrace - Original Soundtrack (Japan) (Track 17).bin" size="40273296" crc="f6c85968" md5="56df9cb9f9ed5072bd4c71c4ccb3fdd3" sha1="bb48bda4d1328c4f45b5a6b3c4a218202d72abae"/>
 	</game>
 	<game name="Evergrace - Special Music Disc (Japan)" id="116616">
 		<category>Audio</category>
@@ -75276,6 +75434,37 @@
 		<rom name="Hot Hits - Adventurous New Music Sampler (USA) (SCD System Bundle) (Reprint) (Track 09).bin" size="34779024" crc="1e6adefe" md5="71002d0bbf126c5e2a1a40fe8bb0af06" sha1="b0b05e4aedc0ca04d0e7b0f85eb76548bf30f259"/>
 		<rom name="Hot Hits - Adventurous New Music Sampler (USA) (SCD System Bundle) (Reprint) (Track 10).bin" size="37192176" crc="04031b65" md5="232a235ec01353ced791cdfad457d7b4" sha1="c791c8a33685580e7e5a5a1871448bee679a6796"/>
 	</game>
+	<game name="Hotel Barcelona - Original Game Soundtrack (Europe)" id="140845">
+		<category>Audio</category>
+		<description>Hotel Barcelona: Original Game Soundtrack (Europe)</description>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe).cue" size="5496" crc="983d135a" md5="6a8ca909b6d8e1f3fce8440f3480eb16" sha1="895e6d249dc44d632c99c957c3f161ddd85dd1c9"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 01).bin" size="2815344" crc="6e7fc22e" md5="80473a23faffc66263b9d80ede513dc5" sha1="137c24557c6c4ecc9753b802856be4f94b5f65b6"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 02).bin" size="36027936" crc="3e148d5a" md5="3908c63376d6f23e60247a3bc36ce76e" sha1="e46b6ef4d671de17d3e2155756d8fb61f3128f45"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 03).bin" size="33445440" crc="1f33bde3" md5="66a999fc26ba140203649286bffcde6c" sha1="2be6e07ef784c45e5a512978b0d4ade836c18550"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 04).bin" size="23701104" crc="7fab61c5" md5="a4ae8d7d49af35e73d1888c3dac0718b" sha1="0d30383de757407f1cc936a7b803b9db0dddd528"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 05).bin" size="19834416" crc="1a065f51" md5="7758351addb752a051c98b998f156106" sha1="96a0f3469292269030f440bea1bde3dc3bafeecc"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 06).bin" size="14384832" crc="bcabf06f" md5="e7dcbb99a62e208ef54093e80ee886ac" sha1="76e5d8667548afdca1fcc128762ac6a3a94b7b7a"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 07).bin" size="18084528" crc="c1202dd8" md5="a33c008b2bacfccbbab3ddb0f7404941" sha1="d1b0b887071b3300a3792a7f2e026172afceff41"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 08).bin" size="56765520" crc="e578d89a" md5="d92f737bf0880d532b617b0f4e2493c6" sha1="7cf8ae6efe5f85467e0d46cb61ce453b9e88d11c"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 09).bin" size="31636752" crc="7a8c73f7" md5="ede3573b5319773afd361d0f65dd34e4" sha1="9bc0844a1c74ad2b78d401facd7131b7b878e6a2"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 10).bin" size="67829328" crc="323b27f1" md5="a5bbfe2a133171a948d669dfb4ee2e46" sha1="b40cc81260dfaa6b08e88f02109abe0908d2470d"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 11).bin" size="28047600" crc="7b898fc8" md5="c7c21c3344bb75f5fba0875f7e20c9bb" sha1="8c5743fcbe607829d65dc0f85036c6df6cab4526"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 12).bin" size="49479024" crc="cc17c217" md5="64f1473b075c398a9e5701609c987568" sha1="a658252573e0e5278817c6fc4b29fbaa62987ad3"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 13).bin" size="29030736" crc="53cd160c" md5="167e0b4fd2740a1c97bd8116cc4b4b2a" sha1="d2ca1c82e31e021efa17f39c5941ea0f53e1fe0f"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 14).bin" size="16840320" crc="9345b6dd" md5="cac33dda7368dca4c7f014da0fa6f98a" sha1="eb0627c561d286885ee1898d696ed979b8f719d5"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 15).bin" size="17134320" crc="9816598c" md5="d875017346645e2b03ab83884b1dcd18" sha1="965fdd6e732ba888d6d3bc1dbbc17f6df23bb46f"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 16).bin" size="61930512" crc="fe31d989" md5="2d093fbba071301684ca2aa455cea76e" sha1="88c4c90c68a24f23a81375f26528cd2ecfd9cfa9"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 17).bin" size="25138176" crc="1e3f9dc2" md5="ef40243006a97aac85c6b1043fbca424" sha1="cdcfa60657b0a66ecad3a7e78a5078ebed008a9b"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 18).bin" size="14843472" crc="c64cfeca" md5="5b0f3f7f47b73320e0155c15ab1c7ea7" sha1="49da26a586835e5b6c906acb8f3c1ad9576eef5d"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 19).bin" size="22852032" crc="54ddac07" md5="3f472e431d299c28871bb705031d88ef" sha1="b7de7c7772945b066252852e3a6eab351e4d984c"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 20).bin" size="44553936" crc="61f77aab" md5="1d91dba255a88d5b362f24eee2dad058" sha1="9387c860a6878030fbf13358a75156ad624a58b3"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 21).bin" size="30481920" crc="2c35a6aa" md5="77c7a33204242f1bfa42913f4e6ab4e8" sha1="d21c6a6d43de071d3f2ef6223daa10fbb63bad78"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 22).bin" size="39866400" crc="5bff1d4f" md5="3a95c640687e9c7f0f3a23e9468ae449" sha1="68dd7bdf6d20e3ab60a7f8ead705ebd743ad807e"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 23).bin" size="10569888" crc="ef6a3efa" md5="df4ca8dc813ceb5f7f816d135f15eba0" sha1="0adeb6e3ed2cf47f817ddc0531c018eb37975969"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 24).bin" size="19582752" crc="1920bbab" md5="2044ac21e6c853ba66b3e8008804bf23" sha1="34747390499fd20df2fe4232f1a23ad3fe1f20a0"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 25).bin" size="35148288" crc="f4fb7f32" md5="bbbef7058a12086a15570125bce1a344" sha1="b134e138fb76c18dca9972bb87bb9d068048b881"/>
+		<rom name="Hotel Barcelona - Original Game Soundtrack (Europe) (Track 26).bin" size="2293200" crc="c75c33ef" md5="767672f2d44d873a094908f548d1951a" sha1="9f1a3e10b68d1ef2b8b41c3272d0d2f7ca96427b"/>
+	</game>
 	<game name="Houkago Colorful-Step - Undoubu! Undoubu! de Oyasumi (Japan) (PSP Game Bundle)" id="119769">
 		<category>Bonus Discs</category>
 		<description>Houkago Colorful*Step: Undoubu! Undoubu! de Oyasumi (Japan) (PSP Game Bundle)</description>
@@ -95117,6 +95306,35 @@
 		<rom name="Lost in Play (Asia) (Disc 2) (Track 15).bin" size="8314320" crc="9baf6e56" md5="e40aeac255f34c0dd86c9ba86940cfb6" sha1="78e3aa7120970c5a491a2e8f0f12ee712c042812"/>
 		<rom name="Lost in Play (Asia) (Disc 2) (Track 16).bin" size="9833712" crc="07430bee" md5="48df68eab60658c6bd7f92a343f3ab23" sha1="922871bea7d5a5d1b3c1088276592a02b2e20459"/>
 		<rom name="Lost in Play (Asia) (Disc 2) (Track 17).bin" size="15045744" crc="d82b8915" md5="8bc2dd8e0ea4d1d7985a0569924c8f5d" sha1="db2205ebd9e8d2aefdacc8da6ffe4de2a2ab79dd"/>
+	</game>
+	<game name="Lost in Vivo - Original Soundtrack (USA)" id="140842">
+		<category>Audio</category>
+		<description>Lost in Vivo: Original Soundtrack (USA)</description>
+		<rom name="Lost in Vivo - Original Soundtrack (USA).cue" size="4765" crc="d9a92f83" md5="8decbc6e53aae9acd5822668f7152fe2" sha1="744e4d8c2040592f8d1f450ae6ab7a3d7acf6a2d"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 01).bin" size="40141584" crc="7faaa7b3" md5="f6a24c4d5487007618b726f8cbbe3a04" sha1="740432d601cf13db49add332f04433b8759992bf"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 02).bin" size="43620192" crc="54c9e371" md5="df2d8f246fa757edc40a1236a6ba9abe" sha1="a50b2fbe97af3b5e3185c95bc10637e54614b691"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 03).bin" size="27245568" crc="3db382c1" md5="a279d9d23855cdf58bcc62889d857808" sha1="c98f4ccb967e14746fb4b70a0bfcbbff4e33b662"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 04).bin" size="28781424" crc="b31f0774" md5="20bf0126e1b4a234aa70551b8c90cf5a" sha1="4b184079346fb9399c526c8bf3134835262daaa0"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 05).bin" size="20467104" crc="93be3082" md5="771ac1069875e1333e10946ccabbe6be" sha1="6a9cbb270f3fab96a16b48b1e8ca114d4ecdac14"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 06).bin" size="38723328" crc="3cd8c272" md5="66e33545cba65fb58a6ee45151c85035" sha1="4da2b0a9177848700617fc57fcfebeea23068c3a"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 07).bin" size="39087888" crc="0ce4ae5d" md5="8715595e7fe55fcdf54f4159d65c7911" sha1="88b7c602f5f877939e338f9a50e03339ac64d1a8"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 08).bin" size="66418128" crc="80e41595" md5="3bbdb10c1b9948f76e090974118aff10" sha1="f20b040db2c3a687cd6d5c65cc3b2d8ffa515b63"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 09).bin" size="13559280" crc="d221446e" md5="83d08cb1dcb7791a3ee945628dccc9a6" sha1="d405a92e1fd34f1df3f2507d4168a86343ab25ea"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 10).bin" size="11291952" crc="ac7dd8a2" md5="ab872ad9e95b2008faa9389d17c22850" sha1="2d6a6027ab368d43cba8b5aaea8586c3688bfe68"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 11).bin" size="24735984" crc="6bea7210" md5="52f7acb5509fefe3002ee49b1a36bcc7" sha1="985f13a16a527c75ab907954363d48a4ac10207a"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 12).bin" size="24707760" crc="c1745d5f" md5="7a9989f3d60a3c453899c5910cc1731d" sha1="4119eb0d20747b2b082039bfce59312807ae46b3"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 13).bin" size="25166400" crc="0187aa6e" md5="8545d1a0d2cda45bb4c89c437fd9082c" sha1="ccac81d23b334d0e9e99f49db8a05e6e50176277"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 14).bin" size="40214496" crc="de5fe4d1" md5="a3951bcdeee699c30d7b7116419bb157" sha1="d4e7ac2ce96e21cccfed3c9d7ea8e4e9ccfb8bc1"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 15).bin" size="72229920" crc="aefb2cd4" md5="e81649bcaffc6bf020a2f4cb10c82b64" sha1="4881ed843f5201652d3a71a7fec3cb72d4cbd0ed"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 16).bin" size="32189472" crc="d0598559" md5="a638fb82551803dc97c84ac2e1789935" sha1="bb979f1e9430629338e4168dd46a4329274c0444"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 17).bin" size="19058256" crc="a612b09a" md5="bc1a61e267370e5d68295d78c57acd24" sha1="c8d3370933bf13e6ddb9b5e2b56761591bb7c322"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 18).bin" size="28924896" crc="15e4a49d" md5="9b32dd8c8920bb9afcbaa36894787585" sha1="c7f48c1a2bad01ea3508c212d5db7282c76c4e8c"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 19).bin" size="29637552" crc="4c8bd6d8" md5="9c6e6e986c64b92c3282d7c0b09e5c0f" sha1="3d3da687a7f21842b6f604fea6e08ef096fd818e"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 20).bin" size="31683792" crc="9b64a57d" md5="15c29545cf50c5de5f0e9249f0f186b1" sha1="dbf6ce1d282e4d329d479ca64fa2ee5905f4b79a"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 21).bin" size="42594720" crc="3e55ac8b" md5="a9d847bbe2f33ced5f01ca6384eefc68" sha1="7e30198d0ff8f6332c86b51481415e55ab88ccae"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 22).bin" size="36011472" crc="bf00ba08" md5="d3c078ebedb5527ba1bd5cd4bee72d3e" sha1="28e460ca2b28a13d0aeeb0c3b4053d8b7170a1c2"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 23).bin" size="24799488" crc="4dbc67ee" md5="7ba7313bfbfa49a5e81aa24e8a59b5f4" sha1="51d6e1f362b972e0d28bede8fe987c4001105456"/>
+		<rom name="Lost in Vivo - Original Soundtrack (USA) (Track 24).bin" size="8469552" crc="e03bb3d6" md5="7a58996ec8034e811baf1b41683cefcf" sha1="fa599cf59f6ef627c89bd4f758835b636e955b3e"/>
 	</game>
 	<game name="Lost Judgment - Sabakarezaru Kioku - Original Soundtrack (Japan) (Disc 1)" id="104995">
 		<category>Audio</category>
@@ -131509,6 +131727,62 @@
 		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 8 (Japan) (Disc 3) (Track 18).bin" size="16786224" crc="d834700f" md5="bd300ed164e8dc5336fca8cbfea17f9c" sha1="ea7b24739899eab54e8a365f1b462f156484d840"/>
 		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 8 (Japan) (Disc 3) (Track 19).bin" size="2646000" crc="a2612f8b" md5="cd599bedffdce8833384f686726baf07" sha1="f337dcfb157613a27e713daed99c82c497e02c66"/>
 	</game>
+	<game name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1)" id="140846">
+		<category>Audio</category>
+		<serial>WWCE-31481</serial>
+		<description>Phantasy Star Online 2: Original Sound Tracks Vol. 9 (Japan) (Disc 1)</description>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1).cue" size="2333" crc="c4cebc9d" md5="706b82b5989022f03878fc81b983a97a" sha1="c8509997aa48b64d33a4e0e59416a0e7a2d37b60"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 01).bin" size="2481360" crc="67d7c31c" md5="8ed56d6e5cc98f236844a422d25c9ce0" sha1="a9a9eefd985666e3c549dd85d277a249b7d4daba"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 02).bin" size="44523360" crc="f85a2020" md5="1c488f7d14725f2facb47a94aec04283" sha1="ee0c271aa5a5eb86d363dfba851ad1730ebeb7ac"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 03).bin" size="45849888" crc="bd1b8431" md5="f8bcf26eee73551a624520da1b74fca6" sha1="f52cd92712dac3f9b499f64e5a57756430e814b0"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 04).bin" size="50076432" crc="294e0d13" md5="707a6b5bd85632e36748939e8d4eac9d" sha1="68dcb1cae3ca67bcbb3adba96985fb36c7a06ac6"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 05).bin" size="43481424" crc="f07fd9fd" md5="03d051bba629f40b954e2fa670be31aa" sha1="24fa6e9c26cc9e317827cdbe9fede8007fbd6e1d"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 06).bin" size="44415168" crc="2c068a32" md5="8b3888708d3373bd744b32beb8253944" sha1="e16cb397a704a2ea7fd380bee5548c13030e87b1"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 07).bin" size="59726688" crc="fb0d63a7" md5="57cf9f31b107d91c2f0df780335d03b8" sha1="93d09bbdb277e1128bfbea05d7fadd7b19b9df08"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 08).bin" size="68429088" crc="bd173ca9" md5="389c0e7999c2e44f0182b0364f4265b5" sha1="32a199d627f87d84c1f3c775f3f32d3839d51488"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 09).bin" size="53345712" crc="4f2e4f7a" md5="f00a3516032abdbb4ed219c0500d8897" sha1="79a9abd8a13984920c4f2c2d2c935a44204cfe56"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 10).bin" size="55930560" crc="a5543709" md5="d66ac23b8320e9dd9555be910a91abd9" sha1="d3021f6ddb4c0310991bd37174c417e75a581dcb"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 11).bin" size="81748464" crc="4f2769d4" md5="2c83cba263fcac7be5458ba9eee20399" sha1="24f1222511e54a9c2297af258c4a440721ae51ca"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 12).bin" size="81713184" crc="1e3acb9a" md5="0d7049b025bf87b41fc3363553b54519" sha1="919c2353a996c3e395f54b2e34e6d77298f1128f"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 13).bin" size="65792496" crc="1e62a977" md5="bebe0429d6d2519243e8a59af9f3fd77" sha1="0509599a8ff8c870cc6be1cc137a3afbfaf936d3"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 1) (Track 14).bin" size="66011232" crc="e7805e12" md5="61ba66d383b3fdf85b8e9de96a8d75c2" sha1="7b4ce57fedf6464494bd7eb2c580de18d6583ac7"/>
+	</game>
+	<game name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2)" id="140847">
+		<category>Audio</category>
+		<serial>WWCE-31842</serial>
+		<description>Phantasy Star Online 2: Original Sound Tracks Vol. 9 (Japan) (Disc 2)</description>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2).cue" size="2498" crc="b9976185" md5="4bd9310434249a5348d1c9dcdfc6cf0e" sha1="f8187f86a824f02d2d1bc1b1f5c64827a0548c4f"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 01).bin" size="36209040" crc="cc12d8ee" md5="054707d3c08d6111d368b53d8eb875ff" sha1="115750ef4079157762878381ac10cf0bfa13f43d"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 02).bin" size="36211392" crc="2821368e" md5="72ff210c4b0fc5ffd4d4e8e3a9a3a58f" sha1="c00c3341668b60a40f5907f98e333240b5fab2d9"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 03).bin" size="37368576" crc="2da1cfc4" md5="3599e398a2e98001dde96e9829cb5454" sha1="e37b61e1b11aa60a8005f77474676bccb10a8a24"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 04).bin" size="35461104" crc="8eef81bd" md5="c200ddbced8ec1c0f5f538e8c44f3658" sha1="b742965f64d5b70a7275424235e5e2fb32a8e4d4"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 05).bin" size="33892320" crc="85af83a7" md5="7240faead1f23a384f0c5e5ae901bb02" sha1="3d24ab02ca59e3e9743632a94ed0afd700ba8bcd"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 06).bin" size="49972944" crc="216b9d48" md5="050d767652735cf5d5f4fe9a2bf122bd" sha1="d2d0e4bb728a516b027ec8ff44d5dde331a75204"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 07).bin" size="41223504" crc="f975c305" md5="2ff2bf7ca4181a210e6bbe88d573e866" sha1="f8771962e798f61d5bcab4e2fb87e5275070a6db"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 08).bin" size="46289712" crc="8d787c39" md5="0d737da9c04b527f5cc94028280c6d11" sha1="a06be6796d420e8db1863c244de4d91654329b9e"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 09).bin" size="51551136" crc="74318e88" md5="420104a464e1c52066ffdaa737e6b37e" sha1="4eabf8e1e1ec86e7fe308a15eb0e9e68467f496e"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 10).bin" size="55770624" crc="7449f12b" md5="a3c695b510f441d119088292b97dc63b" sha1="2fbdf9dfac1adbcc41b42b2591a0a73fad816675"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 11).bin" size="114366000" crc="5da7d6de" md5="834ff494da6f344e2f4d9c67d3fed007" sha1="7ce466ab326ef6aeb015391bf9a4523a674723a9"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 12).bin" size="85325856" crc="53dafe58" md5="0fbde9e45fa26727c967952ac7bf8e7e" sha1="7af26666a5554e46047fcf39a07c12d08c257c29"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 13).bin" size="80812368" crc="9f817c27" md5="fd1905078a38add7da7304ee5c047a4f" sha1="784ace5584606823449e43e3f7baf9e378446703"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 14).bin" size="56342160" crc="c4361704" md5="5cf6326d0bc5e6f4c33ce8ae20ba6488" sha1="142439d66ee55a03dbf7439084335254d5957110"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 2) (Track 15).bin" size="20048448" crc="ab9b591b" md5="3dbb8a016fa30b09353d9c648169a577" sha1="f64cf66ceef3c4cc33954346ce70a6c333141ae5"/>
+	</game>
+	<game name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3)" id="140848">
+		<category>Audio</category>
+		<serial>WWCE-31483</serial>
+		<description>Phantasy Star Online 2: Original Sound Tracks Vol. 9 (Japan) (Disc 3)</description>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3).cue" size="1499" crc="0f76ddea" md5="7e4563586b604c0204828055b2aeb163" sha1="d3d18cc214f8cd256d96f531a6eed70f503323bb"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 1).bin" size="131290992" crc="543edf80" md5="5d149a0dd295ca9ce852779477481de8" sha1="ed14c082a915f5f7f3eb08c4c309b72601181ea5"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 2).bin" size="53214000" crc="339e1ee1" md5="1bc4b0f9f5b327bd4d6360b34a514390" sha1="c093b21cb7fb81824a4abfd33db0e2e434798b5c"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 3).bin" size="76214208" crc="3231eb9c" md5="191585de8ad8a019d0f1a480eb31d67c" sha1="050808244a9173ca0144a6488c4f8668617f1cbc"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 4).bin" size="102622464" crc="ccf9e9ef" md5="8879e9a8191d303db74c24e937eabe43" sha1="91718dcf1e14a687170097df54895818106edb1e"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 5).bin" size="86555952" crc="10a5de09" md5="5ed63dfa6b65aa670e6191d3c4f5a774" sha1="435c027944077cd1a094102e28faffcff2be982e"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 6).bin" size="70468272" crc="8ecd2548" md5="e38343716da1f4ed99661800514159f8" sha1="b81d2bfa02dde9410aafb488610db6fdffda1d38"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 7).bin" size="72274608" crc="71a5636b" md5="7de0b667c58afe2700c9c6a46842ed8e" sha1="9b4e2cf403722fff6e80229f5e6f1a56ab46f6d0"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 8).bin" size="72267552" crc="de2f53cd" md5="64f520502edcd0d05487e9f4a0b06d75" sha1="b43597e9307092d4fa45f0fe6050abe1736c2cdb"/>
+		<rom name="Phantasy Star Online 2 - Original Sound Tracks Vol. 9 (Japan) (Disc 3) (Track 9).bin" size="76385904" crc="c75bf7fd" md5="82ec3c44257852bf955c066b32ad3d5a" sha1="c8905be0a5de6966757f84cf34e9ab7fb6ad9ef8"/>
+	</game>
 	<game name="Phantasy Star Online Series 15th Anniversary Concert - Sympathy 2015 Live Memorial Album (Japan) (Disc 1)" id="108177">
 		<category>Audio</category>
 		<serial>HSB-0297</serial>
@@ -140246,6 +140520,36 @@
 		<rom name="Rare Treats - Donkey Kong 64 Revisited (USA) (Track 16).bin" size="32975040" crc="84ded96f" md5="74aa137adf7604ab6c71720cf0a2c7b6" sha1="b17648826f7b0a21a405464c74344f5f8a3756a3"/>
 		<rom name="Rare Treats - Donkey Kong 64 Revisited (USA) (Track 17).bin" size="58524816" crc="310aabc9" md5="62a0a51439916dc2a8c783106d157f0a" sha1="06379f132788094dddc33d928064cd2d04231f3d"/>
 		<rom name="Rare Treats - Donkey Kong 64 Revisited (USA) (Track 18).bin" size="51337104" crc="d8554ead" md5="737ae650e8d0fb32f1fc859f2c0b2fba" sha1="3f7a96f9d358650ac6b3e95379c3f4b446ede48d"/>
+	</game>
+	<game name="Rare Treats - Viva Pinata Revisited (USA)" id="140841">
+		<category>Audio</category>
+		<description>Rare Treats: Viva Piñata Revisited (USA)</description>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA).cue" size="6127" crc="08c12779" md5="fbfd25afcf75238c5e5302c9dbbf5e7e" sha1="b23cef75f305760871cd45c76694757f667962b6"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 01).bin" size="5094432" crc="d32ce5c9" md5="8038543ce4dda0db0b6c14af2b96915e" sha1="7d1b6f6f29b4677c3d2155c9633a03ac025f0027"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 02).bin" size="27541920" crc="c68702d9" md5="86c6781958c9f99cb51c152d7c2eba0d" sha1="a9aaf3bb530688e23998402b3e69f06dac54dfd5"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 03).bin" size="31032288" crc="af68ea6e" md5="fb93c10db8f7995ce955010807913808" sha1="36af883e09774281ecb23bcc8a2fc77b60b67ad4"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 04).bin" size="27885312" crc="d1772b2a" md5="c51a76de3519a6163469644dc4c769ad" sha1="379d2d39e510a1128d77e948b6356dc8d84972ec"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 05).bin" size="27556032" crc="d93c9c30" md5="837cde09542b26ef037eddb8d82df5ef" sha1="95a42ac390948bd9499b17b660bd81342ead4456"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 06).bin" size="22529808" crc="ab358218" md5="c4e41d0e11526bbbc9f4bcc92d014f35" sha1="23dcf8c75c0ab879216da7c11427af24289cb0f0"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 07).bin" size="27948816" crc="00e80204" md5="af91e4c2ee914955360c74f6d5e75d16" sha1="27742c117bbaebff237adb8af03e0f0d5f0e5609"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 08).bin" size="26471760" crc="63c57a5d" md5="d782316fb75d59ccba5684e4eae7da93" sha1="be40646a1e53c1ebb4eee46426f995cb92580094"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 09).bin" size="24434928" crc="ee5c244d" md5="4e0cb55935ca38a5e39118f44f9bf079" sha1="84969cdcc52f02430faf5b068838b127ced099cb"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 10).bin" size="24830064" crc="694ad57c" md5="ad75a318c995c8062192d64a42694917" sha1="a5622464e36f9e3da1117368e4f852e4e1e28a0b"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 11).bin" size="24169152" crc="ff17257f" md5="de05c906dc616d8020f362b594efd427" sha1="ca9192022060437a1e523fce3190b4e37a005076"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 12).bin" size="25599168" crc="6e969698" md5="4baffa86a41b91ede466acb957fbac3d" sha1="aaefd355fa3b5c1f22c9da5a0fe3d74753286ad0"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 13).bin" size="26445888" crc="0ea194d2" md5="59d85794385d082dac5591d9e30a62bd" sha1="02879545f54d8149d2f7f62ea557dfc0848804f9"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 14).bin" size="25977840" crc="3efc2d1c" md5="1e7ebe233a026d5ff2e66d9193d9f06d" sha1="075fff3e91fda4c807ca0e035d20fe847612f1ca"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 15).bin" size="28071120" crc="c5c8ff58" md5="a7085f8001e9f1966a9b55075a0a3815" sha1="854f6a51c73c5fcbf96f720fab94ddc0eb405cd8"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 16).bin" size="22245216" crc="455bf898" md5="29011046b37bfe27b60eddac2c874a60" sha1="93a99702166c950db95822776829a11148f343b5"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 17).bin" size="24627792" crc="0a2f74e0" md5="7798091a3e8e8dc7b44f052815e3c1d4" sha1="efb10d9f9100b8b76fd4b17ae6729e67d4be3075"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 18).bin" size="24608976" crc="f8462c7c" md5="bab4381b57de0101accc7feb67c4fd83" sha1="f82e5f6e2643d8d9d5b9667c4c6d6a2d95571c16"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 19).bin" size="25469808" crc="c683ae6b" md5="89b7ebc414a1791f93fd58f9d8829dcd" sha1="6d24201236ffc61ba9ba84b4a2057a83ba2a1273"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 20).bin" size="25154640" crc="3ffa4a4f" md5="1b03184870727fffd278684e41d7dbdb" sha1="67ddeca5dab69fd2571597ada85f89c78210cdef"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 21).bin" size="24314976" crc="eb0721d7" md5="e0aa8115db32ae13866d49d19cd46005" sha1="16ecfa8cecc34a572695a51c67df180e5f22359a"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 22).bin" size="21979440" crc="6277dd00" md5="46a061cc8a0005388b0dc2e1372780bc" sha1="2f8c309b782d3dc11cacc2b7ff24e19379aaef4f"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 23).bin" size="22035888" crc="c2f9e215" md5="f57959322bb17fe90d74a64e50ee5be4" sha1="7904a76e207028843d184a8fac529d0325a5b21e"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 24).bin" size="24942960" crc="10f4f99c" md5="9169b34d7294c30d1705b64554cb331e" sha1="c22824b2e66d95d97bb3993dbea7e77fde63515f"/>
+		<rom name="Rare Treats - Viva Pinata Revisited (USA) (Track 25).bin" size="28703808" crc="39268353" md5="f35beffce1907a84cc31da0e81b831af" sha1="904b2b4912e548d91a43399e5248ea750d0f4382"/>
 	</game>
 	<game name="Raspberry Cube Original Soundtrack (Japan) (PS4 Game Bundle)" id="119405">
 		<category>Bonus Discs</category>
@@ -171360,6 +171664,46 @@
 		<rom name="Spooky Songs for Creepy Kids (USA) (Track 12).bin" size="48764016" crc="48fffa3e" md5="01da757da62a6e1bd4bcb80f58adee9f" sha1="2755a7173886e89845eef00ed71625fd8b157ef6"/>
 		<rom name="Spooky Songs for Creepy Kids (USA) (Track 13).bin" size="53463312" crc="f82395ca" md5="956328736b065829f66b36c01c72e54c" sha1="e004c73d0aea5e60ebf26e29d5ee42e855ab3490"/>
 		<rom name="Spooky Songs for Creepy Kids (USA) (Track 14).bin" size="37639056" crc="56f84e3d" md5="e2993cd0e65c72bef334b552b9a24ff1" sha1="ea0d40206c006390c199592b3ff8e6da8331ac94"/>
+	</game>
+	<game name="Spooky's Jump Scare Mansion - Original Soundtrack (USA)" id="140844">
+		<category>Audio</category>
+		<description>Spooky's Jump Scare Mansion: Original Soundtrack (USA)</description>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA).cue" size="7804" crc="f25bbab4" md5="c51d2b521647174efa7242989f59bbee" sha1="8193198ee243d33c9bdd07c3c3211e8531e354be"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 01).bin" size="19766208" crc="5a078474" md5="a4553c1e1cea9012eb8aaa252a0bbb44" sha1="cb9ae70b106800e52a8204763eedae1607ec3b96"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 02).bin" size="8803536" crc="d068eb73" md5="141d3a3691b9cdeb4c2326792fa9821c" sha1="7495318854cf39eb740221854f6fd1830f74b4d6"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 03).bin" size="28238112" crc="73c1e0a7" md5="8ac0b6f7ba69836b75a26464120a01f5" sha1="6a42d4e7559ef98bb7b32442a60e3f961e0d6949"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 04).bin" size="23456496" crc="b7118da0" md5="b8ffc2000e40784c1ff425d2f6f03f3f" sha1="69ed042c521f8d92823ead6bd2b15425eed53448"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 05).bin" size="15530256" crc="a0b9018b" md5="830d6af005ca7add8216ccc425a6398c" sha1="ffcbdc9d19f70d029d6df291ef8571a6f4bba8bf"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 06).bin" size="20951616" crc="6162be08" md5="45370a12857e9469a7b5ee5e372fd5b8" sha1="8881499aa900112fbbd63d9ef13159d8aaca354e"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 07).bin" size="31963680" crc="5f5c664c" md5="7bb92d0c0809e0c5da528853190a25fe" sha1="d3647a9c232109f9345562f2222f35093251a71c"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 08).bin" size="21494928" crc="4ee533c0" md5="da3668d3466caeaa0c5bfd2c2e238b4a" sha1="0d9c78d716c46d85d1b7226b899123dd616d56f5"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 09).bin" size="14834064" crc="af813d1d" md5="8461df73fb5a74b095c46da1d782b0b7" sha1="dce4ad027a5120ec3ce3bb6830b3ac6b7e4d1984"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 10).bin" size="31577952" crc="5449c665" md5="651cc3f1bf78f90e4466b79bd263ec29" sha1="ecfe71a2a52d9e5d7c7e70d6187ddac30ecad7ee"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 11).bin" size="32046000" crc="d55f47ff" md5="2e5255cb7bd629f9757f7f7bb6a4db59" sha1="169b6e681d202e78331342072a138d7089e62a65"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 12).bin" size="22153488" crc="8f8ab2ce" md5="218a6b7f57377f9518416c9474340ed8" sha1="79582aa164ad36ee641f6b21b52d54497acb419f"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 13).bin" size="18145680" crc="1301c759" md5="344cd635d5063d919cbc7081d2e6e376" sha1="dc9ae9cef6333b7579e29644e75fb9d7ea60fa8b"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 14).bin" size="37662576" crc="0cf43e1a" md5="6e24ddae7b6374f83e5da31375926a72" sha1="31e1322f510a984f54694aa65f859d2b485a208e"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 15).bin" size="41000064" crc="bdb7d563" md5="cfbe379175a2ef4bbf6559d1509e6bfe" sha1="f2463abf3dd3d042f3a7e33ce0a22645b06de0a9"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 16).bin" size="24213840" crc="045f66cf" md5="272321e7e320a95568f70682cc8c0997" sha1="1a8980d65d55f3cc603a9061a42105a625671bbe"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 17).bin" size="21539616" crc="827b3b14" md5="49d1615cf5e6af528ef789b0d2aa8035" sha1="99764b15f5d97d6db8070ab37612e9461b635de6"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 18).bin" size="10226496" crc="2243d62c" md5="c65a6bd7172518dec0d5a4f2ef9e04cb" sha1="54e532b25b87110fd22b9947c9241fbc3a344369"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 19).bin" size="19874400" crc="090016a5" md5="7a0aa214c69473f63309101198849257" sha1="496b366f3c3564b84fe3715e971051a50d6f302f"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 20).bin" size="12061056" crc="90214065" md5="d593e0ba8b376d74d8f3f534d7576d54" sha1="736ed3f4132faa5ed5f021744b871f6f610af541"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 21).bin" size="19766208" crc="bc5ff22c" md5="8f0f47a741c32e98ab118c07f28123ee" sha1="824e99226cfdcd6c2838323f02f5aac03013bf83"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 22).bin" size="26469408" crc="46601a7b" md5="4c3ca2192d4fd62fa075d88760c6b088" sha1="13b8006fd20c4f2950f72728dfed989fd82040f3"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 23).bin" size="18681936" crc="867b88e1" md5="646825038fb71d6d8af64d0cc4f7e6a8" sha1="cd1d6d1c7034ea4eccfe41989db311022f7c0877"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 24).bin" size="14140224" crc="17963a77" md5="38fff5d302f761e0cbffc1baf08f4739" sha1="8025a8cdcbd590125707f7aca6d714272735a9b2"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 25).bin" size="20471808" crc="e69bd52f" md5="00ac264c36c0855753deafedf63b0091" sha1="564bc89367d51eef79f7269073792a7ec9d4c1e2"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 26).bin" size="20796384" crc="50fbe829" md5="ef6700ef25f867cb739eec121b9edabd" sha1="f2d1221860a8625a36f332a5e5eddc4e1c0bcfc8"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 27).bin" size="26194224" crc="788126e2" md5="86ec53d6545b43cdef80c294ce0a74a5" sha1="e6b29e014a6204be0e376f0aea3c18ab513a77f5"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 28).bin" size="22626240" crc="7c61a2b5" md5="addb27410455493fcbf650391781f3f3" sha1="2af3d6763afd0441e9746717d64bffe0de6b5b48"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 29).bin" size="29183616" crc="6ba42ed6" md5="a14ffff06d6cb2c53bb507027ba9bebb" sha1="138bed5a69266111e21437f532e7f51059d3c9e4"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 30).bin" size="14975184" crc="717d6f93" md5="c617cb7696e26bcfb15312691e393cdb" sha1="3507f342a3b8c7ad82f904faf858d97039bb92a1"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 31).bin" size="47519808" crc="fac9c12e" md5="d2ed1caceba8327dd8217dc23fdaf993" sha1="321252402321ef143f7387111f77b5a448d074dd"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 32).bin" size="5919984" crc="56d6d6d8" md5="d8a0e27a806faad04f14ef7a803cd6d9" sha1="16917c4dc54f5f4b898fe2c172a71b82e203ea82"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 33).bin" size="33875856" crc="29061d6a" md5="52525c8e30a158939289e31a5cb7bfaa" sha1="0e457381a2800a2e0396e624bb306cceb278bfa6"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 34).bin" size="20852832" crc="396fdef1" md5="d55d06a7b4dc96936e6df981391f0358" sha1="7ac460b0f03d3c0e1ab288c7c3a9456a8ac8860a"/>
+		<rom name="Spooky's Jump Scare Mansion - Original Soundtrack (USA) (Track 35).bin" size="22581552" crc="966ae1bf" md5="0da9f60c0cf58f8b9886115c40f45e59" sha1="dc293949357f3c28284908fb9450a0403ac1040b"/>
 	</game>
 	<game name="Sporific Sounds (Europe)" id="129035">
 		<category>Bonus Discs</category>

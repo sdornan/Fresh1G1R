@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,783) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-07 04-43-38) (Retool)</description>
-		<version>2026-12-07 04-43-38</version>
-		<date>2026-12-07 11-28-09</date>
+		<description>IBM - PC compatible (13,792) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-08 11-23-38) (Retool)</description>
+		<version>2026-12-08 11-23-38</version>
+		<date>2026-12-08 13-16-08</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -2327,6 +2327,14 @@
 		<serial>PCO450CD CV1.0</serial>
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).bin" size="812684208" crc="8f80f8cf" md5="3af5eb6e7f3f8e0f9ff745bd22c83cd7" sha1="bcb6ba5260ead529b1629f62a5b04cbfd5bbe987"/>
 		<rom name="Advanced Battlegrounds - The Future of Combat (USA, Canada) (Disc 2) (Alt).cue" size="140" crc="69d75510" md5="7aa840bbf8b7bbc7e5f329f599c61110" sha1="55ee07ce7b0ee2cb477cf025632dcf63398e0337"/>
+	</game>
+	<game name="Advanced Civilization (USA)" id="140824">
+		<category>Games</category>
+		<description>Advanced Civilization (USA)</description>
+		<serial>4083759</serial>
+		<version>1.00</version>
+		<rom name="Advanced Civilization (USA).bin" size="66126480" crc="7825b98c" md5="c37bbd03d262f99a07ec74a14a376f7d" sha1="62a349c13877db509a33938325bfb4c755471b53"/>
+		<rom name="Advanced Civilization (USA).cue" size="116" crc="b517ad88" md5="0e342ed84d3c5b7a2d50ff85fc152841" sha1="b760980b7953d205fbd02e7e1cc966ab9e3e8c85"/>
 	</game>
 	<game name="Advanced Dungeons &amp; Dragons - 5 Game Collector's Edition (USA)" id="88105">
 		<category>Games</category>
@@ -5964,6 +5972,14 @@
 		<rom name="Arcade Magic (USA).bin" size="139520640" crc="7ead8086" md5="3e273d3ce337de8e3bae85c75c7b3caa" sha1="8adf054f20345be88e467c224fa63c70280e3c48"/>
 		<rom name="Arcade Magic (USA).cue" size="107" crc="29801289" md5="73f9801ff526b2a2bc31322d8caf7a31" sha1="22a0682ae92b6a3c6daa97346f04b8caac2e206b"/>
 	</game>
+	<game name="Arcade Master (USA)" id="140825">
+		<category>Games</category>
+		<description>Arcade Master (USA)</description>
+		<serial>14-7203-10</serial>
+		<version>1.0</version>
+		<rom name="Arcade Master (USA).bin" size="550763136" crc="80560de3" md5="537ccc63dd7266e08ef2432ea1c8d343" sha1="e608cb5f7cbb83b38133e4199100386a8ee7e346"/>
+		<rom name="Arcade Master (USA).cue" size="85" crc="b8b6ab13" md5="6e9bc0bd2c2a65aa8d39b202ee4d90eb" sha1="940568df953f2ef3824423ee3dbcf2eb49660076"/>
+	</game>
 	<game name="Arcade Pinball (USA)" id="123800">
 		<category>Games</category>
 		<description>Arcade Pinball (USA)</description>
@@ -8458,6 +8474,13 @@
 		<version>1.0</version>
 		<rom name="Banzai Bug (USA).bin" size="319253424" crc="a095dc3e" md5="7d5d6476de519e720954d4dc3eb209f2" sha1="1acd29b1796e61031ca8c2e46accac75713cfc07"/>
 		<rom name="Banzai Bug (USA).cue" size="105" crc="d440ec48" md5="d96a55d1112168211ec6689c79fb154a" sha1="5367b88d122226b25ce1605b443be4b303c91be4"/>
+	</game>
+	<game name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)" id="140857">
+		<category>Games</category>
+		<description>Baphomets Fluch: Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM)</description>
+		<serial>4005209093019</serial>
+		<version>1.0</version>
+		<rom name="Baphomets Fluch - Der Engel des Todes (Germany) (En,Fr,De,Es,It) (DVD-ROM).iso" size="3281813504" crc="534269da" md5="e6d3d454711ff2a555970b9f6dafa712" sha1="f656585c2c3471caef3f3e6245ad951fde3fa791"/>
 	</game>
 	<game name="Bar Room Pinball, Darts &amp; Pool (USA)" id="131526">
 		<category>Games</category>
@@ -13338,6 +13361,13 @@
 		<serial>682066-DVD</serial>
 		<version>1.0</version>
 		<rom name="Brothers in Arms - Road to Hill 30 (USA) (En,Fr,De,Es,It).iso" size="3121250304" crc="940639cd" md5="b7e7e1bf23ff3125dda8a0f9412ebc2b" sha1="c41db37dda866aa23276ab52444f0e1c6d68d5ad"/>
+	</game>
+	<game name="Browning Duck Hunter (USA)" id="140826">
+		<category>Games</category>
+		<description>Browning Duck Hunter (USA)</description>
+		<version>1.01a</version>
+		<rom name="Browning Duck Hunter (USA).bin" size="89244288" crc="aea98595" md5="428cfe002e2519af303a7d4c6d9bfc18" sha1="8ad3267a4caaed64ebde616e7ec2c9667d3105fc"/>
+		<rom name="Browning Duck Hunter (USA).cue" size="115" crc="9a71d72b" md5="71980af03cc310baea4ba3ef0f4837e7" sha1="a924982e96e0682592e273a095a9ce0a062b51e4"/>
 	</game>
 	<game name="Browning, The - Elk Hunter (USA)" id="85837">
 		<category>Games</category>
@@ -20936,6 +20966,14 @@
 		<serial>GDL244</serial>
 		<rom name="Cuban Missile Crisis (Europe) (Rerelease).iso" size="1379270656" crc="bb08df08" md5="b96a4532f3d0e76bbda7009fbd2d8d1f" sha1="8226741b5029a4822052cb04aeaa6a398b6acc30"/>
 	</game>
+	<game name="Cube Hopper (USA)" id="140828">
+		<category>Games</category>
+		<description>Cube Hopper (USA)</description>
+		<serial>11-0206-10 Version 1.1</serial>
+		<version>1.0</version>
+		<rom name="Cube Hopper (USA).bin" size="18300912" crc="2453b86f" md5="08da6229aa50cd280a6ecbc677bf8f39" sha1="d0dbd7ced5e257d26aa16380a473bab0c0dff5c4"/>
+		<rom name="Cube Hopper (USA).cue" size="83" crc="067e114d" md5="3cb2d763a924c4767fdff67d38329c02" sha1="8f416d2cd82f21bcd9f3fd7bdfc51bb6d1c9d877"/>
+	</game>
 	<game name="Cubis Gold 2 (USA)" id="82907">
 		<category>Games</category>
 		<description>Cubis Gold 2 (USA)</description>
@@ -20964,6 +21002,12 @@
 		<description>Culpa Innata (USA)</description>
 		<serial>903809DVD</serial>
 		<rom name="Culpa Innata (USA).iso" size="1646919680" crc="61b190bd" md5="94c91fd4fc3a57b0181aeed13d969fc0" sha1="30d8fd49a581880c9ffff0d8bcfdc50f5d530d57"/>
+	</game>
+	<game name="Cultic (USA) (En,Fr,De,Es,Pt)" id="140854">
+		<category>Games</category>
+		<description>Cultic (USA) (En,Fr,De,Es,Pt)</description>
+		<version>2.1</version>
+		<rom name="Cultic (USA) (En,Fr,De,Es,Pt).iso" size="1660766208" crc="8494dbc7" md5="bf415242faf8c6f2ca9e10578fafe581" sha1="59c93d8329cc8adbae33ab15a4d446665d0c543c"/>
 	</game>
 	<game name="Cultures (USA)" id="128174">
 		<category>Games</category>
@@ -37681,11 +37725,11 @@
 		<rom name="GP500 (Europe) (Track 5).bin" size="21196224" crc="dde8f870" md5="bf4649b8ceb3233702b3ca49e43b9541" sha1="cf10ebf4268ccb596bd860fd719f658e66be6a49"/>
 		<rom name="GP500 (Europe).cue" size="522" crc="b4ce154f" md5="cec34615585b2e40fd3534d48ecbf13a" sha1="02ea20d03af54495c7e7179e387f495b97b0b9a7"/>
 	</game>
-	<game name="GT Legends (Europe) (En,Fr,De,Es,It)" id="19900">
+	<game name="GT Legends (USA) (En,Fr,De,Es,It)" id="140831">
 		<category>Games</category>
-		<description>GT Legends (Europe) (En,Fr,De,Es,It)</description>
-		<version>1.0.0.0</version>
-		<rom name="GT Legends (Europe) (En,Fr,De,Es,It).iso" size="4606656512" crc="ad43bda7" md5="76adeec8258e20fe4e8fb2e3780e765c" sha1="77991030b44b96346231793d19105928112cb07d"/>
+		<description>GT Legends (USA) (En,Fr,De,Es,It)</description>
+		<version>1.1.0.0</version>
+		<rom name="GT Legends (USA) (En,Fr,De,Es,It).iso" size="4660199424" crc="e49cbee1" md5="6d6ad1d8569bc783728698a62c3a08a4" sha1="8e2ad687c705242691f76d7fd4ac0c098eb3996a"/>
 	</game>
 	<game name="GT Legends (USA) (En,Fr,De,Es,It) (Disc 1)" id="66405">
 		<category>Games</category>
@@ -40025,6 +40069,13 @@
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).bin" size="23496480" crc="a57874a0" md5="962c26d8cdf8d02526de2f3771dcc9c3" sha1="4cc10ab385ad34bec0e334e9ad8db3068ea38aac"/>
 		<rom name="Grand Slam Bridge II &amp; Kasparov's Gambit (USA).cue" size="112" crc="7e432d4e" md5="3fa6798f4e496b7fda309d7db175200f" sha1="c35f50af4e0709905c1747848b4dae70f5442bca"/>
 	</game>
+	<game name="Grand Slam Bridge II (USA)" id="140830">
+		<category>Games</category>
+		<description>Grand Slam Bridge II (USA)</description>
+		<serial>7599</serial>
+		<rom name="Grand Slam Bridge II (USA).bin" size="6757296" crc="4e8b71f0" md5="ab395546fc3ce7ef3ca52bd5b05c5b4f" sha1="c93c8f4bda6fc139678bb82574ab43fd5dda1414"/>
+		<rom name="Grand Slam Bridge II (USA).cue" size="115" crc="f72d0743" md5="95723c21b76136f60b38860375089949" sha1="8d9140ff3d794e30a85c41620d2fcad34f287068"/>
+	</game>
 	<game name="Grand Slam Turkey Hunt (USA)" id="67919">
 		<category>Games</category>
 		<description>Grand Slam Turkey Hunt (USA)</description>
@@ -41985,12 +42036,26 @@
 		<rom name="Hardcore 4x4 (USA).bin" size="185408160" crc="fed3a9f2" md5="23b51141024723f3799385e96b1e0117" sha1="352ab0b54ba79ffe9bae31a7efd907d01602bcc8"/>
 		<rom name="Hardcore 4x4 (USA).cue" size="84" crc="aca412d1" md5="1c4b353f16c92c9ab275ce00c861329d" sha1="095733379fe943c63f39ad84286af6348acd1051"/>
 	</game>
-	<game name="Hardline (USA) (Disc 1)" id="107805">
+	<game name="Hardline (USA) (Disc 1)" id="140833">
 		<category>Games</category>
 		<description>Hardline (USA) (Disc 1)</description>
-		<serial>CD-C95-1064-0</serial>
-		<rom name="Hardline (USA) (Disc 1).bin" size="749027328" crc="c81d4903" md5="4c0359b806c110f2bf19cc761153b0b3" sha1="985d9d190ac11dffe67e3b0677ba8f57813e6484"/>
-		<rom name="Hardline (USA) (Disc 1).cue" size="89" crc="b2116619" md5="44f69cb0aad2356cb7eb4179f1958c56" sha1="5168f04cb1b2103cb4ec5b4deaaccc3ea8cec148"/>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 1).bin" size="651837984" crc="3c457152" md5="80f809ffeed8bf3b6fb91c43ae2f6d34" sha1="4451a2566db08255f8e2b9da576cfbece6ed81a1"/>
+		<rom name="Hardline (USA) (Disc 1).cue" size="112" crc="fd1517bf" md5="b8dfd9019b45360f982caaf5fd12baa6" sha1="df45c570eee65cde46aaa7895bd7c07c6a00130e"/>
+	</game>
+	<game name="Hardline (USA) (Disc 2)" id="140832">
+		<category>Games</category>
+		<description>Hardline (USA) (Disc 2)</description>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 2).bin" size="677110224" crc="e61b85b5" md5="84c7dfb734804aebd5e37f8e7f0daa32" sha1="ecef43ed8c3a41cd4a53e1f393aa096d5140c5f4"/>
+		<rom name="Hardline (USA) (Disc 2).cue" size="112" crc="fc48316e" md5="dc18e6200e6380991ca0921368e52bbe" sha1="236782731ce150f045f3423157a9a26292276698"/>
+	</game>
+	<game name="Hardline (USA) (Disc 3)" id="140834">
+		<category>Games</category>
+		<description>Hardline (USA) (Disc 3)</description>
+		<version>1.0</version>
+		<rom name="Hardline (USA) (Disc 3).bin" size="592059552" crc="3d5450f7" md5="7723fce4f5f66975abddc9129a5dde4a" sha1="b1772b7d462d66c2a68bee6e22c328f71b7ae279"/>
+		<rom name="Hardline (USA) (Disc 3).cue" size="89" crc="0557a0b8" md5="8bf6bae2dffe04dec442fdb2ac94a251" sha1="32d937e089e740beea999672f9929fe8e7652513"/>
 	</game>
 	<game name="Hardwar (USA) (Disc 1)" id="60463">
 		<category>Games</category>
@@ -88738,16 +88803,16 @@
 		<rom name="Space Clash - The Last Frontier (Europe) (Sold Out Software).bin" size="802897536" crc="a56b82d5" md5="8e36514da0ebbbed34b18a0e3a3dca2e" sha1="7ca3c57ff10eae2271cafbd7f1aff470a275da88"/>
 		<rom name="Space Clash - The Last Frontier (Europe) (Sold Out Software).cue" size="126" crc="adfaaa37" md5="8095419da3b1fe4cb533953d3a8aeac4" sha1="122ffab7feff170891862f1f19245031127a757a"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Install)" id="114423">
+	<game name="Space Colony (Germany) (En,De) (Install) (Rerelease)" id="114423">
 		<category>Games</category>
-		<description>Space Colony (Germany) (En,De) (Install)</description>
-		<rom name="Space Colony (Germany) (En,De) (Install).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
-		<rom name="Space Colony (Germany) (En,De) (Install).cue" size="106" crc="4c92a845" md5="536876ee8d9f2ef6a665d2e62c9b5849" sha1="fea1d7733c77d9870847d6050d37879155e28792"/>
+		<description>Space Colony (Germany) (En,De) (Install) (Rerelease)</description>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).bin" size="785081136" crc="b6f16953" md5="20d5d7bd972e6c26ed26b10b922f7546" sha1="ff78d783ca168f29fdd7b2d078ae70b194f74523"/>
+		<rom name="Space Colony (Germany) (En,De) (Install) (Rerelease).cue" size="118" crc="fd139a98" md5="4e40fb7f8d1205a662e78ff93aa02da3" sha1="d36c5a84e2a15ab8bdd3fe20c592248973d493f1"/>
 	</game>
-	<game name="Space Colony (Germany) (En,De) (Play)" id="114424">
+	<game name="Space Colony (Germany) (En,De) (Play)" id="140879">
 		<category>Games</category>
 		<description>Space Colony (Germany) (En,De) (Play)</description>
-		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="402624768" crc="493e5ba5" md5="e71b13d8f507907e37b232d3d4b7fb16" sha1="e6400882c501bca59a1ba0d5379728150743a316"/>
+		<rom name="Space Colony (Germany) (En,De) (Play).bin" size="391118784" crc="948883b7" md5="b7e2db363287dac3444e09edf4e72d96" sha1="6d9628e47dd858a2446edb561f8fb059bc5df700"/>
 		<rom name="Space Colony (Germany) (En,De) (Play).cue" size="103" crc="210da469" md5="c4e8f183a1d776c12f241a2fb82e083b" sha1="49b687671bc44926baa2e4d220b1b95165662c4e"/>
 	</game>
 	<game name="Space Colony (Italy) (En,It) (Disc 1) (Instalacion)" id="77418">

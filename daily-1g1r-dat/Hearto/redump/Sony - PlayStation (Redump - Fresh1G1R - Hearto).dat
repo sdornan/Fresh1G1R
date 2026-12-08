@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation (Retool)</name>
-		<description>Sony - PlayStation (5,708) (-y) [-aAbBcefkmMoprv] (2026-12-06 22-13-38) (Retool)</description>
-		<version>2026-12-06 22-13-38</version>
-		<date>2026-12-07 11-17-38</date>
+		<description>Sony - PlayStation (5,708) (-y) [-aAbBcefkmMoprv] (2026-12-07 16-23-38) (Retool)</description>
+		<version>2026-12-07 16-23-38</version>
+		<date>2026-12-08 13-08-22</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -23578,6 +23578,13 @@
 		<rom name="Jitsumei Jikkyou Keiba - Dream Classic (Japan).bin" size="565347888" crc="375b5cac" md5="e79d92be2aba15a128ff8d30219b6cca" sha1="6fd6ce0f695ad67b51771cb459b578049eb9ba72"/>
 		<rom name="Jitsumei Jikkyou Keiba - Dream Classic (Japan).cue" size="112" crc="8b4eb759" md5="733e276f8083b26eea626482c474ddb7" sha1="fab08fe6ebad7ef70ce3edb0ff0c75c3f2bdbb4e"/>
 	</game>
+	<game name="JoJo no Kimyou na Bouken (Japan) (Taikenban)" id="97018">
+		<category>Demos</category>
+		<description>JoJo no Kimyou na Bouken (Japan) (Taikenban)</description>
+		<serial>SLPM 80493</serial>
+		<rom name="JoJo no Kimyou na Bouken (Japan) (Taikenban).bin" size="668111472" crc="74123712" md5="056da2fda6f95ff3eb17cd207e5f5606" sha1="baf86c71a5d98cb4f29af1d9a08f6ac55bfe7b6a"/>
+		<rom name="JoJo no Kimyou na Bouken (Japan) (Taikenban).cue" size="110" crc="fb4a5bd3" md5="966de2728c1864da9e41cc451fda1a96" sha1="1f8e4db0617e9bd611b77c00df20cafa30115125"/>
+	</game>
 	<game name="JoJo's Bizarre Adventure (USA)" id="386">
 		<category>Games</category>
 		<description>JoJo's Bizarre Adventure (USA)</description>
@@ -23601,13 +23608,6 @@
 		<serial>SLUS-00194</serial>
 		<rom name="Johnny Bazookatone (USA).bin" size="524230224" crc="7f41d135" md5="1d8e95fdb8e189fe501f6e4e2b8b5152" sha1="b71841dc814140fd699beecd75e7b49c9fba88ae"/>
 		<rom name="Johnny Bazookatone (USA).cue" size="90" crc="02d7d66b" md5="9eebc3d5cb29a45a67b78c0cd4fb9355" sha1="3a198dfbe9e9c7ff6f831d4b5da713e9f9fcbcf8"/>
-	</game>
-	<game name="Jojo no Kimyou na Bouken (Japan) (Demo)" id="97018">
-		<category>Demos</category>
-		<description>Jojo no Kimyou na Bouken (Japan) (Demo)</description>
-		<serial>SLPM 80493</serial>
-		<rom name="Jojo no Kimyou na Bouken (Japan) (Demo).bin" size="668111472" crc="74123712" md5="056da2fda6f95ff3eb17cd207e5f5606" sha1="baf86c71a5d98cb4f29af1d9a08f6ac55bfe7b6a"/>
-		<rom name="Jojo no Kimyou na Bouken (Japan) (Demo).cue" size="105" crc="070b3a4a" md5="927640aa7c005b9ac03b364cc110f32b" sha1="36afa4de4fcb83c8928cdfdbfd6ce61a5402e604"/>
 	</game>
 	<game name="Jonah Lomu Rugby (Europe) (En,De,Es,It)" id="25982">
 		<category>Games</category>
