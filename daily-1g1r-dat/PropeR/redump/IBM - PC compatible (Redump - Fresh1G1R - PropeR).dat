@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,395) (-y) [-aAbBcdkmMpPuv] (2026-12-08 11-23-38) (Retool)</description>
-		<version>2026-12-08 11-23-38</version>
-		<date>2026-12-08 13-24-01</date>
+		<description>IBM - PC compatible (27,420) (-y) [-aAbBcdkmMpPuv] (2026-12-09 11-54-57) (Retool)</description>
+		<version>2026-12-09 11-54-57</version>
+		<date>2026-12-09 14-48-59</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -6348,6 +6348,12 @@
 		<version>1.1.0.6</version>
 		<rom name="Agrar Simulator 2011 - Biogas (Germany) (En,De).bin" size="742606368" crc="ef565a73" md5="cbb73721351390df34f31e9c8a1efa07" sha1="8760bca510af905b9f8402ee7599809bbcca26ac"/>
 		<rom name="Agrar Simulator 2011 - Biogas (Germany) (En,De).cue" size="113" crc="9f56c4a1" md5="3d155bb67892fa0449944c42af1dee3e" sha1="ad3577ff7376aa5f3e152654c3321e31acad8418"/>
+	</game>
+	<game name="Agrar Simulator 2012 (Germany) (En,De)" id="140911">
+		<category>Games</category>
+		<description>Agrar Simulator 2012 (Germany) (En,De)</description>
+		<rom name="Agrar Simulator 2012 (Germany) (En,De).bin" size="403015200" crc="09661327" md5="371b3a0bfa42d5208ca9bf554b3fff2d" sha1="61c8e7a7dced1a0dc258fe8ee463b317d655b8df"/>
+		<rom name="Agrar Simulator 2012 (Germany) (En,De).cue" size="104" crc="98de029c" md5="59e7bc49caf3333748176ac5904c13b9" sha1="dc9c44fa94544d6fecb9896354d6f921ac96987d"/>
 	</game>
 	<game name="Agressiya - Dopolnennoe izdanie (Russia)" id="109517">
 		<category>Games</category>
@@ -13256,12 +13262,12 @@
 		<rom name="Armor Command (Europe) (Sold Out Extreme).bin" size="729209376" crc="4fac0d5c" md5="96614355032a4c138e4ea915e9fc79b6" sha1="a7e3a426e6b0bb0d61c3c6c4d3d3d85baff15c53"/>
 		<rom name="Armor Command (Europe) (Sold Out Extreme).cue" size="130" crc="12581983" md5="8ef3d023b30932a8f6ace19f92ad81ae" sha1="f4078006c4361e4276ca3397ea219babfa2f67d5"/>
 	</game>
-	<game name="Armored Fist (Europe)" id="86859">
+	<game name="Armored Fist (USA)" id="140912">
 		<category>Games</category>
-		<description>Armored Fist (Europe)</description>
-		<version>1U11</version>
-		<rom name="Armored Fist (Europe).bin" size="55650672" crc="754eca5f" md5="48af2852b00a7e2956e6796b464c397c" sha1="b754624fdf285f41c27e57367f2ed36894361e97"/>
-		<rom name="Armored Fist (Europe).cue" size="87" crc="81475110" md5="2cb84f961b97ab6021a45c65cb34a5f5" sha1="8bdc7a407f1341d173a40cbed7eea170dff8c389"/>
+		<description>Armored Fist (USA)</description>
+		<version>AF-CD 1A14</version>
+		<rom name="Armored Fist (USA).bin" size="55989360" crc="31f19520" md5="190a894c12f4644d8f495db3601391ef" sha1="2195ab9dfc9287df380c250e6cf792fae8f26210"/>
+		<rom name="Armored Fist (USA).cue" size="84" crc="9dcebf99" md5="91c783d05dd349410cf9c825a14a91d2" sha1="d1e46bc12c12eeab3209eb01b383722051419be4"/>
 	</game>
 	<game name="Armored Fist 2 (USA)" id="106377">
 		<category>Games</category>
@@ -39593,6 +39599,14 @@
 		<rom name="DROD - The City Beneath (Russia).bin" size="302130864" crc="f88cfdb2" md5="ad28373226d087062fd1f591808a3439" sha1="b7e4b5c760982b884b67a9da65645d8e2e3ef74c"/>
 		<rom name="DROD - The City Beneath (Russia).cue" size="98" crc="8ee6e8a4" md5="82450cae7b9da67e3185347530996a82" sha1="130b25e6ac8df2b064622440428bc4cd072abceb"/>
 	</game>
+	<game name="DSF Football '98 (Germany)" id="140945">
+		<category>Games</category>
+		<description>DSF Football '98 (Germany)</description>
+		<serial>S0011752</serial>
+		<version>1.08</version>
+		<rom name="DSF Football '98 (Germany).bin" size="552404832" crc="bf7712f0" md5="3dd59428ce14ee5f376dd8076ceb647a" sha1="7a1e451cb9faa133e6498f5aa9c2e86b8fcdecc0"/>
+		<rom name="DSF Football '98 (Germany).cue" size="115" crc="104d147e" md5="4ea73409208265af0b6064494b795bc0" sha1="537eccec1701d8b031075894e4dfcc72463db50d"/>
+	</game>
 	<game name="DSF Fussball Manager '98 (Germany) (Rerelease)" id="41298">
 		<category>Games</category>
 		<description>DSF Fussball Manager '98 (Germany) (Rerelease)</description>
@@ -45666,13 +45680,6 @@
 		<version>1.0</version>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).bin" size="788886672" crc="638cfd63" md5="457face1b3a9650bd0b6c193bb199ec5" sha1="7046633549d6dd3435c5fbff7dce11d18088b44b"/>
 		<rom name="Die Hard Trilogy 2 - Viva Las Vegas (USA).cue" size="107" crc="f5657919" md5="2c570792cea744cd5dd29e02f2d5ffed" sha1="e1183deaf929773721d4d2092df5f707a97958f2"/>
-	</game>
-	<game name="Die Unglaublichen - Bei Anruf Gefahr! (Germany)" id="140861">
-		<category>Games</category>
-		<description>Die Unglaublichen: Bei Anruf Gefahr! (Germany)</description>
-		<version>1.0.0.1</version>
-		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).bin" size="605647056" crc="248c0698" md5="6bbc7b8e4fce62a4b2d000b9743bc386" sha1="2edc1caf5d0d21246b7efeba1cc342ff11570d0b"/>
-		<rom name="Die Unglaublichen - Bei Anruf Gefahr! (Germany).cue" size="113" crc="13a144ec" md5="0ad166d54ade7a70bda72aeef67f2958" sha1="599df153b38811b080bdfc721ab3565cb9733e31"/>
 	</game>
 	<game name="Die by the Sword (Czechia) (En,Fr,De,Es,It) (Covermount)" id="75949">
 		<category>Games</category>
@@ -96010,7 +96017,7 @@
 	<game name="Kalle Kunskap - Forskolan (Sweden)" id="111848">
 		<category>Educational</category>
 		<description>Kalle Kunskap: Förskolan (Sweden)</description>
-		<serial>ART.MAX.KK3, ART.SE.101</serial>
+		<serial>ART.MAX.KK3, ART.SE.101, RRP844AW-CD</serial>
 		<version>1.0</version>
 		<rom name="Kalle Kunskap - Forskolan (Sweden).bin" size="357068880" crc="7262474f" md5="07353bde6bd6cda87c08dbf0edb93ffe" sha1="a18a6a8c90fd49afcc8b846e13ff84bf4e90b4a2"/>
 		<rom name="Kalle Kunskap - Forskolan (Sweden).cue" size="100" crc="030a11c4" md5="c9596e34c45a584a0a8b6b3e9ee931fc" sha1="4639c19d2f33b23987434abc3355257cd840a27a"/>
@@ -113533,6 +113540,14 @@
 		<rom name="Max &amp; Mucke - Die grosse Schatzsuche (Germany).bin" size="278923680" crc="e94ef475" md5="68749b9a967b8d6d8980494c025e52d0" sha1="6953db75e5162c46d3ff47f66acba1859711645f"/>
 		<rom name="Max &amp; Mucke - Die grosse Schatzsuche (Germany).cue" size="135" crc="fe49bf87" md5="e9026ee9bb8c34bbdf7b6000bc9d796c" sha1="7d98d0a8668e63a0fbf9e295bd6c1e6b8d373779"/>
 	</game>
+	<game name="Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da)" id="140913">
+		<category>Games</category>
+		<description>Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da)</description>
+		<serial>07764 23171-CD v1 S</serial>
+		<version>v1.04</version>
+		<rom name="Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da).bin" size="173951568" crc="3a90e051" md5="9a8569ff7459e960738f9956e5a002df" sha1="e6dfbd7b046f77a46900fb02db65e326564ba00c"/>
+		<rom name="Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da).cue" size="120" crc="7741066b" md5="26731ba692eec5dd2e3b3dc04d9988fc" sha1="c35757d42b091cb3b4cb90d98710c0e2097cf194"/>
+	</game>
 	<game name="Max Game 2-2005 (Czechia)" id="98907">
 		<category>Games</category>
 		<description>Max Game 2/2005 (Czechia)</description>
@@ -118376,6 +118391,13 @@
 		<rom name="Midnight Racing Extended (USA) (X3D).bin" size="40393248" crc="b887549b" md5="452c24d8306717e336205fe44def6413" sha1="d944b3513ea26072539948fc80ac784caa241886"/>
 		<rom name="Midnight Racing Extended (USA) (X3D).cue" size="102" crc="b657a48c" md5="0355b4bfb5bf4de6233feca027787c32" sha1="26dce183563876d461eeabd1f97eef7126cc893d"/>
 	</game>
+	<game name="Midnight Road Warriors (USA) (En,Fr,Es)" id="140914">
+		<category>Games</category>
+		<description>Midnight Road Warriors (USA) (En,Fr,Es)</description>
+		<serial>CDR899D1 SJ092003</serial>
+		<rom name="Midnight Road Warriors (USA) (En,Fr,Es).bin" size="124841808" crc="8c35a38b" md5="a03907c4856e0f483e4655049d654d5d" sha1="b60a30fa968f2fb1c4915ca84a952abd9f2c70f8"/>
+		<rom name="Midnight Road Warriors (USA) (En,Fr,Es).cue" size="105" crc="86833418" md5="a0838b5c7fd0de7874c267cd36fdc54d" sha1="96545c3faa50785a525c8aedfe0a1906039e0c9b"/>
+	</game>
 	<game name="Midnight Stranger (Canada)" id="84343">
 		<category>Games</category>
 		<description>Midnight Stranger (Canada)</description>
@@ -119476,6 +119498,12 @@
 		<serial>NRF 2009</serial>
 		<rom name="Million KNights Vermilion (Japan).bin" size="445153632" crc="ab25c477" md5="914751430110700b996bb6140b99c759" sha1="ea134a995058e1d486d6851e842f009e10b51319"/>
 		<rom name="Million KNights Vermilion (Japan).cue" size="99" crc="6ea1fedc" md5="7a1dc7dd7231713f21b584659a0ff6f5" sha1="780ddd57279e66b0c3243b9e546197a0dfc32c7e"/>
+	</game>
+	<game name="Millipede (USA) (En,Fr,De,Es)" id="140915">
+		<category>Games</category>
+		<description>Millipede (USA) (En,Fr,De,Es)</description>
+		<rom name="Millipede (USA) (En,Fr,De,Es).bin" size="47658576" crc="ce7d0ecd" md5="1cdd5075175ba567280c922ba887fadf" sha1="43d927b42cef8db57fc6dc5851202b56397588d0"/>
+		<rom name="Millipede (USA) (En,Fr,De,Es).cue" size="95" crc="6cb4e57b" md5="12d44258ee4c7785a762d7bd0d085aa1" sha1="192cd13847e5af00a039721f580ef6c94e1772c8"/>
 	</game>
 	<game name="Milly Fitzwilly's Mousecatcher (USA) (OEM)" id="121274">
 		<category>Educational</category>
@@ -123572,14 +123600,12 @@
 		<version>1.0.0.1</version>
 		<rom name="MotoGP 13 (Europe) (En,Fr,De,Es,It).iso" size="5739413504" crc="ed18cbd0" md5="88ca133834cbb44553d6833d0fc778b0" sha1="1a9cce32636af17264141b0b127f34e049441a92"/>
 	</game>
-	<game name="MotoGP 2 (Europe) (En,Fr,De,Es,It)" id="135769">
+	<game name="MotoGP 2 (USA) (En,Fr,De,Es,It)" id="140933">
 		<category>Games</category>
-		<description>MotoGP 2 (Europe) (En,Fr,De,Es,It)</description>
-		<serial>235A1MOG21BK20030513</serial>
-		<rom name="MotoGP 2 (Europe) (En,Fr,De,Es,It) (Track 1).bin" size="813806112" crc="3b184b67" md5="6cfd62588b9e48d0bb9a21dddc4370ed" sha1="ca41bbf5be567a732fcb5d1296d6dc7b68e2fbd3"/>
-		<rom name="MotoGP 2 (Europe) (En,Fr,De,Es,It) (Track 2).bin" size="2076816" crc="a215c3aa" md5="8312d6d37744d4cef085f2b6bf1b55f4" sha1="1bf085c13f444a8f3f2fbe86ac001791a92a0fca"/>
-		<rom name="MotoGP 2 (Europe) (En,Fr,De,Es,It) (Track 3).bin" size="3290448" crc="967f5ed3" md5="63ea94709539647798320af0327cee23" sha1="66c97749f7e9a4ccd7a654187cfb8ad89a979c51"/>
-		<rom name="MotoGP 2 (Europe) (En,Fr,De,Es,It).cue" size="371" crc="54b7fb68" md5="fff5e9ebebe105f2c857c943836c70e0" sha1="02df491eda558c39c6f032d0d773691acb0b80b6"/>
+		<description>MotoGP 2 (USA) (En,Fr,De,Es,It)</description>
+		<version>Build #5 2003-02-09</version>
+		<rom name="MotoGP 2 (USA) (En,Fr,De,Es,It).bin" size="741724368" crc="9ac526df" md5="f6cb855a9d5a6dd11a8fa90c26068ab2" sha1="3274cc17a92d07dcd8cc3446fcdf32591c56d853"/>
+		<rom name="MotoGP 2 (USA) (En,Fr,De,Es,It).cue" size="97" crc="f5d8f16c" md5="83bcaa75dba7313be50bed532d541d86" sha1="c4f442603b6ffd8e86021007d6195042972eaaf3"/>
 	</game>
 	<game name="MotoGP 20 (Italy) (Disc 1)" id="137902">
 		<category>Games</category>
@@ -126421,6 +126447,13 @@
 		<version>1.0.0.2</version>
 		<rom name="NASCAR Thunder 2004 (USA).bin" size="795373488" crc="07601ffd" md5="b794adabc338eeaa33c9dce00262baa3" sha1="ec4b87fd4ac08d92333f27d7017f60da58a6759d"/>
 		<rom name="NASCAR Thunder 2004 (USA).cue" size="91" crc="0165814e" md5="06b9443f602a0caf7b6df126b2fa4355" sha1="9ca5446d692c524058e13fb16de805161d1761b0"/>
+	</game>
+	<game name="NASCAR Track Pack (USA)" id="140921">
+		<category>Add-Ons</category>
+		<description>NASCAR Track Pack (USA)</description>
+		<version>1.0</version>
+		<rom name="NASCAR Track Pack (USA).bin" size="5120304" crc="35c1b89b" md5="852d1b5a5d024e9c7d3ee04b2865c99b" sha1="b6986813717ef6393d0eb5608bf85bd64a3ab88e"/>
+		<rom name="NASCAR Track Pack (USA).cue" size="112" crc="d2f29a9e" md5="7daaa12c72704ee7b8e8a4e0fe806b46" sha1="d024a81bb7784ac0de020335500d293f4c92a29d"/>
 	</game>
 	<game name="NBA 2K11 (USA)" id="108711">
 		<category>Games</category>
@@ -135102,6 +135135,13 @@
 		<rom name="Outlast - A Reading for Information Game (USA).bin" size="131568528" crc="89f7db63" md5="c113f9f54a87c00d11e11d18335d1a11" sha1="f72ceee78f83625c4fde4aaa6647b175ac468ec6"/>
 		<rom name="Outlast - A Reading for Information Game (USA).cue" size="112" crc="3074d695" md5="39b4649e507ff8f519e7e6ced29675ea" sha1="4091e003c027314623e036c6701cba58585752d9"/>
 	</game>
+	<game name="Outlaw Chopper (USA)" id="140924">
+		<category>Games</category>
+		<description>Outlaw Chopper (USA)</description>
+		<version>1.00</version>
+		<rom name="Outlaw Chopper (USA).bin" size="416946096" crc="32f5c4cf" md5="13e74edbc2b75ce133bd563d648ba9ca" sha1="dc4693ad6d7f10c68867e4f2c8fbee65bf90c548"/>
+		<rom name="Outlaw Chopper (USA).cue" size="86" crc="0c4f22aa" md5="0b456d529e7f26b3a0caf0ec0981ec85" sha1="e9d8321d17730dcc65e2ef15f4000815457c6ac2"/>
+	</game>
 	<game name="Outlaw Golf (Europe)" id="83192">
 		<category>Games</category>
 		<description>Outlaw Golf (Europe)</description>
@@ -137537,6 +137577,20 @@
 		<description>Paradise Collection (USA)</description>
 		<rom name="Paradise Collection (USA).bin" size="273410592" crc="96a51814" md5="6f0fddbf0f5ff3554b7c493df499d05e" sha1="ab17fb2f2714e997ec17dd3fea14f26bbebb47ed"/>
 		<rom name="Paradise Collection (USA).cue" size="91" crc="c8693a61" md5="7dfb111affeaeead98bab65cf8f2e5b3" sha1="57e57710c3abbdeedf91af077c9fda89f47da3b5"/>
+	</game>
+	<game name="Paradise Cracked (Germany) (Installer)" id="140946">
+		<category>Games</category>
+		<description>Paradise Cracked (Germany) (Installer)</description>
+		<serial>ROPARADISE0000LAB1</serial>
+		<rom name="Paradise Cracked (Germany) (Installer).bin" size="755455344" crc="94dd7a41" md5="cd2265e60b285da8342b755854479688" sha1="5ed8be4f95f85acea2f0baa3e29d0297c8160da0"/>
+		<rom name="Paradise Cracked (Germany) (Installer).cue" size="104" crc="d8a98a44" md5="2506c1e5a326eaf631a8c5302edb00a9" sha1="d513be2a0b65cef0160273fa3f2eab94043e02b8"/>
+	</game>
+	<game name="Paradise Cracked (Germany) (Spiel CD)" id="140947">
+		<category>Games</category>
+		<description>Paradise Cracked (Germany) (Spiel CD)</description>
+		<serial>ROPARADISE0000LAB2</serial>
+		<rom name="Paradise Cracked (Germany) (Spiel CD).bin" size="503466768" crc="f2bd05a0" md5="9170391cf7cd6525694131f8334e2284" sha1="aa476b16a870c18cf99be4c8a2a4d1b5ceb33e54"/>
+		<rom name="Paradise Cracked (Germany) (Spiel CD).cue" size="103" crc="068a7fa8" md5="e0156ec5fc4d7b3a4620f051aed771fa" sha1="c659607aad10606449954b78a5934426808208ba"/>
 	</game>
 	<game name="Paradise Cracked (USA) (Disc A) (Installation Guide)" id="125414">
 		<category>Games</category>
@@ -146216,11 +146270,65 @@
 		<rom name="ProTrain 2 (Germany).bin" size="289168992" crc="983ecfbc" md5="82ab4c0d8e4b6ec4a0b759a1c3912bb0" sha1="e928e9896fcb007e6fdff999e939c746cd2444fa"/>
 		<rom name="ProTrain 2 (Germany).cue" size="86" crc="552d349d" md5="a71307b2e8b2337cefccb92fa34e958e" sha1="fbe975289a3360a588f00c58e7bf25d4a3a4708c"/>
 	</game>
+	<game name="ProTrain 21 - Kiel - Flensburg (Germany)" id="140898">
+		<category>Add-Ons</category>
+		<description>ProTrain 21: Kiel - Flensburg (Germany)</description>
+		<rom name="ProTrain 21 - Kiel - Flensburg (Germany).bin" size="663007632" crc="7317b43b" md5="f9ea204fbbdae2c20e797bbaced9753a" sha1="ee57b49c24b58ff8c9fea284f34de085b4e07a64"/>
+		<rom name="ProTrain 21 - Kiel - Flensburg (Germany).cue" size="106" crc="7bf0a5b5" md5="2032ee5ec3c455d678d012445cc47e88" sha1="b0a6e7283b08f914e43fd644925102b92d212cad"/>
+	</game>
+	<game name="ProTrain 22 - Erfurt - Suhl across the Rennsteig (Germany)" id="140899">
+		<category>Add-Ons</category>
+		<description>ProTrain 22: Erfurt - Suhl across the Rennsteig (Germany)</description>
+		<rom name="ProTrain 22 - Erfurt - Suhl across the Rennsteig (Germany).bin" size="589604064" crc="9d4d878a" md5="ce400fd25466dd083ab1d23a5ec6a2a1" sha1="0372cd499c31ac634e07a13b35969080f46caa9a"/>
+		<rom name="ProTrain 22 - Erfurt - Suhl across the Rennsteig (Germany).cue" size="124" crc="6c13b30f" md5="4b257020ad71014b94bf527ec7e5fb81" sha1="a567543d389d05ffb9e091f0340e86419edd9d58"/>
+	</game>
+	<game name="ProTrain 23 - Hamburg - Puttgarden (Germany)" id="140900">
+		<category>Add-Ons</category>
+		<description>ProTrain 23: Hamburg - Puttgarden (Germany)</description>
+		<rom name="ProTrain 23 - Hamburg - Puttgarden (Germany).bin" size="842898000" crc="4cd1f310" md5="625f6a2d6f01fc848846d51331b960bb" sha1="d9992722a945dbc0ce3e1f4f9e003aa67af25b94"/>
+		<rom name="ProTrain 23 - Hamburg - Puttgarden (Germany).cue" size="110" crc="3712ca18" md5="ee8119179a5a0159c46768e0f4408f4c" sha1="96f5d607e0f23a8607a78fa319cac211f5a61895"/>
+	</game>
+	<game name="ProTrain 24 - Kassel - Fulda - NBS und Regionalbahn (Germany)" id="140901">
+		<category>Add-Ons</category>
+		<description>ProTrain 24: Kassel - Fulda: NBS und Regionalbahn (Germany)</description>
+		<rom name="ProTrain 24 - Kassel - Fulda - NBS und Regionalbahn (Germany).bin" size="786257136" crc="9d0fdb98" md5="a1c23c7ff725fc3d25ee7722b3d631a1" sha1="841682274822def28a961c2ac3b20fcb745736e6"/>
+		<rom name="ProTrain 24 - Kassel - Fulda - NBS und Regionalbahn (Germany).cue" size="127" crc="eb918245" md5="c40f2df55cb9c5f92c000c81f9c2d9a9" sha1="dc01238f86fee057b14c52e9bc44669505f0afb1"/>
+	</game>
+	<game name="ProTrain 25 - Die Lahntalbahn - Koblenz - Giessen (Germany)" id="140902">
+		<category>Add-Ons</category>
+		<description>ProTrain 25: Die Lahntalbahn: Koblenz - Giessen (Germany)</description>
+		<rom name="ProTrain 25 - Die Lahntalbahn - Koblenz - Giessen (Germany).bin" size="656901840" crc="e5c86a73" md5="5197613f6ca2de8b3ee936be3a1a4409" sha1="0d8005e7a8c9b08a9e5961604de6cacc0df4fff9"/>
+		<rom name="ProTrain 25 - Die Lahntalbahn - Koblenz - Giessen (Germany).cue" size="125" crc="13dac700" md5="6815c93271d65725ffe2509e7a662d35" sha1="75bf847a7978a4fefd1f988ba94119d31d10bb9a"/>
+	</game>
+	<game name="ProTrain 26 - Die Schwabische Eisenbahn - Ulm - Friedrichshafen (Germany)" id="140903">
+		<category>Add-Ons</category>
+		<description>ProTrain 26: Die Schwäbische Eisenbahn: Ulm - Friedrichshafen (Germany)</description>
+		<rom name="ProTrain 26 - Die Schwabische Eisenbahn - Ulm - Friedrichshafen (Germany).bin" size="650687856" crc="d9c521eb" md5="b50eae08f36edec377bd686ded83aba5" sha1="ffa8d48225f8fa024985a255ef0f8f299e7e4add"/>
+		<rom name="ProTrain 26 - Die Schwabische Eisenbahn - Ulm - Friedrichshafen (Germany).cue" size="139" crc="bd867148" md5="01b7e53440e0eb2b47b4ffc81b51a821" sha1="929604285c4fab897d84ffd07a8a61864d305858"/>
+	</game>
+	<game name="ProTrain 27 - Die Vogelsbergbahn - Fulda - Giessen (Germany)" id="140904">
+		<category>Add-Ons</category>
+		<description>ProTrain 27: Die Vogelsbergbahn: Fulda - Giessen (Germany)</description>
+		<rom name="ProTrain 27 - Die Vogelsbergbahn - Fulda - Giessen (Germany).bin" size="515410224" crc="61354948" md5="e39780dc0835aa38bc4a97e872c93beb" sha1="092a38241268c376157458eff0a6e2283a18786b"/>
+		<rom name="ProTrain 27 - Die Vogelsbergbahn - Fulda - Giessen (Germany).cue" size="126" crc="ec0c1690" md5="2e9c49752cb5ba56c688b085689778f9" sha1="6ed531328e1cd7b8e25734ec37d3689290d20c5c"/>
+	</game>
+	<game name="ProTrain 28 - Durch den Berliner Speckgurtel - Cottbus - Berlin - Rathenow (Germany)" id="140888">
+		<category>Add-Ons</category>
+		<description>ProTrain 28: Durch den Berliner "Speckgürtel": Cottbus - Berlin - Rathenow (Germany)</description>
+		<rom name="ProTrain 28 - Durch den Berliner Speckgurtel - Cottbus - Berlin - Rathenow (Germany).bin" size="746463648" crc="368ba8a3" md5="eb5093e76f7e483f8f2676cd32970736" sha1="5e9143b99b94d7cbbde3cc1759ff6d72e87841aa"/>
+		<rom name="ProTrain 28 - Durch den Berliner Speckgurtel - Cottbus - Berlin - Rathenow (Germany).cue" size="150" crc="390daff8" md5="b56fa99431adc51cbc8a05afc4f7d0ef" sha1="4c35f89534216ea031d2e66b4aa18ad03c9479d1"/>
+	</game>
 	<game name="ProTrain 3 (Germany)" id="137932">
 		<category>Add-Ons</category>
 		<description>ProTrain 3 (Germany)</description>
 		<rom name="ProTrain 3 (Germany).bin" size="616456848" crc="7da55d33" md5="9da305b631d7ba3df197949e7d08dc38" sha1="fb950ddd97a737b8d6a938eb932c723eacb26755"/>
 		<rom name="ProTrain 3 (Germany).cue" size="86" crc="8f14ea75" md5="342eb51d6096ae02ae55b4bc26c7a95d" sha1="7d705479688a00dfe3a808cd3a1e4d97ec4ffcc2"/>
+	</game>
+	<game name="ProTrain 30 - Von der Nordsee an die Ostsee - Hamburg - Schwerin - Warnemunde (Germany)" id="140905">
+		<category>Add-Ons</category>
+		<description>ProTrain 30: Von der Nordsee an die Ostsee: Hamburg - Schwerin - Warnemünde (Germany)</description>
+		<rom name="ProTrain 30 - Von der Nordsee an die Ostsee - Hamburg - Schwerin - Warnemunde (Germany).bin" size="820777440" crc="b6de76e9" md5="a98d14bcd1233df282b4b5ba2c5097e1" sha1="0f2098ca600794f6d4945371bbee848f7185f54e"/>
+		<rom name="ProTrain 30 - Von der Nordsee an die Ostsee - Hamburg - Schwerin - Warnemunde (Germany).cue" size="153" crc="bbf5bd66" md5="76e8d6c301e25494060b9650deb79adc" sha1="653e86f782859549ee65ca77b5dac91cbecf9ff9"/>
 	</game>
 	<game name="ProTrain 31 - Marburg - Erndtebruck (Germany)" id="140821">
 		<category>Add-Ons</category>
@@ -146298,6 +146406,12 @@
 		<description>ProTrain Perfect 2: Der Eisenbahnsimulator (Germany)</description>
 		<version>3.3 (44663)</version>
 		<rom name="ProTrain Perfect 2 - Der Eisenbahnsimulator (Germany).iso" size="1228767232" crc="b9e667c5" md5="c2e4808922f1e9c8240999450bb952fc" sha1="6caf69d02176b020c5e7b68c730baef10dc0ac8f"/>
+	</game>
+	<game name="ProTrain Perfect 2 - Nord-Sud - Aufgabenpack 2 (Germany)" id="140887">
+		<category>Add-Ons</category>
+		<description>ProTrain Perfect 2: Nord-Süd: Aufgabenpack 2 (Germany)</description>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgabenpack 2 (Germany).bin" size="447315120" crc="21e4a0ec" md5="9414c6c972dc3b6f033c63c8eb9a7a1a" sha1="69bdc66c6223707be3aa71e914dac4b45c519453"/>
+		<rom name="ProTrain Perfect 2 - Nord-Sud - Aufgabenpack 2 (Germany).cue" size="122" crc="8de90959" md5="d1cfd68ae2d24f6e5a1c47e7c1f7e632" sha1="886c15f891feb3dd39cf4cc7e7e5d0464cbc2a17"/>
 	</game>
 	<game name="ProTrain Perfect 2 - Nord-Sud - Aufgbenpack 1 (Germany)" id="140886">
 		<category>Add-Ons</category>
@@ -149868,6 +149982,13 @@
 		<category>Games</category>
 		<description>Railworks 3: Train Simulator 2012 (Germany)</description>
 		<rom name="Railworks 3 - Train Simulator 2012 (Germany).iso" size="3107618816" crc="d85b1e02" md5="d04f63bf5b5264603f4f23cfb3c79d4f" sha1="4c44eb155edbc2d2a4bb61993b9320445935753b"/>
+	</game>
+	<game name="Rainbow Fish and the Amazing Lagoon (USA)" id="140925">
+		<category>Educational</category>
+		<description>Rainbow Fish and the Amazing Lagoon (USA)</description>
+		<serial>Master# 0072A</serial>
+		<rom name="Rainbow Fish and the Amazing Lagoon (USA).bin" size="363393408" crc="cc19f454" md5="1a066cbdf7f55e10c1e29f95a5f10c5a" sha1="73e783eecd334819bbf07d6b94cb9c246fede5af"/>
+		<rom name="Rainbow Fish and the Amazing Lagoon (USA).cue" size="107" crc="1d2bed42" md5="3d32413c1f1b604ef24bc5fdf996da52" sha1="956289bcfd9c94a77def8cb3392a01dde0ed626a"/>
 	</game>
 	<game name="Rainbow Fish and the Big Ocean Party (USA)" id="131534">
 		<category>Educational</category>
@@ -157990,6 +158111,13 @@
 		<description>Rowan's Battle of Britain (USA)</description>
 		<rom name="Rowan's Battle of Britain (USA).bin" size="364174272" crc="70d5602a" md5="41b9b1cac01729e3aaea1c01dc06bf95" sha1="43008710ce947856c209fd0e672764012fd3fc80"/>
 		<rom name="Rowan's Battle of Britain (USA).cue" size="97" crc="0fdf422f" md5="eed3928d3ad9f95ce761601eeec3e992" sha1="1c9d4e8e7484f730d498d09b4c569bfe8ab66d4a"/>
+	</game>
+	<game name="Roxie's Math Fish (USA)" id="140926">
+		<category>Educational</category>
+		<description>Roxie's Math Fish (USA)</description>
+		<version>v1.3</version>
+		<rom name="Roxie's Math Fish (USA).bin" size="1738128" crc="d4c26a48" md5="69f5f5a759725c15c3112c0c531856ef" sha1="4008912c5bb7716793ff93ecec90283fff9715da"/>
+		<rom name="Roxie's Math Fish (USA).cue" size="89" crc="ee1466e9" md5="63f0211a5ed502e5f502f4f132967627" sha1="c4ef0c3c6bd65101fdf5fedaecf6f3250679818f"/>
 	</game>
 	<game name="Royal Blood II - Dinar Oukoku Nendaiki (Japan)" id="125527">
 		<category>Games</category>
@@ -179836,6 +179964,8 @@
 	<game name="Star Trek - Starfleet Academy - Chekov's Lost Missions (USA)" id="16349">
 		<category>Add-Ons</category>
 		<description>Star Trek: Starfleet Academy: Chekov's Lost Missions (USA)</description>
+		<serial>CD-C95-846-0</serial>
+		<version>1.0</version>
 		<rom name="Star Trek - Starfleet Academy - Chekov's Lost Missions (USA).bin" size="437820096" crc="c2f8c539" md5="7312824b5be71ac8accedbbf9ccb33cd" sha1="144019d162a5729cb8ed962b47f61b0e0efa18eb"/>
 		<rom name="Star Trek - Starfleet Academy - Chekov's Lost Missions (USA).cue" size="126" crc="ece5fbe0" md5="1ced3f717d68b3f916eda54a09b2414e" sha1="2ff427cad9b6749d7f4e9f64ed69f450b2e40ca7"/>
 	</game>
@@ -184004,6 +184134,13 @@
 		<rom name="Super Arcade Games - Version 5 (Canada) (En,Fr).bin" size="439567632" crc="fbf07676" md5="727604fefca36939d8e77eef068b8e6f" sha1="02e56ca7ca954a4938da03afccc6469682ee2e7c"/>
 		<rom name="Super Arcade Games - Version 5 (Canada) (En,Fr).cue" size="136" crc="e8d0e294" md5="89b11189e0dad7f8f28d18c567c54dde" sha1="9a5d101da3589660fda35451d9f4e6683829119b"/>
 	</game>
+	<game name="Super Atomic Game Pack (USA)" id="140927">
+		<category>Games</category>
+		<description>Super Atomic Game Pack (USA)</description>
+		<serial>6419 01</serial>
+		<rom name="Super Atomic Game Pack (USA).bin" size="608838720" crc="2dffcd21" md5="830544242ab3646c2ebed8445f6e4a62" sha1="0df5ceb37edd2f019b6794fc24f2e1160dc361db"/>
+		<rom name="Super Atomic Game Pack (USA).cue" size="94" crc="708d3f92" md5="6695852ecf48ae60ab15a9d23ef43de4" sha1="8c527f7482463f02c4a747b420e65fa8ae0d8210"/>
+	</game>
 	<game name="Super Bean (USA)" id="111140">
 		<category>Games</category>
 		<description>Super Bean (USA)</description>
@@ -184575,6 +184712,14 @@
 		<serial>500013354LB, DV197155-00EUR</serial>
 		<version>1.0</version>
 		<rom name="Super Street Fighter IV - Arcade Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs).iso" size="7700054016" crc="cb7948fe" md5="51ad00d7de84151d814cf96e58c55f9d" sha1="586d11efa124c57315ade497fd48e024c267ccb5"/>
+	</game>
+	<game name="Super Stunt Spectacular (USA)" id="140928">
+		<category>Games</category>
+		<description>Super Stunt Spectacular (USA)</description>
+		<serial>P/N: 112343</serial>
+		<version>1.00</version>
+		<rom name="Super Stunt Spectacular (USA).bin" size="323759856" crc="e03b35b2" md5="76440dea9ae7c1f4c92dbbdbaddfe78e" sha1="f07750fe3c6e063d138acbb5eeeb8cf9d4618b53"/>
+		<rom name="Super Stunt Spectacular (USA).cue" size="95" crc="383aaec1" md5="25013f1b8af9ebfd3e5fc9c54fead48f" sha1="cad4a83e8fbb0170657603a61110a71e3764625e"/>
 	</game>
 	<game name="Super Taxi Driver (Europe) (En,Fr,De,Es,It,Nl)" id="36016">
 		<category>Games</category>
@@ -190473,22 +190618,22 @@
 		<rom name="Tiger Woods USA Tour 2001 (Australia) (Disc 2) (Course Architect).bin" size="619081680" crc="6ca54288" md5="0d7416fd1c67bbcb704cd38b1e6cf555" sha1="8cb9fd6910b9a5a64f18c0eba088780527cf1bd9"/>
 		<rom name="Tiger Woods USA Tour 2001 (Australia) (Disc 2) (Course Architect).cue" size="131" crc="ac5ab903" md5="ffe9a291081aeeda348bd16743d3db93" sha1="42599ac13efae2fb54154e40e0a6128000ea0609"/>
 	</game>
-	<game name="Tigershark (USA) (OEM)" id="111426">
+	<game name="Tigershark (USA, Europe)" id="39730">
 		<category>Games</category>
-		<description>Tigershark (USA) (OEM)</description>
-		<serial>75000151-001</serial>
+		<description>Tigershark (USA, Europe)</description>
+		<serial>04-11575CD</serial>
 		<version>1.0</version>
-		<rom name="Tigershark (USA) (OEM) (Track 01).bin" size="282715104" crc="cec8dff0" md5="a96e82fd3fdf1816aead47a8f13456dc" sha1="2bfdc779bc4b2e50de124714c278abea264aafe0"/>
-		<rom name="Tigershark (USA) (OEM) (Track 02).bin" size="30980544" crc="ab9b3053" md5="4651bc333362485adf86d5dc523ba98a" sha1="620f2f2bae33f784298ca992af34a83f657e20ec"/>
-		<rom name="Tigershark (USA) (OEM) (Track 03).bin" size="32673984" crc="760cfe50" md5="666499f83254dc0a5c091d9590b3430a" sha1="77cc01c78b615be3c83564225646b9d34a46067b"/>
-		<rom name="Tigershark (USA) (OEM) (Track 04).bin" size="42312480" crc="f559f23e" md5="f21eb61396c1b0226d5d170686dab84a" sha1="1c5a934fb5a8535f1b331abb225278c7d2ee59bc"/>
-		<rom name="Tigershark (USA) (OEM) (Track 05).bin" size="35548128" crc="9dcecf32" md5="b415d89395b02d04e94e2f662b5d2c45" sha1="122c14b997e76800519eae39e34e3a0b305208d1"/>
-		<rom name="Tigershark (USA) (OEM) (Track 06).bin" size="30672432" crc="149e53ff" md5="31bc18c7d9ec26477c5b8a2895726a8d" sha1="95bd782a70e1225112d2ce9b1840e961623f9561"/>
-		<rom name="Tigershark (USA) (OEM) (Track 07).bin" size="31561488" crc="4ceb66a1" md5="2d3e114ec39e07a68b658bf4d623ac8f" sha1="30c250050f0b26a643c9ed9182ac398459b56f66"/>
-		<rom name="Tigershark (USA) (OEM) (Track 08).bin" size="31041696" crc="381c208d" md5="b52ece2f4e84536ac0a700202e071649" sha1="f5df75e29ffcdd266d9a9a2fc383c0e54876e083"/>
-		<rom name="Tigershark (USA) (OEM) (Track 09).bin" size="25131120" crc="7ee53ec2" md5="d1f9dc183562cc85a7d77f495bf1ab3d" sha1="3776cf78ed4da25eb61313eeadf8a282de0eacdf"/>
-		<rom name="Tigershark (USA) (OEM) (Track 10).bin" size="28567392" crc="84d30c84" md5="330d73a96e8556cbff871ddb3a9fb106" sha1="88086469fdf2cc26e952966ec60cbbba7862211a"/>
-		<rom name="Tigershark (USA) (OEM).cue" size="1152" crc="0f66660b" md5="7f7873e29b51761251d14409bc0899d2" sha1="46f5a8af45784e82f8f45c6448ef598b05a706c8"/>
+		<rom name="Tigershark (USA, Europe) (Track 01).bin" size="282804480" crc="5fdec3d9" md5="b429fb04edaa97cadc730350c8cb566f" sha1="32fbb75e4bc6d2e9d99f82de9f5697f349e58486"/>
+		<rom name="Tigershark (USA, Europe) (Track 02).bin" size="30799440" crc="428e256f" md5="6c1e081a374a2cc2859790a0f6f07d56" sha1="85290d0441de0474376cabebfbb8caea3637721e"/>
+		<rom name="Tigershark (USA, Europe) (Track 03).bin" size="32316480" crc="b689c43c" md5="3bad206b6a021c4cb776873b890ea24c" sha1="e1cebbe87d3425276538986fe226dee05482d244"/>
+		<rom name="Tigershark (USA, Europe) (Track 04).bin" size="41954976" crc="5d795836" md5="2d754cc1ee333d35af0dfedb3b250d08" sha1="be6eb8e4fb3919ea5b073f690a5bd66980317482"/>
+		<rom name="Tigershark (USA, Europe) (Track 05).bin" size="35190624" crc="0b53f687" md5="d5a0856500a7a6439145d51d911cc6b2" sha1="88ef794109612ce19a649e2d2764b84b31e2668f"/>
+		<rom name="Tigershark (USA, Europe) (Track 06).bin" size="30314928" crc="98c1a375" md5="aa96e9c4e296d4d29187c9366f85926e" sha1="31e0a2931a24f6e690d5637ae76ce642c8412e6c"/>
+		<rom name="Tigershark (USA, Europe) (Track 07).bin" size="31203984" crc="2137545f" md5="eaf93ff6f6fdd736469fa5bba03b4b79" sha1="ac91e066d6eb20d37cfee3db78e2717ff825ca56"/>
+		<rom name="Tigershark (USA, Europe) (Track 08).bin" size="30684192" crc="9ef09500" md5="906c08dc7ac1c8b9d3a19c0a3c202d2c" sha1="7a23fa875936cf44ea8308bc6f9b0fa9a106a0c9"/>
+		<rom name="Tigershark (USA, Europe) (Track 09).bin" size="24773616" crc="9ab446b3" md5="997ea586d08bb0b3a9e0a20879048194" sha1="bc7fa280466f1b4e06ed1a68e73eb960df782105"/>
+		<rom name="Tigershark (USA, Europe) (Track 10).bin" size="28393344" crc="4909a4c8" md5="781a2f9fec1bdd97a5ed9ef8598dd8d4" sha1="4c59963e28d0675b02403badc2ec4af0c6e73f10"/>
+		<rom name="Tigershark (USA, Europe).cue" size="1172" crc="3a59099f" md5="4995e46e489ef857a8f1d3587a1a759d" sha1="ce06dc174b92738393adb9b7e0eccb855a67dba0"/>
 	</game>
 	<game name="Tigger Activity Center (USA)" id="113033">
 		<category>Educational</category>
@@ -199728,6 +199873,13 @@
 		<rom name="Ungelosten Falle von Sherlock Holmes, Die - Das Geheimnis der Tatowierten Rose (Germany).bin" size="713756736" crc="8545709c" md5="b21b25e1d75a38dff063a499dd37086f" sha1="a69426879456d3351e5b23584c76cfc5b8bdca05"/>
 		<rom name="Ungelosten Falle von Sherlock Holmes, Die - Das Geheimnis der Tatowierten Rose (Germany).cue" size="177" crc="369a9c4c" md5="3c98478ae70fb7290b512d85c31d0e7e" sha1="b5c128f1353489d4bf96ea1dbbc5e6eeef8b5287"/>
 	</game>
+	<game name="Unglaublichen, Die - Bei Anruf Gefahr! (Germany)" id="140861">
+		<category>Games</category>
+		<description>Unglaublichen, Die: Bei Anruf Gefahr! (Germany)</description>
+		<version>1.0.0.1</version>
+		<rom name="Unglaublichen, Die - Bei Anruf Gefahr! (Germany).bin" size="605647056" crc="248c0698" md5="6bbc7b8e4fce62a4b2d000b9743bc386" sha1="2edc1caf5d0d21246b7efeba1cc342ff11570d0b"/>
+		<rom name="Unglaublichen, Die - Bei Anruf Gefahr! (Germany).cue" size="114" crc="563bdce3" md5="12d2b7cb9d2176e6e5ba47ca03e4ac03" sha1="37bbd28385a75aa8cd290f486935df86d6c7ffff"/>
+	</game>
 	<game name="Unglaublichen, Die - The Incredibles (Germany) (Disc 1) (Installation)" id="104460">
 		<category>Games</category>
 		<description>Unglaublichen, Die: The Incredibles (Germany) (Disc 1) (Installation)</description>
@@ -200569,6 +200721,12 @@
 		<description>Uznicy zamka Knatterfel': Strip-poker (Russia)</description>
 		<rom name="Uznicy zamka Knatterfel' - Strip-poker (Russia).bin" size="277510128" crc="4d83d2e4" md5="e6795357459597e5b68d63b3ea4812cd" sha1="224bdc2fac7dfb47962f618fbb57dbec93fef321"/>
 		<rom name="Uznicy zamka Knatterfel' - Strip-poker (Russia).cue" size="113" crc="d34d2e54" md5="3c02e64e333cf8fcdb50291bcc7dde3a" sha1="7dc4076e81a42c13eb7162d72125532b4a8e9e91"/>
+	</game>
+	<game name="V for Victory - Velikiye Luki (USA)" id="140930">
+		<category>Games</category>
+		<description>V for Victory: Velikiye Luki (USA)</description>
+		<rom name="V for Victory - Velikiye Luki (USA).bin" size="195230112" crc="1bdfddfc" md5="2fec60ac20aff7362d9b5c3167d6ca94" sha1="e59b41c913aca50a014b8d9aeb60156680d256da"/>
+		<rom name="V for Victory - Velikiye Luki (USA).cue" size="124" crc="a5b465a0" md5="a3b87ea9052c410b954d83e980e8be21" sha1="59d47afcb60ec1fb66b54da0e060a304cd40ce00"/>
 	</game>
 	<game name="V gostyax u Tigry (Russia)" id="109039">
 		<category>Games</category>
@@ -205068,6 +205226,12 @@
 		<version>0.60</version>
 		<rom name="War of Genesis III, The - Part 2 - Arena Multiplayer (Korea).bin" size="433358352" crc="64568637" md5="9696ffd37d0df4131ef078253d68a0b1" sha1="f627c395efd20e2a2dfde25b25ba7d2e02e6ae15"/>
 		<rom name="War of Genesis III, The - Part 2 - Arena Multiplayer (Korea).cue" size="126" crc="2acdc188" md5="558f6f8260c1400c4bc24650f986b53c" sha1="391a57df6168a02b283ae879e59025feeb84dbfe"/>
+	</game>
+	<game name="War! Age of Imperialism (USA)" id="140931">
+		<category>Games</category>
+		<description>War! Age of Imperialism (USA)</description>
+		<rom name="War! Age of Imperialism (USA).bin" size="69195840" crc="135568c4" md5="a872b65fda0e0b235c28cd7ea9ff3060" sha1="56cf8b0d82752b8d736f743fc10a94bfefc3353f"/>
+		<rom name="War! Age of Imperialism (USA).cue" size="95" crc="06f34571" md5="5d1dee5b8cf2903b880080f0639b1c70" sha1="1f8c25736a46ef304111dfceb9d79ec8c4422ea8"/>
 	</game>
 	<game name="WarBirds (USA) (DVD-Video Bundle)" id="131539">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4</name>
-		<description>Sony - PlayStation 4 - Datfile (3745) (2026-12-08 11-14-03)</description>
-		<version>2026-12-08 11-14-03</version>
-		<date>2026-12-08 11-14-03</date>
+		<description>Sony - PlayStation 4 - Datfile (3747) (2026-12-09 12-44-57)</description>
+		<version>2026-12-09 12-44-57</version>
+		<date>2026-12-09 12-44-57</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -5435,6 +5435,13 @@
 		<description>Déraciné (USA)</description>
 		<rom name="Deracine (USA).iso" size="11106451456" crc="c2466f22" md5="4998f5f809de2ee27dd028accaef76c1" sha1="775107ab0228d48b3c0142ff45dd921ee6d0b9aa"/>
 	</game>
+	<game name="Descenders (Europe)" id="140935">
+		<category>Games</category>
+		<serial>CUSA-10465</serial>
+		<version>01.02</version>
+		<description>Descenders (Europe)</description>
+		<rom name="Descenders (Europe).iso" size="2737176576" crc="2b98d562" md5="baba4124d6acd739d656a106c3ee05c7" sha1="114040feda4e6237df54f6ca35306072faac193e"/>
+	</game>
 	<game name="Descenders (USA)" id="91149">
 		<category>Games</category>
 		<serial>CUSA-10441</serial>
@@ -10263,6 +10270,13 @@
 		<description>Guitar Hero Live (USA)</description>
 		<rom name="Guitar Hero Live (USA).iso" size="38912851968" crc="10327915" md5="8627f8a93aa88f6d8d866b21ada56ec4" sha1="a12a7b4bc05696746b2a0952b47ec5563cadcf7a"/>
 	</game>
+	<game name="Gundam Breaker 3 - Break Edition (Asia)" id="140894">
+		<category>Games</category>
+		<serial>PLAS 05270</serial>
+		<version>01.00</version>
+		<description>Gundam Breaker 3: Break Edition (Asia)</description>
+		<rom name="Gundam Breaker 3 - Break Edition (Asia).iso" size="13921746944" crc="e1cf5af5" md5="f4397bc49fb62475950effd02541394f" sha1="6f23b8b8635f851d59b8478b9fa902b6b0841e0e"/>
+	</game>
 	<game name="Gundam Versus (Japan)" id="76825">
 		<category>Games</category>
 		<serial>PLJS 70078</serial>
@@ -11277,12 +11291,12 @@
 		<description>Ikai (USA)</description>
 		<rom name="Ikai (USA).iso" size="25024331776" crc="581b147c" md5="ec3f3389d0115b892e354a01107a27a5" sha1="554f48b788b6f10fcfff63c6b4bb76e5ae3ffd3c"/>
 	</game>
-	<game name="Ikaruga (USA)" id="107934">
+	<game name="Ikaruga (USA) (En,Ja)" id="107934">
 		<category>Games</category>
 		<serial>CUSA-16874</serial>
 		<version>01.00</version>
-		<description>Ikaruga (USA)</description>
-		<rom name="Ikaruga (USA).iso" size="1417740288" crc="242cebaa" md5="6c6243a5ecf2847104976f9206bbcb21" sha1="1ecd80b37d4dbc87583b63868cd35b134572043c"/>
+		<description>Ikaruga (USA) (En,Ja)</description>
+		<rom name="Ikaruga (USA) (En,Ja).iso" size="1417740288" crc="242cebaa" md5="6c6243a5ecf2847104976f9206bbcb21" sha1="1ecd80b37d4dbc87583b63868cd35b134572043c"/>
 	</game>
 	<game name="Ikenfell (USA) (En,Ja)" id="100285">
 		<category>Games</category>
@@ -18556,7 +18570,7 @@
 	</game>
 	<game name="Ratchet &amp; Clank (UK)" id="72254">
 		<category>Games</category>
-		<serial>CUSA-01928/H</serial>
+		<serial>CUSA-01928/H, CUSA-01928</serial>
 		<version>01.01</version>
 		<description>Ratchet &amp; Clank (UK)</description>
 		<rom name="Ratchet &amp; Clank (UK).iso" size="27571257344" crc="5895d3d7" md5="82defde1ce012c0f56f20daac8567a08" sha1="beccde20763288374c184f7983ddd374066f661d"/>

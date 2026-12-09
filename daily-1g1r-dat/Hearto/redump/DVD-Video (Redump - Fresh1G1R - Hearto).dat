@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>DVD-Video (Retool)</name>
-		<description>DVD-Video (486) (-y) [-aAbBcefkmMoprv] (2026-12-06 17-33-38) (Retool)</description>
-		<version>2026-12-06 17-33-38</version>
-		<date>2026-12-08 13-07-44</date>
+		<description>DVD-Video (487) (-y) [-aAbBcefkmMoprv] (2026-12-09 10-14-57) (Retool)</description>
+		<version>2026-12-09 10-14-57</version>
+		<date>2026-12-09 14-35-05</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -565,11 +565,16 @@
 		<serial>HI-AP0007</serial>
 		<rom name="Dragonia (USA) (En,Ja).iso" size="3717687296" crc="36422c81" md5="a82c71909761b6eb8cf2ec847b072bfb" sha1="0f8e9bada956475c132a50c0e4968d7481fcae53"/>
 	</game>
-	<game name="DreamWorks Bee Movie (USA)" id="138757">
+	<game name="DreamWorks Bee Movie (USA) (Full Screen)" id="138757">
 		<category>Demos</category>
-		<description>DreamWorks Bee Movie (USA)</description>
+		<description>DreamWorks Bee Movie (USA) (Full Screen)</description>
 		<serial>Stock #13228</serial>
-		<rom name="DreamWorks Bee Movie (USA).iso" size="8163710976" crc="c54bd549" md5="323d928ecb3ddb2dbfd5c052b8d60cb2" sha1="899fe4ed552013c83c27085262e81a3296aa99d7"/>
+		<rom name="DreamWorks Bee Movie (USA) (Full Screen).iso" size="8163710976" crc="c54bd549" md5="323d928ecb3ddb2dbfd5c052b8d60cb2" sha1="899fe4ed552013c83c27085262e81a3296aa99d7"/>
+	</game>
+	<game name="DreamWorks Bee Movie (USA) (Widescreen)" id="140893">
+		<category>Demos</category>
+		<description>DreamWorks Bee Movie (USA) (Widescreen)</description>
+		<rom name="DreamWorks Bee Movie (USA) (Widescreen).iso" size="8169330688" crc="c550873e" md5="34e7e359f41b9f748d6051a04b592249" sha1="d80182ee307ef857461ba5ca404acff4a3e84fab"/>
 	</game>
 	<game name="DreamWorks Madagascar - Animal Trivia DVD Game (USA)" id="90012">
 		<category>Games</category>
