@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,801) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-09 11-54-57) (Retool)</description>
-		<version>2026-12-09 11-54-57</version>
-		<date>2026-12-09 14-42-53</date>
+		<description>IBM - PC compatible (13,801) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-10 16-03-14) (Retool)</description>
+		<version>2026-12-10 16-03-14</version>
+		<date>2026-12-10 16-53-01</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -1568,12 +1568,12 @@
 		<rom name="911 Paramedic (USA) (Disc 2).bin" size="783705216" crc="4431da5c" md5="dd95d36a0698831ae0b5d78fe53b2ef7" sha1="e52d1f163bf106abe88824ba38e1761a151156aa"/>
 		<rom name="911 Paramedic (USA) (Disc 2).cue" size="94" crc="63fd068a" md5="88af473d1f94ac6f26653ba75f5d93e3" sha1="352d0985f4e465d9bfe1755271a56b3bc0143aa9"/>
 	</game>
-	<game name="A-10 Cuba! (Europe)" id="100313">
+	<game name="A-10 Cuba! (USA, Europe)" id="100313">
 		<category>Games</category>
-		<description>A-10 Cuba! (Europe)</description>
+		<description>A-10 Cuba! (USA, Europe)</description>
 		<serial>CDW-3930-101-U3</serial>
-		<rom name="A-10 Cuba! (Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
-		<rom name="A-10 Cuba! (Europe).cue" size="85" crc="87fb996c" md5="a7d994be6e852b876d4f49edaaef19b8" sha1="fb5f4d90dd33d1fc0e82acbe32825bac98e10dcf"/>
+		<rom name="A-10 Cuba! (USA, Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
+		<rom name="A-10 Cuba! (USA, Europe).cue" size="113" crc="5e755ae9" md5="677e9b9b2518665cab5048021bdf1139" sha1="d3febad26a8fe9eaa0cf8e8fad8f62225e3c8e80"/>
 	</game>
 	<game name="A-Train (Germany) (Rerelease)" id="120839">
 		<category>Games</category>
@@ -107542,7 +107542,7 @@
 	<game name="Word Games (UK)" id="38783">
 		<category>Games</category>
 		<description>Word Games (UK)</description>
-		<serial>RLX003</serial>
+		<serial>RLX003, ESS061</serial>
 		<rom name="Word Games (UK).bin" size="27480768" crc="c6cf5e12" md5="0d0b75424e10f0fc6650459aa7a74c13" sha1="4391ef3591999a963ae37dcbfb8acaaaba48505f"/>
 		<rom name="Word Games (UK).cue" size="81" crc="9cbd1706" md5="a788dfbb9633b81f8c5bb2a66d3fecac" sha1="72ef0345332c0f27f5a81ec15e82ba7000157792"/>
 	</game>

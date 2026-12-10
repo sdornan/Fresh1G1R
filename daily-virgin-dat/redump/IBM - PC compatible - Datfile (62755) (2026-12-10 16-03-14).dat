@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62713) (2026-12-09 11-54-57)</description>
-		<version>2026-12-09 11-54-57</version>
-		<date>2026-12-09 11-54-57</date>
+		<description>IBM - PC compatible - Datfile (62755) (2026-12-10 16-03-14)</description>
+		<version>2026-12-10 16-03-14</version>
+		<date>2026-12-10 16-03-14</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -5480,12 +5480,12 @@
 		<rom name="A to Zap! (USA).cue" size="81" crc="91156a1a" md5="92f867adb67144c4351d1cd1a1bbaa8f" sha1="abd42c0ea1cf4583a2bdd093d7f1606c43afb36b"/>
 		<rom name="A to Zap! (USA).bin" size="31787280" crc="96ee60eb" md5="94309d223de064634293007152f4a68a" sha1="ce47a34c37312489bb6037ea1fe58452b2f0e7a3"/>
 	</game>
-	<game name="A-10 Cuba! (Europe)" id="100313">
+	<game name="A-10 Cuba! (USA, Europe)" id="100313">
 		<category>Games</category>
 		<serial>CDW-3930-101-U3</serial>
-		<description>A-10 Cuba! (Europe)</description>
-		<rom name="A-10 Cuba! (Europe).cue" size="85" crc="87fb996c" md5="a7d994be6e852b876d4f49edaaef19b8" sha1="fb5f4d90dd33d1fc0e82acbe32825bac98e10dcf"/>
-		<rom name="A-10 Cuba! (Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
+		<description>A-10 Cuba! (USA, Europe)</description>
+		<rom name="A-10 Cuba! (USA, Europe).cue" size="113" crc="5e755ae9" md5="677e9b9b2518665cab5048021bdf1139" sha1="d3febad26a8fe9eaa0cf8e8fad8f62225e3c8e80"/>
+		<rom name="A-10 Cuba! (USA, Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
 	</game>
 	<game name="A-10 Tank Killer Version 1.5 (Spain)" id="104869">
 		<category>Games</category>
@@ -12031,6 +12031,13 @@
 		<description>Age of Empires III: The Asian Dynasties (Germany)</description>
 		<rom name="Age of Empires III - The Asian Dynasties (Germany).cue" size="116" crc="e9afa7cb" md5="a9349f582821f76ccd7c3812b725809e" sha1="ffc7eabd5ae70d08df1c4faaaa1c60bbde340a20"/>
 		<rom name="Age of Empires III - The Asian Dynasties (Germany).bin" size="660733248" crc="ab55e171" md5="e35a1bb3d3adb5f01495667b121364cf" sha1="8b7c4f23926302189ec9de0b1f84a2d6576a9ce2"/>
+	</game>
+	<game name="Age of Empires III - The Asian Dynasties (Germany) (Alt)" id="140975">
+		<category>Add-Ons</category>
+		<serial>0807 Artikelnr. X13-89196-01 DE</serial>
+		<description>Age of Empires III: The Asian Dynasties (Germany) (Alt)</description>
+		<rom name="Age of Empires III - The Asian Dynasties (Germany) (Alt).cue" size="122" crc="25576b99" md5="63b042b9cb694378af65c9334a5f5468" sha1="a849807345444fdc12ddb14503e9df93a1d3e597"/>
+		<rom name="Age of Empires III - The Asian Dynasties (Germany) (Alt).bin" size="660380448" crc="918be8c2" md5="158a8db7f246bced247f2420ac6de776" sha1="ab0bb8811d571835d447e89b1864715991b9edd8"/>
 	</game>
 	<game name="Age of Empires III - The Asian Dynasties (Italy)" id="66302">
 		<category>Add-Ons</category>
@@ -146742,6 +146749,12 @@
 		<rom name="Feder (Japan).cue" size="79" crc="5c429c07" md5="d78c2da88c13552fc3f3ee9a53076b43" sha1="653b2e4632c643b10eeaa206497138c45469d4bc"/>
 		<rom name="Feder (Japan).bin" size="404181792" crc="b6a8e10b" md5="0dc3ab68387733c6840ac573d844deed" sha1="9800500f093bb3a7e327eb26253f480fc11678a2"/>
 	</game>
+	<game name="Federaciya reslinga (Russia)" id="140996">
+		<category>Games</category>
+		<description>Federaciya reslinga (Russia)</description>
+		<rom name="Federaciya reslinga (Russia).cue" size="117" crc="ceb7441c" md5="059e1bd1788d912ef71f49e36e0317bf" sha1="0521e2e909d2af33ae006ba06a3f8ad21efbc7af"/>
+		<rom name="Federaciya reslinga (Russia).bin" size="84474432" crc="38192005" md5="c76f5d5d6275e1198341af1a86c43cc0" sha1="56c1165c1334c2fa23f55c7f291b111e653576ec"/>
+	</game>
 	<game name="Federation Wrestling (Europe)" id="27795">
 		<category>Games</category>
 		<description>Federation Wrestling (Europe)</description>
@@ -152916,6 +152929,22 @@
 		<rom name="Fluch der Azteken, Der (Germany).cue" size="98" crc="c2f3c287" md5="8d93c7f28136bbdada041f2b2da6c5e7" sha1="eef1015d56d7c84f21f83a8cb18343ba5c4cd190"/>
 		<rom name="Fluch der Azteken, Der (Germany).bin" size="768452496" crc="3f85697f" md5="6a1720a8ef6bd6fece364d7c9d294359" sha1="e1018907b3e253146621d053bd028106e5a36543"/>
 	</game>
+	<game name="Fluch der Karibik (Germany) (Disc 1)" id="140990">
+		<category>Games</category>
+		<serial>5004472</serial>
+		<version>1.0</version>
+		<description>Fluch der Karibik (Germany) (Disc 1)</description>
+		<rom name="Fluch der Karibik (Germany) (Disc 1).cue" size="102" crc="9d117ebb" md5="c54d58d258a5d2d9d448ead4e9aa5591" sha1="60fe6396271c197d1df0f1d8e157fdb381d4bf1c"/>
+		<rom name="Fluch der Karibik (Germany) (Disc 1).bin" size="793705920" crc="09c486a4" md5="bb985e1fe5150c2596d3d6a6a7525e23" sha1="d504fd6c0b62bdd76baa5837f6ce58292183fbb2"/>
+	</game>
+	<game name="Fluch der Karibik (Germany) (Disc 2)" id="140991">
+		<category>Games</category>
+		<serial>5004472</serial>
+		<version>1.0</version>
+		<description>Fluch der Karibik (Germany) (Disc 2)</description>
+		<rom name="Fluch der Karibik (Germany) (Disc 2).cue" size="102" crc="9c4c586a" md5="f08ce010b04dc3254c0460ff96f06b26" sha1="8843092bd4a2bd5466ad08fb4034447d7e78bc1c"/>
+		<rom name="Fluch der Karibik (Germany) (Disc 2).bin" size="771279600" crc="f428bcc3" md5="68da301c8a77c29df7349c0cd25b083f" sha1="9aa1b6e3d26be9850251e4993de35142953cfb99"/>
+	</game>
 	<game name="Fluch der Werwolfe, Der - Collector's Edition (Germany)" id="89572">
 		<category>Games</category>
 		<description>Fluch der Werwölfe, Der: Collector's Edition (Germany)</description>
@@ -154064,6 +154093,33 @@
 		<rom name="Force 21 (Korea) (En,Fr,De) (Track 19).bin" size="5289648" crc="7e0d4423" md5="aae5a7c90bc08a1ee4d1120829157b1b" sha1="61418d7ccebedd617c56dae364293c438dafd875"/>
 		<rom name="Force 21 (Korea) (En,Fr,De) (Track 20).bin" size="5172048" crc="95db3840" md5="4d3bf4321ee1b0d5ae32da454e3f1dbb" sha1="daaf7a379b81badf67b866c0f702ef1336f9d48f"/>
 		<rom name="Force 21 (Korea) (En,Fr,De) (Track 21).bin" size="4939200" crc="5ec24e95" md5="1e28fa0353029cc64a2e972dfaffa9d6" sha1="155f15e931236a171a44fd6a8f3b46c06bb70c53"/>
+	</game>
+	<game name="Force 21 (Korea) (En,Fr,De) (Alt)" id="140964">
+		<category>Games</category>
+		<version>001.00</version>
+		<description>Force 21 (Korea) (En,Fr,De) (Alt)</description>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt).cue" size="2256" crc="73cecc6d" md5="5b65947b81cd730319286b5b10a8a670" sha1="9227c7a9902c92ffd8edf162549ce554acb6e4c4"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 01).bin" size="575567328" crc="47c7ed95" md5="08eba2e3ad1877328a75d11a5d24255a" sha1="a5f395bf73854bdc30f5f1941556e0508b3a6907"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 02).bin" size="25752048" crc="abf805ae" md5="323a8cff03c2a4bb91d7d3ce1d09c1de" sha1="f37802b6b33f4a6c71d8cc16ce486f1c6d5bca7e"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 03).bin" size="4487616" crc="f162ed42" md5="b42321a3741f8e930b1a81dd985594e4" sha1="c23fcdb954b63930c9113bcb2de91904a2a4afb0"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 04).bin" size="10384080" crc="b02f0032" md5="d252bf9802ab3354496c7110d5ea9d59" sha1="538cb054f06aad03d690c0a7b3c8a058281ddb15"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 05).bin" size="27240864" crc="f3a19440" md5="c31c849817f2ab3cc7598abd3434c582" sha1="9a516a69d54c811c287b367d183e9a4aae017198"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 06).bin" size="7056000" crc="9e52c30e" md5="7630c66b83b52e7f543c005934de5bfe" sha1="d13766d3e72a60d97aeeeff96155febbc9405fc5"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 07).bin" size="10830960" crc="e5fad898" md5="62943d66689deec30466b842d6dd5dc9" sha1="6315a17bb7df7b9bb273c7e9c94ba9d618d226af"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 08).bin" size="11244912" crc="86ac1cd4" md5="d1e09c24e6469232c5f326f7652bde4c" sha1="e984145c57fc9d882361d104c56f6dcbaaf0d2b8"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 09).bin" size="6028176" crc="e05195a0" md5="a1fd8aaceea6b267fb06cfa7d38c191d" sha1="cfc70961943168b990fd0f6683682714dc79bc0e"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 10).bin" size="5310816" crc="fc929c72" md5="3e0809d96a1fa1115743b05c47d8df5a" sha1="5caba40bb07cc66eeba3bab60625b21ef727f8c9"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 11).bin" size="11186112" crc="23f07724" md5="9799eb6d07fffabc08908636ca645e86" sha1="02b9451dc66b99df999302020d192b99dbd2db3b"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 12).bin" size="846720" crc="f1932289" md5="a382db93b66f70087684d3ffacc03639" sha1="532d660a3d83ef7b5ed0fe1be8a8bdfc14b14fbb"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 13).bin" size="3349248" crc="967b711e" md5="932bbb2dea049c632e9fff8632e9503b" sha1="63c714321a72ce4f13358ab60b4dd813fac0d4c2"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 14).bin" size="3342192" crc="562790d3" md5="5e854e32ad28eadfba367a9ba886cbb7" sha1="ed8d0e3eef3aee315c6c74d4682dc38c064b701c"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 15).bin" size="1051344" crc="11d05110" md5="427c387755b5ea733c5ccf777b548508" sha1="87ace295a6ff2fbd6f27e68c7988c7f1ee5f5de2"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 16).bin" size="5197920" crc="9351d3be" md5="aa706abf1174c9052d14529936f25035" sha1="cb8721e0167a072ab07fcdb31d028dae617c06a4"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 17).bin" size="4988592" crc="aece6dba" md5="80c7ea3267500a57357bd7a43a0b00dc" sha1="23b6ab1efac0f315863b855442d4fb2de142f904"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 18).bin" size="5075616" crc="951ace2f" md5="88873043ba3f610aac0c75e39a5535e0" sha1="30a722875f0a9856608f450b2dd17f6e27598e43"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 19).bin" size="5289648" crc="8fa009e3" md5="4171bd87340b180894bc1da7fdc4e73b" sha1="604da5d793c9d5c2cf36f27f09fb1b0f4e565bd0"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 20).bin" size="5172048" crc="aba1d09b" md5="a069ef5b11ee19b14a73b42f75b16911" sha1="d57e8cc1cc332c41bf11c5469e377cd66efa630b"/>
+		<rom name="Force 21 (Korea) (En,Fr,De) (Alt) (Track 21).bin" size="4939200" crc="7d00b834" md5="a61ff517075dcdeb24ccf3d35d1919e8" sha1="087007b90c76980c2e3cf28ce6d58c1b99c66240"/>
 	</game>
 	<game name="Force 21 (USA) (En,Fr,De)" id="105975">
 		<category>Games</category>
@@ -172836,6 +172892,13 @@
 		<description>Geheimakte: Tunguska (Germany) (Rerelease) (2007-07-06)</description>
 		<rom name="Geheimakte - Tunguska (Germany) (Rerelease) (2007-07-06).iso" size="4697497600" crc="443587aa" md5="69fa45bc0355c1558b638e584af5ca90" sha1="71e5a8e878b709bf6a17e5532c08fd1d2a96bef6"/>
 	</game>
+	<game name="Geheimakte - Tunguska (Germany) (Rerelease) (2008-12-04)" id="140988">
+		<category>Games</category>
+		<serial>ECD008789M, 0010-08-08-01</serial>
+		<version>1.03</version>
+		<description>Geheimakte: Tunguska (Germany) (Rerelease) (2008-12-04)</description>
+		<rom name="Geheimakte - Tunguska (Germany) (Rerelease) (2008-12-04).iso" size="2705031168" crc="423d1a37" md5="ab2cc93e8de78bf26688bd5dd8976ab3" sha1="3325437931a4bb11c62054806b0bfbc6df5e0f28"/>
+	</game>
 	<game name="Geheimakte - Tunguska (Germany) (Rerelease) (2013-09-30)" id="44115">
 		<category>Games</category>
 		<serial>1010537LAGAS 00150401-01</serial>
@@ -184734,7 +184797,7 @@
 	<game name="Guitar Hero III - Legends of Rock (Europe) (En,Fr,De,Es,It)" id="119978">
 		<category>Games</category>
 		<serial>95313.101.EU</serial>
-		<version>1.0.5.5.7048</version>
+		<version>1.0.5.57048</version>
 		<description>Guitar Hero III: Legends of Rock (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Guitar Hero III - Legends of Rock (Europe) (En,Fr,De,Es,It).iso" size="3430973440" crc="c69664f1" md5="db01db6c0b8694c93ab243832f92397a" sha1="f7c9733d7e7c79ec348c2fa7cfb381e058c5f3d8"/>
 	</game>
@@ -190992,6 +191055,12 @@
 		<serial>EAV07705603D</serial>
 		<description>Harry Potter and the Order of the Phoenix (Poland) (En,Pl,Ru,Cs,Hu)</description>
 		<rom name="Harry Potter and the Order of the Phoenix (Poland) (En,Pl,Ru,Cs,Hu).iso" size="4121952256" crc="56ec65d5" md5="f0aca292deaeb20e238d07802f7b28cc" sha1="24dd1260b62f338306079b20a1a74a5bbacb5759"/>
+	</game>
+	<game name="Harry Potter and the Order of the Phoenix (Portugal) (Es,Pt)" id="140992">
+		<category>Games</category>
+		<serial>EAY07705603D/POR, 115620</serial>
+		<description>Harry Potter and the Order of the Phoenix (Portugal) (Es,Pt)</description>
+		<rom name="Harry Potter and the Order of the Phoenix (Portugal) (Es,Pt).iso" size="3750559744" crc="34df37da" md5="641939d25c082a8dc29d8d4133052ff0" sha1="bb84b120f47095a4533a617a86f19755beee5d27"/>
 	</game>
 	<game name="Harry Potter and the Order of the Phoenix (Scandinavia) (En,Sv,No,Fi)" id="95518">
 		<category>Games</category>
@@ -208953,6 +209022,14 @@
 		<rom name="Impossible Creatures (Brazil) (Disc 1).cue" size="104" crc="e7b2b4c8" md5="82b8c72d1d663ca76085c3c5b851d141" sha1="c87406077e58e20017c9af27daa39c9bc271208c"/>
 		<rom name="Impossible Creatures (Brazil) (Disc 1).bin" size="544452720" crc="3990a1e5" md5="41e73ed566852802b19bda507a002820" sha1="f44a091f27022503d7c829c641e2847d4b77a119"/>
 	</game>
+	<game name="Impossible Creatures (Germany) (Disc 1)" id="140979">
+		<category>Games</category>
+		<serial>1202 Artikelnr. X08-72105 DE</serial>
+		<version>1.0</version>
+		<description>Impossible Creatures (Germany) (Disc 1)</description>
+		<rom name="Impossible Creatures (Germany) (Disc 1).cue" size="105" crc="0d2fe04a" md5="23ba8aa1136fc71264038920c0868e84" sha1="39ac4ebb3101d28474e4bb5caafb0bb1e5cbc59f"/>
+		<rom name="Impossible Creatures (Germany) (Disc 1).bin" size="648900336" crc="645e0b36" md5="762feaca1b01b73403780bd0b4966581" sha1="a367e316e148707a7e915a512fcb28aecab441ee"/>
+	</game>
 	<game name="Impossible Creatures (Russia) (En,Ru)" id="110399">
 		<category>Games</category>
 		<version>1.0 1855</version>
@@ -216120,6 +216197,13 @@
 		<rom name="Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease).cue" size="133" crc="d23e5c5c" md5="f8adf7b3c77faa272dc1a87ccf9faff6" sha1="d0987f9f8d4214cab3fa1e2b5c183f1ab95313af"/>
 		<rom name="Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease).bin" size="439299504" crc="bdd2ee44" md5="3f2dea8f3f431cf6011a433fc3a658e9" sha1="2449b7ac2545db60ced02c061c248b70b0240cf1"/>
 	</game>
+	<game name="Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-01-31)" id="140981">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-01-31)</description>
+		<rom name="Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-01-31).cue" size="146" crc="be7cbc30" md5="ea56eb47533849872dfaf566a35e2815" sha1="d09c3dfdd47e6f42497b4b92a49071dd021df6a5"/>
+		<rom name="Jagged Alliance 2 (Germany) (Disc 1) (Installations-CD) (Rerelease) (2000-01-31).bin" size="761269488" crc="438727ea" md5="097d6089c661deab663b141c7325a742" sha1="f602f5837cccbd9d3b8c6a479009d9a7eda3e278"/>
+	</game>
 	<game name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD)" id="43162">
 		<category>Games</category>
 		<serial>TWI012</serial>
@@ -216135,6 +216219,13 @@
 		<description>Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease)</description>
 		<rom name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease).cue" size="124" crc="75ce800b" md5="bf2a3bb50a2908ab32c868dda4d6e395" sha1="b06acfb9561d665be6cd86e6d844fecdde0542dd"/>
 		<rom name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease).bin" size="773603376" crc="01051d7a" md5="4c8649add9920963d4b3fc22240284c2" sha1="ad28e5b313beab6b8fc4e449ad53c92057102e73"/>
+	</game>
+	<game name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease) (2000-08-15)" id="140982">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease) (2000-08-15)</description>
+		<rom name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease) (2000-08-15).cue" size="137" crc="19700d5b" md5="cb9a2ca64d056c7da1a4d7169f7b29b3" sha1="4af6d683c0e217e026a11183f1c6d62a7b1993c7"/>
+		<rom name="Jagged Alliance 2 (Germany) (Disc 2) (Play-CD) (Rerelease) (2000-08-15).bin" size="766366272" crc="711d82b3" md5="6562ca078d764b74ecadbe24ac7ed8a4" sha1="27f7560a2243dedf1d60491ba8cd48323a8c3aa1"/>
 	</game>
 	<game name="Jagged Alliance 2 (Poland) (Covermount)" id="13432">
 		<category>Games</category>
@@ -233892,6 +233983,33 @@
 		<rom name="Laapbat Siusan (Asia) (Track 14).bin" size="2848272" crc="16b576fe" md5="18650ccedf79c3974ba4cf4bc70b0ba7" sha1="db677f8ccc723bc26cfa11dda6d5e0e83ebc37b5"/>
 		<rom name="Laapbat Siusan (Asia) (Track 15).bin" size="5604816" crc="3ef59b2e" md5="98f734f669c462ee3f3e7d874d901865" sha1="1acf59a2759fcf4f3fc342fed9cf16b4e017220b"/>
 	</game>
+	<game name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (OEM)" id="140953">
+		<category>Educational</category>
+		<serial>OEM RRP844AN-L-CD</serial>
+		<description>Labbe Langøres Lek &amp; Lær: 6-8 år (Norway) (OEM)</description>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (OEM).cue" size="411" crc="10ca6975" md5="cf67f7e3b4cfafa4ed0726a21e986e66" sha1="66ad5da90aa6d4fdb0b278f21c4cc22928f2a980"/>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (OEM) (Track 1).bin" size="273991536" crc="df0b4deb" md5="0f743d4a9cea2cf74d8131fc5a6c22d7" sha1="19191801100903dff956a412178beb06eb50e502"/>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (OEM) (Track 2).bin" size="9085776" crc="1f57754f" md5="d8fb128d9c5f215fc74f2a2ca3089bac" sha1="3689eb934efd387b6be0ce17aa98317cce1546f0"/>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (OEM) (Track 3).bin" size="9885456" crc="916b6844" md5="adbb63469b9ee3fc329a519e11fce5cc" sha1="bfc74e7db5bdf523310662ed1076d6edcd900c03"/>
+	</game>
+	<game name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (Rerelease)" id="140954">
+		<category>Educational</category>
+		<description>Labbe Langøres Lek &amp; Lær: 6-8 år (Norway) (Rerelease)</description>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (Rerelease).cue" size="121" crc="7b8a49a6" md5="21aab06cf4db63e503af567b28454d50" sha1="3bf322ccb661476e30585a9cde239cbd022a11e1"/>
+		<rom name="Labbe Langores Lek &amp; Laer - 6-8 ar (Norway) (Rerelease).bin" size="274167936" crc="ec51a6e1" md5="0b72dc6da5b5c8afe9f05f21f7818dcc" sha1="8e7828d7e3788216c1ae71295df4c9e4f09635ef"/>
+	</game>
+	<game name="Labbe Langores Lek &amp; Laer 2 - 3-5 ar (Norway)" id="140955">
+		<category>Educational</category>
+		<description>Labbe Langøres Lek &amp; Lær 2: 3-5 år (Norway)</description>
+		<rom name="Labbe Langores Lek &amp; Laer 2 - 3-5 ar (Norway).cue" size="111" crc="7d21c404" md5="acd8632990b65b629cb25b5959b1c41a" sha1="fa8613f904078ac9db07a0735b474eadce37f362"/>
+		<rom name="Labbe Langores Lek &amp; Laer 2 - 3-5 ar (Norway).bin" size="262198608" crc="496c42f6" md5="62bbe3ff74283493e568f45cacc1bff9" sha1="9fe23335021514734152eb20ebd5ef664d37cb57"/>
+	</game>
+	<game name="Labbe Langores Lek &amp; Laer 2 - Laer deg engelsk (Norway)" id="140956">
+		<category>Educational</category>
+		<description>Labbe Langøres Lek &amp; Lær 2: Lær deg engelsk (Norway)</description>
+		<rom name="Labbe Langores Lek &amp; Laer 2 - Laer deg engelsk (Norway).cue" size="121" crc="8708328a" md5="d56197698dd8ea0a35aac621c5ed6e51" sha1="75b112a30fe126b818126f3d25750623d3ba1b3b"/>
+		<rom name="Labbe Langores Lek &amp; Laer 2 - Laer deg engelsk (Norway).bin" size="666439200" crc="b6602b0e" md5="aca72294a4e5808917de4cb5b1eb6367" sha1="521d1cd5dafd89a657ffe65f002c2cf6e34f7b8c"/>
+	</game>
 	<game name="Labi Xiaoxin 2 (China)" id="77829">
 		<category>Games</category>
 		<description>Labi Xiaoxin 2 (China)</description>
@@ -246865,6 +246983,20 @@
 		<description>Logiczna Gra Multimedialna: Sudoku (Poland)</description>
 		<rom name="Logiczna Gra Multimedialna - Sudoku (Poland).cue" size="110" crc="be8d37f5" md5="37da1b2714f7433f92bc5655cc4b1fbd" sha1="2b26af8e202744f6a9298b09a60c880cac70a74b"/>
 		<rom name="Logiczna Gra Multimedialna - Sudoku (Poland).bin" size="82458768" crc="67d6d139" md5="1c4b887587ae2089e1677b559b1b794e" sha1="48a6bfd6ad149513b8428ed794eee2a610803af9"/>
+	</game>
+	<game name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1)" id="140970">
+		<category>Games</category>
+		<serial>4775-1</serial>
+		<description>Logik &amp; Denken: Spielesammlung 2 (Germany) (Disc 1)</description>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1).cue" size="118" crc="944b2823" md5="d575882ae636b1261390f80102c1c333" sha1="3ea7086042617b6a251be363db537605721fb84d"/>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1).bin" size="328983648" crc="0f587604" md5="6427405f649c98ddce9321de457767fb" sha1="9d31f4445cb9b403c1ac4362d62964a6501219d2"/>
+	</game>
+	<game name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen)" id="140971">
+		<category>Games</category>
+		<serial>4775-2</serial>
+		<description>Logik &amp; Denken: Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen)</description>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen).cue" size="147" crc="c24289be" md5="87824c5598c699e3f9ec33d65a1c0a75" sha1="dc89849b7d12cbb58f7a8d0a87ac51a78d7f7623"/>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen).bin" size="562690128" crc="d5590eda" md5="889c6de3a083d1435b81d7e5cc5a1e73" sha1="43f80a8a45bcdbc343f929e4271e16a776c3f832"/>
 	</game>
 	<game name="Logikspass &amp; Brettspiele (Germany)" id="104562">
 		<category>Games</category>
@@ -275085,12 +275217,24 @@
 		<description>Microsoft Windows XP: The Official Magazine: Issue 53 December 2005 (UK)</description>
 		<rom name="Microsoft Windows XP - The Official Magazine - Issue 53 December 2005 (UK).iso" size="4035608576" crc="376e0a9a" md5="b7791e3825f8a269e5da92540fe5234d" sha1="641d1955353877520f63e05e4dc1eb64c0afc967"/>
 	</game>
+	<game name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK)" id="140958">
+		<category>Coverdiscs</category>
+		<serial>WXP54-B/JANUARY/06</serial>
+		<description>Microsoft Windows XP: The Official Magazine: Issue 54 January 2006 (UK)</description>
+		<rom name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK).iso" size="4520738816" crc="2aacaf3a" md5="66b55bb7a117b56ec93a720c22142298" sha1="bb013dbc451ae6f4fe7f1611878e1abcdf701bae"/>
+	</game>
 	<game name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK) (The Family Games Pack)" id="135563">
 		<category>Coverdiscs</category>
 		<serial>WXP54-C/JAN/06</serial>
 		<description>Microsoft Windows XP: The Official Magazine: Issue 54 January 2006 (UK) (The Family Games Pack)</description>
 		<rom name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK) (The Family Games Pack).cue" size="163" crc="d50496f5" md5="0f48ea14807bdb8804bfd05074395782" sha1="0c0f54eb57e7f3a0a76be3580ade89efa0ad2d16"/>
 		<rom name="Microsoft Windows XP - The Official Magazine - Issue 54 January 2006 (UK) (The Family Games Pack).bin" size="669240432" crc="e544b28d" md5="a49f6d75315814a959722b494e38f45b" sha1="c8afecfa542e58ac058ab04ff3bcc45d6a686500"/>
+	</game>
+	<game name="Microsoft Windows XP - The Official Magazine - June 2002 (UK)" id="140989">
+		<category>Coverdiscs</category>
+		<serial>MSS06-D/04/2002</serial>
+		<description>Microsoft Windows XP: The Official Magazine: June 2002 (UK)</description>
+		<rom name="Microsoft Windows XP - The Official Magazine - June 2002 (UK).iso" size="2617573376" crc="c9305583" md5="122d0bcbf52dda59c4ceaf6efa258c39" sha1="4fee26bc90d9964bc1f00ea93baddcdc91fa1434"/>
 	</game>
 	<game name="Microsoft World of Flight (Europe)" id="121377">
 		<category>Educational</category>
@@ -313470,6 +313614,14 @@
 		<rom name="Panzer General (USA) (Rerelease).cue" size="98" crc="967a8015" md5="beb76b02ba3aac4773a3a75b5cce40e9" sha1="2d88b5f470d4f0590f579c117a4214f23a212d71"/>
 		<rom name="Panzer General (USA) (Rerelease).bin" size="550471488" crc="9ca89c2a" md5="4e15549a80d78cb81b0303ac52aedbe9" sha1="911ae145fcbfcb8ba08d32a23379a87139094726"/>
 	</game>
+	<game name="Panzer General - Unternehmen Barbarossa (Germany)" id="140978">
+		<category>Games</category>
+		<serial>PGU844AG-CD1</serial>
+		<version>1.0</version>
+		<description>Panzer General: Unternehmen Barbarossa (Germany)</description>
+		<rom name="Panzer General - Unternehmen Barbarossa (Germany).cue" size="130" crc="11505c81" md5="d3f3f03e2ab91ef789d932c446d7a47e" sha1="e2cd13042221de3d4b9a67f765dbb883d6d07e71"/>
+		<rom name="Panzer General - Unternehmen Barbarossa (Germany).bin" size="494404512" crc="df401997" md5="3a2f0b51af8a5e4d2e3f96b85812e260" sha1="8787e14a26c098e40a20cfa78b67a22b8a627fd8"/>
+	</game>
 	<game name="Panzer General 3D Assault (Scandinavia)" id="137685">
 		<category>Games</category>
 		<version>v. 1.0</version>
@@ -348229,6 +348381,12 @@
 		<rom name="ProTrain (Germany) (Disc 2).cue" size="93" crc="7ce721a8" md5="ac9dce8fab46d9e2c485838c07cd3d2b" sha1="b6dc28ef3256af305086cd720075228cc36b505f"/>
 		<rom name="ProTrain (Germany) (Disc 2).bin" size="666276912" crc="3d4a4634" md5="0775b06b8080e469521190c1ff055225" sha1="6136ead940b03dd6400fb03baaebf36ddbccc7d6"/>
 	</game>
+	<game name="ProTrain 10 - Aachen - Cologne (Germany)" id="140961">
+		<category>Add-Ons</category>
+		<description>ProTrain 10: Aachen - Cologne (Germany)</description>
+		<rom name="ProTrain 10 - Aachen - Cologne (Germany).cue" size="106" crc="096dc5fe" md5="b129f45c51cadbf58e57a5fb037d8712" sha1="69eb575f495abfb62c3147e76ea429f48ec1a0c1"/>
+		<rom name="ProTrain 10 - Aachen - Cologne (Germany).bin" size="477872304" crc="e76a97e8" md5="7ce7c5be7eae81912b9c84b40af59bdc" sha1="1bd46364a24310a7d61fa95c6e26bb20e5f26f2e"/>
+	</game>
 	<game name="ProTrain 11 - Hamburg - Flensburg (Germany)" id="140626">
 		<category>Add-Ons</category>
 		<description>ProTrain 11: Hamburg - Flensburg (Germany)</description>
@@ -348264,6 +348422,12 @@
 		<description>ProTrain 2 (Germany)</description>
 		<rom name="ProTrain 2 (Germany).cue" size="86" crc="552d349d" md5="a71307b2e8b2337cefccb92fa34e958e" sha1="fbe975289a3360a588f00c58e7bf25d4a3a4708c"/>
 		<rom name="ProTrain 2 (Germany).bin" size="289168992" crc="983ecfbc" md5="82ab4c0d8e4b6ec4a0b759a1c3912bb0" sha1="e928e9896fcb007e6fdff999e939c746cd2444fa"/>
+	</game>
+	<game name="ProTrain 20 - Dortmund - Hanover (Germany)" id="140962">
+		<category>Add-Ons</category>
+		<description>ProTrain 20: Dortmund - Hanover (Germany)</description>
+		<rom name="ProTrain 20 - Dortmund - Hanover (Germany).cue" size="108" crc="83112b10" md5="3107e29783633ca808548d5d4536649e" sha1="7f20c155f63af9bed6b54000781006c7a78dbf3d"/>
+		<rom name="ProTrain 20 - Dortmund - Hanover (Germany).bin" size="838645584" crc="d5eeb26e" md5="2619b53dd967476acbcb272c4c69df68" sha1="9ba1093aa815cf5b7fe7f4645032ecf5b45faf06"/>
 	</game>
 	<game name="ProTrain 21 - Kiel - Flensburg (Germany)" id="140898">
 		<category>Add-Ons</category>
@@ -370739,6 +370903,13 @@
 		<rom name="Robin Hood - The Legend of Sherwood (Japan).cue" size="109" crc="37d51c9a" md5="8dd2423b45e03d18914da04ec8925ae1" sha1="ee301851245317dadf4702ffe024e0d7f2c30082"/>
 		<rom name="Robin Hood - The Legend of Sherwood (Japan).bin" size="767709264" crc="c333480d" md5="cc9a339d2e8bf8e48299697a41bb96e5" sha1="8e783a7145c77b9ab3488cc53e944efc19f18c65"/>
 	</game>
+	<game name="Robin Hood - The Legend of Sherwood (UK) (Sold Out Software)" id="140963">
+		<category>Games</category>
+		<serial>sov. 2.5.4</serial>
+		<description>Robin Hood: The Legend of Sherwood (UK) (Sold Out Software)</description>
+		<rom name="Robin Hood - The Legend of Sherwood (UK) (Sold Out Software).cue" size="126" crc="a09a789f" md5="42dd81e65152db1243808f6dd2cad226" sha1="cbec3c53357d5b095033fae56e9d5f7bee198e45"/>
+		<rom name="Robin Hood - The Legend of Sherwood (UK) (Sold Out Software).bin" size="824658240" crc="59ce1d05" md5="6c259b0210881e4ad4d77469edee993b" sha1="7d7493ecf57acf11227bd5936f0393a631af813c"/>
+	</game>
 	<game name="Robin Hood - The Legend of Sherwood (USA)" id="40703">
 		<category>Games</category>
 		<serial>24423CD</serial>
@@ -386704,6 +386875,27 @@
 		<rom name="Sega Worldwide Soccer PC (Japan) (Track 13).bin" size="40357968" crc="361eaac8" md5="7891d9f42dc57ea483298d3580f0ae52" sha1="d182b9f67c077282b3040f70c2a4617dd1865165"/>
 		<rom name="Sega Worldwide Soccer PC (Japan) (Track 14).bin" size="53804352" crc="3d0f53b8" md5="dbe152e7945d4324b3d09d8917283c27" sha1="a0b1777e3dc3eb58c7b37670fb2e275baa4a87dc"/>
 		<rom name="Sega Worldwide Soccer PC (Japan) (Track 15).bin" size="6366864" crc="5bc5fc2b" md5="f52542655b2b1c5d384a4674ce2c45a0" sha1="edd963a078349f6b9181891bc56ce120323e317f"/>
+	</game>
+	<game name="Sega Worldwide Soccer PC (Korea) (En,De)" id="140965">
+		<category>Games</category>
+		<serial>KC1SOCC 98-01</serial>
+		<description>Sega Worldwide Soccer PC (Korea) (En,De)</description>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De).cue" size="2007" crc="0362a16f" md5="cfa3c358f54312cd7ed7b2080741422b" sha1="c29a44db49b211b4dfb4d2ff8de9a384bef2b247"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 01).bin" size="424013856" crc="011dacb0" md5="af64b72293a4fc59b9c73bafcb8ca89a" sha1="811b72956841daa156a8f496be08a68aca4468e9"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 02).bin" size="35268240" crc="44f309e2" md5="509d71323f73440e220ec568295e5145" sha1="f33bd6b25f21ee87b327cf0a23971e6684d42695"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 03).bin" size="7888608" crc="646032d8" md5="883bb30591840ce74411c4c041bf887c" sha1="c7b02db3c6fb9cce468bf92223f129a3d21a9d6a"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 04).bin" size="12110448" crc="aeed8cfc" md5="29b3d5ccbaadee4df656100a8fc78997" sha1="7e2c6f04d6aa904fe553f274377afc32659cf448"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 05).bin" size="15257424" crc="2d2e0926" md5="82f7a0efa9cbfb3ed2a7db6d1a849a1d" sha1="363238b8308116072827f7a2080e7771f0d861ad"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 06).bin" size="27906480" crc="227a9f30" md5="32d4dcdab1085ea33f103d37862b8981" sha1="42d3c497837a6f5e5866844979fb7537b7ad306c"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 07).bin" size="54658128" crc="71cdd352" md5="07c575209942d6406016fef5709dd100" sha1="8de25e709b6d1d210da0891bf145eeac191864e2"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 08).bin" size="9229248" crc="3cdd64ea" md5="facd545bd3b087951ce8c9b3d2a8f322" sha1="caa3eee7315baf458a1f5aa58295c3d9c41eb972"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 09).bin" size="19472208" crc="da26a3d3" md5="054ce1a0772977fc9a6866d9038f6dfb" sha1="275181de0993a9840a48dee3cc365c845bfa37f2"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 10).bin" size="4426464" crc="875ec1b1" md5="c675bfcd014d95b1ebc42a4b0614ced5" sha1="dd79ebd3947063235d10b56613de3787f0d8f228"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 11).bin" size="4414704" crc="3bbd97e3" md5="dd7064a18e76ad579bb73bd6312ade4a" sha1="3490489698656e71544ec63d71b7b0f367792d58"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 12).bin" size="6910176" crc="df79b4f1" md5="7e529aa88dc3044480943f5efd38604d" sha1="436072bcd2a272a3f8c4efecfc2d4405ba85058a"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 13).bin" size="41072976" crc="c31feab4" md5="6e0c5fead47cff04108880700ff6b80c" sha1="afc3e5511db327ea49e4a57833967d765a2f3b6c"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 14).bin" size="54519360" crc="c27ab2af" md5="33eed3778a397a1ddf7d50bd58ac59af" sha1="7e7c646bed83aae46d7d9fed945b43174b11dd1c"/>
+		<rom name="Sega Worldwide Soccer PC (Korea) (En,De) (Track 15).bin" size="7070112" crc="95db2b80" md5="3d7672daef0a9ebe233be928e4d37b3a" sha1="bcb8cbdaab53920fee9307bba906ce2c182b20d5"/>
 	</game>
 	<game name="Sega Worldwide Soccer PC (UK) (Rerelease)" id="133372">
 		<category>Games</category>
@@ -410474,6 +410666,12 @@
 		<rom name="Sonic &amp; Knuckles Collection (Japan) (Rerelease).cue" size="136" crc="b7f02b97" md5="c2cf0e45fae7c6819515b68efc5a4fc1" sha1="f78baf641dcc6f74dfcbe67cba76d25cd7fd3821"/>
 		<rom name="Sonic &amp; Knuckles Collection (Japan) (Rerelease).bin" size="49377888" crc="5ea36d73" md5="f66b2cc28df7b706a2a25a71a36a947d" sha1="a3a4f921eed0c94a32dd97e6f57452c954876843"/>
 	</game>
+	<game name="Sonic &amp; Knuckles Collection (Korea)" id="140966">
+		<category>Games</category>
+		<description>Sonic &amp; Knuckles Collection (Korea)</description>
+		<rom name="Sonic &amp; Knuckles Collection (Korea).cue" size="101" crc="ae05c5a6" md5="38533cebb017d89bd3fc39e6d5af02ae" sha1="32e613ad80ad0d2dea82a5d69e71e30e17f6c52a"/>
+		<rom name="Sonic &amp; Knuckles Collection (Korea).bin" size="37860144" crc="7082ed69" md5="e281023690885f27349ff7e5c0d174d3" sha1="3fc52da474780122056f15e573b157ceb1abe850"/>
+	</game>
 	<game name="Sonic &amp; Knuckles Collection (USA)" id="42337">
 		<category>Games</category>
 		<serial>85037</serial>
@@ -423855,6 +424053,12 @@
 		<rom name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1).cue" size="133" crc="69fe7a18" md5="252abc1161213fd73250017947491956" sha1="bbfb66fac865b6f7adab27bbb3139c2bb1a9f804"/>
 		<rom name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1).bin" size="525977760" crc="893cd7e7" md5="b1b772ec48ce0886364b4e71a5bccd19" sha1="df91596af5c0bec5c7f3b62eeedd8b114c348b61"/>
 	</game>
+	<game name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1) (Alt)" id="140980">
+		<category>Games</category>
+		<description>Star Wars: Rebel Assault II: The Hidden Empire (Germany) (Disc 1) (Alt)</description>
+		<rom name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1) (Alt).cue" size="162" crc="b2f52516" md5="755cade38a59efae7f476d9c7b2f2fa6" sha1="25b7910bc1a4a0741d0d842d9ac528992b9b5c4e"/>
+		<rom name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1) (Alt).bin" size="526330560" crc="4ff9aa90" md5="b2f152d13c434673787c017090c7b6f1" sha1="4a8badee6db062f9df16551cb3345d20d03a8941"/>
+	</game>
 	<game name="Star Wars - Rebel Assault II - The Hidden Empire (Germany) (Disc 1) (En)" id="44376">
 		<category>Games</category>
 		<version>_FA1.06</version>
@@ -424045,6 +424249,13 @@
 		<rom name="Star Wars - Republic Commando (Germany) (Disc 1) (Spiel-CD).cue" size="125" crc="5540ed19" md5="4a58da951232a09dd3cf0eef4195a8c2" sha1="2af318b8055c153ca29096a2a6e50464233a743c"/>
 		<rom name="Star Wars - Republic Commando (Germany) (Disc 1) (Spiel-CD).bin" size="812658336" crc="e25547b2" md5="1a887842dbfa3533257b1af864412a94" sha1="1e20d971dd13f14d39509665cbd606aa9236bf13"/>
 	</game>
+	<game name="Star Wars - Republic Commando (Germany) (Disc 1) (Spiel-CD) (Rerelease)" id="140968">
+		<category>Games</category>
+		<serial>41165.101.GM</serial>
+		<description>Star Wars: Republic Commando (Germany) (Disc 1) (Spiel-CD) (Rerelease)</description>
+		<rom name="Star Wars - Republic Commando (Germany) (Disc 1) (Spiel-CD) (Rerelease).cue" size="137" crc="38fa93e6" md5="0c8272f7798980d3d7eb1b642725c54b" sha1="daf42b5654316a7ddecb5a1bb57197f843aa439d"/>
+		<rom name="Star Wars - Republic Commando (Germany) (Disc 1) (Spiel-CD) (Rerelease).bin" size="820311744" crc="08e77216" md5="c7bd9edbbc1610c480fff790130a00fd" sha1="20fbde6fe7b83d33a17998042a23a17c0853a002"/>
+	</game>
 	<game name="Star Wars - Republic Commando (Germany) (Disc 2)" id="97536">
 		<category>Games</category>
 		<serial>41123.102.GM</serial>
@@ -424052,6 +424263,13 @@
 		<description>Star Wars: Republic Commando (Germany) (Disc 2)</description>
 		<rom name="Star Wars - Republic Commando (Germany) (Disc 2).cue" size="114" crc="e2d5c853" md5="d53047a5be84fabafa41c7c5bbc3bc8c" sha1="53a90e56f021b1016407f483c92dfc1107ceb404"/>
 		<rom name="Star Wars - Republic Commando (Germany) (Disc 2).bin" size="469976640" crc="ab269db6" md5="e44fcb63930211510509c7cc08255be4" sha1="3d2935d433ea56da289382ff32bab34e201e8746"/>
+	</game>
+	<game name="Star Wars - Republic Commando (Germany) (Disc 2) (Rerelease)" id="140969">
+		<category>Games</category>
+		<serial>41165.102.GM</serial>
+		<description>Star Wars: Republic Commando (Germany) (Disc 2) (Rerelease)</description>
+		<rom name="Star Wars - Republic Commando (Germany) (Disc 2) (Rerelease).cue" size="126" crc="1ee2011b" md5="97007169810a68573a4ac09e6350de77" sha1="8bcd7e514d8fa3261b86ff2368356fcd2a394119"/>
+		<rom name="Star Wars - Republic Commando (Germany) (Disc 2) (Rerelease).bin" size="469971936" crc="d5243129" md5="170a88e5424c5a842a108e22546c9fa0" sha1="d8af18b4ad8ca450f51481566e04c1f1407607fd"/>
 	</game>
 	<game name="Star Wars - Republic Commando (Japan) (Disc 1)" id="123642">
 		<category>Games</category>
@@ -426112,13 +426330,21 @@
 		<rom name="StarCraft (France).cue" size="107" crc="1c299a1f" md5="4e398696c7a09f11219f9f73af350a58" sha1="a1a979ce0fe2ff7eed358f61a650e21bf4f56d1a"/>
 		<rom name="StarCraft (France).bin" size="825081600" crc="f843ee6b" md5="d30d0b62ff5cd3c99bf9bb1cdb3cce01" sha1="aef8f3cc137d42dec240b748f159b43027b0052e"/>
 	</game>
-	<game name="StarCraft (France) (Rerelease)" id="133140">
+	<game name="StarCraft (France) (Rerelease) (2001-10-04)" id="133140">
 		<category>Games</category>
 		<serial>S1000483</serial>
 		<version>1.00</version>
-		<description>StarCraft (France) (Rerelease)</description>
-		<rom name="StarCraft (France) (Rerelease).cue" size="96" crc="8def3d0b" md5="430c7959f36ff5fa6be5d3e418e75cb3" sha1="6c12945467d4406cbd0d579f6fec7715e3e07c8f"/>
-		<rom name="StarCraft (France) (Rerelease).bin" size="745852128" crc="dda39fc0" md5="4d88580d6dc7b08026a1910d64e13607" sha1="90838ff7b7be9a5705746951230a6d7e691c1580"/>
+		<description>StarCraft (France) (Rerelease) (2001-10-04)</description>
+		<rom name="StarCraft (France) (Rerelease) (2001-10-04).cue" size="109" crc="a1b0f40c" md5="432e61a5354ef2f0539a8f2228b9c9da" sha1="f5338db326c9a3ebd2f30af5658fed88993cf0d1"/>
+		<rom name="StarCraft (France) (Rerelease) (2001-10-04).bin" size="745852128" crc="dda39fc0" md5="4d88580d6dc7b08026a1910d64e13607" sha1="90838ff7b7be9a5705746951230a6d7e691c1580"/>
+	</game>
+	<game name="StarCraft (France) (Rerelease) (2008-01-24)" id="140959">
+		<category>Games</category>
+		<serial>S2181706</serial>
+		<version>1.15.2</version>
+		<description>StarCraft (France) (Rerelease) (2008-01-24)</description>
+		<rom name="StarCraft (France) (Rerelease) (2008-01-24).cue" size="109" crc="33e68bfd" md5="3317e9e22179e820f006271c2b6f2426" sha1="33b098d25cec654f342ffa6666b4173e1b344b0f"/>
+		<rom name="StarCraft (France) (Rerelease) (2008-01-24).bin" size="779869104" crc="4f2fcdc7" md5="c04ee936dbf0789dbec9be5b3efd9089" sha1="bb189d14756152a86cc29b4770937552defe9ac1"/>
 	</game>
 	<game name="StarCraft (Germany)" id="20755">
 		<category>Games</category>
@@ -426295,13 +426521,21 @@
 		<rom name="StarCraft - Brood War (Expansion Set) (Europe) (Rerelease) (2008-01-25).cue" size="137" crc="4957b39a" md5="c42744ef67e4303d42ee1fa759dfe796" sha1="073e39a30080756ad10bca938b35944e08020ea3"/>
 		<rom name="StarCraft - Brood War (Expansion Set) (Europe) (Rerelease) (2008-01-25).bin" size="722950704" crc="e9c58ed7" md5="b2da7a96d0248d03250a8476b3759967" sha1="d5daa5c1fb298fd7773f429eec2ac3ccd2a7fcdd"/>
 	</game>
-	<game name="StarCraft - Brood War (Expansion Set) (France)" id="133141">
+	<game name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2001-10-05)" id="133141">
 		<category>Add-Ons</category>
 		<serial>S1000497</serial>
 		<version>1.04</version>
-		<description>StarCraft: Brood War (Expansion Set) (France)</description>
-		<rom name="StarCraft - Brood War (Expansion Set) (France).cue" size="112" crc="719a4f2c" md5="d2a78fceb2ac04bd4236297b9ceda4f7" sha1="c44d85d44cd87c9833cd29567f45858179600a3e"/>
-		<rom name="StarCraft - Brood War (Expansion Set) (France).bin" size="833480592" crc="c861359c" md5="53464a4faef0fa1724fe198a2d04def2" sha1="d3a90401d17c434849af949031f423001c7122d4"/>
+		<description>StarCraft: Brood War (Expansion Set) (France) (Rerelease) (2001-10-05)</description>
+		<rom name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2001-10-05).cue" size="137" crc="32c18cf1" md5="7f785400c628a14c70a1617bc27d0448" sha1="34c7be334ad60d15a7caa53447b4f3ec499bf04b"/>
+		<rom name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2001-10-05).bin" size="833480592" crc="c861359c" md5="53464a4faef0fa1724fe198a2d04def2" sha1="d3a90401d17c434849af949031f423001c7122d4"/>
+	</game>
+	<game name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2008-01-24)" id="140960">
+		<category>Add-Ons</category>
+		<serial>S2181707</serial>
+		<version>1.15.2</version>
+		<description>StarCraft: Brood War (Expansion Set) (France) (Rerelease) (2008-01-24)</description>
+		<rom name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2008-01-24).cue" size="137" crc="168c1370" md5="55be999027a2b43fe1e8be71e78b52f8" sha1="e58e10f2765bd589549ccd8bc18ea711b48128e2"/>
+		<rom name="StarCraft - Brood War (Expansion Set) (France) (Rerelease) (2008-01-24).bin" size="763640304" crc="c40ed73f" md5="ea74bc203067701de0bb00fabf604ffc" sha1="6d4657770f159975601eb9515b3b9c4a11423668"/>
 	</game>
 	<game name="StarCraft - Brood War (Expansion Set) (Germany)" id="20756">
 		<category>Add-Ons</category>
@@ -467822,6 +468056,18 @@
 		<description>UFO: Aftermath (Czechia)</description>
 		<rom name="UFO - Aftermath (Czechia).iso" size="1213300736" crc="b4e3eb20" md5="1ee1c9e5b1f0c46b05b9062de0d8c716" sha1="f57fe7d48b023b92d53b2c5f751f69370b0bcbf8"/>
 	</game>
+	<game name="UFO - Aftermath (France) (Install CD)" id="140973">
+		<category>Games</category>
+		<description>UFO: Aftermath (France) (Install CD)</description>
+		<rom name="UFO - Aftermath (France) (Install CD).cue" size="103" crc="76212e73" md5="48f4651d62653e5aeafba1fafb96d80b" sha1="f4544db0dc0863af8ef307b3d15b3c429ff0906a"/>
+		<rom name="UFO - Aftermath (France) (Install CD).bin" size="613448640" crc="88227c33" md5="6af758e53db89b1720e25b2ed2e369cb" sha1="c4e3bdc27447e0f5183e453113b94967a09de3ca"/>
+	</game>
+	<game name="UFO - Aftermath (France) (Play CD)" id="140972">
+		<category>Games</category>
+		<description>UFO: Aftermath (France) (Play CD)</description>
+		<rom name="UFO - Aftermath (France) (Play CD).cue" size="100" crc="6fad9c26" md5="c915335f3a1605090b62e13d5f471de6" sha1="fe38a79a8e626ec4af278aea5445b16e30e25b5b"/>
+		<rom name="UFO - Aftermath (France) (Play CD).bin" size="783347712" crc="45c705f0" md5="24be1049a5d6eb99362470260d1b06a3" sha1="351523ab312cd56aa015daaec19e65b28f8b6c93"/>
+	</game>
 	<game name="UFO - Aftermath (Hungary) (Jatek CD)" id="110976">
 		<category>Games</category>
 		<description>UFO: Aftermath (Hungary) (Játék CD)</description>
@@ -473024,6 +473270,13 @@
 		<rom name="V-Rally 3 (Europe) (En,Fr,De,Es,It) (Play Disc).cue" size="113" crc="721e32cf" md5="de74300822053c3b4397e5bff3fc41d7" sha1="e1e27bc33c7734123d13a29083b3a6648a617e37"/>
 		<rom name="V-Rally 3 (Europe) (En,Fr,De,Es,It) (Play Disc).bin" size="411656448" crc="84c96417" md5="8beb9a27f61b08d116c55940b9864a19" sha1="c9574f3e49a00afbb2c9f42665378bcf6427d05e"/>
 	</game>
+	<game name="V-Rally 3 (Germany) (En,Fr,De,Es,It) (Install Disc)" id="140974">
+		<category>Games</category>
+		<serial>1011971</serial>
+		<description>V-Rally 3 (Germany) (En,Fr,De,Es,It) (Install Disc)</description>
+		<rom name="V-Rally 3 (Germany) (En,Fr,De,Es,It) (Install Disc).cue" size="117" crc="2798b915" md5="1efbebf059495852c00c912b72d526e0" sha1="74d8945d9541ab53f7e38c5e1646ef4612d83242"/>
+		<rom name="V-Rally 3 (Germany) (En,Fr,De,Es,It) (Install Disc).bin" size="778199184" crc="cbdbb905" md5="d7c5798e69648b187398763ea23a3914" sha1="8175db333b72e571aa7238879f581152609f9afa"/>
+	</game>
 	<game name="V.G. Re-Birth (Japan)" id="119540">
 		<category>Games</category>
 		<description>V.G. Re-Birth (Japan)</description>
@@ -475950,6 +476203,48 @@
 		<rom name="Virtua Cop 2 (Japan) (OEM) (Track 34).bin" size="1764000" crc="be36d555" md5="2790dc6aea8bf984a278fa053b1060e4" sha1="d2c91648aeb7af756f62306335607ee71ee9a0a1"/>
 		<rom name="Virtua Cop 2 (Japan) (OEM) (Track 35).bin" size="1851024" crc="0e078d85" md5="1cda57c48c372164acef17e23dda113c" sha1="36f2c5faa3891b4c92bd59c03a7ca493f2264ed6"/>
 		<rom name="Virtua Cop 2 (Japan) (OEM) (Track 36).bin" size="1764000" crc="8f19115a" md5="1f8ec3bdc5c9e60f2411d64b0ce3dd17" sha1="6dfb309929f5347d3a44114956736243757293a4"/>
+	</game>
+	<game name="Virtua Cop 2 (Korea)" id="140967">
+		<category>Games</category>
+		<serial>KC1COP2 98-01</serial>
+		<description>Virtua Cop 2 (Korea)</description>
+		<rom name="Virtua Cop 2 (Korea).cue" size="4122" crc="a3cef727" md5="35c3a84635105feb4b55e5736dbb70bc" sha1="9ba5bfdb120ff028568688589270dd5ccb4165a1"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 01).bin" size="212632560" crc="682e2540" md5="2f9cd2548f3d0137e40d1e7f6d8e9862" sha1="ec0a47c9615ebd1ffbf558acaa97ee3441ab7e1e"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 02).bin" size="2685984" crc="2eb4f5ff" md5="94878685f318c6718c0539cf3350c39a" sha1="03d76f2766840c5178a6a301263caad0344932a7"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 03).bin" size="11778816" crc="449b3bbb" md5="843a29cf60206c0bb4992e100ddb2b61" sha1="438bc78c09a44909b8932dfcc446bbbeabcf733b"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 04).bin" size="2126208" crc="3a816d39" md5="105f05ae165dbce63d8afa198556372d" sha1="5eec09f4b82a3a99476ed44dc601bf06c3d37f90"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 05).bin" size="12698448" crc="6616d784" md5="142ede4120486e58ff923c352841277d" sha1="e53fe0e7cccde72fc48180d2471bacce04036476"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 06).bin" size="2126208" crc="22edbfa8" md5="9fc6143257911a03ae5d4c93eb41ca7e" sha1="2d2df3c92adbf85bdabc9f7215cace2e8454519d"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 07).bin" size="2126208" crc="0925772f" md5="a31d5e0b89246bb31c48eb7352b55dbd" sha1="5f126e08df3b7fafc39b7a92b6a81a78bf9f0b00"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 08).bin" size="2126208" crc="de1e3f31" md5="4ab683aa861bd8d05d099718f6654b4c" sha1="ff1890ee066ca5ae0cfa84c5271dfb8be179574b"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 09).bin" size="2126208" crc="102aaf17" md5="1566985d3414447687a706da70ca79bd" sha1="fe389eb0ef0857a8657f19452a0b47f60c8f9eb8"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 10).bin" size="22626240" crc="7f95f466" md5="149679f788aa63d55bddb5230eb79988" sha1="a0eeb9a680a08edde3eb093881d9dbb1c3af3e55"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 11).bin" size="21897120" crc="789236bd" md5="0c8107e53dcbda0533b6e6a22ece65f6" sha1="31ec6a9a0b6437b3a8a994207ae71f91a06741f3"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 12).bin" size="23985696" crc="28b12bf0" md5="06afecafc922df378bf193e8002fb12e" sha1="2601768e6acc185c48a1558fd24577b0d8530a14"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 13).bin" size="20358912" crc="063aee59" md5="599520f23c0565bbaee54c07d6992f9b" sha1="b07b7f34fe9f28c16d87d6937f943407562ccb1e"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 14).bin" size="20667024" crc="4e0dfeaf" md5="304434b24da5687bf71f4e24658bf85d" sha1="7a436e3bef95bcb8b2281676373d88ea573a4eaa"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 15).bin" size="21574896" crc="f77e19b2" md5="6a89730a1e672964c28c4de59c79d2fc" sha1="5ef21385243c3e582644d2dfe4d8004e9725ef5b"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 16).bin" size="20417712" crc="9d141441" md5="dacc9b740d688383d9c5956da20725a6" sha1="75c57e9947b404f2ce315d0b73ba691e385e4a52"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 17).bin" size="35870352" crc="b6d2a1df" md5="04f95fd0a8968b8373d771434c357bb5" sha1="15c3f8ef3826c6d052163063a64dd7e0e5801ea4"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 18).bin" size="19966128" crc="52c1e967" md5="825eee0e5856c09f77c0ce3567db6ed9" sha1="9c2c766b1d5b3fa0cc62edf8b204a0a925a2dac8"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 19).bin" size="19354608" crc="639f7b8c" md5="e13b70a68e841edeb1d2229b9b1e0e0b" sha1="8005a146f962560f2b89dfcdc45087196270d0ed"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 20).bin" size="13121808" crc="14f7d330" md5="f1cd37ec9f214e24779bc7db1003bbdb" sha1="45e5a0f8f3e4d447eac79c893377a65e93bd068e"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 21).bin" size="18333840" crc="1d0621e7" md5="f0abacfc45e538059fd199ee9317acbf" sha1="306980ae28ca68ab10c9bee58eae11db93d4e678"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 22).bin" size="2387280" crc="9f272904" md5="7283773e830763a1f6a21afec64cfa96" sha1="6b3fd212cbe2e824826aa43246e13b75245545db"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 23).bin" size="12801936" crc="74a6c915" md5="8d570603e4671a3c875305cd717e03bf" sha1="48f3258072f73387c39e5c19de5e90e8e2919809"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 24).bin" size="14874048" crc="01d113b1" md5="6b02b3f2dbe14d948139e442ea9ed9e8" sha1="edde9f0afee0271de9b222bd951abec7746683a8"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 25).bin" size="2126208" crc="e98aa5a6" md5="7827853abe4e73c9104c889bdad24d25" sha1="8a4f8db04bfd5394e92f3ade697725f0fdbc7d0c"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 26).bin" size="2126208" crc="bf43bcb1" md5="b1578bb3b89718052d0cd052d3bc738a" sha1="fc82d03e5d0818bad7c87200474b5d9c0cfbc0f1"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 27).bin" size="2126208" crc="29e3ec22" md5="935f25f5897e4b1880b6842c5bb33816" sha1="d3f004c84ee59e3e74c0fabaa155a52b6644b3d9"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 28).bin" size="2126208" crc="bdaaf1c7" md5="7fe1bb921867dd3d7dd85feeef9bdf60" sha1="0d68a1a074181ce64488bbb0643e14b5d75f53ca"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 29).bin" size="2126208" crc="1bb5f08b" md5="f38735d0410e8917f1c8846c94082499" sha1="7cdeffa39e65cae58ff4ba4d79a25d4447cc1df0"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 30).bin" size="2126208" crc="c3cb145b" md5="e54c26e3d3fb244cd59230cf2daaa2e1" sha1="b28d2b7cf0363193dafb19ffa48bfde27969ae8c"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 31).bin" size="2126208" crc="9b97d86f" md5="ee12e4fc69b2c95d7723439df327364f" sha1="32d0e8fd415e9fe6e7c507dfd73666f6600a2a67"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 32).bin" size="2126208" crc="67514fb6" md5="4ca7222e5dd2945153590603c688efbb" sha1="8410221e6870d3f0b1ca608e969e2a59cf1dc682"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 33).bin" size="2126208" crc="b8397ba6" md5="ead34b70d8c9f9b285ab25c2cde8966f" sha1="6a5e201171ac095ca4d9bc5da65a35b16ed5926f"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 34).bin" size="2126208" crc="e6a3d6e6" md5="3c9532c9e34f8a214b902c4497d9c7ca" sha1="ff74f076dce9c5abf7f645ca1d60726ab81a0976"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 35).bin" size="2213232" crc="a3f5e8f7" md5="09307a04277ef9b9dc052a2a01ceb6e1" sha1="a9dc8ff83a44aeda2db60b34ec6e82fb475cd3a4"/>
+		<rom name="Virtua Cop 2 (Korea) (Track 36).bin" size="1761648" crc="ca13f3c1" md5="fcd283149f47dd7cf563399cda670c49" sha1="dc736788ab9a6bfb5b04cfab4e3770c44a1c6447"/>
 	</game>
 	<game name="Virtua Fighter 2 (Europe)" id="8993">
 		<category>Games</category>
@@ -482829,6 +483124,13 @@
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 1).cue" size="115" crc="b5c1bc5f" md5="1554f8385a190fac0639b816cfa0ea52" sha1="7cb585e65a69ed186e2ee0c82776a9774574c473"/>
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 1).bin" size="687684816" crc="0e8de109" md5="984445f3adb8f49b4ab9b2c28ff7d0fe" sha1="705f648de90dfbeb4bdee2519c46ac97b56e6dd5"/>
 	</game>
+	<game name="Warhammer 40,000 - Dawn of War (Germany) (Disc 1) (Rerelease)" id="140983">
+		<category>Games</category>
+		<version>1.1</version>
+		<description>Warhammer 40,000: Dawn of War (Germany) (Disc 1) (Rerelease)</description>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 1) (Rerelease).cue" size="127" crc="6d6560c6" md5="78efd909a56003ce80db33423678eb84" sha1="0d04e00a9414c1620b9e0def5807e217689c1da9"/>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 1) (Rerelease).bin" size="339638208" crc="d9c40434" md5="05f7e2671a5cd8655ed0dad01ca85a56" sha1="c8553fa944e263678a1dcfccdb2d060f75ec42b1"/>
+	</game>
 	<game name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2)" id="47411">
 		<category>Games</category>
 		<version>1.0</version>
@@ -482836,12 +483138,26 @@
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2).cue" size="115" crc="b49c9a8e" md5="a0a417bf01551fbf15ad4f333966e72b" sha1="f2af24b298d5f0965c059b0251e9d43ef4e37c7e"/>
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2).bin" size="551172384" crc="3e7d15c4" md5="c4eb92ef9d14ffa7ed1ea1147109b3b6" sha1="8431a621380349d7f79e1fae930eee4f25e40626"/>
 	</game>
+	<game name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2) (Rerelease)" id="140984">
+		<category>Games</category>
+		<version>1.1</version>
+		<description>Warhammer 40,000: Dawn of War (Germany) (Disc 2) (Rerelease)</description>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2) (Rerelease).cue" size="127" crc="9fc4456a" md5="dbaa90d714a05c7630648a65287af140" sha1="6837627e9d3dc9b59d26f7ee6eefc404712a0619"/>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 2) (Rerelease).bin" size="674325456" crc="66a52168" md5="a0df299560af77d8ba82fcf144066484" sha1="7c9537ba3deabd6e39cb952c7105fd97e15ed16b"/>
+	</game>
 	<game name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3)" id="47412">
 		<category>Games</category>
 		<version>1.0</version>
 		<description>Warhammer 40,000: Dawn of War (Germany) (Disc 3)</description>
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3).cue" size="115" crc="02877afe" md5="59a5549fd8833e8132aed6b0aac97837" sha1="59d59d53712a1f7c5dbd708ba36d3e14396b2101"/>
 		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3).bin" size="642491136" crc="2acb833c" md5="ad3cea8171da27c909484780d41b0ad8" sha1="ae4a1d85e2b91be923f4f01ec086cca90edaa792"/>
+	</game>
+	<game name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3) (Rerelease)" id="140985">
+		<category>Games</category>
+		<version>1.1</version>
+		<description>Warhammer 40,000: Dawn of War (Germany) (Disc 3) (Rerelease)</description>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3) (Rerelease).cue" size="127" crc="788ba431" md5="96a663a1fcd5110eb87a49462403904a" sha1="7f9f0b403db349e8d581b67219dacd89f5af75ca"/>
+		<rom name="Warhammer 40,000 - Dawn of War (Germany) (Disc 3) (Rerelease).bin" size="642199488" crc="3a23dd3c" md5="51451d6188c9013d2a080b775732e609" sha1="09e01adf1bb86e5b85d3911276b377b8c658fe0e"/>
 	</game>
 	<game name="Warhammer 40,000 - Dawn of War (Italy) (Disc 1)" id="78666">
 		<category>Games</category>
@@ -483315,6 +483631,20 @@
 		<description>Warhammer 40,000: Dawn of War: Winter Assault (France) (Disc 2)</description>
 		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (France) (Disc 2).cue" size="131" crc="5c250c71" md5="a7decfeb1828358868ec23f9232812cf" sha1="4888342d8e00724a6164f53a16f0181bb100c8e0"/>
 		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (France) (Disc 2).bin" size="687134448" crc="f90899c2" md5="09565859f34ff5301cbffe1e93a21691" sha1="10ac135c5ea781e3d73391eea078b0141ac34e6a"/>
+	</game>
+	<game name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 1)" id="140986">
+		<category>Games</category>
+		<version>1.4.0.0</version>
+		<description>Warhammer 40,000: Dawn of War: Winter Assault (Germany) (Disc 1)</description>
+		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 1).cue" size="132" crc="424186d8" md5="da295f411ad85d1d03a752707ef54e4f" sha1="3863b19c4b34fbe2a47c582e8df6e6c56a2c5e32"/>
+		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 1).bin" size="661963344" crc="ee701574" md5="e016e0f55122b91110609fdb526b5731" sha1="8e78479c75194394338c66d93404d926e6f01a9a"/>
+	</game>
+	<game name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 2)" id="140987">
+		<category>Games</category>
+		<version>1.4.0.0</version>
+		<description>Warhammer 40,000: Dawn of War: Winter Assault (Germany) (Disc 2)</description>
+		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 2).cue" size="132" crc="431ca009" md5="89b698a2e212a5b58574d2b7e561421b" sha1="74b43be9d9dcee7e56c80d9bf6c3e487f4fd2f21"/>
+		<rom name="Warhammer 40,000 - Dawn of War - Winter Assault (Germany) (Disc 2).bin" size="687134448" crc="f52a9cae" md5="83491c952e33b3309938b18294d192ce" sha1="3189b76c39de707eb48f28088909dd7434c1f8dd"/>
 	</game>
 	<game name="Warhammer 40,000 - Dawn of War - Winter Assault (Italy) (Disc 1)" id="78669">
 		<category>Add-Ons</category>
@@ -491832,7 +492162,7 @@
 	</game>
 	<game name="Word Games (UK)" id="38783">
 		<category>Games</category>
-		<serial>RLX003</serial>
+		<serial>RLX003, ESS061</serial>
 		<description>Word Games (UK)</description>
 		<rom name="Word Games (UK).cue" size="81" crc="9cbd1706" md5="a788dfbb9633b81f8c5bb2a66d3fecac" sha1="72ef0345332c0f27f5a81ec15e82ba7000157792"/>
 		<rom name="Word Games (UK).bin" size="27480768" crc="c6cf5e12" md5="0d0b75424e10f0fc6650459aa7a74c13" sha1="4391ef3591999a963ae37dcbfb8acaaaba48505f"/>
@@ -493494,6 +493824,22 @@
 		<description>World Racing (Europe) (Fr,De) (Disc 2) (Data-Disc)</description>
 		<rom name="World Racing (Europe) (Fr,De) (Disc 2) (Data-Disc).cue" size="116" crc="36d82003" md5="3f9503dc7478c6f5c3d05110d6578557" sha1="67fbd361cf015bdc410968c72f42c94edcacc0f2"/>
 		<rom name="World Racing (Europe) (Fr,De) (Disc 2) (Data-Disc).bin" size="751837968" crc="9e890d7e" md5="67f6080e99003fc70e7061357f1be1b6" sha1="763002e24e26cffb6c893b4743876445bd8dcff2"/>
+	</game>
+	<game name="World Racing (Germany) (Disc 1) (Install-Play-Disc)" id="140976">
+		<category>Games</category>
+		<serial>5004065, RM-MBWRDV-D/F/DF</serial>
+		<version>1.7.6.DEF</version>
+		<description>World Racing (Germany) (Disc 1) (Install/Play-Disc)</description>
+		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc).cue" size="117" crc="c0d6506b" md5="f99f42cbce6fe7fdb486e5c0bec8331d" sha1="5e8bf15e6aa89c2d8d581a30d5c759cc86827a3d"/>
+		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc).bin" size="558651744" crc="653e57d2" md5="ba8c291d50f619a60882ff5c093c9be6" sha1="c981f61c68a1549309fac2f106e5b458881047bf"/>
+	</game>
+	<game name="World Racing (Germany) (Disc 2) (Data-Disc)" id="140977">
+		<category>Games</category>
+		<serial>5004065, RM-MBWRDV-D/F/DF</serial>
+		<version>1.7.6.DEF</version>
+		<description>World Racing (Germany) (Disc 2) (Data-Disc)</description>
+		<rom name="World Racing (Germany) (Disc 2) (Data-Disc).cue" size="109" crc="618f1bd2" md5="841ad8ff39371d5708b1eb3c77090c80" sha1="31c3a63ecf87d2497f00986ee0e664507609a052"/>
+		<rom name="World Racing (Germany) (Disc 2) (Data-Disc).bin" size="751826208" crc="33d4c79a" md5="0a097d9adae4fd02552bf5f4a8ca9624" sha1="69439cd219e6acbb6d3bce1aa2bec5598f1d9b9c"/>
 	</game>
 	<game name="World Racing (Russia) (Disc 1)" id="106036">
 		<category>Games</category>
@@ -498429,13 +498775,13 @@
 		<description>XIII (Europe) (Sold Out Software)</description>
 		<rom name="XIII (Europe) (Sold Out Software).iso" size="2565242880" crc="35cce705" md5="b77039d0db6e8a5e24f75338112f05aa" sha1="3713c506711cadab7302ee203845983d87c0d5fc"/>
 	</game>
-	<game name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (OEM)" id="21324">
+	<game name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (Alt)" id="21324">
 		<category>Games</category>
 		<serial>G71-X3GA004</serial>
 		<version>1.00.000</version>
-		<description>XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (OEM)</description>
-		<rom name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (OEM).cue" size="119" crc="cf549ed4" md5="25688af0735039c5df4a689b9da9df4e" sha1="33005f8ccf3111ade32b9c0b8d9def684f0e5118"/>
-		<rom name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (OEM).bin" size="690166176" crc="670419b8" md5="b1a15440ccd3efa833178357fb5cd0b4" sha1="83c8df7eb664dd58459f5b1e6aa623969277ce0f"/>
+		<description>XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (Alt)</description>
+		<rom name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (Alt).cue" size="119" crc="44bed1d0" md5="decacc38379d4f3c8f413acbd055c219" sha1="d7161798ce2dbb4eb4a7191e22e9924d9e3a215a"/>
+		<rom name="XIII (Europe, Canada) (En,Fr,De,Es,It) (Disc 4) (Alt).bin" size="690166176" crc="670419b8" md5="b1a15440ccd3efa833178357fb5cd0b4" sha1="83c8df7eb664dd58459f5b1e6aa623969277ce0f"/>
 	</game>
 	<game name="XIII (France) (En,Fr,De,Es,It) (Rerelease)" id="105487">
 		<category>Games</category>
@@ -498470,6 +498816,12 @@
 		<description>XIII (Hungary) (Disc 4)</description>
 		<rom name="XIII (Hungary) (Disc 4).cue" size="89" crc="e0bce553" md5="ed8fb683704974856504fc692c797ecb" sha1="e0479f2a42d29f29aa7440448950488ae92094b8"/>
 		<rom name="XIII (Hungary) (Disc 4).bin" size="720935040" crc="3b8ef2f4" md5="148e92d408428cc28258f10e1c3393c5" sha1="cb9abdc27fef184f52b018328847f476c482e4c9"/>
+	</game>
+	<game name="XIII (Italy) (Disc 3) (Covermount)" id="140994">
+		<category>Games</category>
+		<description>XIII (Italy) (Disc 3) (Covermount)</description>
+		<rom name="XIII (Italy) (Disc 3) (Covermount).cue" size="100" crc="04ac1a6a" md5="d4e8701be43738463720bfb85d679cac" sha1="1c7cb341ccd7737c2bed33f0f59941be6399b1e9"/>
+		<rom name="XIII (Italy) (Disc 3) (Covermount).bin" size="657797952" crc="af556885" md5="f56aa190e82fbe6e49bdff1dd54270f4" sha1="ceb2d0826f06e7ae6ee8e3fb813e057519f1dfb0"/>
 	</game>
 	<game name="XIII (Poland) (Rerelease) (2006-03-19)" id="24468">
 		<category>Games</category>
@@ -504004,6 +504356,12 @@
 		<description>Złoto Azteków (Poland)</description>
 		<rom name="Zloto Aztekow (Poland).cue" size="88" crc="8a6f4a84" md5="03756f7ff2f5b35b8e0acad4a1fbd39f" sha1="c1eb519152b7e2cd4a94304395d6320f6f9d236e"/>
 		<rom name="Zloto Aztekow (Poland).bin" size="189759360" crc="1b1875a1" md5="8da9910e2f9bca8a9fa9cefe86c9e9e2" sha1="9da591ac656a369fb6905c2a14a88c1315adea9f"/>
+	</game>
+	<game name="Zmeinoe gnezdo (Russia)" id="140995">
+		<category>Games</category>
+		<description>Zmeinoe gnezdo (Russia)</description>
+		<rom name="Zmeinoe gnezdo (Russia).cue" size="89" crc="ae327bce" md5="0850020ee092a24edd16433f54c2a61f" sha1="9e2a5c87041101b96fe6eea298c45ba4927ab022"/>
+		<rom name="Zmeinoe gnezdo (Russia).bin" size="277547760" crc="64720d2e" md5="66b3880728f9707df9fd05575191e227" sha1="7ad494f39298d09a30ab7dde634edd3139805366"/>
 	</game>
 	<game name="Zoboomafoo - Animal Alphabet (USA)" id="90391">
 		<category>Educational</category>

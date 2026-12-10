@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,841) (-y) [-aAbBcefkmMoprv] (2026-12-09 11-54-57) (Retool)</description>
-		<version>2026-12-09 11-54-57</version>
-		<date>2026-12-09 14-36-24</date>
+		<description>IBM - PC compatible (26,850) (-y) [-aAbBcefkmMoprv] (2026-12-10 16-03-14) (Retool)</description>
+		<version>2026-12-10 16-03-14</version>
+		<date>2026-12-10 16-44-21</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3357,12 +3357,12 @@
 		<rom name="A Spasso nel Tempo - Il Video Game (Italy).bin" size="504543984" crc="8365d1ee" md5="446c37ee67e08d3ee04d9f7eafaeab1e" sha1="c40ffbee33e772d46ba82dac735f8163da4e67ad"/>
 		<rom name="A Spasso nel Tempo - Il Video Game (Italy).cue" size="108" crc="7ecb7f52" md5="8b3720e01af34bbed1ddd78aa4a37e60" sha1="53077a9883c499fcf1f893d9e7196940d133db40"/>
 	</game>
-	<game name="A-10 Cuba! (Europe)" id="100313">
+	<game name="A-10 Cuba! (USA, Europe)" id="100313">
 		<category>Games</category>
-		<description>A-10 Cuba! (Europe)</description>
+		<description>A-10 Cuba! (USA, Europe)</description>
 		<serial>CDW-3930-101-U3</serial>
-		<rom name="A-10 Cuba! (Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
-		<rom name="A-10 Cuba! (Europe).cue" size="85" crc="87fb996c" md5="a7d994be6e852b876d4f49edaaef19b8" sha1="fb5f4d90dd33d1fc0e82acbe32825bac98e10dcf"/>
+		<rom name="A-10 Cuba! (USA, Europe).bin" size="407140608" crc="31af2af7" md5="7a1fb8533d3747f08d777a7b88bf06c1" sha1="091ec39baa59ab671a19de5983d83b9cb771506e"/>
+		<rom name="A-10 Cuba! (USA, Europe).cue" size="113" crc="5e755ae9" md5="677e9b9b2518665cab5048021bdf1139" sha1="d3febad26a8fe9eaa0cf8e8fad8f62225e3c8e80"/>
 	</game>
 	<game name="A-B-O-O - Plumeboom's Freunde (Germany)" id="89609">
 		<category>Games</category>
@@ -62782,6 +62782,12 @@
 		<serial>606/DVD/2007</serial>
 		<rom name="Fearzone - Strefa 22 (Poland) (Pl,Tr).iso" size="1677197312" crc="214bca8c" md5="5d0d4ae8fd094c42695336badbbf205b" sha1="8b24a448045bf0e3d927bb777b625aa31b626949"/>
 	</game>
+	<game name="Federaciya reslinga (Russia)" id="140996">
+		<category>Games</category>
+		<description>Federaciya reslinga (Russia)</description>
+		<rom name="Federaciya reslinga (Russia).bin" size="84474432" crc="38192005" md5="c76f5d5d6275e1198341af1a86c43cc0" sha1="56c1165c1334c2fa23f55c7f291b111e653576ec"/>
+		<rom name="Federaciya reslinga (Russia).cue" size="117" crc="ceb7441c" md5="059e1bd1788d912ef71f49e36e0317bf" sha1="0521e2e909d2af33ae006ba06a3f8ad21efbc7af"/>
+	</game>
 	<game name="Federation Wrestling (Europe)" id="27795">
 		<category>Games</category>
 		<description>Federation Wrestling (Europe)</description>
@@ -65113,6 +65119,22 @@
 		<description>Fluch der Azteken, Der (Germany)</description>
 		<rom name="Fluch der Azteken, Der (Germany).bin" size="768452496" crc="3f85697f" md5="6a1720a8ef6bd6fece364d7c9d294359" sha1="e1018907b3e253146621d053bd028106e5a36543"/>
 		<rom name="Fluch der Azteken, Der (Germany).cue" size="98" crc="c2f3c287" md5="8d93c7f28136bbdada041f2b2da6c5e7" sha1="eef1015d56d7c84f21f83a8cb18343ba5c4cd190"/>
+	</game>
+	<game name="Fluch der Karibik (Germany) (Disc 1)" id="140990">
+		<category>Games</category>
+		<description>Fluch der Karibik (Germany) (Disc 1)</description>
+		<serial>5004472</serial>
+		<version>1.0</version>
+		<rom name="Fluch der Karibik (Germany) (Disc 1).bin" size="793705920" crc="09c486a4" md5="bb985e1fe5150c2596d3d6a6a7525e23" sha1="d504fd6c0b62bdd76baa5837f6ce58292183fbb2"/>
+		<rom name="Fluch der Karibik (Germany) (Disc 1).cue" size="102" crc="9d117ebb" md5="c54d58d258a5d2d9d448ead4e9aa5591" sha1="60fe6396271c197d1df0f1d8e157fdb381d4bf1c"/>
+	</game>
+	<game name="Fluch der Karibik (Germany) (Disc 2)" id="140991">
+		<category>Games</category>
+		<description>Fluch der Karibik (Germany) (Disc 2)</description>
+		<serial>5004472</serial>
+		<version>1.0</version>
+		<rom name="Fluch der Karibik (Germany) (Disc 2).bin" size="771279600" crc="f428bcc3" md5="68da301c8a77c29df7349c0cd25b083f" sha1="9aa1b6e3d26be9850251e4993de35142953cfb99"/>
+		<rom name="Fluch der Karibik (Germany) (Disc 2).cue" size="102" crc="9c4c586a" md5="f08ce010b04dc3254c0460ff96f06b26" sha1="8843092bd4a2bd5466ad08fb4034447d7e78bc1c"/>
 	</game>
 	<game name="Fluch der Werwolfe, Der - Collector's Edition (Germany)" id="89572">
 		<category>Games</category>
@@ -102946,6 +102968,20 @@
 		<rom name="Logiczna Gra Multimedialna - Sudoku (Poland).bin" size="82458768" crc="67d6d139" md5="1c4b887587ae2089e1677b559b1b794e" sha1="48a6bfd6ad149513b8428ed794eee2a610803af9"/>
 		<rom name="Logiczna Gra Multimedialna - Sudoku (Poland).cue" size="110" crc="be8d37f5" md5="37da1b2714f7433f92bc5655cc4b1fbd" sha1="2b26af8e202744f6a9298b09a60c880cac70a74b"/>
 	</game>
+	<game name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1)" id="140970">
+		<category>Games</category>
+		<description>Logik &amp; Denken: Spielesammlung 2 (Germany) (Disc 1)</description>
+		<serial>4775-1</serial>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1).bin" size="328983648" crc="0f587604" md5="6427405f649c98ddce9321de457767fb" sha1="9d31f4445cb9b403c1ac4362d62964a6501219d2"/>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 1).cue" size="118" crc="944b2823" md5="d575882ae636b1261390f80102c1c333" sha1="3ea7086042617b6a251be363db537605721fb84d"/>
+	</game>
+	<game name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen)" id="140971">
+		<category>Games</category>
+		<description>Logik &amp; Denken: Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen)</description>
+		<serial>4775-2</serial>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen).bin" size="562690128" crc="d5590eda" md5="889c6de3a083d1435b81d7e5cc5a1e73" sha1="43f80a8a45bcdbc343f929e4271e16a776c3f832"/>
+		<rom name="Logik &amp; Denken - Spielesammlung 2 (Germany) (Disc 2) (Kreatives Denken &amp; Spielen).cue" size="147" crc="c24289be" md5="87824c5598c699e3f9ec33d65a1c0a75" sha1="dc89849b7d12cbb58f7a8d0a87ac51a78d7f7623"/>
+	</game>
 	<game name="Logikspass &amp; Brettspiele (Germany)" id="104562">
 		<category>Games</category>
 		<description>Logikspaß &amp; Brettspiele (Germany)</description>
@@ -133047,6 +133083,14 @@
 		<rom name="Panzer General (USA).bin" size="248373552" crc="8a08edfd" md5="7e6628001d9238e15ecf34ad769a482b" sha1="6bcbe2dd4dc66ffba01c8c558aca4a31bdd0640c"/>
 		<rom name="Panzer General (USA).cue" size="109" crc="6705d4b9" md5="8c381b3fc0de2d2e2aa331c4d0669e4d" sha1="debf208ef04207e5a56fb6c1ee4ce438c571f062"/>
 	</game>
+	<game name="Panzer General - Unternehmen Barbarossa (Germany)" id="140978">
+		<category>Games</category>
+		<description>Panzer General: Unternehmen Barbarossa (Germany)</description>
+		<serial>PGU844AG-CD1</serial>
+		<version>1.0</version>
+		<rom name="Panzer General - Unternehmen Barbarossa (Germany).bin" size="494404512" crc="df401997" md5="3a2f0b51af8a5e4d2e3f96b85812e260" sha1="8787e14a26c098e40a20cfa78b67a22b8a627fd8"/>
+		<rom name="Panzer General - Unternehmen Barbarossa (Germany).cue" size="130" crc="11505c81" md5="d3f3f03e2ab91ef789d932c446d7a47e" sha1="e2cd13042221de3d4b9a67f765dbb883d6d07e71"/>
+	</game>
 	<game name="Panzer General 3D Assault (Scandinavia)" id="137685">
 		<category>Games</category>
 		<description>Panzer General 3D Assault (Scandinavia)</description>
@@ -141739,6 +141783,12 @@
 		<rom name="ProTrain (Germany) (Disc 2).bin" size="666276912" crc="3d4a4634" md5="0775b06b8080e469521190c1ff055225" sha1="6136ead940b03dd6400fb03baaebf36ddbccc7d6"/>
 		<rom name="ProTrain (Germany) (Disc 2).cue" size="93" crc="7ce721a8" md5="ac9dce8fab46d9e2c485838c07cd3d2b" sha1="b6dc28ef3256af305086cd720075228cc36b505f"/>
 	</game>
+	<game name="ProTrain 10 - Aachen - Cologne (Germany)" id="140961">
+		<category>Add-Ons</category>
+		<description>ProTrain 10: Aachen - Cologne (Germany)</description>
+		<rom name="ProTrain 10 - Aachen - Cologne (Germany).bin" size="477872304" crc="e76a97e8" md5="7ce7c5be7eae81912b9c84b40af59bdc" sha1="1bd46364a24310a7d61fa95c6e26bb20e5f26f2e"/>
+		<rom name="ProTrain 10 - Aachen - Cologne (Germany).cue" size="106" crc="096dc5fe" md5="b129f45c51cadbf58e57a5fb037d8712" sha1="69eb575f495abfb62c3147e76ea429f48ec1a0c1"/>
+	</game>
 	<game name="ProTrain 11 - Hamburg - Flensburg (Germany)" id="140626">
 		<category>Add-Ons</category>
 		<description>ProTrain 11: Hamburg - Flensburg (Germany)</description>
@@ -141774,6 +141824,12 @@
 		<description>ProTrain 2 (Germany)</description>
 		<rom name="ProTrain 2 (Germany).bin" size="289168992" crc="983ecfbc" md5="82ab4c0d8e4b6ec4a0b759a1c3912bb0" sha1="e928e9896fcb007e6fdff999e939c746cd2444fa"/>
 		<rom name="ProTrain 2 (Germany).cue" size="86" crc="552d349d" md5="a71307b2e8b2337cefccb92fa34e958e" sha1="fbe975289a3360a588f00c58e7bf25d4a3a4708c"/>
+	</game>
+	<game name="ProTrain 20 - Dortmund - Hanover (Germany)" id="140962">
+		<category>Add-Ons</category>
+		<description>ProTrain 20: Dortmund - Hanover (Germany)</description>
+		<rom name="ProTrain 20 - Dortmund - Hanover (Germany).bin" size="838645584" crc="d5eeb26e" md5="2619b53dd967476acbcb272c4c69df68" sha1="9ba1093aa815cf5b7fe7f4645032ecf5b45faf06"/>
+		<rom name="ProTrain 20 - Dortmund - Hanover (Germany).cue" size="108" crc="83112b10" md5="3107e29783633ca808548d5d4536649e" sha1="7f20c155f63af9bed6b54000781006c7a78dbf3d"/>
 	</game>
 	<game name="ProTrain 21 - Kiel - Flensburg (Germany)" id="140898">
 		<category>Add-Ons</category>
@@ -204736,7 +204792,7 @@
 	<game name="Word Games (UK)" id="38783">
 		<category>Games</category>
 		<description>Word Games (UK)</description>
-		<serial>RLX003</serial>
+		<serial>RLX003, ESS061</serial>
 		<rom name="Word Games (UK).bin" size="27480768" crc="c6cf5e12" md5="0d0b75424e10f0fc6650459aa7a74c13" sha1="4391ef3591999a963ae37dcbfb8acaaaba48505f"/>
 		<rom name="Word Games (UK).cue" size="81" crc="9cbd1706" md5="a788dfbb9633b81f8c5bb2a66d3fecac" sha1="72ef0345332c0f27f5a81ec15e82ba7000157792"/>
 	</game>
@@ -211593,6 +211649,12 @@
 		<description>Złoto Azteków (Poland)</description>
 		<rom name="Zloto Aztekow (Poland).bin" size="189759360" crc="1b1875a1" md5="8da9910e2f9bca8a9fa9cefe86c9e9e2" sha1="9da591ac656a369fb6905c2a14a88c1315adea9f"/>
 		<rom name="Zloto Aztekow (Poland).cue" size="88" crc="8a6f4a84" md5="03756f7ff2f5b35b8e0acad4a1fbd39f" sha1="c1eb519152b7e2cd4a94304395d6320f6f9d236e"/>
+	</game>
+	<game name="Zmeinoe gnezdo (Russia)" id="140995">
+		<category>Games</category>
+		<description>Zmeinoe gnezdo (Russia)</description>
+		<rom name="Zmeinoe gnezdo (Russia).bin" size="277547760" crc="64720d2e" md5="66b3880728f9707df9fd05575191e227" sha1="7ad494f39298d09a30ab7dde634edd3139805366"/>
+		<rom name="Zmeinoe gnezdo (Russia).cue" size="89" crc="ae327bce" md5="0850020ee092a24edd16433f54c2a61f" sha1="9e2a5c87041101b96fe6eea298c45ba4927ab022"/>
 	</game>
 	<game name="Zoboomafoo - Animal Kids (USA)" id="81041">
 		<category>Games</category>
