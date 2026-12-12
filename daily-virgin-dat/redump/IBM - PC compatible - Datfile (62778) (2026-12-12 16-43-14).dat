@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62760) (2026-12-11 15-33-14)</description>
-		<version>2026-12-11 15-33-14</version>
-		<date>2026-12-11 15-33-14</date>
+		<description>IBM - PC compatible - Datfile (62778) (2026-12-12 16-43-14)</description>
+		<version>2026-12-12 16-43-14</version>
+		<date>2026-12-12 16-43-14</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -1686,6 +1686,13 @@
 		<description>20.000 Leghe Sotto i Mari (Italy) (Rerelease)</description>
 		<rom name="20.000 Leghe Sotto i Mari (Italy) (Rerelease).cue" size="111" crc="38e7d253" md5="8510da51603c9d6b581d0d1fc2114f96" sha1="0314cf19c46cf05bc450dfa1e5285c132fbe76cc"/>
 		<rom name="20.000 Leghe Sotto i Mari (Italy) (Rerelease).bin" size="529675104" crc="c609236f" md5="47a5a4af1c7bc7baff75b6a11dc8f6a2" sha1="e2352015fbb6a177f62d7b825787a9b5c7256c87"/>
+	</game>
+	<game name="200 Familien-Spiele (Germany)" id="141009">
+		<category>Games</category>
+		<serial>Artikelnummer 44005</serial>
+		<description>200 Familien-Spiele (Germany)</description>
+		<rom name="200 Familien-Spiele (Germany).cue" size="95" crc="847e5bac" md5="9d60007faaa00fde27a8a4230fcdccad" sha1="3281c0aade01ff7cc481cb9e6dd460820c21a8c5"/>
+		<rom name="200 Familien-Spiele (Germany).bin" size="398882736" crc="f3ee11e4" md5="9671397f08e7fea9c0bee4a2ff663e75" sha1="c980105d5ad37e0257d34ecc525cc2dfdb08ee10"/>
 	</game>
 	<game name="200 Great Games for Windows (USA)" id="117725">
 		<category>Demos</category>
@@ -72758,6 +72765,15 @@
 		<rom name="Classic Pinball 1 (Germany) (Track 8).bin" size="5557776" crc="d96868b7" md5="2ea87b9e6b9b2fad489a76547971fa47" sha1="6d0aed0234ff3b2378f45714964a525b4613c2e7"/>
 		<rom name="Classic Pinball 1 (Germany) (Track 9).bin" size="6042288" crc="a6215b5a" md5="832b305faf4c0f1c1a543ba0636e1b9d" sha1="51deadc37f35ac07a3e0852b5b5a0c2c40f65f5b"/>
 	</game>
+	<game name="Classic Road 2 for Windows (Japan)" id="141008">
+		<category>Games</category>
+		<serial>WCR-1</serial>
+		<version>1.0.0.1</version>
+		<description>Classic Road 2 for Windows (Japan)</description>
+		<rom name="Classic Road 2 for Windows (Japan).cue" size="261" crc="cd97cd8f" md5="a462faf7a424169ff687a480f6effaf2" sha1="008ff8e8eaf62135c79d12823ea67214ec85ee17"/>
+		<rom name="Classic Road 2 for Windows (Japan) (Track 1).bin" size="20462400" crc="8c34dafd" md5="dbee8e433a1b40c1f2be48c05e5b9a69" sha1="d98bcd733ca98d3a91318102c75b9936e13ba9ce"/>
+		<rom name="Classic Road 2 for Windows (Japan) (Track 2).bin" size="610445136" crc="20b9b4fa" md5="a17bf5881cf94a493ef8a277e49d493a" sha1="42680b7322181796d3dcfdfef2c8a93b290e21bf"/>
+	</game>
 	<game name="Classic Road 4 (Japan)" id="124391">
 		<category>Games</category>
 		<serial>VWR-2</serial>
@@ -110736,6 +110752,12 @@
 		<rom name="Diner Dash - Flo on the Go &amp; Diner Dash - Hometown Hero (USA).cue" size="127" crc="550a1272" md5="d8c25aaaf31936d1bdd4df993bd992aa" sha1="f28aa55513405631e91afcecdf7bf0d87f35c4c1"/>
 		<rom name="Diner Dash - Flo on the Go &amp; Diner Dash - Hometown Hero (USA).bin" size="739795728" crc="fa90db84" md5="42683c776df630459ede65010a62b6bf" sha1="ef72f5adcc0ed3c38aab222128e181d18fb33ce6"/>
 	</game>
+	<game name="Diner Dash - Flo on the Go (Germany)" id="141020">
+		<category>Demos</category>
+		<description>Diner Dash: Flo on the Go (Germany)</description>
+		<rom name="Diner Dash - Flo on the Go (Germany).cue" size="102" crc="f26c6ea6" md5="5823e9686d856946cb5e8d98ca61fcd0" sha1="8663a36ef94853ab2910a7d262296554fd3e910c"/>
+		<rom name="Diner Dash - Flo on the Go (Germany).bin" size="322689696" crc="cf3a1cb8" md5="62c8c732bd7dffcdf4866edb2c39054a" sha1="99baf8a18e3c6228b6d794067627666d8b297b5a"/>
+	</game>
 	<game name="Diner Dash - Flo on the Go (USA)" id="75862">
 		<category>Games</category>
 		<serial>P/N 61142-CD</serial>
@@ -144323,6 +144345,13 @@
 		<rom name="Fantaria (Korea) (Cheheompan).cue" size="95" crc="de07f228" md5="cbe3726cba2f8d592122a1ac99f7cc0f" sha1="24d014fd4713d29ef242b2c27c748db09965319f"/>
 		<rom name="Fantaria (Korea) (Cheheompan).bin" size="267991584" crc="025f6253" md5="536e4e0d562cd54f6d4dffbadc65b79b" sha1="3ac235a44872ea466dbb73584b19ef65875058c4"/>
 	</game>
+	<game name="Fantasma di Canterville, Il (Italy)" id="141027">
+		<category>Educational</category>
+		<description>Fantasma di Canterville, Il (Italy)</description>
+		<rom name="Fantasma di Canterville, Il (Italy).cue" size="254" crc="7926dd25" md5="3cecaec5e1de3faa9b538a9f6543687f" sha1="9999fd892d094b294192a28d1af3dda9f1955454"/>
+		<rom name="Fantasma di Canterville, Il (Italy) (Track 1).bin" size="88564560" crc="04c7c495" md5="f98a590e8c2fb94b4348f84ac73a57b9" sha1="469ceb5bad0cf641c38c6d5ed2e93af1c7efaf3f"/>
+		<rom name="Fantasma di Canterville, Il (Italy) (Track 2).bin" size="88155312" crc="45d2ae27" md5="4c68e94549eb749702988c9286bb9c30" sha1="718681d99dffa5868aef52e84754fd313bcbdda2"/>
+	</game>
 	<game name="Fantastic 4 (Europe)" id="105716">
 		<category>Games</category>
 		<serial>32891.101.UK</serial>
@@ -176042,6 +176071,12 @@
 		<rom name="Glassanoid (Italy).cue" size="84" crc="29a7d188" md5="0a9eee7149861cc26fb7bb6cf47165ab" sha1="ef9f8811c4d1a9e64d65e767a1d3f768e2fffa56"/>
 		<rom name="Glassanoid (Italy).bin" size="58487184" crc="14edc2a0" md5="70c4c7659bfdcd3353634daadea30954" sha1="90d6c1abbe127aa0b01de08c3c6d10c16fe277af"/>
 	</game>
+	<game name="Glider - Collect'n Kill (Germany)" id="141010">
+		<category>Games</category>
+		<description>Glider: Collect'n Kill (Germany)</description>
+		<rom name="Glider - Collect'n Kill (Germany).cue" size="99" crc="c844b064" md5="55bd5d3ca6691a96467e0eb069f6f09d" sha1="da1bbf8f623ac66ca459148058551305f1c88674"/>
+		<rom name="Glider - Collect'n Kill (Germany).bin" size="375407424" crc="bb3d41e0" md5="ffb82da51fdad38e389c12751c75b15e" sha1="e1bf1a6a6671985f4e4321817dd3b22dad798830"/>
+	</game>
 	<game name="Glider 4.0 (USA)" id="78849">
 		<category>Games</category>
 		<version>4.0</version>
@@ -205013,6 +205048,22 @@
 		<rom name="I.G.I-2 - Covert Strike (Europe) (En,Fr,De,Es,It) (Disc 2).cue" size="124" crc="7164c416" md5="7e18af59398439c0cec377473acb6020" sha1="f27cfb4f56b6f97dc6425fe533432e99a2c0a798"/>
 		<rom name="I.G.I-2 - Covert Strike (Europe) (En,Fr,De,Es,It) (Disc 2).bin" size="826619808" crc="ac10988b" md5="f852c755d3c01f9d06b0139a1c51a41e" sha1="594010e121d5e15db0aba424aff6c9fdcc8a248c"/>
 	</game>
+	<game name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 1)" id="141017">
+		<category>Games</category>
+		<serial>MIGICDEU00</serial>
+		<version>1.0</version>
+		<description>I.G.I-2: Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 1)</description>
+		<rom name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 1).cue" size="125" crc="25671e7f" md5="ce02362e7533dae9f7ab5c4f95133bf5" sha1="4249dc89256f9b6f24bc3844178a934457b96c11"/>
+		<rom name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 1).bin" size="788886672" crc="cfa344d5" md5="7c35c5022e158c06b1557ce55f069b09" sha1="4d3679d92c4086e77e43e21fd9ea2d032c36863e"/>
+	</game>
+	<game name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 2)" id="141018">
+		<category>Games</category>
+		<serial>MIGICDEU01</serial>
+		<version>1.0</version>
+		<description>I.G.I-2: Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 2)</description>
+		<rom name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 2).cue" size="125" crc="243a38ae" md5="5c29928e7f19c14cc1238233b09c21c2" sha1="35a8a4876f11f881d1526e47e3c1548d4c3ce918"/>
+		<rom name="I.G.I-2 - Covert Strike (Germany) (En,Fr,De,Es,It) (Disc 2).bin" size="598626336" crc="b75c308b" md5="c7a6f8d94be592d9128dcc044289bd85" sha1="68983649f941926e974bc61295829b4ad789947d"/>
+	</game>
 	<game name="I.G.I-2 - Covert Strike (Poland) (Disc 1)" id="88256">
 		<category>Games</category>
 		<version>1.1</version>
@@ -220774,16 +220825,17 @@
 		<rom name="Juiced (Australia) (Demo).cue" size="91" crc="30748df7" md5="0fcb12d284eaf0e78e7cfa6690d6c4c4" sha1="f850fa607b7bb7e7cbf01fdc7ebd024e27e95e44"/>
 		<rom name="Juiced (Australia) (Demo).bin" size="313399296" crc="433e2ec3" md5="e3b92c8c743c7eabaadd6aec500dc0b5" sha1="a210c1176026d1f921c153dd660e5d3c7982ea76"/>
 	</game>
-	<game name="Juiced (Europe) (En,Fr,De,Es,It)" id="128538">
+	<game name="Juiced (Europe) (En,Fr,De,Es,It)" id="118992">
+		<category>Games</category>
+		<version>0.01.300</version>
+		<description>Juiced (Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Juiced (Europe) (En,Fr,De,Es,It).iso" size="1896437760" crc="72a8c3ee" md5="c03225f4908cae0d405dfe107d87ca17" sha1="9a6e54980a9c713c7ac7dccd05589fe6dd37a759"/>
+	</game>
+	<game name="Juiced (Europe) (En,Fr,De,Es,It) (Rerelease)" id="128538">
 		<category>Games</category>
 		<serial>4005209063296</serial>
-		<description>Juiced (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Juiced (Europe) (En,Fr,De,Es,It).iso" size="1984024576" crc="a425afb7" md5="b35909d713d06e5d3c9e0c35b6a80610" sha1="c9a687b775c4b65f8f9ff9c87f1ff2f099e99085"/>
-	</game>
-	<game name="Juiced (Germany) (En,Fr,De,Es,It)" id="118992">
-		<category>Games</category>
-		<description>Juiced (Germany) (En,Fr,De,Es,It)</description>
-		<rom name="Juiced (Germany) (En,Fr,De,Es,It).iso" size="1896437760" crc="72a8c3ee" md5="c03225f4908cae0d405dfe107d87ca17" sha1="9a6e54980a9c713c7ac7dccd05589fe6dd37a759"/>
+		<description>Juiced (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
+		<rom name="Juiced (Europe) (En,Fr,De,Es,It) (Rerelease).iso" size="1984024576" crc="a425afb7" md5="b35909d713d06e5d3c9e0c35b6a80610" sha1="c9a687b775c4b65f8f9ff9c87f1ff2f099e99085"/>
 	</game>
 	<game name="Juiced (Poland) (Disc 1)" id="108403">
 		<category>Games</category>
@@ -233897,6 +233949,12 @@
 		<serial>31805-1.2</serial>
 		<description>L.A. Noire: The Complete Edition (USA, Canada) (Disc 2)</description>
 		<rom name="L.A. Noire - The Complete Edition (USA, Canada) (Disc 2).iso" size="5747900416" crc="fdd8a7a8" md5="24cb0062d1c8ef3aa8c22e1d91051bac" sha1="953d32317082f4f9ce5c9fabcf98bfd238006c00"/>
+	</game>
+	<game name="L.A. Rush (Europe) (En,Fr,Es,It)" id="141026">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>L.A. Rush (Europe) (En,Fr,Es,It)</description>
+		<rom name="L.A. Rush (Europe) (En,Fr,Es,It).iso" size="4404019200" crc="9e44f30d" md5="24dc078f638f80a5343b02d426bfbe2b" sha1="27097971bbd65ba18b3710b9a428731ab935e31f"/>
 	</game>
 	<game name="L.A. Rush (Russia)" id="116664">
 		<category>Games</category>
@@ -347961,6 +348019,13 @@
 		<rom name="Project Gotham Racing 2 (USA) (Press Kit 12.11.03).cue" size="116" crc="72169f49" md5="666298df17c6becc3718e9d35c7a4fd3" sha1="d140455fa4124b94bcd0b67c3d377a4a75dd5da8"/>
 		<rom name="Project Gotham Racing 2 (USA) (Press Kit 12.11.03).bin" size="59350368" crc="12983670" md5="d65be2f535ab3ea38929c75f7da40bc4" sha1="fc022dec7921d69cf1f80d7b30251fa6a2205a6a"/>
 	</game>
+	<game name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software)" id="141019">
+		<category>Games</category>
+		<version>1.0</version>
+		<description>Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software)</description>
+		<rom name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software).cue" size="125" crc="005f62cb" md5="48c70e142ab483a5eb1ff6eb495dd6b5" sha1="62bdb3e4a767086f9376d45d4546ed2a5dc35f7d"/>
+		<rom name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software).bin" size="788533872" crc="58e59ccf" md5="4e1b28f960d87385e83c588a02796dfa" sha1="e2ec29320e18c238490d24e3aedf7921d63233d9"/>
+	</game>
 	<game name="Project I.G.I. - Screenshots (Europe)" id="99054">
 		<category>Multimedia</category>
 		<description>Project I.G.I.: Screenshots (Europe)</description>
@@ -348443,6 +348508,30 @@
 		<description>ProTrain 15: The Inclined Plain: Bamberg - Hof (Germany)</description>
 		<rom name="ProTrain 15 - The Inclined Plain - Bamberg - Hof (Germany).cue" size="124" crc="a1ecf5a4" md5="415631f5e39eb0a6b890ebc49375a213" sha1="b1937f219974415ffb724692c4babffcfb958c09"/>
 		<rom name="ProTrain 15 - The Inclined Plain - Bamberg - Hof (Germany).bin" size="565082112" crc="5df8b84f" md5="f29cdfeef2ae83b63923a40bcb9d50e4" sha1="f6e099ced77bd72b7c9461e43d4b85057d87b32d"/>
+	</game>
+	<game name="ProTrain 16 - Black Forrest Romance (Germany)" id="141011">
+		<category>Add-Ons</category>
+		<description>ProTrain 16: Black Forrest Romance (Germany)</description>
+		<rom name="ProTrain 16 - Black Forrest Romance (Germany).cue" size="111" crc="7bef33cd" md5="a35af0721fc94bcdb7ee83bfef296397" sha1="823a7c9b9af67bdae4c3c40d5728b80a225c68f2"/>
+		<rom name="ProTrain 16 - Black Forrest Romance (Germany).bin" size="555356592" crc="d6ab277f" md5="8f7d3dd4f5a85de548a54d0f658f0d71" sha1="790f65905dcc10ca11566426fb2a9d8cfb8eb31e"/>
+	</game>
+	<game name="ProTrain 17 - Munich - Salzburg (Germany)" id="141012">
+		<category>Add-Ons</category>
+		<description>ProTrain 17: Munich - Salzburg (Germany)</description>
+		<rom name="ProTrain 17 - Munich - Salzburg (Germany).cue" size="107" crc="db2531cc" md5="0bb19d194a4607a7d0ecb113c8a1a55e" sha1="39788956650a2adbd8ba94314c45867e5bf63efd"/>
+		<rom name="ProTrain 17 - Munich - Salzburg (Germany).bin" size="782818512" crc="a024b1d2" md5="72757528cfe5b7a2e4846898a84522b6" sha1="6601f7545cd52fe500e78d66ab45e8243b954ecc"/>
+	</game>
+	<game name="ProTrain 18 - The Expansion Route Hamburg - Berlin (Germany)" id="141013">
+		<category>Add-Ons</category>
+		<description>ProTrain 18: The Expansion Route Hamburg - Berlin (Germany)</description>
+		<rom name="ProTrain 18 - The Expansion Route Hamburg - Berlin (Germany).cue" size="126" crc="3aa37fce" md5="ee9ffea493db1f6bffaeaf912aba51cc" sha1="9572833adabbf229fa5c80ae503392f0d46dd3bb"/>
+		<rom name="ProTrain 18 - The Expansion Route Hamburg - Berlin (Germany).bin" size="613001760" crc="dfa09ba0" md5="64aa27b7447ed583b0ae1006b1661b43" sha1="62123e2bc6273a6c7b091377230c390da38f9eb0"/>
+	</game>
+	<game name="ProTrain 19 - Berlin - Rostock (Germany)" id="141014">
+		<category>Add-Ons</category>
+		<description>ProTrain 19: Berlin - Rostock (Germany)</description>
+		<rom name="ProTrain 19 - Berlin - Rostock (Germany).cue" size="106" crc="f750f403" md5="448e19608b1ee0f72a4379c5980a035f" sha1="78fadffc56057d9b06f438bd85d17b91295c28e9"/>
+		<rom name="ProTrain 19 - Berlin - Rostock (Germany).bin" size="667415280" crc="22d59928" md5="1d3dbb929fd2ace304f6e7df0ae3d5ac" sha1="6d60013b5d4cfb58132bce3a6e2c800ce0663290"/>
 	</game>
 	<game name="ProTrain 2 (Germany)" id="138115">
 		<category>Add-Ons</category>
@@ -380875,6 +380964,12 @@
 		<description>SBK 08: Superbike World Championship (Europe) (En,Fr,De,Es,It) (Covermount)</description>
 		<rom name="SBK 08 - Superbike World Championship (Europe) (En,Fr,De,Es,It) (Covermount).iso" size="4316921856" crc="b2e828c4" md5="465fcefc7bae012d2495ff52cab4aa09" sha1="a659b7de3673ceb487e7e6ac3b1351d5a0f39995"/>
 	</game>
+	<game name="SBK 08 - Superbike World Championship (Germany) (En,Fr,De,Es,It)" id="141022">
+		<category>Games</category>
+		<serial>8033102491485</serial>
+		<description>SBK 08: Superbike World Championship (Germany) (En,Fr,De,Es,It)</description>
+		<rom name="SBK 08 - Superbike World Championship (Germany) (En,Fr,De,Es,It).iso" size="4316893184" crc="78e734f7" md5="c65a6af8887219dcdb3e4bd8b4a8c540" sha1="d614f3c8273ceafbf7b0c54d0fa9dc6748d70e2a"/>
+	</game>
 	<game name="SBK 09 - Superbike World Championship (France) (En,Fr,De,Es,It)" id="114323">
 		<category>Games</category>
 		<serial>JFG10-SSWC-OBL</serial>
@@ -381947,11 +382042,11 @@
 		<rom name="Scholastic's The Magic School Bus Lands on Mars - Activity Center (USA) (Alt).cue" size="143" crc="fe9e4a44" md5="d3ccf60894b37a1f1a86421ea22de1f4" sha1="d946be41c91a2ee1347622179de3c8bb1705a880"/>
 		<rom name="Scholastic's The Magic School Bus Lands on Mars - Activity Center (USA) (Alt).bin" size="460157040" crc="57d285fb" md5="aee49650585823030ce39359830d3a4a" sha1="4ca084871c74ca2655c55879a643f969c3f3f1f2"/>
 	</game>
-	<game name="School Days (Japan) (Renewal Package)" id="35996">
+	<game name="School Days (Japan) (Rerelease)" id="35996">
 		<category>Games</category>
 		<version>1.1.1.0</version>
-		<description>School Days (Japan) (Renewal Package)</description>
-		<rom name="School Days (Japan) (Renewal Package).iso" size="8536209408" crc="0754ce2b" md5="4492a7931028715b9a7f4463649d3d1d" sha1="03b973a44310d1bd22710043f2b5269c7ccbe875"/>
+		<description>School Days (Japan) (Rerelease)</description>
+		<rom name="School Days (Japan) (Rerelease).iso" size="8536209408" crc="0754ce2b" md5="4492a7931028715b9a7f4463649d3d1d" sha1="03b973a44310d1bd22710043f2b5269c7ccbe875"/>
 	</game>
 	<game name="School Rumble - Neru Ko wa Sodatsu. - DTA Daisuki Tenma Accessory (Japan)" id="33750">
 		<category>Bonus Discs</category>
@@ -387094,11 +387189,11 @@
 		<rom name="Seiyuu Kantoku Simulation - Standby Say You! (Japan) (Disc 2).cue" size="150" crc="f90ea4e4" md5="be406defb2b5acc71015652a9cdc9329" sha1="b272eb0bcc48e1f0ddb4ec76c76cb182da74fa8b"/>
 		<rom name="Seiyuu Kantoku Simulation - Standby Say You! (Japan) (Disc 2).bin" size="601505184" crc="5b051fe9" md5="36ecc8f8985f634c9f0188a366a4e03f" sha1="672958f00a0de51ffce893cdae16b8d25b88f4b4"/>
 	</game>
-	<game name="Sekai no Subete - Remind of You (Japan)" id="118475">
+	<game name="Sekai no Subete - Remind of You (Japan) (Rerelease)" id="118475">
 		<category>Games</category>
 		<version>1.0.0.0</version>
-		<description>Sekai no Subete: Remind of You (Japan)</description>
-		<rom name="Sekai no Subete - Remind of You (Japan).iso" size="4510220288" crc="ec7c2da9" md5="62a98c7013071dc187d7f028142deb63" sha1="74a8a774e98ff2ab9c84b8d78b298b30c8089499"/>
+		<description>Sekai no Subete: Remind of You (Japan) (Rerelease)</description>
+		<rom name="Sekai no Subete - Remind of You (Japan) (Rerelease).iso" size="4510220288" crc="ec7c2da9" md5="62a98c7013071dc187d7f028142deb63" sha1="74a8a774e98ff2ab9c84b8d78b298b30c8089499"/>
 	</game>
 	<game name="Sekai Saikyou Ginsei Igo (Japan)" id="86799">
 		<category>Games</category>
@@ -387850,6 +387945,12 @@
 		<rom name="Serious Sam - The First Encounter (France) (En,De,Es,It,Hr).cue" size="125" crc="f3d143ac" md5="31e5608f6e7ff2efa4e5825cc9cab9c4" sha1="3bd0d458a03cb796043322601a698c33599cb10f"/>
 		<rom name="Serious Sam - The First Encounter (France) (En,De,Es,It,Hr).bin" size="630486528" crc="6dae9d99" md5="7d6a124c8292bae8097172dd8d7e1496" sha1="306d2586c038789e3266e75ffaeb58a05a79f81a"/>
 	</game>
+	<game name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease)" id="141015">
+		<category>Games</category>
+		<description>Serious Sam: The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease)</description>
+		<rom name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease).cue" size="159" crc="1cf72e77" md5="65b540f55b0049d458a93561088f010e" sha1="c044d2fa2f26d4d533e75cc6467c5d4311241873"/>
+		<rom name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease).bin" size="620949168" crc="0fcae5c3" md5="e64a02d94c8fbc6a7eeab9f1c629e5af" sha1="9c5267742b0564b737c674e18fcf0808c52ff627"/>
+	</game>
 	<game name="Serious Sam - The First Encounter (Germany) (En,De,Es,It,Hr) (Rerelease)" id="7273">
 		<category>Games</category>
 		<version>1.00a</version>
@@ -387932,6 +388033,12 @@
 		<description>Serious Sam: The Second Encounter (Germany) (En,Fr,De,Es,It)</description>
 		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It).cue" size="127" crc="87be600a" md5="fcb942a262560180d360d0cf361d7a83" sha1="f83543e84c343d23e99fbaaf73ea757f6b387e27"/>
 		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It).bin" size="728875392" crc="ed36beb7" md5="6330d13d446c6e551230fdeb1b74ee10" sha1="f41bd49c4b8feada468a9c3b48615678eb566ae7"/>
+	</game>
+	<game name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease)" id="141016">
+		<category>Games</category>
+		<description>Serious Sam: The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease)</description>
+		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease).cue" size="163" crc="ea83f408" md5="132cef0df246ed3855346bc06bc822e1" sha1="163947a4634b5013ac64d73ff9e465c6497228a0"/>
+		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease).bin" size="739007808" crc="17fcc3a0" md5="21576aa89965beea35d3009929938817" sha1="d3546383d9d23035032d045f311c301cd6d24cf0"/>
 	</game>
 	<game name="Serious Sam - The Second Encounter (Japan)" id="70311">
 		<category>Games</category>
@@ -448243,87 +448350,6 @@
 		<rom name="To Be Continued to (Japan).cue" size="92" crc="855924f2" md5="83457990d839eb34198d351c218b8ccc" sha1="71f1e57aa821f73edc8fbfae61165eec3da882f2"/>
 		<rom name="To Be Continued to (Japan).bin" size="613114656" crc="5d5a0279" md5="76a4ac0d8ca64b09af9042fd4a33f541" sha1="074cadf14ef93bffc52a3166408913ed4afd28c4"/>
 	</game>
-	<game name="To Heart (Japan)" id="114961">
-		<category>Games</category>
-		<version>1.00</version>
-		<description>To Heart (Japan)</description>
-		<rom name="To Heart (Japan).cue" size="3867" crc="449ce0a7" md5="9428b6180dc00868398c20ff542ece2d" sha1="d51912b367231efc48636bfafedc92a46c154794"/>
-		<rom name="To Heart (Japan) (Track 01).bin" size="47228160" crc="aa094e16" md5="bebbafb924902b585d5521f561dd92a3" sha1="ebbbcd6f7380015d67a7296d2ce9aa5ca1f03b97"/>
-		<rom name="To Heart (Japan) (Track 02).bin" size="2147376" crc="d36910b5" md5="316a3b7b062605bd6aff91825e50ad40" sha1="aab81d1b8db72b83bdc0204a6fce8a6c4a104701"/>
-		<rom name="To Heart (Japan) (Track 03).bin" size="23891616" crc="1fd31a0e" md5="4dded71f352c98e76dc54287417dbba3" sha1="5c299ed3c663b2f98dbc4d64d1f202f44923e251"/>
-		<rom name="To Heart (Japan) (Track 04).bin" size="14081424" crc="55b2632e" md5="0f6f64fcf9accbf1543d9d0a6b852145" sha1="62ae92d1c62d72b9870263856b2a5b5964a2c6a6"/>
-		<rom name="To Heart (Japan) (Track 05).bin" size="13582800" crc="f4151578" md5="7bb162c9f09cbfcb0fd17760e625a9aa" sha1="d94541a23627a4bfa846bb9af8b325887652b1ca"/>
-		<rom name="To Heart (Japan) (Track 06).bin" size="23966880" crc="f8f6e3c2" md5="20a0213da822188383081f169c82fbc0" sha1="8ba45761871d8ed5d193cc9ee917a9683d642315"/>
-		<rom name="To Heart (Japan) (Track 07).bin" size="28221648" crc="18578df7" md5="4967460d034a7c61827ae4bee7ee3b7a" sha1="3033107736d21a6bc1efa82b4a985a4652c4d0c9"/>
-		<rom name="To Heart (Japan) (Track 08).bin" size="22976688" crc="a7185b3f" md5="339e6a922db3d51c80386364a7a1df21" sha1="3e2290b28d1ccfc20f25ac9703eb1e7e783c7f4e"/>
-		<rom name="To Heart (Japan) (Track 09).bin" size="29524656" crc="20fee437" md5="c211a47fe2203fd1a1e0d8474c563cb8" sha1="de2a23fbdfa3bef9537c1eddc58e680102c836fb"/>
-		<rom name="To Heart (Japan) (Track 10).bin" size="26810448" crc="9a876aeb" md5="03d6fc9bb79486ea214282aed387720d" sha1="ec117852c8bd3c8f933d999ceca17c370f5d113a"/>
-		<rom name="To Heart (Japan) (Track 11).bin" size="23423568" crc="ee5ba1b5" md5="1f9b2d5cf21adee0b1417d5e92991e95" sha1="ce8d7756017ff1fbb6556b6c5db7dd9a01153c50"/>
-		<rom name="To Heart (Japan) (Track 12).bin" size="18910080" crc="e3eb6bc7" md5="e07fb49d8f6f76895f0212f93b843671" sha1="2e93d8482fd9c7eebf787cf08b8456a98eae4fd3"/>
-		<rom name="To Heart (Japan) (Track 13).bin" size="21795984" crc="a32dbfdd" md5="bb4e968d9ecb6323c71407e3d9f032d8" sha1="6060e4750ff6879a642325b655dae391c8a12749"/>
-		<rom name="To Heart (Japan) (Track 14).bin" size="24512544" crc="5dc43d18" md5="879e13f30e075db3b877a813de01f843" sha1="54ed015e7c8206c3c0206357fbc764b982510523"/>
-		<rom name="To Heart (Japan) (Track 15).bin" size="27257328" crc="d73eac7c" md5="ddc7d0f775f7cb7a62142c1936a3a439" sha1="ec83fc1808b4e9200d5fd31f0c9508a395a800e1"/>
-		<rom name="To Heart (Japan) (Track 16).bin" size="25872000" crc="cb4b5942" md5="c9881dca0894a8b855f37588b0a31117" sha1="7ce6258dd3a22e6f6f08f3a9e3b421d29d084914"/>
-		<rom name="To Heart (Japan) (Track 17).bin" size="22440432" crc="9847e2eb" md5="752abfef4236831a1b7ad197f28951c7" sha1="e73cf5aca82154ff556dafdc2d6c0de5a821b5d0"/>
-		<rom name="To Heart (Japan) (Track 18).bin" size="13314672" crc="ea98506d" md5="db4e635d81233a8368750099ba8c7fbe" sha1="e319eed7899aa9cc40a4dd5c2b4d746f54a68428"/>
-		<rom name="To Heart (Japan) (Track 19).bin" size="8119104" crc="3a4c013e" md5="b90ae426523f1d63ce86c24878583743" sha1="09d867aa14e76708bfef9a27a8ee6887c926c44a"/>
-		<rom name="To Heart (Japan) (Track 20).bin" size="14485968" crc="4952b901" md5="f743e3318834408bc7183a08aaed9f0f" sha1="6cbbecd840ae0e72d319253820a7eaf6a1ac6eda"/>
-		<rom name="To Heart (Japan) (Track 21).bin" size="26048400" crc="1b85283c" md5="803db6845b5238a553e6d693724d8c36" sha1="98da5da6b425b38234648b47b765b43b041b412d"/>
-		<rom name="To Heart (Japan) (Track 22).bin" size="20161344" crc="28816167" md5="db45ad0c35644189dacf97d843c69625" sha1="dc14123bea3fdc49863529030d031603ed34430c"/>
-		<rom name="To Heart (Japan) (Track 23).bin" size="32071872" crc="4d76f435" md5="e0ef2cb2606222df173b87779f03f6c9" sha1="cedaa090ced4f9d79858439fcda3dbfa5b64f056"/>
-		<rom name="To Heart (Japan) (Track 24).bin" size="23809296" crc="37e8288d" md5="e9081a35234b4b667f9aceb989de3b29" sha1="de4f540b7e7de64a701de32d155ae47af5f1b133"/>
-		<rom name="To Heart (Japan) (Track 25).bin" size="13286448" crc="abb0af6e" md5="58cbfd9029f00eea1500c09ff04482bc" sha1="115875f5a9b60f7f0973ed770d76b1b0ed6e5c61"/>
-		<rom name="To Heart (Japan) (Track 26).bin" size="14591808" crc="afe61627" md5="6ec80cb087eb5dae4291b42d89aeb635" sha1="5acca247ef9ed9766927e26951bdb9222c4032d8"/>
-		<rom name="To Heart (Japan) (Track 27).bin" size="13524000" crc="2be77b76" md5="55b5e82cc9220025c9e40318a0259f12" sha1="679841cdc5ac6a78d61cd13ada1221e2bba96f53"/>
-		<rom name="To Heart (Japan) (Track 28).bin" size="16511040" crc="c8af2d05" md5="343889a0ba5cd150fb9c2968a12b8003" sha1="e821d90c6723dd59ad1f7151139bb62968d69d41"/>
-		<rom name="To Heart (Japan) (Track 29).bin" size="11068512" crc="61d3ad79" md5="0b20d18764bd0e6301e4a275e9162274" sha1="eadc8f13e7efe9e5848abb4cb314b96fff4148bc"/>
-		<rom name="To Heart (Japan) (Track 30).bin" size="16654512" crc="15e5710d" md5="4b62275f5885da976f8af70568bda235" sha1="96661b78e721af267774c5a711006a646e92a854"/>
-		<rom name="To Heart (Japan) (Track 31).bin" size="21424368" crc="f20c5922" md5="c657004c79579f24fe78823f421fac14" sha1="03c8a4273ac593162cc4d2858d7e3be58bb8c0e6"/>
-		<rom name="To Heart (Japan) (Track 32).bin" size="23204832" crc="0513f4a4" md5="f184640ec8a42eff6106a11b35e073f3" sha1="8416fb9b015b01708041c6b8804c8c7716196a54"/>
-		<rom name="To Heart (Japan) (Track 33).bin" size="16252320" crc="fc8353cd" md5="aef2c8edf3fee92b0f6fe553e29663d5" sha1="64f6e51b70af69f905674f98aa0fa4c7e2cd2d37"/>
-		<rom name="To Heart (Japan) (Track 34).bin" size="17035536" crc="25c2ab1e" md5="670e5ac0f6c105940428671d58b4d728" sha1="de46c7edfd6091ac70b61c99ca26283acde78065"/>
-		<rom name="To Heart (Japan) (Track 35).bin" size="32060112" crc="29975932" md5="62db7447e441a817b45fec4f473190e0" sha1="d85115a0ee0b52626b5c10dc23c5e0fbf9c30c90"/>
-	</game>
-	<game name="To Heart (Japan) (Rerelease)" id="139438">
-		<category>Games</category>
-		<description>To Heart (Japan) (Rerelease)</description>
-		<rom name="To Heart (Japan) (Rerelease).cue" size="3528" crc="d23ce097" md5="63bd939a9e949575aa33b36f253b6585" sha1="59aa5f9c5e9cd195e7d97765cc6cad3beb9307ea"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 01).bin" size="53204592" crc="83701974" md5="a1a29d13e6381c221b709bcc6cdca62a" sha1="6931e147aac08d5e1ce7b4f41b369691a5d752ea"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 02).bin" size="2500176" crc="50e5bac2" md5="08baaf6266ee5a9dcfc48b367d361507" sha1="df37cb8abc85caf6b0dff2382145910ee3c7ab5c"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 03).bin" size="23891616" crc="3538776b" md5="828d526f389dc2ff5cba259db1c61f8c" sha1="8714c8fa329f03f65e9e16b33a984866a3d2a773"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 04).bin" size="14081424" crc="4a5fae1a" md5="3c154f2f8529c9cfdd2d6388224e1b5a" sha1="902bb53f5a6f1acbe1a110af0784325a1563ea88"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 05).bin" size="13582800" crc="39a299d5" md5="863edbdde5e4b9ed7591e9201f7b2af7" sha1="4daae9852f3e6e5a324cb9d2ee8cc07406563d9b"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 06).bin" size="23966880" crc="2abd71c8" md5="135f2418eede5c5af2b7b69dac80130a" sha1="30028996ef1af54f01fcd0386755574ea2980ddb"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 07).bin" size="28221648" crc="be4d03e7" md5="421f0fb20e6d2799a500f052e3765378" sha1="55cd53669932d83b4d14d221375087cacd8e93ba"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 08).bin" size="22976688" crc="89518954" md5="77318038fbff1c75024545fdc84bbe80" sha1="a94ef1c3bfcb41c8d339cf14e644e3ad6ee0a8b1"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 09).bin" size="29524656" crc="8d4493e6" md5="1859682cb8dd0fdab162e61f61074b3b" sha1="006def19e547531075ecc907810626092149f469"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 10).bin" size="26810448" crc="a93a44a7" md5="069d586600ae2281298600c6c696cc77" sha1="84044131e551865b8fb3b966d94c134fa1e21737"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 11).bin" size="23423568" crc="0e61a079" md5="25d5bbb9b619b7cce93604cfd7979a91" sha1="1403ac3c5a1ac3b1b22c773b562a523507e4a20d"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 12).bin" size="18910080" crc="a2cba6a2" md5="52302b26720fa7816efda6b4ffe7ee54" sha1="5442f2e9159cef83064f33ebe6aa90c800b2d11c"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 13).bin" size="21795984" crc="6f14fb21" md5="6d96993da868fd724c22531bf4fbf2fa" sha1="29a0753a8f37b0eb020943c458fda08c2e4fb532"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 14).bin" size="24512544" crc="4e5d13ad" md5="8d255ca5f555f125464b6d3b0c213a66" sha1="1c6f52297b069da1bee761bd6b65fcad6ad37f7a"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 15).bin" size="27257328" crc="9e5f9002" md5="feaba01264005d14961f013f7b0563a4" sha1="9bdda1b897d6f5f4cfdb9b6e9c9fb742fb4ba6ed"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 16).bin" size="25872000" crc="f1648f7a" md5="b71b79cad48c1dcc78f018b844fc169e" sha1="fa3f804ee7f52f5d51f02157326d1a0bb2d1a6b2"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 17).bin" size="22440432" crc="43b38bd0" md5="4b3598caed7b08aefff9e1a1c331bc1c" sha1="7adefbe6b8dd557f72193b5fcf48e9c04416f406"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 18).bin" size="13314672" crc="c76b6509" md5="97587e477da880355d48dbd7cb55d9f4" sha1="8aa777be08d9cbabb1af4be2d1f18759f91d11f1"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 19).bin" size="8119104" crc="26f66519" md5="fd6bf7f2c014aee878d9523b8696537c" sha1="32c320061c072e1d55a22d7303c4e9e423f9ccd4"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 20).bin" size="14485968" crc="4b08fdad" md5="a569f5b5cf2c0f1918a213c1715c7478" sha1="3311f8f67f750797d297680ab39ca776559b77e5"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 21).bin" size="26048400" crc="f2ea94a3" md5="6b963031f5aa9916a876a6f7830ed141" sha1="3f2150bae7fc6d2ed3d8eb73983a56c969e4178f"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 22).bin" size="20161344" crc="f059f67c" md5="93a81b0ed9b26cc5c45031631c345a67" sha1="2f825668e6b84c90987b91ebe7bad797e702ea6f"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 23).bin" size="32071872" crc="4c579dbe" md5="dc78e10731741f9be9197c1f71fe4928" sha1="6c97075aa2524169d6d35694fbbeeed85e7a9b9d"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 24).bin" size="23809296" crc="94b427b2" md5="1e96ae1ecb1e2379eab5ba52a2b234c5" sha1="d4e6a4a6a38917f74580b86cbdcdcbadb7655e75"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 25).bin" size="13286448" crc="bda887b9" md5="ae871af9b157ad34f36ae7ed4ca65135" sha1="eb7be8aef1b97b44a281b408fa5152b251b96503"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 26).bin" size="14591808" crc="ae6de3f9" md5="cfd6dc7375f0b94a530ae5c6ffc388d5" sha1="df0ddc64ff883186b4ec3cb4109624a7b281707d"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 27).bin" size="13524000" crc="c9b606f6" md5="8f2337c2cca4365742011d1e74cad7dd" sha1="445f1ea733ded85e3094e1a01a32bdc824b8852f"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 28).bin" size="16511040" crc="7f5c7206" md5="1f07200b7fbfa70a712c2baba73a6be4" sha1="a7fd773ce1c1fa5efd2d629d72ededc605c46a2d"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 29).bin" size="11068512" crc="5a926f3f" md5="896459c985355ad404e65cfd53222dda" sha1="67ae43d727e5dc1b952034c8f100c211ad8b91c9"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 30).bin" size="16654512" crc="fe2f5694" md5="6e0de57e82b6421a800a80c1a8a3ba2c" sha1="26834be7507267a60b9822f467b316069ae67064"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 31).bin" size="21424368" crc="c518410f" md5="a3227bd5a42cb67b6c98f0d25618aa69" sha1="7df8830e90a645bb027cbe4966cb1e1b9d150c79"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 32).bin" size="23204832" crc="d06e460e" md5="8552e96fb18816e969debcc212d934bf" sha1="bb9e9643825060a4ca273a45a91045a60d64a3e7"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 33).bin" size="16252320" crc="2db84b5f" md5="dacd676a33a3b67dbda8373d7fdacf5c" sha1="d41b216f5d6cbe408a8a1942458c0ff73cb11fd3"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 34).bin" size="17035536" crc="3946f25f" md5="df807f69dcbcc5577d7f69732569d6d7" sha1="fa503133d5f7acdd0836dcaf0afdf9e9016085a4"/>
-		<rom name="To Heart (Japan) (Rerelease) (Track 35).bin" size="31709664" crc="a304af2b" md5="80da9dab2c11be2ae82d9643a9ac3443" sha1="6198b0b466189500fca5c8c3db783d5c8bd23411"/>
-	</game>
 	<game name="To Serve and Command (USA)" id="129762">
 		<category>Games</category>
 		<serial>P/N: 10311</serial>
@@ -448785,6 +448811,88 @@
 		<rom name="Togainu no Chi (Japan).cue" size="88" crc="ed81cc1b" md5="6fb884ad641e1ac8fa2583778b39436e" sha1="5a579f3404efd25334750d1e2e68a17bf119c91f"/>
 		<rom name="Togainu no Chi (Japan).bin" size="678051024" crc="3032f6d4" md5="83754ba7ffe0b84b4227880f7a9e416f" sha1="732f5d42da850ed8b00b8f277898ada7d65113e7"/>
 	</game>
+	<game name="ToHeart (Japan)" id="114961">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>ToHeart (Japan)</description>
+		<rom name="ToHeart (Japan).cue" size="3832" crc="2e2ac604" md5="2ac7fa661449b1cae7770de78922cd36" sha1="5719e4541c43d1e79141a2703beb3fc6c1a7bf06"/>
+		<rom name="ToHeart (Japan) (Track 01).bin" size="47228160" crc="aa094e16" md5="bebbafb924902b585d5521f561dd92a3" sha1="ebbbcd6f7380015d67a7296d2ce9aa5ca1f03b97"/>
+		<rom name="ToHeart (Japan) (Track 02).bin" size="2147376" crc="d36910b5" md5="316a3b7b062605bd6aff91825e50ad40" sha1="aab81d1b8db72b83bdc0204a6fce8a6c4a104701"/>
+		<rom name="ToHeart (Japan) (Track 03).bin" size="23891616" crc="1fd31a0e" md5="4dded71f352c98e76dc54287417dbba3" sha1="5c299ed3c663b2f98dbc4d64d1f202f44923e251"/>
+		<rom name="ToHeart (Japan) (Track 04).bin" size="14081424" crc="55b2632e" md5="0f6f64fcf9accbf1543d9d0a6b852145" sha1="62ae92d1c62d72b9870263856b2a5b5964a2c6a6"/>
+		<rom name="ToHeart (Japan) (Track 05).bin" size="13582800" crc="f4151578" md5="7bb162c9f09cbfcb0fd17760e625a9aa" sha1="d94541a23627a4bfa846bb9af8b325887652b1ca"/>
+		<rom name="ToHeart (Japan) (Track 06).bin" size="23966880" crc="f8f6e3c2" md5="20a0213da822188383081f169c82fbc0" sha1="8ba45761871d8ed5d193cc9ee917a9683d642315"/>
+		<rom name="ToHeart (Japan) (Track 07).bin" size="28221648" crc="18578df7" md5="4967460d034a7c61827ae4bee7ee3b7a" sha1="3033107736d21a6bc1efa82b4a985a4652c4d0c9"/>
+		<rom name="ToHeart (Japan) (Track 08).bin" size="22976688" crc="a7185b3f" md5="339e6a922db3d51c80386364a7a1df21" sha1="3e2290b28d1ccfc20f25ac9703eb1e7e783c7f4e"/>
+		<rom name="ToHeart (Japan) (Track 09).bin" size="29524656" crc="20fee437" md5="c211a47fe2203fd1a1e0d8474c563cb8" sha1="de2a23fbdfa3bef9537c1eddc58e680102c836fb"/>
+		<rom name="ToHeart (Japan) (Track 10).bin" size="26810448" crc="9a876aeb" md5="03d6fc9bb79486ea214282aed387720d" sha1="ec117852c8bd3c8f933d999ceca17c370f5d113a"/>
+		<rom name="ToHeart (Japan) (Track 11).bin" size="23423568" crc="ee5ba1b5" md5="1f9b2d5cf21adee0b1417d5e92991e95" sha1="ce8d7756017ff1fbb6556b6c5db7dd9a01153c50"/>
+		<rom name="ToHeart (Japan) (Track 12).bin" size="18910080" crc="e3eb6bc7" md5="e07fb49d8f6f76895f0212f93b843671" sha1="2e93d8482fd9c7eebf787cf08b8456a98eae4fd3"/>
+		<rom name="ToHeart (Japan) (Track 13).bin" size="21795984" crc="a32dbfdd" md5="bb4e968d9ecb6323c71407e3d9f032d8" sha1="6060e4750ff6879a642325b655dae391c8a12749"/>
+		<rom name="ToHeart (Japan) (Track 14).bin" size="24512544" crc="5dc43d18" md5="879e13f30e075db3b877a813de01f843" sha1="54ed015e7c8206c3c0206357fbc764b982510523"/>
+		<rom name="ToHeart (Japan) (Track 15).bin" size="27257328" crc="d73eac7c" md5="ddc7d0f775f7cb7a62142c1936a3a439" sha1="ec83fc1808b4e9200d5fd31f0c9508a395a800e1"/>
+		<rom name="ToHeart (Japan) (Track 16).bin" size="25872000" crc="cb4b5942" md5="c9881dca0894a8b855f37588b0a31117" sha1="7ce6258dd3a22e6f6f08f3a9e3b421d29d084914"/>
+		<rom name="ToHeart (Japan) (Track 17).bin" size="22440432" crc="9847e2eb" md5="752abfef4236831a1b7ad197f28951c7" sha1="e73cf5aca82154ff556dafdc2d6c0de5a821b5d0"/>
+		<rom name="ToHeart (Japan) (Track 18).bin" size="13314672" crc="ea98506d" md5="db4e635d81233a8368750099ba8c7fbe" sha1="e319eed7899aa9cc40a4dd5c2b4d746f54a68428"/>
+		<rom name="ToHeart (Japan) (Track 19).bin" size="8119104" crc="3a4c013e" md5="b90ae426523f1d63ce86c24878583743" sha1="09d867aa14e76708bfef9a27a8ee6887c926c44a"/>
+		<rom name="ToHeart (Japan) (Track 20).bin" size="14485968" crc="4952b901" md5="f743e3318834408bc7183a08aaed9f0f" sha1="6cbbecd840ae0e72d319253820a7eaf6a1ac6eda"/>
+		<rom name="ToHeart (Japan) (Track 21).bin" size="26048400" crc="1b85283c" md5="803db6845b5238a553e6d693724d8c36" sha1="98da5da6b425b38234648b47b765b43b041b412d"/>
+		<rom name="ToHeart (Japan) (Track 22).bin" size="20161344" crc="28816167" md5="db45ad0c35644189dacf97d843c69625" sha1="dc14123bea3fdc49863529030d031603ed34430c"/>
+		<rom name="ToHeart (Japan) (Track 23).bin" size="32071872" crc="4d76f435" md5="e0ef2cb2606222df173b87779f03f6c9" sha1="cedaa090ced4f9d79858439fcda3dbfa5b64f056"/>
+		<rom name="ToHeart (Japan) (Track 24).bin" size="23809296" crc="37e8288d" md5="e9081a35234b4b667f9aceb989de3b29" sha1="de4f540b7e7de64a701de32d155ae47af5f1b133"/>
+		<rom name="ToHeart (Japan) (Track 25).bin" size="13286448" crc="abb0af6e" md5="58cbfd9029f00eea1500c09ff04482bc" sha1="115875f5a9b60f7f0973ed770d76b1b0ed6e5c61"/>
+		<rom name="ToHeart (Japan) (Track 26).bin" size="14591808" crc="afe61627" md5="6ec80cb087eb5dae4291b42d89aeb635" sha1="5acca247ef9ed9766927e26951bdb9222c4032d8"/>
+		<rom name="ToHeart (Japan) (Track 27).bin" size="13524000" crc="2be77b76" md5="55b5e82cc9220025c9e40318a0259f12" sha1="679841cdc5ac6a78d61cd13ada1221e2bba96f53"/>
+		<rom name="ToHeart (Japan) (Track 28).bin" size="16511040" crc="c8af2d05" md5="343889a0ba5cd150fb9c2968a12b8003" sha1="e821d90c6723dd59ad1f7151139bb62968d69d41"/>
+		<rom name="ToHeart (Japan) (Track 29).bin" size="11068512" crc="61d3ad79" md5="0b20d18764bd0e6301e4a275e9162274" sha1="eadc8f13e7efe9e5848abb4cb314b96fff4148bc"/>
+		<rom name="ToHeart (Japan) (Track 30).bin" size="16654512" crc="15e5710d" md5="4b62275f5885da976f8af70568bda235" sha1="96661b78e721af267774c5a711006a646e92a854"/>
+		<rom name="ToHeart (Japan) (Track 31).bin" size="21424368" crc="f20c5922" md5="c657004c79579f24fe78823f421fac14" sha1="03c8a4273ac593162cc4d2858d7e3be58bb8c0e6"/>
+		<rom name="ToHeart (Japan) (Track 32).bin" size="23204832" crc="0513f4a4" md5="f184640ec8a42eff6106a11b35e073f3" sha1="8416fb9b015b01708041c6b8804c8c7716196a54"/>
+		<rom name="ToHeart (Japan) (Track 33).bin" size="16252320" crc="fc8353cd" md5="aef2c8edf3fee92b0f6fe553e29663d5" sha1="64f6e51b70af69f905674f98aa0fa4c7e2cd2d37"/>
+		<rom name="ToHeart (Japan) (Track 34).bin" size="17035536" crc="25c2ab1e" md5="670e5ac0f6c105940428671d58b4d728" sha1="de46c7edfd6091ac70b61c99ca26283acde78065"/>
+		<rom name="ToHeart (Japan) (Track 35).bin" size="32060112" crc="29975932" md5="62db7447e441a817b45fec4f473190e0" sha1="d85115a0ee0b52626b5c10dc23c5e0fbf9c30c90"/>
+	</game>
+	<game name="ToHeart (Japan) (Rerelease)" id="139438">
+		<category>Games</category>
+		<version>2.00</version>
+		<description>ToHeart (Japan) (Rerelease)</description>
+		<rom name="ToHeart (Japan) (Rerelease).cue" size="3493" crc="907c6f4f" md5="82d866417d9fc1d248712cead0c2e594" sha1="1222b3919e02d81150003a2f9d2a4a02cbcf9b66"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 01).bin" size="53204592" crc="83701974" md5="a1a29d13e6381c221b709bcc6cdca62a" sha1="6931e147aac08d5e1ce7b4f41b369691a5d752ea"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 02).bin" size="2500176" crc="50e5bac2" md5="08baaf6266ee5a9dcfc48b367d361507" sha1="df37cb8abc85caf6b0dff2382145910ee3c7ab5c"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 03).bin" size="23891616" crc="3538776b" md5="828d526f389dc2ff5cba259db1c61f8c" sha1="8714c8fa329f03f65e9e16b33a984866a3d2a773"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 04).bin" size="14081424" crc="4a5fae1a" md5="3c154f2f8529c9cfdd2d6388224e1b5a" sha1="902bb53f5a6f1acbe1a110af0784325a1563ea88"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 05).bin" size="13582800" crc="39a299d5" md5="863edbdde5e4b9ed7591e9201f7b2af7" sha1="4daae9852f3e6e5a324cb9d2ee8cc07406563d9b"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 06).bin" size="23966880" crc="2abd71c8" md5="135f2418eede5c5af2b7b69dac80130a" sha1="30028996ef1af54f01fcd0386755574ea2980ddb"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 07).bin" size="28221648" crc="be4d03e7" md5="421f0fb20e6d2799a500f052e3765378" sha1="55cd53669932d83b4d14d221375087cacd8e93ba"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 08).bin" size="22976688" crc="89518954" md5="77318038fbff1c75024545fdc84bbe80" sha1="a94ef1c3bfcb41c8d339cf14e644e3ad6ee0a8b1"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 09).bin" size="29524656" crc="8d4493e6" md5="1859682cb8dd0fdab162e61f61074b3b" sha1="006def19e547531075ecc907810626092149f469"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 10).bin" size="26810448" crc="a93a44a7" md5="069d586600ae2281298600c6c696cc77" sha1="84044131e551865b8fb3b966d94c134fa1e21737"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 11).bin" size="23423568" crc="0e61a079" md5="25d5bbb9b619b7cce93604cfd7979a91" sha1="1403ac3c5a1ac3b1b22c773b562a523507e4a20d"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 12).bin" size="18910080" crc="a2cba6a2" md5="52302b26720fa7816efda6b4ffe7ee54" sha1="5442f2e9159cef83064f33ebe6aa90c800b2d11c"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 13).bin" size="21795984" crc="6f14fb21" md5="6d96993da868fd724c22531bf4fbf2fa" sha1="29a0753a8f37b0eb020943c458fda08c2e4fb532"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 14).bin" size="24512544" crc="4e5d13ad" md5="8d255ca5f555f125464b6d3b0c213a66" sha1="1c6f52297b069da1bee761bd6b65fcad6ad37f7a"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 15).bin" size="27257328" crc="9e5f9002" md5="feaba01264005d14961f013f7b0563a4" sha1="9bdda1b897d6f5f4cfdb9b6e9c9fb742fb4ba6ed"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 16).bin" size="25872000" crc="f1648f7a" md5="b71b79cad48c1dcc78f018b844fc169e" sha1="fa3f804ee7f52f5d51f02157326d1a0bb2d1a6b2"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 17).bin" size="22440432" crc="43b38bd0" md5="4b3598caed7b08aefff9e1a1c331bc1c" sha1="7adefbe6b8dd557f72193b5fcf48e9c04416f406"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 18).bin" size="13314672" crc="c76b6509" md5="97587e477da880355d48dbd7cb55d9f4" sha1="8aa777be08d9cbabb1af4be2d1f18759f91d11f1"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 19).bin" size="8119104" crc="26f66519" md5="fd6bf7f2c014aee878d9523b8696537c" sha1="32c320061c072e1d55a22d7303c4e9e423f9ccd4"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 20).bin" size="14485968" crc="4b08fdad" md5="a569f5b5cf2c0f1918a213c1715c7478" sha1="3311f8f67f750797d297680ab39ca776559b77e5"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 21).bin" size="26048400" crc="f2ea94a3" md5="6b963031f5aa9916a876a6f7830ed141" sha1="3f2150bae7fc6d2ed3d8eb73983a56c969e4178f"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 22).bin" size="20161344" crc="f059f67c" md5="93a81b0ed9b26cc5c45031631c345a67" sha1="2f825668e6b84c90987b91ebe7bad797e702ea6f"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 23).bin" size="32071872" crc="4c579dbe" md5="dc78e10731741f9be9197c1f71fe4928" sha1="6c97075aa2524169d6d35694fbbeeed85e7a9b9d"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 24).bin" size="23809296" crc="94b427b2" md5="1e96ae1ecb1e2379eab5ba52a2b234c5" sha1="d4e6a4a6a38917f74580b86cbdcdcbadb7655e75"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 25).bin" size="13286448" crc="bda887b9" md5="ae871af9b157ad34f36ae7ed4ca65135" sha1="eb7be8aef1b97b44a281b408fa5152b251b96503"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 26).bin" size="14591808" crc="ae6de3f9" md5="cfd6dc7375f0b94a530ae5c6ffc388d5" sha1="df0ddc64ff883186b4ec3cb4109624a7b281707d"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 27).bin" size="13524000" crc="c9b606f6" md5="8f2337c2cca4365742011d1e74cad7dd" sha1="445f1ea733ded85e3094e1a01a32bdc824b8852f"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 28).bin" size="16511040" crc="7f5c7206" md5="1f07200b7fbfa70a712c2baba73a6be4" sha1="a7fd773ce1c1fa5efd2d629d72ededc605c46a2d"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 29).bin" size="11068512" crc="5a926f3f" md5="896459c985355ad404e65cfd53222dda" sha1="67ae43d727e5dc1b952034c8f100c211ad8b91c9"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 30).bin" size="16654512" crc="fe2f5694" md5="6e0de57e82b6421a800a80c1a8a3ba2c" sha1="26834be7507267a60b9822f467b316069ae67064"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 31).bin" size="21424368" crc="c518410f" md5="a3227bd5a42cb67b6c98f0d25618aa69" sha1="7df8830e90a645bb027cbe4966cb1e1b9d150c79"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 32).bin" size="23204832" crc="d06e460e" md5="8552e96fb18816e969debcc212d934bf" sha1="bb9e9643825060a4ca273a45a91045a60d64a3e7"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 33).bin" size="16252320" crc="2db84b5f" md5="dacd676a33a3b67dbda8373d7fdacf5c" sha1="d41b216f5d6cbe408a8a1942458c0ff73cb11fd3"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 34).bin" size="17035536" crc="3946f25f" md5="df807f69dcbcc5577d7f69732569d6d7" sha1="fa503133d5f7acdd0836dcaf0afdf9e9016085a4"/>
+		<rom name="ToHeart (Japan) (Rerelease) (Track 35).bin" size="31709664" crc="a304af2b" md5="80da9dab2c11be2ae82d9643a9ac3443" sha1="6198b0b466189500fca5c8c3db783d5c8bd23411"/>
+	</game>
 	<game name="ToHeart 2 - X Rated (Japan)" id="114962">
 		<category>Games</category>
 		<version>1.00</version>
@@ -448984,7 +449092,7 @@
 	<game name="Tokimeki Memorial - Forever with You (Japan)" id="16585">
 		<category>Games</category>
 		<description>Tokimeki Memorial: Forever with You (Japan)</description>
-		<rom name="Tokimeki Memorial - Forever with You (Japan).cue" size="110" crc="5a26267c" md5="d4c366605c0938fb8ac3aaebca641422" sha1="3be7fd24f18df051dd1e8ff6c3c1fc9158efb79a"/>
+		<rom name="Tokimeki Memorial - Forever with You (Japan).cue" size="133" crc="065f2255" md5="0bf589bfed4b37a289e867c6de47fbeb" sha1="b2b714ad0bb7ec0211697da2806d90f9f1cd5f36"/>
 		<rom name="Tokimeki Memorial - Forever with You (Japan).bin" size="779281104" crc="694bc4c5" md5="df55723aa697f47c2571a6387d9659bd" sha1="78551880cc4c4cc0eca34e452678f263dce7b6cc"/>
 	</game>
 	<game name="Tokio Matenrow (Japan)" id="119118">
@@ -465929,6 +466037,12 @@
 		<description>Turtix / Hyperspace Invader (Poland)</description>
 		<rom name="Turtix &amp; Hyperspace Invader (Poland).cue" size="102" crc="d039eb34" md5="a514f0a5d5395628a54dc1ecbf56b425" sha1="52096bad77f04f9860dc3ae87b949dd1bd647e87"/>
 		<rom name="Turtix &amp; Hyperspace Invader (Poland).bin" size="817442304" crc="fdc2f8a5" md5="9171e9abe69de13df46ed4fdae3a58ca" sha1="a863cf632e85bb6440bc79cbd2cb0bf40412738f"/>
+	</game>
+	<game name="Turtix Vol.1 &amp; 2 (Germany)" id="141021">
+		<category>Games</category>
+		<description>Turtix Vol.1 &amp; 2 (Germany)</description>
+		<rom name="Turtix Vol.1 &amp; 2 (Germany).cue" size="92" crc="b8c22f72" md5="f500598544acee3db2eb994d37eac843" sha1="555169b4299c6fa5f4c18d83ad68ec6de7526181"/>
+		<rom name="Turtix Vol.1 &amp; 2 (Germany).bin" size="84152208" crc="915fcad3" md5="9de00eb55ba95b31e063fb4af82a6a74" sha1="86bfae5371f578eaae12399bc9c32ae3bd5df5ae"/>
 	</game>
 	<game name="Tuttles, The - Madcap Misadventures (USA)" id="131131">
 		<category>Games</category>
@@ -489887,6 +490001,33 @@
 		<rom name="Winning Post 3 Power-Up Kit (Japan) (Track 19).bin" size="4654608" crc="480c28f6" md5="7fbf986eb1c10eccac1d0838fc7359c6" sha1="d2d5651d5857981386580003c11cad1e409b2e5b"/>
 		<rom name="Winning Post 3 Power-Up Kit (Japan) (Track 20).bin" size="3149328" crc="ccc8b7a4" md5="c85b0a6b8866d5db7cb0570235027d9c" sha1="7e93e8996e7722a1550373c4a9eb871e24faf66b"/>
 	</game>
+	<game name="Winning Post 3 with Power-Up Kit (Japan)" id="141023">
+		<category>Games</category>
+		<serial>DWOKD-00020</serial>
+		<version>1.0.0.1</version>
+		<description>Winning Post 3 with Power-Up Kit (Japan)</description>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan).cue" size="2982" crc="2b4377ba" md5="4bfc5a7ca52c36891c3488b6b52a1459" sha1="39a45d817ecb4e36fc093ef4b3bd44dc5f8d3f18"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 01).bin" size="185739792" crc="52123888" md5="ebd4efb0792ce3fd280bfa51acefc8c7" sha1="9fe1fb4b6a92b7a0624457d79726e291da8418e6"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 02).bin" size="34781376" crc="e5f4ace3" md5="dc35334de567c6ba0b9399e7067ec889" sha1="bcc0383f0cb5c4111392c7a3a57a08ed80cdc837"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 03).bin" size="32558736" crc="5a63e98a" md5="5deff88bb04c18afc8f8af8f8822e4cd" sha1="ee71e0637251d74138601305b572f4eb8de9d09e"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 04).bin" size="30369024" crc="0e9db97e" md5="f6d2df253e170e6c0d23beef8124ebc1" sha1="85f5b35372e73af92c4797182eebca76d4bdd9b6"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 05).bin" size="25787328" crc="a72f50cc" md5="5e6d6892dc322307bb387516ecee29fa" sha1="646f0e8275500e0e634d51d40e95e3725e9cfe8a"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 06).bin" size="30982896" crc="d373e8fb" md5="c1c1d3fde81d80825ad3b9090fc6a85c" sha1="2b6e38048ddad48a73dc35bb23ce5d9a79742c5d"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 07).bin" size="24500784" crc="229696ed" md5="731c0967ba19c22d1552cd948c2e7c5a" sha1="8167e8f78afa1b7cabdbcd2b06eef0092c4e9c6b"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 08).bin" size="28191072" crc="c276296b" md5="6aa2933978e95bcb43ca1bd2cf6cba18" sha1="058bd53138264a7f2bf4301a00244d2f95f321e7"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 09).bin" size="37479120" crc="47aafdc8" md5="49433d7ea7a99cd85557a205fe9a5515" sha1="89e6933c7f85927264b1e6c08a3839aca71ac9db"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 10).bin" size="28550928" crc="27589f91" md5="69fbdc4ad864cefc56abefee8c2f8ad3" sha1="42127c2d6d0b5c6055d259f50e7eb30a6186dad9"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 11).bin" size="5527200" crc="e82c193f" md5="f58dfb96ad1193ab39e6fef75e5c2c76" sha1="efb7f531c8f81a407ef842884e250c4f4af71084"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 12).bin" size="5270832" crc="480c3b87" md5="f7ab4c1a77f15211f8154abe89b257bc" sha1="bc851cf27f4ac04a79eb21e1dc8d74a07873b6ce"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 13).bin" size="3803184" crc="28ed1643" md5="7192def9b602de286fe3fcb0895ac0e6" sha1="cb68dab0b98a861e38b0afdc1b9ecf92b180612e"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 14).bin" size="3887856" crc="1ee33ecf" md5="3a3204704c26773d0327645d3ed6939a" sha1="0045a2f7e5f5623020f29ca4799cb8f822dddc8e"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 15).bin" size="4278288" crc="536d64f8" md5="37fc5e3cf0cfa079e7db78a68b3212d5" sha1="5483471e7516a8e0555a28e47fffd65afac8ae7f"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 16).bin" size="2808288" crc="4ab949f8" md5="7d17fb95206b78642f9121714734ae20" sha1="595ac611718c3f36f09d5bb79dd3c71c017359d9"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 17).bin" size="4398240" crc="1861d9ab" md5="f848b8ad70415462bdb70be848c9359c" sha1="54ba658c5fe65f1daddce9303f013b652d5c8efd"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 18).bin" size="3163440" crc="fbd2c35e" md5="1f013c58ab7e4d6071c33c074e4f3814" sha1="fa3399e31ae060c3cc734cd7b72429cab3abd82c"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 19).bin" size="4654608" crc="aa0cf786" md5="fc30c4a0d9cf0b303fa93e38832f96a5" sha1="ab8530af360cbc322ee74aa822fd24d77956128e"/>
+		<rom name="Winning Post 3 with Power-Up Kit (Japan) (Track 20).bin" size="3149328" crc="f205a406" md5="84da2f19f27cdbe35333ae5d50d8cd8f" sha1="d7440f886f8ed72dd93664b3912e861d2a1457c3"/>
+	</game>
 	<game name="Winning Post 4 (Japan)" id="110363">
 		<category>Games</category>
 		<serial>KN12-05101</serial>
@@ -493886,21 +494027,21 @@
 		<rom name="World Racing (Europe) (Fr,De) (Disc 2) (Data-Disc).cue" size="116" crc="36d82003" md5="3f9503dc7478c6f5c3d05110d6578557" sha1="67fbd361cf015bdc410968c72f42c94edcacc0f2"/>
 		<rom name="World Racing (Europe) (Fr,De) (Disc 2) (Data-Disc).bin" size="751837968" crc="9e890d7e" md5="67f6080e99003fc70e7061357f1be1b6" sha1="763002e24e26cffb6c893b4743876445bd8dcff2"/>
 	</game>
-	<game name="World Racing (Germany) (Disc 1) (Install-Play-Disc)" id="140976">
+	<game name="World Racing (Germany) (Disc 1) (Install-Play-Disc) (Rerelease)" id="140976">
 		<category>Games</category>
 		<serial>5004065, RM-MBWRDV-D/F/DF</serial>
 		<version>1.7.6.DEF</version>
-		<description>World Racing (Germany) (Disc 1) (Install/Play-Disc)</description>
-		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc).cue" size="117" crc="c0d6506b" md5="f99f42cbce6fe7fdb486e5c0bec8331d" sha1="5e8bf15e6aa89c2d8d581a30d5c759cc86827a3d"/>
-		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc).bin" size="558651744" crc="653e57d2" md5="ba8c291d50f619a60882ff5c093c9be6" sha1="c981f61c68a1549309fac2f106e5b458881047bf"/>
+		<description>World Racing (Germany) (Disc 1) (Install/Play-Disc) (Rerelease)</description>
+		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc) (Rerelease).cue" size="129" crc="282340d6" md5="a60e76b25afdbf1abb6ce32005ea786e" sha1="033f8bc407226d6884c14aaa8aa57fabe0e3dbbc"/>
+		<rom name="World Racing (Germany) (Disc 1) (Install-Play-Disc) (Rerelease).bin" size="558651744" crc="653e57d2" md5="ba8c291d50f619a60882ff5c093c9be6" sha1="c981f61c68a1549309fac2f106e5b458881047bf"/>
 	</game>
-	<game name="World Racing (Germany) (Disc 2) (Data-Disc)" id="140977">
+	<game name="World Racing (Germany) (Disc 2) (Data-Disc) (Rerelease)" id="140977">
 		<category>Games</category>
 		<serial>5004065, RM-MBWRDV-D/F/DF</serial>
 		<version>1.7.6.DEF</version>
-		<description>World Racing (Germany) (Disc 2) (Data-Disc)</description>
-		<rom name="World Racing (Germany) (Disc 2) (Data-Disc).cue" size="109" crc="618f1bd2" md5="841ad8ff39371d5708b1eb3c77090c80" sha1="31c3a63ecf87d2497f00986ee0e664507609a052"/>
-		<rom name="World Racing (Germany) (Disc 2) (Data-Disc).bin" size="751826208" crc="33d4c79a" md5="0a097d9adae4fd02552bf5f4a8ca9624" sha1="69439cd219e6acbb6d3bce1aa2bec5598f1d9b9c"/>
+		<description>World Racing (Germany) (Disc 2) (Data-Disc) (Rerelease)</description>
+		<rom name="World Racing (Germany) (Disc 2) (Data-Disc) (Rerelease).cue" size="121" crc="82d38625" md5="b73ec61876a953704fcde724ffc6240b" sha1="2c11aade2841a178a64496c3476b692f755a0882"/>
+		<rom name="World Racing (Germany) (Disc 2) (Data-Disc) (Rerelease).bin" size="751826208" crc="33d4c79a" md5="0a097d9adae4fd02552bf5f4a8ca9624" sha1="69439cd219e6acbb6d3bce1aa2bec5598f1d9b9c"/>
 	</game>
 	<game name="World Racing (Russia) (Disc 1)" id="106036">
 		<category>Games</category>

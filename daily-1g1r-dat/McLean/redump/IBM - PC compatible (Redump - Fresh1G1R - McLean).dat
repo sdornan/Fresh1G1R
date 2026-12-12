@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,801) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-11 15-33-14) (Retool)</description>
-		<version>2026-12-11 15-33-14</version>
-		<date>2026-12-11 18-10-02</date>
+		<description>IBM - PC compatible (13,805) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-12 16-43-14) (Retool)</description>
+		<version>2026-12-12 16-43-14</version>
+		<date>2026-12-12 16-58-10</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -50387,11 +50387,11 @@
 		<rom name="Juggernaut Corps - First Assault (Europe).bin" size="113171184" crc="57b3fce7" md5="ca742d4372b7a6ddad2837f7c367b13f" sha1="4971dd78a3ea6f5b6e9c97c8da9a88aa6f2313dc"/>
 		<rom name="Juggernaut Corps - First Assault (Europe).cue" size="107" crc="91d60004" md5="dafa176d96c9fe69d95a20a74e670e90" sha1="cdefb0dc0291bef9036289833a0db01a1380d525"/>
 	</game>
-	<game name="Juiced (Europe) (En,Fr,De,Es,It)" id="128538">
+	<game name="Juiced (Europe) (En,Fr,De,Es,It)" id="118992">
 		<category>Games</category>
 		<description>Juiced (Europe) (En,Fr,De,Es,It)</description>
-		<serial>4005209063296</serial>
-		<rom name="Juiced (Europe) (En,Fr,De,Es,It).iso" size="1984024576" crc="a425afb7" md5="b35909d713d06e5d3c9e0c35b6a80610" sha1="c9a687b775c4b65f8f9ff9c87f1ff2f099e99085"/>
+		<version>0.01.300</version>
+		<rom name="Juiced (Europe) (En,Fr,De,Es,It).iso" size="1896437760" crc="72a8c3ee" md5="c03225f4908cae0d405dfe107d87ca17" sha1="9a6e54980a9c713c7ac7dccd05589fe6dd37a759"/>
 	</game>
 	<game name="Juiced 2 - Hot Import Nights (Europe) (En,Fr,De,Es,It)" id="15825">
 		<category>Games</category>
@@ -52225,6 +52225,12 @@
 		<description>L.A. Noire: The Complete Edition (USA, Canada) (Disc 2)</description>
 		<serial>31805-1.2</serial>
 		<rom name="L.A. Noire - The Complete Edition (USA, Canada) (Disc 2).iso" size="5747900416" crc="fdd8a7a8" md5="24cb0062d1c8ef3aa8c22e1d91051bac" sha1="953d32317082f4f9ce5c9fabcf98bfd238006c00"/>
+	</game>
+	<game name="L.A. Rush (Europe) (En,Fr,Es,It)" id="141026">
+		<category>Games</category>
+		<description>L.A. Rush (Europe) (En,Fr,Es,It)</description>
+		<version>1.00</version>
+		<rom name="L.A. Rush (Europe) (En,Fr,Es,It).iso" size="4404019200" crc="9e44f30d" md5="24dc078f638f80a5343b02d426bfbe2b" sha1="27097971bbd65ba18b3710b9a428731ab935e31f"/>
 	</game>
 	<game name="L.E.D. Wars, The (USA)" id="39060">
 		<category>Games</category>
@@ -75055,6 +75061,13 @@
 		<rom name="Project Freedom (Australia).bin" size="489446496" crc="bbffd888" md5="ea0c85692a3c4069a13d0962a50eca3c" sha1="0d390cbd449328aad69c17ca1dc87fe2b6dba322"/>
 		<rom name="Project Freedom (Australia).cue" size="93" crc="c0cd068f" md5="2e72fcb801dc1a628f68768c4b509851" sha1="c1579327ee90c722de4ce164a44b99fc6d14505e"/>
 	</game>
+	<game name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software)" id="141019">
+		<category>Games</category>
+		<description>Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software)</description>
+		<version>1.0</version>
+		<rom name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software).bin" size="788533872" crc="58e59ccf" md5="4e1b28f960d87385e83c588a02796dfa" sha1="e2ec29320e18c238490d24e3aedf7921d63233d9"/>
+		<rom name="Project I.G.I (Europe) (En,Fr,De,Es,It) (Sold Out Software).cue" size="125" crc="005f62cb" md5="48c70e142ab483a5eb1ff6eb495dd6b5" sha1="62bdb3e4a767086f9376d45d4546ed2a5dc35f7d"/>
+	</game>
 	<game name="Project IGI (Europe) (En,Fr,De,Es,It)" id="33361">
 		<category>Games</category>
 		<description>Project IGI (Europe) (En,Fr,De,Es,It)</description>
@@ -83767,6 +83780,12 @@
 		<rom name="Serious Sam - The First Encounter (Europe) (En,De,Es,It) (Gold Edition).bin" size="608163696" crc="f0893226" md5="0989766a92602a1792fb4be6361a5a53" sha1="05d1af509c1f97a82b590a3e4b8db8901042b425"/>
 		<rom name="Serious Sam - The First Encounter (Europe) (En,De,Es,It) (Gold Edition).cue" size="137" crc="59c85034" md5="d8ff12e63b6c0da08b2abfad9d726fe5" sha1="6d4b2df45ffb3d3c6e671f0adb936fc2c13d027e"/>
 	</game>
+	<game name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease)" id="141015">
+		<category>Games</category>
+		<description>Serious Sam: The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease)</description>
+		<rom name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease).bin" size="620949168" crc="0fcae5c3" md5="e64a02d94c8fbc6a7eeab9f1c629e5af" sha1="9c5267742b0564b737c674e18fcf0808c52ff627"/>
+		<rom name="Serious Sam - The First Encounter (Germany) (En,De,Es,It) (Disc 1) (Gold Edition) (Rerelease).cue" size="159" crc="1cf72e77" md5="65b540f55b0049d458a93561088f010e" sha1="c044d2fa2f26d4d533e75cc6467c5d4311241873"/>
+	</game>
 	<game name="Serious Sam - The First Encounter (USA, Canada)" id="2175">
 		<category>Games</category>
 		<description>Serious Sam: The First Encounter (USA, Canada)</description>
@@ -83780,6 +83799,12 @@
 		<version>1.07</version>
 		<rom name="Serious Sam - The Second Encounter (Europe) (En,Fr,De,Es,It) (Gold Edition).bin" size="726222336" crc="dc79cae3" md5="fa1bebe4bf3b2eaeaf5e341126a2cae4" sha1="3ebb13a8101f206e75d30b00bd97037710eca4bc"/>
 		<rom name="Serious Sam - The Second Encounter (Europe) (En,Fr,De,Es,It) (Gold Edition).cue" size="141" crc="ef6ce03c" md5="971f2932c4b3ab240cb7e8dbde9e5272" sha1="a8ade127a2c9c18134eb38a0dfb9c35201d2ed34"/>
+	</game>
+	<game name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease)" id="141016">
+		<category>Games</category>
+		<description>Serious Sam: The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease)</description>
+		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease).bin" size="739007808" crc="17fcc3a0" md5="21576aa89965beea35d3009929938817" sha1="d3546383d9d23035032d045f311c301cd6d24cf0"/>
+		<rom name="Serious Sam - The Second Encounter (Germany) (En,Fr,De,Es,It) (Disc 2) (Gold Edition) (Rerelease).cue" size="163" crc="ea83f408" md5="132cef0df246ed3855346bc06bc822e1" sha1="163947a4634b5013ac64d73ff9e465c6497228a0"/>
 	</game>
 	<game name="Serious Sam - The Second Encounter (USA, Asia)" id="62648">
 		<category>Games</category>
