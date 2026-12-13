@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Apple - Macintosh (Retool)</name>
-		<description>Apple - Macintosh (666) (-y) [-aAbBcefkmMoprv] (2026-12-11 21-43-14) (Retool)</description>
-		<version>2026-12-11 21-43-14</version>
-		<date>2026-12-12 16-50-32</date>
+		<description>Apple - Macintosh (679) (-y) [-aAbBcefkmMoprv] (2026-12-12 23-13-14) (Retool)</description>
+		<version>2026-12-12 23-13-14</version>
+		<date>2026-12-13 15-48-08</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -239,6 +239,25 @@
 		<rom name="Alice (Japan) (Track 22).bin" size="2163840" crc="52292426" md5="309566c1f96cb38e6ba5627b194b44e9" sha1="ee90750d5243ace9a1910bf30f7ae8618af4d6c6"/>
 		<rom name="Alice (Japan) (Track 23).bin" size="5216736" crc="c8a6b15b" md5="c6653cfb2c073143fe0031ad6b23e041" sha1="56bc4211907b9f32197eaa76f5636de3139517f7"/>
 		<rom name="Alice (Japan).cue" size="1983" crc="2ceb4af4" md5="0d0ba141a76a4c6df0c83e0e7f68a132" sha1="d6d877acfec4fdc7b8e196a40db4984211f75868"/>
+	</game>
+	<game name="Aliens Versus Predator (USA)" id="141028">
+		<category>Games</category>
+		<description>Aliens Versus Predator (USA)</description>
+		<version>1.0</version>
+		<rom name="Aliens Versus Predator (USA).bin" size="780040800" crc="9c8ff7b4" md5="a7051f2c0494e98793e6c90a3a32d3c1" sha1="e5d9e740e72d3fede41ad6c3e5ee7f62119e1b59"/>
+		<rom name="Aliens Versus Predator (USA).cue" size="94" crc="35ce70d5" md5="1b6744fdf69d478e56280ffabeeff024" sha1="f0bc83cf40da8fe3a9a483d34f648c8e82a7aece"/>
+	</game>
+	<game name="Aliens Versus Predator 2 (USA) (Disc 1)" id="141029">
+		<category>Games</category>
+		<description>Aliens Versus Predator 2 (USA) (Disc 1)</description>
+		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).bin" size="780038448" crc="c8277067" md5="1c4632884b305dcdca2dd24395a42b28" sha1="3dc6ca1908fe81d4599f4facc70b9119fbc25ad1"/>
+		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).cue" size="105" crc="484880f7" md5="b6ffbef73f7ea8f6c46903fc361df356" sha1="4add1f99fc3a5ef60a1f109e537a11bd23b92b2b"/>
+	</game>
+	<game name="Aliens Versus Predator 2 (USA) (Disc 2)" id="141030">
+		<category>Games</category>
+		<description>Aliens Versus Predator 2 (USA) (Disc 2)</description>
+		<rom name="Aliens Versus Predator 2 (USA) (Disc 2).bin" size="780038448" crc="dc65400a" md5="4588cb10c9d64b444c4d478251ff0646" sha1="31e7186336d470a88b08778547c9a84a7806725f"/>
+		<rom name="Aliens Versus Predator 2 (USA) (Disc 2).cue" size="105" crc="4915a626" md5="4e5add658c1cb9861ce35ec388753889" sha1="9b60fc8b5409a1998eea9082305280f6d4bc9e30"/>
 	</game>
 	<game name="Alone in the Dark (France)" id="66995">
 		<category>Games</category>
@@ -744,11 +763,11 @@
 		<rom name="Big Top's Cartoon Toolbox Starring Felix the Cat (USA).bin" size="174962928" crc="e180256d" md5="9a280d53ebb10c477ce5573a4ed0db58" sha1="8b100edb4432ec826527a2e0fab9c295be361ba8"/>
 		<rom name="Big Top's Cartoon Toolbox Starring Felix the Cat (USA).cue" size="120" crc="b7fe8618" md5="5d3e9619e752720c20b5ab4335ff4ac1" sha1="6c400946025c54114629c29bf26cdc79d118c1ae"/>
 	</game>
-	<game name="BioShock (Germany) (En,De)" id="140524">
+	<game name="BioShock (Europe) (En,Fr,De,Es,It)" id="141031">
 		<category>Games</category>
-		<description>BioShock (Germany) (En,De)</description>
+		<description>BioShock (Europe) (En,Fr,De,Es,It)</description>
 		<version>1.0</version>
-		<rom name="BioShock (Germany) (En,De).iso" size="8538030080" crc="82cd2786" md5="20b125b442188f582502477e85e8ce2b" sha1="058157a08d3a3f995ce980c2cf014608fe9ad0ff"/>
+		<rom name="BioShock (Europe) (En,Fr,De,Es,It).iso" size="8538030080" crc="3715adde" md5="e0ced5c6c52696f7b0acdf8bd2838a2a" sha1="be96b0bb3015b19d6350f829df39f6cd3f1f457f"/>
 	</game>
 	<game name="Bionicle (USA)" id="133818">
 		<category>Games</category>
@@ -1712,6 +1731,13 @@
 		<rom name="Escape from Monkey Island (UK) (Disc 2).bin" size="777096096" crc="90991bcc" md5="e89c5d91a3ca331e99505415ed6f1006" sha1="26d626d5a4582f16841c8b59792ededafe7b17e6"/>
 		<rom name="Escape from Monkey Island (UK) (Disc 2).cue" size="105" crc="ab98aefd" md5="298776f223a5cb121ee966fea29e27db" sha1="e59987e1a0b714b2ecfb3c0c1040c87d43614ef3"/>
 	</game>
+	<game name="Europa Universalis - Rome - Gold (Europe)" id="141032">
+		<category>Games</category>
+		<description>Europa Universalis: Rome: Gold (Europe)</description>
+		<serial>PDX4007EU</serial>
+		<version>1.01</version>
+		<rom name="Europa Universalis - Rome - Gold (Europe).iso" size="1446903808" crc="7330579d" md5="e5dd324a00adf598d05254bb16b130d3" sha1="2a2e2e1251c4890e15079fbe2c1451cbb53a2448"/>
+	</game>
 	<game name="Eve Online (USA)" id="89009">
 		<category>Games</category>
 		<description>Eve Online (USA)</description>
@@ -2292,6 +2318,12 @@
 		<rom name="J. B. Harold - Blue Chicago Blues (Japan) (Disc 1).bin" size="667450560" crc="26eaba02" md5="15aef0cdbdd6b384dfd2b993380e92a4" sha1="f0be9b858d11224730a4e6a7fd274068bb18400e"/>
 		<rom name="J. B. Harold - Blue Chicago Blues (Japan) (Disc 1).cue" size="139" crc="be943c4c" md5="8d7cd612a27b17b983d3802542245b99" sha1="44a575e96011fcc885bcbf91bb470e31e808b136"/>
 	</game>
+	<game name="Jack Keane (Europe) (En,Fr,De)" id="141033">
+		<category>Games</category>
+		<description>Jack Keane (Europe) (En,Fr,De)</description>
+		<version>1.0</version>
+		<rom name="Jack Keane (Europe) (En,Fr,De).iso" size="3040411648" crc="1b6f061b" md5="681142e71fb181f6e8cccbe543ff4ba3" sha1="472687d5497a7b206ed39f0cc2abb2b32eb667ec"/>
+	</game>
 	<game name="Jack Nicklaus 4 (USA)" id="67715">
 		<category>Games</category>
 		<description>Jack Nicklaus 4 (USA)</description>
@@ -2503,6 +2535,12 @@
 		<description>Lego Indiana Jones: The Original Adventures (USA, Europe) (En,Ja,Fr,De,Es,It,Da,Ru)</description>
 		<rom name="Lego Indiana Jones - The Original Adventures (USA, Europe) (En,Ja,Fr,De,Es,It,Da,Ru).iso" size="8538030080" crc="023b0aa9" md5="734bf5e5e20fc4e030eddb5c6af7e6a9" sha1="85479aeddaeeece3d6c30104aa9513fa3cd1563a"/>
 	</game>
+	<game name="Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)" id="141034">
+		<category>Games</category>
+		<description>Lego Indiana Jones 2: The Adventure Continues (Europe) (En,Fr,De,Es,It,Da)</description>
+		<version>1.0.1</version>
+		<rom name="Lego Indiana Jones 2 - The Adventure Continues (Europe) (En,Fr,De,Es,It,Da).iso" size="8493465600" crc="9ef157de" md5="62858659a7e8b4e9402b15a3cf3011ef" sha1="8b133785836d4583ad0cbed503f6d09b630aef65"/>
+	</game>
 	<game name="Lego Star Wars - The Video Game (USA)" id="42761">
 		<category>Games</category>
 		<description>Lego Star Wars: The Video Game (USA)</description>
@@ -2528,6 +2566,13 @@
 		<serial>MMC-4143</serial>
 		<rom name="Lemmings Paintball (Japan).bin" size="41668032" crc="1363de1e" md5="d08554abc6475b8106091f8b9eba8be4" sha1="e444018dd6c5ad68d34c3200ef44618b86e118ac"/>
 		<rom name="Lemmings Paintball (Japan).cue" size="115" crc="d10b64ee" md5="2dd96157d5fd199d0c157497d33af692" sha1="e6ec783785d4fff262eeabe7a0b59f1b157f8787"/>
+	</game>
+	<game name="Lemure (Europe) (En,De)" id="141035">
+		<category>Games</category>
+		<description>Lemure (Europe) (En,De)</description>
+		<version>1.0</version>
+		<rom name="Lemure (Europe) (En,De).bin" size="757082928" crc="b4d6d53c" md5="b805dbd8e33101025a45defebb4660cd" sha1="fbfb47eee2ac5078c42d9f78c506b3ea44c03c0a"/>
+		<rom name="Lemure (Europe) (En,De).cue" size="89" crc="c62d0d05" md5="75bfdcc7178a83c4c2afa1960ef5b497" sha1="08b4a5c6b92b122bd6f637947873e2ecd1f03d62"/>
 	</game>
 	<game name="Let's Explore the Airport with Buzzy the Knowledge Bug (USA)" id="135633">
 		<category>Games</category>
@@ -2858,6 +2903,12 @@
 		<description>Mah Jong Quest (USA)</description>
 		<rom name="Mah Jong Quest (USA).bin" size="28080528" crc="4b6004a9" md5="1aa6dc1e03b09faf390264c7a5d8918f" sha1="9f8ceeaa0844ddf09f6392bd69018f511d2426d6"/>
 		<rom name="Mah Jong Quest (USA).cue" size="86" crc="3f512d79" md5="43a8ff67342a4712e3249977effa3dad" sha1="4803401d1bb601b917f6add011087cf694b8c661"/>
+	</game>
+	<game name="Majesty 2 - The Fantasy Kingdom Sim (Europe) (En,Fr,De)" id="141036">
+		<category>Games</category>
+		<description>Majesty 2: The Fantasy Kingdom Sim (Europe) (En,Fr,De)</description>
+		<version>1.0</version>
+		<rom name="Majesty 2 - The Fantasy Kingdom Sim (Europe) (En,Fr,De).iso" size="4700012544" crc="23c9d50b" md5="45139845b21a2f7d16606470577c05d3" sha1="d3f4b37eebd183e71b84751747d96370afb3a098"/>
 	</game>
 	<game name="Manhole, The - CD-ROM Masterpiece Edition (USA)" id="114890">
 		<category>Games</category>
@@ -3263,6 +3314,12 @@
 		<version>1.30.7041</version>
 		<rom name="Neverwinter Nights (USA) (Disc 2) (Install Disc 2 &amp; Play Disc).bin" size="786285360" crc="85a630bc" md5="5dff1f991db682c5af8f008cf981638d" sha1="9ceaec95251baa96780f94e27fb51f28df5ee1af"/>
 		<rom name="Neverwinter Nights (USA) (Disc 2) (Install Disc 2 &amp; Play Disc).cue" size="128" crc="a904098d" md5="92eb92a4e7c72799e7fb62d4cacd0d4d" sha1="2d5b59e2eb86af1ec48a7f18a7dfd4143b878b06"/>
+	</game>
+	<game name="Nickelodeon The SpongeBob SquarePants Movie (Europe) (En,Fr,De)" id="141037">
+		<category>Games</category>
+		<description>Nickelodeon The SpongeBob SquarePants Movie (Europe) (En,Fr,De)</description>
+		<version>1.0</version>
+		<rom name="Nickelodeon The SpongeBob SquarePants Movie (Europe) (En,Fr,De).iso" size="2731442176" crc="f99dac6d" md5="96bf621dc65968a375e2d5a797957bcb" sha1="dab900acc3d7d41e6124d13e21bfa878e524d012"/>
 	</game>
 	<game name="Night Trap (USA) (Disc 1)" id="67479">
 		<category>Games</category>
@@ -3821,6 +3878,13 @@
 		<serial>11090-1DDA</serial>
 		<rom name="RollerCoaster Tycoon 3 (USA).iso" size="933175296" crc="a889030d" md5="6ff980644783b8b1e1a1e490884103ec" sha1="54e74944c653bf3f7df26707e56bb5d13f7a3000"/>
 	</game>
+	<game name="RollerCoaster Tycoon 3 Platinum! (Europe) (En,Fr,De)" id="141038">
+		<category>Games</category>
+		<description>RollerCoaster Tycoon 3 Platinum! (Europe) (En,Fr,De)</description>
+		<serial>10112290-1DDA</serial>
+		<version>3.2.9</version>
+		<rom name="RollerCoaster Tycoon 3 Platinum! (Europe) (En,Fr,De).iso" size="1523449856" crc="f0db7080" md5="4c2e93b7a2733ef6e638597652d4a99c" sha1="e26ecc55eaff7edb4a93432baf02b8a7a398822c"/>
+	</game>
 	<game name="Rudyard Kipling's The Jungle book (USA)" id="134851">
 		<category>Games</category>
 		<description>Rudyard Kipling's The Jungle book (USA)</description>
@@ -4321,6 +4385,20 @@
 		<rom name="Software Toolworks Presents, The - Maniac Sports (USA).bin" size="759369072" crc="bffc0673" md5="789ddc071ae61fe63b8dafe5979958d4" sha1="d365579d2615b3433c83d450c996ca78ec7cb79d"/>
 		<rom name="Software Toolworks Presents, The - Maniac Sports (USA).cue" size="143" crc="f33f1879" md5="1a85ac63ffb5a6e37303a215df83a516" sha1="a49a3e1f83290a9235e16eab095b3b3f65a02d91"/>
 	</game>
+	<game name="Soldier of Fortune II - Double Helix (USA) (Disc 1)" id="141039">
+		<category>Games</category>
+		<description>Soldier of Fortune II: Double Helix (USA) (Disc 1)</description>
+		<version>1.01</version>
+		<rom name="Soldier of Fortune II - Double Helix (USA) (Disc 1).bin" size="780614688" crc="f1388ede" md5="1569a23e94e1fbb71336bb012e42bc2e" sha1="c2b3bc0e3ff1ba80f2cb1caac8cb2b7aae7b090f"/>
+		<rom name="Soldier of Fortune II - Double Helix (USA) (Disc 1).cue" size="117" crc="aa5118f8" md5="77250a7a25f6d791e6be9ed14d23e0db" sha1="01fc7b68c7b5a2e5d4739b29f9c1d8c558b47ab8"/>
+	</game>
+	<game name="Soldier of Fortune II - Double Helix (USA) (Disc 2)" id="141040">
+		<category>Games</category>
+		<description>Soldier of Fortune II: Double Helix (USA) (Disc 2)</description>
+		<version>1.01</version>
+		<rom name="Soldier of Fortune II - Double Helix (USA) (Disc 2).bin" size="780614688" crc="b664bac5" md5="d8275d997a52c2af0338f8849170e1af" sha1="358f96a6e498cd3ec283c9dd120206769889a027"/>
+		<rom name="Soldier of Fortune II - Double Helix (USA) (Disc 2).cue" size="117" crc="ab0c3e29" md5="698976e4cf1599a36f6993eb5c2e5ba2" sha1="0626748ffba9c05a5c92c2c4e9b6cafd911200d4"/>
+	</game>
 	<game name="Solid State Pinball - Crystal Caliburn (USA)" id="26079">
 		<category>Games</category>
 		<description>Solid State Pinball: Crystal Caliburn (USA)</description>
@@ -4689,17 +4767,19 @@
 		<rom name="Star Wars - TIE Fighter - Collector's CD-ROM (USA).bin" size="759004512" crc="30e1b853" md5="55835865155fe143916b9ebe9c100bd5" sha1="ebcf89e8fbc9e834330ad5f87760e03b3c326664"/>
 		<rom name="Star Wars - TIE Fighter - Collector's CD-ROM (USA).cue" size="116" crc="3bc71824" md5="6f58e914788026fa4b3387f12616bee6" sha1="7fa7442f0e45996df0a7885a0815881c872bffba"/>
 	</game>
-	<game name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA) (Disc 1)" id="52580">
+	<game name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 1)" id="52580">
 		<category>Games</category>
-		<description>Star Wars: The Force Unleashed: Ultimate Sith Edition (USA) (Disc 1)</description>
-		<serial>12240-1DDA</serial>
-		<rom name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA) (Disc 1).iso" size="5797969920" crc="7a6d4a81" md5="aa93d8ea1187e8326e1e55b093644a89" sha1="4e825f128fc086ebd79b513f984e984f1aed5c39"/>
+		<description>Star Wars: The Force Unleashed: Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 1)</description>
+		<serial>12240-1DDA, 10112240-1DDA</serial>
+		<version>1.0</version>
+		<rom name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 1).iso" size="5797969920" crc="7a6d4a81" md5="aa93d8ea1187e8326e1e55b093644a89" sha1="4e825f128fc086ebd79b513f984e984f1aed5c39"/>
 	</game>
-	<game name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA) (Disc 2)" id="52581">
+	<game name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 2)" id="52581">
 		<category>Games</category>
-		<description>Star Wars: The Force Unleashed: Ultimate Sith Edition (USA) (Disc 2)</description>
-		<serial>12240-1DDA2</serial>
-		<rom name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA) (Disc 2).iso" size="5379096576" crc="85f49cac" md5="d179d03b7bd249103f3b49f14cc5cdda" sha1="6bbeb8e4f865a2136ece8ca029e4f1103cf3143a"/>
+		<description>Star Wars: The Force Unleashed: Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 2)</description>
+		<serial>12240-1DDA2, 10112240-1DDA2</serial>
+		<version>1.0</version>
+		<rom name="Star Wars - The Force Unleashed - Ultimate Sith Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 2).iso" size="5379096576" crc="85f49cac" md5="d179d03b7bd249103f3b49f14cc5cdda" sha1="6bbeb8e4f865a2136ece8ca029e4f1103cf3143a"/>
 	</game>
 	<game name="Star Wars - X-Wing - Collector's CD-ROM (USA)" id="53652">
 		<category>Games</category>
@@ -5404,6 +5484,12 @@
 		<version>1.0</version>
 		<rom name="X2 - Wolverine's Revenge (USA) (Disc 2).bin" size="727913424" crc="c0089656" md5="bc386bd87025d19836b3421638442c19" sha1="bcead3964816e7a789aa09acb424c71c29186b3a"/>
 		<rom name="X2 - Wolverine's Revenge (USA) (Disc 2).cue" size="105" crc="347ad25e" md5="6a6217d98daf7ea2ae3b57d1cb1eabcf" sha1="d4d069db86ca22f8624ed7336dc0598a61b4facb"/>
+	</game>
+	<game name="X3 - Reunion 2.0 (Europe)" id="141041">
+		<category>Games</category>
+		<description>X3: Reunion 2.0 (Europe)</description>
+		<version>2.0.02</version>
+		<rom name="X3 - Reunion 2.0 (Europe).iso" size="4340088832" crc="79efecf3" md5="54b2c7eaca4f981663dcb377c193a3ff" sha1="708f65b1be9aa463ac76349464c10bc8f8683086"/>
 	</game>
 	<game name="Yellow Brick Road II - Glinda to Nishi no Majo (Japan) (Disc 1)" id="119236">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,805) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-12 16-43-14) (Retool)</description>
-		<version>2026-12-12 16-43-14</version>
-		<date>2026-12-12 16-58-10</date>
+		<description>IBM - PC compatible (13,805) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-13 08-43-14) (Retool)</description>
+		<version>2026-12-13 08-43-14</version>
+		<date>2026-12-13 15-53-46</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -18408,12 +18408,11 @@
 		<rom name="Colin McRae Rally 3 (Europe) (En,Fr,De,Es,It) (Disc 3).bin" size="546167328" crc="9b2d3c1b" md5="8f80e48c49c9931eba79e1cdc61e1b2d" sha1="83efe4ebbcf3fa35d6c16e59abf45bcc2268fe9e"/>
 		<rom name="Colin McRae Rally 3 (Europe) (En,Fr,De,Es,It) (Disc 3).cue" size="135" crc="686067d7" md5="bb56483e68be440ce31d305503d7f4f8" sha1="9d3a6ff287bcdd591763c217acbee9d1d8c58d31"/>
 	</game>
-	<game name="Colin McRae Rally 3 (Germany) (En,Fr,De,Es,It) (Disc 1) (Rerelease)" id="98620">
+	<game name="Colin McRae Rally 3 (Netherlands) (En,Fr,De,Es,It) (Disc 1)" id="141044">
 		<category>Games</category>
-		<description>Colin McRae Rally 3 (Germany) (En,Fr,De,Es,It) (Disc 1) (Rerelease)</description>
-		<serial>MRL3CDEU00</serial>
-		<version>Patch 1.1</version>
-		<rom name="Colin McRae Rally 3 (Germany) (En,Fr,De,Es,It) (Disc 1) (Rerelease).iso" size="1847558144" crc="0b5b4775" md5="62874697d6eec7ee4ed2d0cffc3c8c89" sha1="5bf10db62657af2e13c75b7a2722684728f53725"/>
+		<description>Colin McRae Rally 3 (Netherlands) (En,Fr,De,Es,It) (Disc 1)</description>
+		<rom name="Colin McRae Rally 3 (Netherlands) (En,Fr,De,Es,It) (Disc 1).bin" size="783632304" crc="16346cda" md5="65e20033303f617da529eb61b9177fcc" sha1="7bc1f35820065b93598f8ac8b27301cd46abe1cc"/>
+		<rom name="Colin McRae Rally 3 (Netherlands) (En,Fr,De,Es,It) (Disc 1).cue" size="125" crc="8a3e667a" md5="2eb852a18b10ba69fc25b5d571acf8c6" sha1="337837e17eddba4095b2e47e850bc81255874725"/>
 	</game>
 	<game name="Collapse! Collector's Edition (USA)" id="82399">
 		<category>Games</category>
@@ -69161,6 +69160,7 @@
 		<category>Games</category>
 		<description>Orange Box, The (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Th) (Disc 1)</description>
 		<serial>985207, VAE07705811D, VAE07705811D/ENG, VAE07707118D/ENG, VAX07705811D/AUS</serial>
+		<version>1.0.0.0</version>
 		<rom name="Orange Box, The (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Th) (Disc 1).iso" size="4700241920" crc="a16d8f2c" md5="02eac860d2b9969f0aca4069ba179748" sha1="976f67eec4b84331de8f6695272bc9192466da6a"/>
 	</game>
 	<game name="Orcs Must Die! (Australia)" id="131320">
@@ -74450,12 +74450,12 @@
 		<rom name="Prince of Persia 3D (USA) (Disc 2).bin" size="596257872" crc="e19fd122" md5="169ec60ffae601b28a095de6e4d16f39" sha1="0f84d1114a175a21df8718ba7e669850627e8f96"/>
 		<rom name="Prince of Persia 3D (USA) (Disc 2).cue" size="100" crc="5f94c6ff" md5="9f33a1e0387141bbb7754cc82e8549fa" sha1="54994b58b5f4da9bbcbed0b9f4369e4bfc434e48"/>
 	</game>
-	<game name="Prince of Persia CD Collection (USA)" id="45632">
+	<game name="Prince of Persia CD Collection (USA, Europe)" id="45632">
 		<category>Games</category>
-		<description>Prince of Persia CD Collection (USA)</description>
-		<serial>1800820</serial>
-		<rom name="Prince of Persia CD Collection (USA).bin" size="33682992" crc="4bec8cc0" md5="f53dbd41092cd88ff138872cef93d771" sha1="ebcb97b72dec16a8302ae788bcf849061ce31f0d"/>
-		<rom name="Prince of Persia CD Collection (USA).cue" size="125" crc="e4db0968" md5="60c8f0aadcbf4c09f9d376986252cd23" sha1="02e58809ad60e310cc304db623ed00568bdd48e6"/>
+		<description>Prince of Persia CD Collection (USA, Europe)</description>
+		<serial>1800820, RBB0348CDE</serial>
+		<rom name="Prince of Persia CD Collection (USA, Europe).bin" size="33682992" crc="4bec8cc0" md5="f53dbd41092cd88ff138872cef93d771" sha1="ebcb97b72dec16a8302ae788bcf849061ce31f0d"/>
+		<rom name="Prince of Persia CD Collection (USA, Europe).cue" size="133" crc="a3f74c48" md5="0aef4f23f2ed86715a631b13ea6ab8e4" sha1="90ce283d881d24f49364a8b26a67f5a8a3433f02"/>
 	</game>
 	<game name="Prince of Persia Collection - Limited Edition (USA)" id="9664">
 		<category>Games</category>
@@ -80724,6 +80724,8 @@
 	<game name="RollerCoaster Tycoon 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (World of RollerCoaster Tycoon)" id="10317">
 		<category>Games</category>
 		<description>RollerCoaster Tycoon 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (World of RollerCoaster Tycoon)</description>
+		<serial>1031856</serial>
+		<version>3.2.8.13</version>
 		<rom name="RollerCoaster Tycoon 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (World of RollerCoaster Tycoon).bin" size="813128736" crc="8ceba469" md5="1c9795417bbdbd541dc8618267130130" sha1="221aa4ecf99d57f8a5179c7f8b7e1e193d2e53c3"/>
 		<rom name="RollerCoaster Tycoon 3 (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi) (World of RollerCoaster Tycoon).cue" size="161" crc="9063aad4" md5="0ddeb3a17bdda45cb1d2c1f276599ead" sha1="0778770c2667d1cbfa2268b3f63a9f5855bc1ae4"/>
 	</game>
