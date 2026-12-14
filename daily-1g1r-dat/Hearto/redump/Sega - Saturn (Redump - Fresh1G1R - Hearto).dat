@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sega - Saturn (Retool)</name>
-		<description>Sega - Saturn (1,365) (-y) [-aAbBcefkmMoprv] (2026-12-12 23-23-40) (Retool)</description>
-		<version>2026-12-12 23-23-40</version>
-		<date>2026-12-13 15-48-06</date>
+		<description>Sega - Saturn (1,366) (-y) [-aAbBcefkmMoprv] (2026-12-14 16-43-19) (Retool)</description>
+		<version>2026-12-14 16-43-19</version>
+		<date>2026-12-14 17-08-03</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -22870,6 +22870,15 @@
 		<rom name="Virtuacall S (Japan) (Disc 2) (Shokai Gentei Yobikake-kun) (Track 1).bin" size="289893408" crc="b494c909" md5="3c512cb5f200c5a140981271b780c096" sha1="05c7a228209743d4a0d0cd7f14b82057e9fe99b9"/>
 		<rom name="Virtuacall S (Japan) (Disc 2) (Shokai Gentei Yobikake-kun) (Track 2).bin" size="3163440" crc="d45dd179" md5="171e827aabf77fca7bf46c4a03e0b2c3" sha1="ad2bbffeb2f3502cddeaf87056fdee8329d97418"/>
 		<rom name="Virtuacall S (Japan) (Disc 2) (Shokai Gentei Yobikake-kun).cue" size="286" crc="9f2dcc15" md5="ce79cdd1dc7891b4541cc88259e3ce62" sha1="f9becb9a90735a391df862b364e51bfb00db4b3c"/>
+	</game>
+	<game name="Virtuacall S (Japan) (Taikenban)" id="141102">
+		<category>Demos</category>
+		<description>Virtuacall S (Japan) (Taikenban)</description>
+		<serial>610-7020</serial>
+		<version>1.000</version>
+		<rom name="Virtuacall S (Japan) (Taikenban) (Track 1).bin" size="409043376" crc="62b7a741" md5="db5893bf490925fcbf552e096bc60d73" sha1="e5debfb08ab52e74a99d3662ffcfe5e0aa8558bd"/>
+		<rom name="Virtuacall S (Japan) (Taikenban) (Track 2).bin" size="3163440" crc="d45dd179" md5="171e827aabf77fca7bf46c4a03e0b2c3" sha1="ad2bbffeb2f3502cddeaf87056fdee8329d97418"/>
+		<rom name="Virtuacall S (Japan) (Taikenban).cue" size="234" crc="21b6b0d2" md5="68f2541d42e877718a4306182f378663" sha1="89ccc994954b74cfdb8631deec8f97c9c2396b4c"/>
 	</game>
 	<game name="Virtual Casino (USA)" id="64055">
 		<category>Games</category>

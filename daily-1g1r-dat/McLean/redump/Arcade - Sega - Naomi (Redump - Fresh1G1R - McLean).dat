@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi (Retool)</name>
-		<description>Arcade - Sega - Naomi (14) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-09 16-04-57) (Retool)</description>
-		<version>2026-12-09 16-04-57</version>
-		<date>2026-12-13 15-53-08</date>
+		<description>Arcade - Sega - Naomi (15) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-14 16-33-14) (Retool)</description>
+		<version>2026-12-14 16-33-14</version>
+		<date>2026-12-14 17-12-40</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -20,6 +20,16 @@
 		<rom name="Capcom vs. SNK 2 - Millionaire Fighting 2001 (World) (En,Ja) (Rev A) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
 		<rom name="Capcom vs. SNK 2 - Millionaire Fighting 2001 (World) (En,Ja) (Rev A) (Track 3).bin" size="1185760800" crc="670d2182" md5="126a8bb21a4b46af106b4ce37c483f40" sha1="a99ceb7bb74e4a0fe6ae80b33cd2963465ae9d14"/>
 		<rom name="Capcom vs. SNK 2 - Millionaire Fighting 2001 (World) (En,Ja) (Rev A).cue" size="498" crc="b207a7b6" md5="8b34eb9f42d804b994d1469467a659ea" sha1="3f0a85c6fcd1d032bace916285e383ab8736111a"/>
+	</game>
+	<game name="Confidential Mission (World) (En,Ja)" id="141104">
+		<category>Games</category>
+		<description>Confidential Mission (World) (En,Ja)</description>
+		<serial>GDS-0001</serial>
+		<version>1.050</version>
+		<rom name="Confidential Mission (World) (En,Ja) (Track 1).bin" size="8558928" crc="b7858d87" md5="d5846fc1bff0d92ff1d55382fd99a9b2" sha1="400dab34280a188938fdc0fe7b04d23e2a34c326"/>
+		<rom name="Confidential Mission (World) (En,Ja) (Track 2).bin" size="5369616" crc="b8dc14ae" md5="27d89ea30d7c5ecaf5fa1def96b9d680" sha1="db712bf37b1f9cff8759b1652bb979edec73108c"/>
+		<rom name="Confidential Mission (World) (En,Ja) (Track 3).bin" size="1185760800" crc="b46ea541" md5="5c982fa882c17b4777a6d293f9db4e2e" sha1="22cf04cce08f51a925dc52815a0c9a9c3c397c1e"/>
+		<rom name="Confidential Mission (World) (En,Ja).cue" size="402" crc="8d9d3012" md5="18ad7edd178bf6751ca06c3860090988" sha1="92244dfc218ace4a963090a5fca7237a538b532f"/>
 	</game>
 	<game name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A)" id="18383">
 		<category>Games</category>
@@ -51,15 +61,15 @@
 		<rom name="Kidou Senshi Gundam - Renpou vs. Zeon DX (USA, Japan) (En,Ja) (Track 3).bin" size="1185760800" crc="8c28f0c2" md5="698cb726e6c596290989309508c9fe80" sha1="af0d68e7ce492d1be8a629a2670846c43d486cd2"/>
 		<rom name="Kidou Senshi Gundam - Renpou vs. Zeon DX (USA, Japan) (En,Ja).cue" size="477" crc="3f8476ee" md5="7c8e27aa42a80a8fc0052dbd97728123" sha1="c46147c5665e3b38be697c549e2a75a36c86dbaa"/>
 	</game>
-	<game name="Maze of the Kings, The (World) (En,Ja)" id="69439">
+	<game name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It)" id="69439">
 		<category>Games</category>
-		<description>Maze of the Kings, The (World) (En,Ja)</description>
+		<description>Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It)</description>
 		<serial>GDS-0022</serial>
 		<version>1.001</version>
-		<rom name="Maze of the Kings, The (World) (En,Ja) (Track 1).bin" size="705600" crc="b38ec60c" md5="7a44612e24c256658f776194d15837b6" sha1="4c0a3995fbb2ca26590bb9d9ceec73c594453b96"/>
-		<rom name="Maze of the Kings, The (World) (En,Ja) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
-		<rom name="Maze of the Kings, The (World) (En,Ja) (Track 3).bin" size="1185760800" crc="064cf39d" md5="10cd29f9c1d73ee3199f6c1b022d856d" sha1="e76aca3a8a723fd3cfca908b8c05dafade0b27f8"/>
-		<rom name="Maze of the Kings, The (World) (En,Ja).cue" size="408" crc="b1b9057f" md5="b1d0aa8c9700b71b5b2b425a5f146286" sha1="a1893cc7ac85a7da9d57e40cd1f0db913cb7871a"/>
+		<rom name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It) (Track 1).bin" size="705600" crc="b38ec60c" md5="7a44612e24c256658f776194d15837b6" sha1="4c0a3995fbb2ca26590bb9d9ceec73c594453b96"/>
+		<rom name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It) (Track 3).bin" size="1185760800" crc="064cf39d" md5="10cd29f9c1d73ee3199f6c1b022d856d" sha1="e76aca3a8a723fd3cfca908b8c05dafade0b27f8"/>
+		<rom name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It).cue" size="444" crc="7d8d78ea" md5="dade9694c9be0ad864833a378b268fa9" sha1="0113145e52aa07b94da3406e60b7a073df2e2c5f"/>
 	</game>
 	<game name="Monkey Ball (World) (En,Ja)" id="75285">
 		<category>Games</category>
