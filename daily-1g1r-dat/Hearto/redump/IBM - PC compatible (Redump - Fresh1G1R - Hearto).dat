@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,880) (-y) [-aAbBcefkmMoprv] (2026-12-14 10-13-14) (Retool)</description>
-		<version>2026-12-14 10-13-14</version>
-		<date>2026-12-14 17-07-20</date>
+		<description>IBM - PC compatible (26,887) (-y) [-aAbBcefkmMoprv] (2026-12-15 21-10-58) (Retool)</description>
+		<version>2026-12-15 21-10-58</version>
+		<date>2026-12-15 21-29-15</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -72350,6 +72350,12 @@
 		<serial>KGD-07050</serial>
 		<rom name="Giotail (Japan).iso" size="3423709184" crc="dab64d35" md5="6cfcfd3e59b866de8679b44b773e58ed" sha1="b701b4993ccd78b3763927888bd942fac7499e28"/>
 	</game>
+	<game name="Giraffe Town (USA)" id="141106">
+		<category>Games</category>
+		<description>Giraffe Town (USA)</description>
+		<rom name="Giraffe Town (USA).bin" size="497342160" crc="f3328d66" md5="160ae7c2c784e0ea485e9b4600236bb8" sha1="e70e48ca7147bc30868d0aa7d0da121920739756"/>
+		<rom name="Giraffe Town (USA).cue" size="84" crc="7b1501df" md5="18b0f24bddbc57b403e4cd96fca362b8" sha1="8575bd4097408a08bbda5ccda5f63e4b5a714407"/>
+	</game>
 	<game name="Girl Talk - Awesome (UK)" id="132740">
 		<category>Games</category>
 		<description>Girl Talk: Awesome (UK)</description>
@@ -119467,6 +119473,7 @@
 		<category>Games</category>
 		<description>Mortimer Beckett and the Time Paradox (USA)</description>
 		<serial>70256-CD, 10950-CD v1.0 T</serial>
+		<version>v1.0</version>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).bin" size="143857728" crc="526d2d50" md5="a1d62646729a0103d1bc2456362ccbee" sha1="9cf4f7a60f919ff0c9b3327e9822950bee6db57a"/>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).cue" size="109" crc="5ebd8733" md5="743daf758c021c37a612966e32fe8269" sha1="88488b4d059b30f09ec13d06c66087fa695bf0fe"/>
 	</game>
@@ -135786,6 +135793,15 @@
 		<rom name="Physikus - Die Ruckkehr (Germany) (Disc 2) (Rerelease).bin" size="824065536" crc="0e6005b3" md5="250ea8f0b3eab4cbce0f3926286b3ea4" sha1="c6bafa9347470e30e19a0cd0b63a46852400f323"/>
 		<rom name="Physikus - Die Ruckkehr (Germany) (Disc 2) (Rerelease).cue" size="120" crc="2d173b34" md5="79269085ce60ae5d91f4375f50822168" sha1="14189692af064e1541f4d3f27cfb17544ff27947"/>
 	</game>
+	<game name="Pia Carrot e Youkoso!! 2 (Japan)" id="141108">
+		<category>Games</category>
+		<description>Pia Carrot e Youkoso!! 2 (Japan)</description>
+		<serial>F&amp;C-169</serial>
+		<version>1.00</version>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan) (Track 1).bin" size="511567056" crc="61921b52" md5="0bd903bd5efd11f19a8cbdb64528b575" sha1="8a3a2a4f8348021d51aeb98bd867f031e854b793"/>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan) (Track 2).bin" size="15130416" crc="2a4d90bd" md5="08b7963f0baedeba635d56faf6d4ec61" sha1="e83b0bf25f6272e25e5d00201308662e35a117c7"/>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan).cue" size="234" crc="a81dbb24" md5="4a427024280726a6d1e94b654d21af08" sha1="d498048ae43f85647b23b1756d56d5870058c330"/>
+	</game>
 	<game name="Pia Carrot e Youkoso!! 3 (Japan) (Data Disc)" id="114274">
 		<category>Games</category>
 		<description>Pia Carrot e Youkoso!! 3 (Japan) (Data Disc)</description>
@@ -135801,6 +135817,13 @@
 		<version>1.00</version>
 		<rom name="Pia Carrot e Youkoso!! 3 (Japan) (Install Disc).bin" size="293324976" crc="6359e3a9" md5="6f93b20e1e019b0ab48cb721c12ec4b1" sha1="5f8bdb50d106a6d22ac71a855d33e14f9cd0eefe"/>
 		<rom name="Pia Carrot e Youkoso!! 3 (Japan) (Install Disc).cue" size="113" crc="b3f5ed4b" md5="96129160e51978ff2ba72d9a9982594b" sha1="7cff799599a1b052c48d0d0628b554a78d4a42ed"/>
+	</game>
+	<game name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan)" id="141109">
+		<category>Demos</category>
+		<description>Pia Carrot e Youkoso!! 3: Senkou Demo Disc (Japan)</description>
+		<serial>F&amp;C-DEMO</serial>
+		<rom name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan).bin" size="302810592" crc="0c004dc2" md5="6a59942d9bf06e28711d8570e604268d" sha1="96844e3d27ae6a45ef00d6bf45704a12fe06e740"/>
+		<rom name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan).cue" size="117" crc="3f08d4e6" md5="2321c4665aff2d86c7d170d57c879130" sha1="11bfe66e7651b4d14490fa97ea0fdd7a2f498dd1"/>
 	</game>
 	<game name="Pic Rouge, Le - L'Auberge de l'Alpiniste Mort (France)" id="22409">
 		<category>Games</category>
@@ -139755,6 +139778,13 @@
 		<rom name="Potwory i Spolka - Wyspa Strachu (Poland).bin" size="563282832" crc="7192104a" md5="bf18b84bda3182570b93a7e5b2676c1d" sha1="d859d576a3d0046509fd4617120e706e9d6adc83"/>
 		<rom name="Potwory i Spolka - Wyspa Strachu (Poland).cue" size="107" crc="f0b36c5c" md5="9f1edc60948ecf2732368b9f89f9bffe" sha1="66e6b315b0c965ae73b2dd71d348f3480483ed20"/>
 	</game>
+	<game name="Potz Blitz! (Germany)" id="141110">
+		<category>Games</category>
+		<description>Potz Blitz! (Germany)</description>
+		<serial>Art.-Nr. 5752</serial>
+		<rom name="Potz Blitz! (Germany).bin" size="65434992" crc="ba2bbeb1" md5="2436bba5a7dd7e9d977f2b6ae0f28c2b" sha1="e491f252dc6e0d613301014d41e9823fec6f9765"/>
+		<rom name="Potz Blitz! (Germany).cue" size="87" crc="203128ee" md5="fc60b762a29793c4da921655566cf4b3" sha1="f939fd508c927e8351d122af9c1c817729c07f41"/>
+	</game>
 	<game name="Pouce-Pouce Sauve le Zoo &amp; Marine Malice et le Mystere des Graines d'Algues (France)" id="134641">
 		<category>Demos</category>
 		<description>Pouce-Pouce Sauve le Zoo / Marine Malice et le Mystère des Graines d'Algues (France)</description>
@@ -143701,6 +143731,12 @@
 		<rom name="Puzzler World 2 (Australia).bin" size="170599968" crc="c7f10cfe" md5="7e2fe3b05e8c1c040ef99d978a10c871" sha1="ad8eba1c8f142172b8e8c5d6113f764c75cc6887"/>
 		<rom name="Puzzler World 2 (Australia).cue" size="93" crc="c905eb8a" md5="845ebc35831fb1d7976ea78fdf0c002c" sha1="7fc88f0e015bfd31d71678abb296d053d544f0b1"/>
 	</game>
+	<game name="Puzzles &amp; Ratsel (Germany)" id="141129">
+		<category>Games</category>
+		<description>Puzzles &amp; Rätsel (Germany)</description>
+		<rom name="Puzzles &amp; Ratsel (Germany).bin" size="80106768" crc="f6d5ce65" md5="55183ff10e574b991ddf5bf981a85df4" sha1="88f147df60e1033c73fedf7327f8b6e069aa7623"/>
+		<rom name="Puzzles &amp; Ratsel (Germany).cue" size="92" crc="a3042150" md5="a2c712940fcc0256167f97f965305ca7" sha1="ed36bada1029518b388e48f831b15188e4e9f2fd"/>
+	</game>
 	<game name="Puzzles &amp; Riddles (USA)" id="57640">
 		<category>Games</category>
 		<description>Puzzles &amp; Riddles (USA)</description>
@@ -146374,6 +146410,12 @@
 		<description>Räuber Hotzenplotz, Der (Germany)</description>
 		<rom name="Rauber Hotzenplotz, Der (Germany).bin" size="394456272" crc="19da5440" md5="be6ce012e56c40fcd16f62fb9d38f9e6" sha1="16b179939da645082bb1303f1f846953a81ab0ec"/>
 		<rom name="Rauber Hotzenplotz, Der (Germany).cue" size="99" crc="1ed49ff0" md5="55c94b4046cf0820096cfe5cf0020cd5" sha1="bafe7382223fb7e68250d1cce41e370113aafd17"/>
+	</game>
+	<game name="Rauchende Colts (Germany)" id="141111">
+		<category>Games</category>
+		<description>Rauchende Colts (Germany)</description>
+		<rom name="Rauchende Colts (Germany).bin" size="428501472" crc="207fb984" md5="0d190576f499a6e58c2da6090704653e" sha1="2c950d4f96dd20d0d66655464aa2a3bbb7d72632"/>
+		<rom name="Rauchende Colts (Germany).cue" size="91" crc="6599805c" md5="c87924d727516fa747f5cf7b43434e4f" sha1="15a0d20ddd3f6ab8c7dfb6fa99ed259a27d138ba"/>
 	</game>
 	<game name="Raumschiff Titanic (Germany) (Disc 1)" id="49121">
 		<category>Games</category>
@@ -172849,6 +172891,31 @@
 		<description>Spiele Sammlung: Abenteuer (Germany)</description>
 		<rom name="Spiele Sammlung - Abenteuer (Germany).bin" size="330912288" crc="70070123" md5="cb0b6f30024e91318e785edf56435526" sha1="4caa33e76d3fb32b191d8f85a00d009abbdd2278"/>
 		<rom name="Spiele Sammlung - Abenteuer (Germany).cue" size="103" crc="db58ad4e" md5="6983c5b060924d136aaf4a84c4d4c239" sha1="63d1563b58486b9c3ff79b0776d0ec2787e1bcc5"/>
+	</game>
+	<game name="Spiele Sammlung - Geschick (Germany)" id="141113">
+		<category>Games</category>
+		<description>Spiele Sammlung: Geschick (Germany)</description>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 01).bin" size="236390112" crc="9efe380f" md5="e27273969e6ba1a25d789ca96c655f80" sha1="bcc4200cc91a36f28517a6c562d90b94ef55d1eb"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 02).bin" size="9074016" crc="51a68a59" md5="921f9ad07bcd6f01e6da013549413e85" sha1="0dcd506e5d0d8188d0438ccf44bc166f4955985b"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 03).bin" size="21360864" crc="701b0278" md5="0933566553ee592b3c548639de70fa5d" sha1="76b2e727ff2a1efc2ca7e154a515589076e39346"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 04).bin" size="32191824" crc="cbb099cd" md5="9a44c59c93d4785abb5b4538e067b6fd" sha1="0d69b633d4b33d923c9bcf0eb622a33daf1f7a1e"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 05).bin" size="28416864" crc="642ac51a" md5="211b30c925e7d7856671a7b9a02e018a" sha1="1513b9143f413a1d0343c6dddbda0a3df126aa45"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 06).bin" size="22421616" crc="9578a695" md5="406e08fc1a393ed3a8e50b0ff1cec45d" sha1="4c41047e2862250338272b7724d5200f398249cd"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 07).bin" size="22407504" crc="293ed3b8" md5="06e08df3b0e4eecadfae58c82eb0f5d7" sha1="c1e8ca09dd460cb781906e3e6286ba10d936f81c"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 08).bin" size="32140080" crc="a8ddcf31" md5="8552dc9fb484ba458a3154aeb74cb62a" sha1="31c1fc580fd1f9589527a99a9b923bdb7967d9e7"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 09).bin" size="31998960" crc="391cbeda" md5="f2d2595802411f9182687b233b581d21" sha1="e1bbd6fdf2e34a7fdbaa0ca4f9732a18f781a04f"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 10).bin" size="34588512" crc="e2b80672" md5="95aefdf287b95d2654f0cf755253e3ec" sha1="b9ab35d7ff2edccb0a52becbb6ecd2c916ede9aa"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 11).bin" size="22943760" crc="d1af02b3" md5="59029de5249846a3114b55846c9f2580" sha1="32985631270d6fe2376c5123f461d81fcc5da16a"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 12).bin" size="17120208" crc="5b012108" md5="7a12c34e1a78d1d8da2bd634c014b884" sha1="5e0495cbfdc4e80f1b8794b9b2dfdb818d7b0013"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 13).bin" size="25660320" crc="0d335dbf" md5="127ff391d5ce577b4638c42cf4ed3ac9" sha1="5c45b28fad16fe32d2d0f959e415f2104a888d8b"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 14).bin" size="2817696" crc="64037616" md5="012a608b8afe908dadce7a58280e1e5f" sha1="1347e739a23fc8fa3ebef4cc15c1087fd5c73e45"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 15).bin" size="3015264" crc="7d83f8f5" md5="3809ea1a4a53889e3ab981a6bb56a7ed" sha1="87508c0c64e18381d11ce2f9a131af4db2d25fc8"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 16).bin" size="2467248" crc="569509bd" md5="9001a9fb7360442f828fafbc2256c713" sha1="099d74d2298888bfb7e43ecf0c355a9fecf14c09"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 17).bin" size="8624784" crc="5262be04" md5="d76ea121bc5b948cd3e6bb2dfbbd9321" sha1="250eb8debe0dc3877f910f3058b93980316b8f2e"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 18).bin" size="10656912" crc="3fb9e568" md5="12d11af0db86b46a24ff3d80386fdad3" sha1="5aa7115ebc7b09486eaeb9c3eb6a2b9e92b4ffca"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 19).bin" size="7194768" crc="be78791a" md5="e2d53bd8573388b2f4107b9013977eed" sha1="b7405cfbd3893c33166d7199b4752ecff7fb9ad2"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 20).bin" size="6841968" crc="0eeb205a" md5="0602676af5639bc575c6e8aa27452c0c" sha1="6750ab006990b4a68e6e39222adb09108f1e8c54"/>
+		<rom name="Spiele Sammlung - Geschick (Germany).cue" size="2887" crc="0f21a09a" md5="86a141ef0220e64a6de031f924572382" sha1="f2cf55f11834951c79314cb90ffb1c70993215fd"/>
 	</game>
 	<game name="Spiele der Welt (Germany)" id="132710">
 		<category>Games</category>
@@ -200893,13 +200960,12 @@
 		<version>1.3.8</version>
 		<rom name="Warhammer 40,000 - Mechanicus (Europe) (En,Ja,Fr,De,Es,Zh,Ru).iso" size="4773969920" crc="8be208c7" md5="28f230f9086df6252963e182f382bc0f" sha1="5a6a0d80fd940b9d5ea3eef24ceb9e1cf73f1ba3"/>
 	</game>
-	<game name="Warhammer 40,000 - Rites of War (Germany)" id="47613">
+	<game name="Warhammer 40,000 - Rites of War (UK)" id="141125">
 		<category>Games</category>
-		<description>Warhammer 40,000: Rites of War (Germany)</description>
-		<serial>ROW844AG-CD</serial>
-		<version>1.0</version>
-		<rom name="Warhammer 40,000 - Rites of War (Germany).bin" size="729503376" crc="002a85a6" md5="e85485a456f94d0120de3653da7642b4" sha1="7d4e92de54203a727e26e92c68d461a22862cb8f"/>
-		<rom name="Warhammer 40,000 - Rites of War (Germany).cue" size="107" crc="dc335ca1" md5="9ca75a939f7beac51731d23176f70881" sha1="e6e92c04b9b91c16fe04d4f9c4b6f1e92265c0d9"/>
+		<description>Warhammer 40,000: Rites of War (UK)</description>
+		<serial>WAH844AB-CD</serial>
+		<rom name="Warhammer 40,000 - Rites of War (UK).bin" size="747625536" crc="2b071637" md5="2d1e02e064cb5d5bd7593da35158ecbe" sha1="64f9b4d7ab04593534522ed7998059cc89df4d8f"/>
+		<rom name="Warhammer 40,000 - Rites of War (UK).cue" size="102" crc="835d3e43" md5="910c1a183922b1c3985357dec44d01bb" sha1="10e245609d479cd2a5ac3af38dad82b162894e14"/>
 	</game>
 	<game name="Warhammer 40,000 - Space Marine (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pl,Ru,Cs) (Disc 1)" id="59434">
 		<category>Games</category>

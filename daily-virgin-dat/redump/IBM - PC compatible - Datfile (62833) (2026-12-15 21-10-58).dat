@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62806) (2026-12-14 10-13-14)</description>
-		<version>2026-12-14 10-13-14</version>
-		<date>2026-12-14 10-13-14</date>
+		<description>IBM - PC compatible - Datfile (62833) (2026-12-15 21-10-58)</description>
+		<version>2026-12-15 21-10-58</version>
+		<date>2026-12-15 21-10-58</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -14512,6 +14512,16 @@
 		<rom name="Akte Europa (Germany) (Disc 1) (Track 4).bin" size="22061760" crc="ee3fb611" md5="55bb13d49bb3d968522bc71136d9c0b1" sha1="dc9ce642694b786cf96276c9b003ec6a5b07b11b"/>
 		<rom name="Akte Europa (Germany) (Disc 1) (Track 5).bin" size="23832816" crc="21726844" md5="cbd87ab22dfe7b3f0dded4f3567d5ece" sha1="3e748b5958678d151b09e5412f7dc5b6573240e9"/>
 	</game>
+	<game name="Akte Europa (Germany) (Disc 1) (Alt)" id="141118">
+		<category>Games</category>
+		<description>Akte Europa (Germany) (Disc 1) (Alt)</description>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt).cue" size="632" crc="6c99cbde" md5="0c05d38ead1dac2475372d5ac63d0e27" sha1="1f1e77292164717a0b528873f490590b90463e12"/>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt) (Track 1).bin" size="695749824" crc="dfe7f3ac" md5="d1ea57576fb29a299e83802f6c5e1ed8" sha1="13d6c2c55a84e617143a9ced968ee31bfab2c9ab"/>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt) (Track 2).bin" size="22054704" crc="a46b5d7e" md5="d2a312c1a51cec9a0beac4de19533216" sha1="f73df0d1a5dcfc63b7d5d6cb7507185c666e1c7d"/>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt) (Track 3).bin" size="17816400" crc="59d4ef7c" md5="1af3af7ed2a3ec22849419cb14497c69" sha1="9889536757db5d33dfe362c7591355a4502a3e3f"/>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt) (Track 4).bin" size="22061760" crc="560e58ea" md5="a4c58223536e6bec1a4d150b8ee14c5d" sha1="3de5b8033219a124dea2e0047ebecb4fe619553f"/>
+		<rom name="Akte Europa (Germany) (Disc 1) (Alt) (Track 5).bin" size="23832816" crc="de032dda" md5="b405c618381f1fc564cdbbb73018bd25" sha1="ab766934a34ea74cdd4584bb7e6edd378334a791"/>
+	</game>
 	<game name="Akte Europa (Germany) (Disc 1) (Rerelease)" id="29231">
 		<category>Games</category>
 		<serial>MAKTEPGE72</serial>
@@ -14530,6 +14540,14 @@
 		<rom name="Akte Europa (Germany) (Disc 2) (Track 1).bin" size="731697792" crc="19ca722e" md5="9cb0503cd45d4f78134bfac401173a8c" sha1="fb976dad716b5c312184420a9e0f0a18907935ee"/>
 		<rom name="Akte Europa (Germany) (Disc 2) (Track 2).bin" size="23922192" crc="489054bc" md5="d858babee321d9cccc1bfa7834466c34" sha1="a379d43acc1c67580c933ada49a91a49a9ae643d"/>
 		<rom name="Akte Europa (Germany) (Disc 2) (Track 3).bin" size="23929248" crc="f0c21fcd" md5="438ab962ba5597d12f2c806e5f8bfa2c" sha1="094c8de1507e29ecc7968109d6acf3a6d32b2094"/>
+	</game>
+	<game name="Akte Europa (Germany) (Disc 2) (Alt)" id="141119">
+		<category>Games</category>
+		<description>Akte Europa (Germany) (Disc 2) (Alt)</description>
+		<rom name="Akte Europa (Germany) (Disc 2) (Alt).cue" size="372" crc="48fb1305" md5="846a8167a447ffbcf34b935125703891" sha1="90ceda62599cc8bc197a9ab6a6b1f31ed3a974ea"/>
+		<rom name="Akte Europa (Germany) (Disc 2) (Alt) (Track 1).bin" size="731521392" crc="0848404a" md5="9794290da2b2808d5cc87ced820f8195" sha1="0ace4f27f8791402a47336c43670494193cc6f05"/>
+		<rom name="Akte Europa (Germany) (Disc 2) (Alt) (Track 2).bin" size="24098592" crc="47f16bfc" md5="1a9a2ee9192e6c90983c338d6f5b4e43" sha1="eda956cbf9da9ec3340d6fd53ecc851577e66830"/>
+		<rom name="Akte Europa (Germany) (Disc 2) (Alt) (Track 3).bin" size="23929248" crc="6c9f1f35" md5="2efe539e403cf4e9e44f97a53f2b41ef" sha1="ad87ec52ccbb807bfcff29c0b7d14f9627d56eec"/>
 	</game>
 	<game name="Akte Europa (Germany) (Disc 2) (Rerelease)" id="29232">
 		<category>Games</category>
@@ -39445,6 +39463,23 @@
 		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Track 10).bin" size="22395744" crc="3bd0ef1c" md5="5bd405fd741168fecbe2b0fdafe1401c" sha1="c7bcb5d62e34ce0bb6afdec58a2dc53026a71e80"/>
 		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Track 11).bin" size="87318000" crc="ef3661e1" md5="1ee3c91aff43224219297c110267a9e4" sha1="0f5bb2c6a8893380a96328556fcb18afe0038e7c"/>
 	</game>
+	<game name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt)" id="141120">
+		<category>Games</category>
+		<serial>1000504.101.US</serial>
+		<description>Battlezone II: Combat Commander (USA) (Rerelease) (Alt)</description>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt).cue" size="1436" crc="c03b2676" md5="0dbf2a3d871b25b0b64a18f764f7ce7f" sha1="f6ad8fffcb52f3ab4ca1f40f79a7931fbba64ad0"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 01).bin" size="503377392" crc="137f43a1" md5="8a68d0a53cf6d8d94c94bf573a5b9e83" sha1="f68353eb309984435c80a88f8a09d92f2c3944e9"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 02).bin" size="23098992" crc="3a0f5eef" md5="8dd00098e61cc363fdc6736f3f50fc33" sha1="a81b8eb3a71d5860ccc3d7b54788d11cd5d9e06c"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 03).bin" size="20509440" crc="61942b77" md5="d3582a05f085b8a78d8936bc03d66e90" sha1="f8e1fa7201e86bdc77ca748c47ead14ca787a13e"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 04).bin" size="21494928" crc="88c79180" md5="151a747382c46f096fa6d3d409bbbe19" sha1="b272cdb6e5b2f8a3ae17f378e24c18da6939686c"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 05).bin" size="25020576" crc="e203320d" md5="8a7f2f76117e289418835a26ae6276f5" sha1="867eddad672112e5f1fa45e621ae54026f974aca"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 06).bin" size="23028432" crc="2bc89da2" md5="6dee70fef43ba7af570fbd98607b990a" sha1="aab56cf1821fab557250e166b41a57f28ae6e179"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 07).bin" size="21153888" crc="892b626f" md5="1d7cd056b9e165a48310abaab5edfebc" sha1="be9fec00d7da356e4a32969012ab48520b60ec55"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 08).bin" size="27400800" crc="7987b5d5" md5="7bf15ac6cd09ab3443a5b06c69847f7f" sha1="bb980f9aa2cf945c0217a908b0ca06652282d3ec"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 09).bin" size="22525104" crc="9175ec99" md5="17f4ebc1e979ecfd12f97ac041865869" sha1="a5de23260d8fe0f9e3961ae714805215bb22569d"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 10).bin" size="22395744" crc="032d6045" md5="80ad49c9afbe8e8dc3d6d6d5b99c9baa" sha1="8e39bb4cd006f0c66ad0014c32333360e395657e"/>
+		<rom name="Battlezone II - Combat Commander (USA) (Rerelease) (Alt) (Track 11).bin" size="87318000" crc="ef3661e1" md5="1ee3c91aff43224219297c110267a9e4" sha1="0f5bb2c6a8893380a96328556fcb18afe0038e7c"/>
+	</game>
 	<game name="Battlezone Lite (Italy) (Covermount)" id="51081">
 		<category>Games</category>
 		<description>Battlezone Lite (Italy) (Covermount)</description>
@@ -48631,6 +48666,62 @@
 		<description>Black Dahlia (France) (Disc 8)</description>
 		<rom name="Black Dahlia (France) (Disc 8).cue" size="119" crc="32eb04dd" md5="c21fe70f06fa930fe5450e38cf841714" sha1="10655b149fa6f752d7f5a28462759689c658a67f"/>
 		<rom name="Black Dahlia (France) (Disc 8).bin" size="779944368" crc="3b8133ee" md5="a950af1fa6c00e2db81b4261a058b8ff" sha1="a12de0443ca38815dc71163c6fdfaa144a99b9a1"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 1)" id="141134">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 1)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 1).cue" size="101" crc="a6343900" md5="67b8f03d3da8288eb1fb41e398eff940" sha1="c9f615c05d9be81cb017e44a4db24d1ccc96e31f"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 1).bin" size="779020032" crc="0d3af22a" md5="c0238784c720b6ede0f9878eaeb31fb8" sha1="d57aa5588b5f715b5221cbbac1231c320da6e575"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 2)" id="141135">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 2)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 2).cue" size="101" crc="a7691fd1" md5="260c419d3a2d8390ada633ae3412c9b1" sha1="1e470dec0ccf60c6b414acf1fb0315e8f28888b1"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 2).bin" size="630321888" crc="ed94a791" md5="eea1429f07fd9646c9a72cab00ad42d3" sha1="04fb605d723081d3ab7e01493d6297ef33ecebb4"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 3)" id="141136">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 3)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 3).cue" size="101" crc="1172ffa1" md5="0c31aa3ee510e3c41d21d27024afc356" sha1="9d53cee58b553cd196b06f17271b6d564d02375e"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 3).bin" size="763381584" crc="852dfdd1" md5="32eec3c61747d31501c751f0de10560d" sha1="e1b53696e145c71c7fb78e7f9892212011810a0b"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 4)" id="141137">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 4)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 4).cue" size="101" crc="a5d35273" md5="c1cb4600524b5e8f35348193ae948bdf" sha1="59c581ddbd97ed5238edf9566c2fd2bc89388a0e"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 4).bin" size="778022784" crc="2e0cd567" md5="a774788465b168470f2afcd1f4b772e9" sha1="e05d157b4b15fa197abc782ae9db0333cb8c3eb0"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 5)" id="141138">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 5)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 5).cue" size="101" crc="13c8b203" md5="d4bccad121e5b9a24cc47107e1b12ddc" sha1="276b3d0a29d176639708efba23d2690591083c43"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 5).bin" size="756751296" crc="bc32dd63" md5="10f5698e2b4b5a163decf2ae47d738a1" sha1="0e009e56827448291fa68e4ebc570b82f1f3af0f"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 6)" id="141139">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 6)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 6).cue" size="101" crc="129594d2" md5="b71d26c85ab738596eba24c226de378c" sha1="ec659f538c48de7dc11b9d4b0c6e074218e950e7"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 6).bin" size="720008352" crc="c260ec9e" md5="46c5bfd2933d63f5acecce0b374a23f7" sha1="a93ace7ba43be08712e4f9370a5e2dcb391da2f5"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 7)" id="141140">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 7)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 7).cue" size="101" crc="a48e74a2" md5="d97191f839f6f5267460d80837c242cb" sha1="30c0df86c1f90925e81463279177a6400d1dbb65"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 7).bin" size="774360720" crc="3ce36008" md5="06418e8a80ea4290580ac9677f832851" sha1="4b78408202352d8ce92960ea662feb0068ae42a0"/>
+	</game>
+	<game name="Black Dahlia (Scandinavia) (Disc 8)" id="141141">
+		<category>Games</category>
+		<serial>177529</serial>
+		<description>Black Dahlia (Scandinavia) (Disc 8)</description>
+		<rom name="Black Dahlia (Scandinavia) (Disc 8).cue" size="101" crc="a0a7c937" md5="19723bf692d61466f1ed429fca495bf8" sha1="232ae9cdfa692c14b22b8d0fe151b6e15e9ecba2"/>
+		<rom name="Black Dahlia (Scandinavia) (Disc 8).bin" size="780061968" crc="a42428da" md5="0eb3e958078140d1e814ee1fdf140c99" sha1="e9367df2e14c05eae9e9abc009c4acdfc995e88b"/>
 	</game>
 	<game name="Black Dahlia (USA) (Disc 1)" id="11586">
 		<category>Games</category>
@@ -133832,20 +133923,28 @@
 		<rom name="Empire Earth (Germany).cue" size="88" crc="313179ec" md5="f11df86a3a009441c768882cc3cdd06d" sha1="2e97c47df276917f27801219037c4561076d3180"/>
 		<rom name="Empire Earth (Germany).bin" size="659042160" crc="1de281f0" md5="aa4aedbcc37d24460f54eed6c1c567b4" sha1="eab6f8a540bda4c18148592989f35045b066aa3d"/>
 	</game>
-	<game name="Empire Earth (Germany) (Rerelease) (2003-01-29)" id="44680">
+	<game name="Empire Earth (Germany) (Rerelease)" id="44680">
 		<category>Games</category>
 		<serial>S0027938</serial>
 		<version>1.00.2020</version>
-		<description>Empire Earth (Germany) (Rerelease) (2003-01-29)</description>
-		<rom name="Empire Earth (Germany) (Rerelease) (2003-01-29).cue" size="113" crc="14672aba" md5="3fe076ccffde52d4a7848365d4b44aea" sha1="e3ec0ada042fb6ef2528411b9e6c3759b75540f9"/>
-		<rom name="Empire Earth (Germany) (Rerelease) (2003-01-29).bin" size="683550000" crc="83933039" md5="80e200ea9245436bb881e17b05bd73c7" sha1="c9fc1de5e4bcc2deb7987de68fc57b7d74024e03"/>
+		<description>Empire Earth (Germany) (Rerelease)</description>
+		<rom name="Empire Earth (Germany) (Rerelease).cue" size="100" crc="86368f49" md5="6b3aff2e3bb76c4ca955ae4bad224032" sha1="568cc45da9c6d8390d811c27aed11bc5b4669b98"/>
+		<rom name="Empire Earth (Germany) (Rerelease).bin" size="683550000" crc="83933039" md5="80e200ea9245436bb881e17b05bd73c7" sha1="c9fc1de5e4bcc2deb7987de68fc57b7d74024e03"/>
 	</game>
-	<game name="Empire Earth (Germany) (Rerelease) (2003-01-29) (Alt)" id="47968">
+	<game name="Empire Earth (Germany) (Rerelease) (Alt 2)" id="141121">
+		<category>Games</category>
+		<serial>S1000414</serial>
+		<version>1.0</version>
+		<description>Empire Earth (Germany) (Rerelease) (Alt 2)</description>
+		<rom name="Empire Earth (Germany) (Rerelease) (Alt 2).cue" size="108" crc="64ce73f0" md5="21309189e885002ff6d84121cad3caae" sha1="9c5a06cdab6ef9ba3b90cf9da75bcafe48ea42e8"/>
+		<rom name="Empire Earth (Germany) (Rerelease) (Alt 2).bin" size="683550000" crc="14b875fe" md5="9256ff2b227ed3509f81aa2471c8357d" sha1="94a014656debab8dd5b46cfb6c130329618f5046"/>
+	</game>
+	<game name="Empire Earth (Germany) (Rerelease) (Alt)" id="47968">
 		<category>Games</category>
 		<version>1.0.0</version>
-		<description>Empire Earth (Germany) (Rerelease) (2003-01-29) (Alt)</description>
-		<rom name="Empire Earth (Germany) (Rerelease) (2003-01-29) (Alt).cue" size="119" crc="ebf3e1a7" md5="afd60bc5169b3a369b7aacd671361c77" sha1="a26d4dcb8213462cd4761a65f51372347cb7a732"/>
-		<rom name="Empire Earth (Germany) (Rerelease) (2003-01-29) (Alt).bin" size="683197200" crc="eb1339da" md5="f5a4472c650c4fbf8aaa09d3279be86f" sha1="c890081705c73721915b271a8c031e9e6e3cc619"/>
+		<description>Empire Earth (Germany) (Rerelease) (Alt)</description>
+		<rom name="Empire Earth (Germany) (Rerelease) (Alt).cue" size="106" crc="4d149eaf" md5="4712f1f55b9f1743d12ef837baa1f142" sha1="02937e90a2a5520e8c533fce529e6f5cd5976935"/>
+		<rom name="Empire Earth (Germany) (Rerelease) (Alt).bin" size="683197200" crc="eb1339da" md5="f5a4472c650c4fbf8aaa09d3279be86f" sha1="c890081705c73721915b271a8c031e9e6e3cc619"/>
 	</game>
 	<game name="Empire Earth (Italy) (Rerelease)" id="60843">
 		<category>Games</category>
@@ -173014,6 +173113,13 @@
 		<description>Geheimakte 2: Puritas Cordis (Germany)</description>
 		<rom name="Geheimakte 2 - Puritas Cordis (Germany).iso" size="4697497600" crc="d2862e9c" md5="ebd7163cee9193aca27f0bb929372675" sha1="ad2d56eba3f3d628b7644953f46dafd9b0b503f7"/>
 	</game>
+	<game name="Geheimakte 2 - Puritas Cordis (Germany) (Rerelease) (2009-02-16)" id="141122">
+		<category>Games</category>
+		<serial>ECD008789M, 0010-08-08-01</serial>
+		<version>1.02</version>
+		<description>Geheimakte 2: Puritas Cordis (Germany) (Rerelease) (2009-02-16)</description>
+		<rom name="Geheimakte 2 - Puritas Cordis (Germany) (Rerelease) (2009-02-16).iso" size="4697497600" crc="fb1b21d8" md5="9c2ce8e267cc698219850538f3479686" sha1="865956e64851c7addb991490f508dc4a4bcfbf17"/>
+	</game>
 	<game name="Geheimakte 2 - Puritas Cordis (Germany) (Rerelease) (2012-07-25)" id="119999">
 		<category>Games</category>
 		<serial>ECD008287M 00120808-01</serial>
@@ -175935,6 +176041,12 @@
 		<serial>KGD-07050</serial>
 		<description>Giotail (Japan)</description>
 		<rom name="Giotail (Japan).iso" size="3423709184" crc="dab64d35" md5="6cfcfd3e59b866de8679b44b773e58ed" sha1="b701b4993ccd78b3763927888bd942fac7499e28"/>
+	</game>
+	<game name="Giraffe Town (USA)" id="141106">
+		<category>Games</category>
+		<description>Giraffe Town (USA)</description>
+		<rom name="Giraffe Town (USA).cue" size="84" crc="7b1501df" md5="18b0f24bddbc57b403e4cd96fca362b8" sha1="8575bd4097408a08bbda5ccda5f63e4b5a714407"/>
+		<rom name="Giraffe Town (USA).bin" size="497342160" crc="f3328d66" md5="160ae7c2c784e0ea485e9b4600236bb8" sha1="e70e48ca7147bc30868d0aa7d0da121920739756"/>
 	</game>
 	<game name="Girl Talk - Awesome (UK)" id="132740">
 		<category>Games</category>
@@ -284790,6 +284902,7 @@
 	<game name="Mortimer Beckett and the Time Paradox (USA)" id="82023">
 		<category>Games</category>
 		<serial>70256-CD, 10950-CD v1.0 T</serial>
+		<version>v1.0</version>
 		<description>Mortimer Beckett and the Time Paradox (USA)</description>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).cue" size="109" crc="5ebd8733" md5="743daf758c021c37a612966e32fe8269" sha1="88488b4d059b30f09ec13d06c66087fa695bf0fe"/>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).bin" size="143857728" crc="526d2d50" md5="a1d62646729a0103d1bc2456362ccbee" sha1="9cf4f7a60f919ff0c9b3327e9822950bee6db57a"/>
@@ -285068,6 +285181,26 @@
 		<version>1.1.0</version>
 		<description>Moto GP 08 (USA) (En,Es)</description>
 		<rom name="Moto GP 08 (USA) (En,Es).iso" size="3761154048" crc="23b7dacc" md5="23dc2a6b917097bd292cef297cc25df0" sha1="f95066de2c8b0f7fd8ef50a03debe866d88f64fb"/>
+	</game>
+	<game name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM)" id="141123">
+		<category>Games</category>
+		<serial>20030</serial>
+		<version>2.38e</version>
+		<description>Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM)</description>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM).cue" size="1802" crc="feca7473" md5="9e89d1ea79c7db87478f6f776c34c1e3" sha1="5524bf8631d9002b2fc7acbca70a50c922890d76"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 01).bin" size="221008032" crc="4984d795" md5="5ac69cc80f4a1348553caa04598b1486" sha1="2acaa1b0f679ac088760652d24daeee271c27630"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 02).bin" size="44598624" crc="57401590" md5="01cc7a1fd67a5ba1f940ca7272575c77" sha1="946a1677bf90fefe1999c51986793220147503c0"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 03).bin" size="25302816" crc="865b357e" md5="1c2fb5a913968bba4080111c2f008a76" sha1="0bd2be01907c48b6d31ef821ff5e49ff278afdad"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 04).bin" size="33050304" crc="c6f80455" md5="c4a438c2df0f17274cf2a7a7130fd1b7" sha1="f62c3b30682a9da69cb1356cf5e6bddb1ccd2a6e"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 05).bin" size="32798640" crc="e9a7d41b" md5="68c2507b86ed43447af0006703b8d2db" sha1="928deee60c0f48c3105a6e217585eaef9a9d6c45"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 06).bin" size="46435536" crc="cc9e86ea" md5="4b0205fc766472edce830d2ef335c5ea" sha1="5f5d395273598974cbc19fa37c4d1ff6b97b7763"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 07).bin" size="33139680" crc="f9095d2f" md5="2db64eeeb2b43f5f4dcd1a8f7d5de06e" sha1="5f5a47416df1bce597c7e8934524e9aee1c99c7c"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 08).bin" size="34327440" crc="24414d01" md5="609a8df8243f6c94982b49872a5390e9" sha1="e20d4eb3484d693fa7c0d099960337644866527b"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 09).bin" size="36679440" crc="cf686ab7" md5="1f57f8209bea47b5a6263e4cb18a69c5" sha1="504f4ecd7f75fe1b84d1e02b55f669d3fdf69671"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 10).bin" size="33647712" crc="9604b837" md5="b807884ea7560337f416b27bf7a3b2fd" sha1="4a773662a09c2c59c2a75aa6795bec4cc4f52498"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 11).bin" size="10179456" crc="29aef2c5" md5="621f63a8af4879f076f7aa4bee03307b" sha1="b88ff22faed4f7eee5b6ff2d88aeb6e7043b6bfd"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 12).bin" size="28136976" crc="58245250" md5="35051302ab9d89771ea49c53f0963af3" sha1="0131f87a7911083b845bc8c081d8ab467e91f9ed"/>
+		<rom name="Moto Racer (Canada) (En,Fr,De,Es,It,Sv) (OEM) (Track 13).bin" size="3937248" crc="92cd9a9f" md5="1d2375e39cc77e0103bf4aec48af0387" sha1="f128d352ec57761e3546f35cb669f59a8f9ab5b9"/>
 	</game>
 	<game name="Moto Racer (China) (En,Fr,De,Es,It,Sv)" id="80354">
 		<category>Games</category>
@@ -291242,6 +291375,13 @@
 		<description>Myth: The Fallen Lords (Europe) (Beta) (1997-10-03)</description>
 		<rom name="Myth - The Fallen Lords (Europe) (Beta) (1997-10-03).cue" size="118" crc="4b2b479f" md5="fbe0ca0b43f894141b3e31b5431ef8a0" sha1="e3f039fde95bfb4f9811dc75a4e2204206ba3949"/>
 		<rom name="Myth - The Fallen Lords (Europe) (Beta) (1997-10-03).bin" size="336336000" crc="2f142cdb" md5="b13496a5c081ea318f38a7acc09071b2" sha1="e8b6dba0974c74dd3cd154c81eae7e88ca5d93e1"/>
+	</game>
+	<game name="Myth - The Fallen Lords (Europe) (Sold Out Software)" id="141114">
+		<category>Games</category>
+		<version>1.0.0.0</version>
+		<description>Myth: The Fallen Lords (Europe) (Sold Out Software)</description>
+		<rom name="Myth - The Fallen Lords (Europe) (Sold Out Software).cue" size="118" crc="a0a63cc1" md5="65a6d5d32e574edda0699856e7a3b9ae" sha1="57435c7fe644279a686d698ebdb4a90d41c50b29"/>
+		<rom name="Myth - The Fallen Lords (Europe) (Sold Out Software).bin" size="649509504" crc="394265ca" md5="093d9b157ca95e2fcf38da8ca54ea283" sha1="5c9dabbc90a74ad6093059b3e03a874a62efcded"/>
 	</game>
 	<game name="Myth - The Fallen Lords (USA) (Demo)" id="137220">
 		<category>Demos</category>
@@ -333056,6 +333196,15 @@
 		<rom name="Physikus - Die Ruckkehr (Germany) (Disc 2) (Rerelease).cue" size="120" crc="2d173b34" md5="79269085ce60ae5d91f4375f50822168" sha1="14189692af064e1541f4d3f27cfb17544ff27947"/>
 		<rom name="Physikus - Die Ruckkehr (Germany) (Disc 2) (Rerelease).bin" size="824065536" crc="0e6005b3" md5="250ea8f0b3eab4cbce0f3926286b3ea4" sha1="c6bafa9347470e30e19a0cd0b63a46852400f323"/>
 	</game>
+	<game name="Pia Carrot e Youkoso!! 2 (Japan)" id="141108">
+		<category>Games</category>
+		<serial>F&amp;C-169</serial>
+		<version>1.00</version>
+		<description>Pia Carrot e Youkoso!! 2 (Japan)</description>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan).cue" size="234" crc="a81dbb24" md5="4a427024280726a6d1e94b654d21af08" sha1="d498048ae43f85647b23b1756d56d5870058c330"/>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan) (Track 1).bin" size="511567056" crc="61921b52" md5="0bd903bd5efd11f19a8cbdb64528b575" sha1="8a3a2a4f8348021d51aeb98bd867f031e854b793"/>
+		<rom name="Pia Carrot e Youkoso!! 2 (Japan) (Track 2).bin" size="15130416" crc="2a4d90bd" md5="08b7963f0baedeba635d56faf6d4ec61" sha1="e83b0bf25f6272e25e5d00201308662e35a117c7"/>
+	</game>
 	<game name="Pia Carrot e Youkoso!! 3 (Japan) (Data Disc)" id="114274">
 		<category>Games</category>
 		<serial>F&amp;C-174</serial>
@@ -333071,6 +333220,13 @@
 		<description>Pia Carrot e Youkoso!! 3 (Japan) (Install Disc)</description>
 		<rom name="Pia Carrot e Youkoso!! 3 (Japan) (Install Disc).cue" size="113" crc="b3f5ed4b" md5="96129160e51978ff2ba72d9a9982594b" sha1="7cff799599a1b052c48d0d0628b554a78d4a42ed"/>
 		<rom name="Pia Carrot e Youkoso!! 3 (Japan) (Install Disc).bin" size="293324976" crc="6359e3a9" md5="6f93b20e1e019b0ab48cb721c12ec4b1" sha1="5f8bdb50d106a6d22ac71a855d33e14f9cd0eefe"/>
+	</game>
+	<game name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan)" id="141109">
+		<category>Demos</category>
+		<serial>F&amp;C-DEMO</serial>
+		<description>Pia Carrot e Youkoso!! 3: Senkou Demo Disc (Japan)</description>
+		<rom name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan).cue" size="117" crc="3f08d4e6" md5="2321c4665aff2d86c7d170d57c879130" sha1="11bfe66e7651b4d14490fa97ea0fdd7a2f498dd1"/>
+		<rom name="Pia Carrot e Youkoso!! 3 - Senkou Demo Disc (Japan).bin" size="302810592" crc="0c004dc2" md5="6a59942d9bf06e28711d8570e604268d" sha1="96844e3d27ae6a45ef00d6bf45704a12fe06e740"/>
 	</game>
 	<game name="Piaoyu - Shiyi Tianshi (China)" id="62215">
 		<category>Games</category>
@@ -335583,6 +335739,12 @@
 		<description>Pizza Connection (Germany)</description>
 		<rom name="Pizza Connection (Germany).cue" size="115" crc="94a13278" md5="0af92a0747c5e9cf4991bde66a3cd3a5" sha1="dfb583ca60fa863cb3314503ea374087570176fc"/>
 		<rom name="Pizza Connection (Germany).bin" size="7561680" crc="84b3fc2e" md5="4cd64817c1d0352fd3c91528f41f8dd0" sha1="352f13c81efd598d0debafd73ba9b6e2af73ac1e"/>
+	</game>
+	<game name="Pizza Connection (Germany) (Alt)" id="141124">
+		<category>Games</category>
+		<description>Pizza Connection (Germany) (Alt)</description>
+		<rom name="Pizza Connection (Germany) (Alt).cue" size="121" crc="1c192e12" md5="2d7080f33f322e82aedcbbc7a87b5489" sha1="b03094d073218887199be9a2ddd901aaafa589ae"/>
+		<rom name="Pizza Connection (Germany) (Alt).bin" size="7914480" crc="97b99446" md5="8e0a8b912dedb23bbd609eb611123b45" sha1="1f6429c34430fd68d6c37ef3d6eb8feafad6f3e0"/>
 	</game>
 	<game name="Pizza Connection (Germany) (Rerelease)" id="104754">
 		<category>Games</category>
@@ -343200,6 +343362,13 @@
 		<description>Potwory i Spółka: Wyspa Strachu (Poland)</description>
 		<rom name="Potwory i Spolka - Wyspa Strachu (Poland).cue" size="107" crc="f0b36c5c" md5="9f1edc60948ecf2732368b9f89f9bffe" sha1="66e6b315b0c965ae73b2dd71d348f3480483ed20"/>
 		<rom name="Potwory i Spolka - Wyspa Strachu (Poland).bin" size="563282832" crc="7192104a" md5="bf18b84bda3182570b93a7e5b2676c1d" sha1="d859d576a3d0046509fd4617120e706e9d6adc83"/>
+	</game>
+	<game name="Potz Blitz! (Germany)" id="141110">
+		<category>Games</category>
+		<serial>Art.-Nr. 5752</serial>
+		<description>Potz Blitz! (Germany)</description>
+		<rom name="Potz Blitz! (Germany).cue" size="87" crc="203128ee" md5="fc60b762a29793c4da921655566cf4b3" sha1="f939fd508c927e8351d122af9c1c817729c07f41"/>
+		<rom name="Potz Blitz! (Germany).bin" size="65434992" crc="ba2bbeb1" md5="2436bba5a7dd7e9d977f2b6ae0f28c2b" sha1="e491f252dc6e0d613301014d41e9823fec6f9765"/>
 	</game>
 	<game name="Pouce-Pouce decouvre le cirque (Belgium)" id="135129">
 		<category>Games</category>
@@ -351541,6 +351710,12 @@
 		<rom name="Puzzler World 2 (Australia).cue" size="93" crc="c905eb8a" md5="845ebc35831fb1d7976ea78fdf0c002c" sha1="7fc88f0e015bfd31d71678abb296d053d544f0b1"/>
 		<rom name="Puzzler World 2 (Australia).bin" size="170599968" crc="c7f10cfe" md5="7e2fe3b05e8c1c040ef99d978a10c871" sha1="ad8eba1c8f142172b8e8c5d6113f764c75cc6887"/>
 	</game>
+	<game name="Puzzles &amp; Ratsel (Germany)" id="141129">
+		<category>Games</category>
+		<description>Puzzles &amp; Rätsel (Germany)</description>
+		<rom name="Puzzles &amp; Ratsel (Germany).cue" size="92" crc="a3042150" md5="a2c712940fcc0256167f97f965305ca7" sha1="ed36bada1029518b388e48f831b15188e4e9f2fd"/>
+		<rom name="Puzzles &amp; Ratsel (Germany).bin" size="80106768" crc="f6d5ce65" md5="55183ff10e574b991ddf5bf981a85df4" sha1="88f147df60e1033c73fedf7327f8b6e069aa7623"/>
+	</game>
 	<game name="Puzzles &amp; Riddles (USA)" id="57640">
 		<category>Games</category>
 		<description>Puzzles &amp; Riddles (USA)</description>
@@ -356852,6 +357027,12 @@
 		<description>Räuber Hotzenplotz, Der (Germany)</description>
 		<rom name="Rauber Hotzenplotz, Der (Germany).cue" size="99" crc="1ed49ff0" md5="55c94b4046cf0820096cfe5cf0020cd5" sha1="bafe7382223fb7e68250d1cce41e370113aafd17"/>
 		<rom name="Rauber Hotzenplotz, Der (Germany).bin" size="394456272" crc="19da5440" md5="be6ce012e56c40fcd16f62fb9d38f9e6" sha1="16b179939da645082bb1303f1f846953a81ab0ec"/>
+	</game>
+	<game name="Rauchende Colts (Germany)" id="141111">
+		<category>Games</category>
+		<description>Rauchende Colts (Germany)</description>
+		<rom name="Rauchende Colts (Germany).cue" size="91" crc="6599805c" md5="c87924d727516fa747f5cf7b43434e4f" sha1="15a0d20ddd3f6ab8c7dfb6fa99ed259a27d138ba"/>
+		<rom name="Rauchende Colts (Germany).bin" size="428501472" crc="207fb984" md5="0d190576f499a6e58c2da6090704653e" sha1="2c950d4f96dd20d0d66655464aa2a3bbb7d72632"/>
 	</game>
 	<game name="Raumschiff Titanic (Germany) (Disc 1)" id="49121">
 		<category>Games</category>
@@ -364387,6 +364568,12 @@
 		<serial>SHU-005</serial>
 		<description>Remote Presence (Japan) (DVD version)</description>
 		<rom name="Remote Presence (Japan) (DVD version).iso" size="793149440" crc="2472e067" md5="1e0ea507aa8154fa31dba2bbfb39176d" sha1="7d0a554621ea8de9d022c87de0a5864e6e9c5b01"/>
+	</game>
+	<game name="RenderWare Platform - Product Information (Europe)" id="141127">
+		<category>Multimedia</category>
+		<description>RenderWare Platform: Product Information (Europe)</description>
+		<rom name="RenderWare Platform - Product Information (Europe).cue" size="116" crc="5c0cd97f" md5="7dca82bc699c323b8a5fc13d15867175" sha1="fead73d46834bc79cf4d600181863693bcfa6851"/>
+		<rom name="RenderWare Platform - Product Information (Europe).bin" size="9676128" crc="64639162" md5="d16f570b919aa9eeffabc79ec91cba72" sha1="dd4568218e75a94f6e3a7692b057287576369948"/>
 	</game>
 	<game name="Rendezvous im Weltraum (Germany) (Disc 1)" id="88720">
 		<category>Games</category>
@@ -407254,6 +407441,12 @@
 		<rom name="Skipper &amp; Skeeto - The Great Treasure Hunt (UK) (Covermount).cue" size="126" crc="80474a39" md5="0275b38d02b0f966e2d30de605a4ef43" sha1="25761f557b55236793d8aec023f2595fc5ace69e"/>
 		<rom name="Skipper &amp; Skeeto - The Great Treasure Hunt (UK) (Covermount).bin" size="280165536" crc="7c66c4f6" md5="f93aff6278a4ff23e5c05f7aaf636ee7" sha1="3808c79e2c4f59e030ceef954afd68ce74af9f24"/>
 	</game>
+	<game name="Skipper &amp; Skito - Mathespass 123 (Germany)" id="141112">
+		<category>Educational</category>
+		<description>Skipper &amp; Skito: Mathespaß 123 (Germany)</description>
+		<rom name="Skipper &amp; Skito - Mathespass 123 (Germany).cue" size="108" crc="5c6c9139" md5="a149a963078c88e3fae626eef7b9e023" sha1="ddd306dcb081913d7a7e15bf97b557dd63babe38"/>
+		<rom name="Skipper &amp; Skito - Mathespass 123 (Germany).bin" size="428557920" crc="41a85f2b" md5="f880e37e130cd50515926f13220348ce" sha1="b0830ee6da9e61ffc707575b2c124fc2795281dc"/>
+	</game>
 	<game name="Skippy - Het Geheim van de Gestolen Papyrusrol (Belgium, Netherlands)" id="129943">
 		<category>Games</category>
 		<description>Skippy: Het Geheim van de Gestolen Papyrusrol (Belgium, Netherlands)</description>
@@ -416990,6 +417183,31 @@
 		<description>Spiele Sammlung: Abenteuer (Germany)</description>
 		<rom name="Spiele Sammlung - Abenteuer (Germany).cue" size="103" crc="db58ad4e" md5="6983c5b060924d136aaf4a84c4d4c239" sha1="63d1563b58486b9c3ff79b0776d0ec2787e1bcc5"/>
 		<rom name="Spiele Sammlung - Abenteuer (Germany).bin" size="330912288" crc="70070123" md5="cb0b6f30024e91318e785edf56435526" sha1="4caa33e76d3fb32b191d8f85a00d009abbdd2278"/>
+	</game>
+	<game name="Spiele Sammlung - Geschick (Germany)" id="141113">
+		<category>Games</category>
+		<description>Spiele Sammlung: Geschick (Germany)</description>
+		<rom name="Spiele Sammlung - Geschick (Germany).cue" size="2887" crc="0f21a09a" md5="86a141ef0220e64a6de031f924572382" sha1="f2cf55f11834951c79314cb90ffb1c70993215fd"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 01).bin" size="236390112" crc="9efe380f" md5="e27273969e6ba1a25d789ca96c655f80" sha1="bcc4200cc91a36f28517a6c562d90b94ef55d1eb"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 02).bin" size="9074016" crc="51a68a59" md5="921f9ad07bcd6f01e6da013549413e85" sha1="0dcd506e5d0d8188d0438ccf44bc166f4955985b"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 03).bin" size="21360864" crc="701b0278" md5="0933566553ee592b3c548639de70fa5d" sha1="76b2e727ff2a1efc2ca7e154a515589076e39346"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 04).bin" size="32191824" crc="cbb099cd" md5="9a44c59c93d4785abb5b4538e067b6fd" sha1="0d69b633d4b33d923c9bcf0eb622a33daf1f7a1e"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 05).bin" size="28416864" crc="642ac51a" md5="211b30c925e7d7856671a7b9a02e018a" sha1="1513b9143f413a1d0343c6dddbda0a3df126aa45"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 06).bin" size="22421616" crc="9578a695" md5="406e08fc1a393ed3a8e50b0ff1cec45d" sha1="4c41047e2862250338272b7724d5200f398249cd"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 07).bin" size="22407504" crc="293ed3b8" md5="06e08df3b0e4eecadfae58c82eb0f5d7" sha1="c1e8ca09dd460cb781906e3e6286ba10d936f81c"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 08).bin" size="32140080" crc="a8ddcf31" md5="8552dc9fb484ba458a3154aeb74cb62a" sha1="31c1fc580fd1f9589527a99a9b923bdb7967d9e7"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 09).bin" size="31998960" crc="391cbeda" md5="f2d2595802411f9182687b233b581d21" sha1="e1bbd6fdf2e34a7fdbaa0ca4f9732a18f781a04f"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 10).bin" size="34588512" crc="e2b80672" md5="95aefdf287b95d2654f0cf755253e3ec" sha1="b9ab35d7ff2edccb0a52becbb6ecd2c916ede9aa"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 11).bin" size="22943760" crc="d1af02b3" md5="59029de5249846a3114b55846c9f2580" sha1="32985631270d6fe2376c5123f461d81fcc5da16a"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 12).bin" size="17120208" crc="5b012108" md5="7a12c34e1a78d1d8da2bd634c014b884" sha1="5e0495cbfdc4e80f1b8794b9b2dfdb818d7b0013"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 13).bin" size="25660320" crc="0d335dbf" md5="127ff391d5ce577b4638c42cf4ed3ac9" sha1="5c45b28fad16fe32d2d0f959e415f2104a888d8b"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 14).bin" size="2817696" crc="64037616" md5="012a608b8afe908dadce7a58280e1e5f" sha1="1347e739a23fc8fa3ebef4cc15c1087fd5c73e45"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 15).bin" size="3015264" crc="7d83f8f5" md5="3809ea1a4a53889e3ab981a6bb56a7ed" sha1="87508c0c64e18381d11ce2f9a131af4db2d25fc8"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 16).bin" size="2467248" crc="569509bd" md5="9001a9fb7360442f828fafbc2256c713" sha1="099d74d2298888bfb7e43ecf0c355a9fecf14c09"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 17).bin" size="8624784" crc="5262be04" md5="d76ea121bc5b948cd3e6bb2dfbbd9321" sha1="250eb8debe0dc3877f910f3058b93980316b8f2e"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 18).bin" size="10656912" crc="3fb9e568" md5="12d11af0db86b46a24ff3d80386fdad3" sha1="5aa7115ebc7b09486eaeb9c3eb6a2b9e92b4ffca"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 19).bin" size="7194768" crc="be78791a" md5="e2d53bd8573388b2f4107b9013977eed" sha1="b7405cfbd3893c33166d7199b4752ecff7fb9ad2"/>
+		<rom name="Spiele Sammlung - Geschick (Germany) (Track 20).bin" size="6841968" crc="0eeb205a" md5="0602676af5639bc575c6e8aa27452c0c" sha1="6750ab006990b4a68e6e39222adb09108f1e8c54"/>
 	</game>
 	<game name="Spiele- und Mogel-Power, Die (Germany)" id="129609">
 		<category>Multimedia</category>
@@ -484246,6 +484464,13 @@
 		<rom name="Warhammer 40,000 - Rites of War (Germany).cue" size="107" crc="dc335ca1" md5="9ca75a939f7beac51731d23176f70881" sha1="e6e92c04b9b91c16fe04d4f9c4b6f1e92265c0d9"/>
 		<rom name="Warhammer 40,000 - Rites of War (Germany).bin" size="729503376" crc="002a85a6" md5="e85485a456f94d0120de3653da7642b4" sha1="7d4e92de54203a727e26e92c68d461a22862cb8f"/>
 	</game>
+	<game name="Warhammer 40,000 - Rites of War (UK)" id="141125">
+		<category>Games</category>
+		<serial>WAH844AB-CD</serial>
+		<description>Warhammer 40,000: Rites of War (UK)</description>
+		<rom name="Warhammer 40,000 - Rites of War (UK).cue" size="102" crc="835d3e43" md5="910c1a183922b1c3985357dec44d01bb" sha1="10e245609d479cd2a5ac3af38dad82b162894e14"/>
+		<rom name="Warhammer 40,000 - Rites of War (UK).bin" size="747625536" crc="2b071637" md5="2d1e02e064cb5d5bd7593da35158ecbe" sha1="64f9b4d7ab04593534522ed7998059cc89df4d8f"/>
+	</game>
 	<game name="Warhammer 40,000 - Rites of War (USA) (Beta) (1999-06-29)" id="108000">
 		<category>Preproduction</category>
 		<serial>CD4237</serial>
@@ -505052,6 +505277,13 @@
 		<description>Zoo Tycoon (Germany)</description>
 		<rom name="Zoo Tycoon (Germany).cue" size="86" crc="dd84c596" md5="d2ca01f3d3a33d5a1a43b88793d575d2" sha1="b33dd3796d07cb1e1cf5de2df6819ff0d5ea3db7"/>
 		<rom name="Zoo Tycoon (Germany).bin" size="647397408" crc="a8d8dc25" md5="f2771059d73f98b6e5a040a762a79207" sha1="6e4cd964830da98119d58b8247c1f50603284f75"/>
+	</game>
+	<game name="Zoo Tycoon (Germany) (Alt 2)" id="141126">
+		<category>Games</category>
+		<serial>5004768</serial>
+		<description>Zoo Tycoon (Germany) (Alt 2)</description>
+		<rom name="Zoo Tycoon (Germany) (Alt 2).cue" size="94" crc="83fa545b" md5="2b03c242423f694450f2870ce1ecb55a" sha1="a7a11a94f9bab2e97e9a187b81bc91844f1fd039"/>
+		<rom name="Zoo Tycoon (Germany) (Alt 2).bin" size="647397408" crc="f50e76bb" md5="97c8b83fddd34d4301fdacd27597e184" sha1="f8ccb026e92e1f49fa617744d6c75319f4f429ec"/>
 	</game>
 	<game name="Zoo Tycoon (Germany) (Alt)" id="82860">
 		<category>Games</category>

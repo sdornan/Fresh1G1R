@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi 2</name>
-		<description>Arcade - Sega - Naomi 2 - Datfile (13) (2026-10-29 19-28-06)</description>
-		<version>2026-10-29 19-28-06</version>
-		<date>2026-10-29 19-28-06</date>
+		<description>Arcade - Sega - Naomi 2 - Datfile (14) (2026-12-14 19-13-14)</description>
+		<version>2026-12-14 19-13-14</version>
+		<date>2026-12-14 19-13-14</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -70,15 +70,25 @@
 		<rom name="Virtua Fighter 4 (Japan) (Rev B) (Track 2).bin" size="5402544" crc="06f772c0" md5="7a9fe426c4050c8ed38254fa5630510c" sha1="496a35c83435f4558ced39cc66742df3ef14422b"/>
 		<rom name="Virtua Fighter 4 (Japan) (Rev B) (Track 3).bin" size="1185760800" crc="e3ece4f3" md5="00bc22bdd28f5a1b918b3a725be66ad1" sha1="ae638866222669c1f67094aa0b3be0f1ac75a0ed"/>
 	</game>
-	<game name="Virtua Fighter 4 (Japan) (Rev C)" id="127955">
+	<game name="Virtua Fighter 4 (World) (En,Ja)" id="141105">
+		<category>Games</category>
+		<serial>GDS-0012</serial>
+		<version>1.004</version>
+		<description>Virtua Fighter 4 (World) (En,Ja)</description>
+		<rom name="Virtua Fighter 4 (World) (En,Ja).cue" size="390" crc="4da43585" md5="97a7988c3a2bbd77b2be0868e28079b6" sha1="53742044eff2cc30d4a08cfef2ac5e1ebf382978"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Track 1).bin" size="705600" crc="e83bff66" md5="146d719cff691bdbdda0f93eb8cf782d" sha1="93ff4d93511374853d8c5edff6cf0a16a480a7d8"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Track 2).bin" size="5402544" crc="06f772c0" md5="7a9fe426c4050c8ed38254fa5630510c" sha1="496a35c83435f4558ced39cc66742df3ef14422b"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Track 3).bin" size="1185760800" crc="cf988c1f" md5="f6529c7c7c81a11173b534c88cd895e4" sha1="0509b9661b3d38488d8f1186ec7197cd908889eb"/>
+	</game>
+	<game name="Virtua Fighter 4 (World) (En,Ja) (Rev C)" id="127955">
 		<category>Games</category>
 		<serial>GDS-0012C</serial>
 		<version>4.000</version>
-		<description>Virtua Fighter 4 (Japan) (Rev C)</description>
-		<rom name="Virtua Fighter 4 (Japan) (Rev C).cue" size="390" crc="f690fa9f" md5="6ff2768510eb55af4952dbad5c833773" sha1="155e5682be8342269fa83ebc8a8b3c5b2e1b1a92"/>
-		<rom name="Virtua Fighter 4 (Japan) (Rev C) (Track 1).bin" size="705600" crc="d8750368" md5="c4a4ae729a192530ab77f250f094cf1e" sha1="96fbfda4afa65d5f736e90f9c1d843bedc6ce507"/>
-		<rom name="Virtua Fighter 4 (Japan) (Rev C) (Track 2).bin" size="5402544" crc="06f772c0" md5="7a9fe426c4050c8ed38254fa5630510c" sha1="496a35c83435f4558ced39cc66742df3ef14422b"/>
-		<rom name="Virtua Fighter 4 (Japan) (Rev C) (Track 3).bin" size="1185760800" crc="9da675cd" md5="83ec1eaf9c858d9da11c62511b525633" sha1="0097fb60750e61896f7b326eedeffef4c1086ca1"/>
+		<description>Virtua Fighter 4 (World) (En,Ja) (Rev C)</description>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C).cue" size="414" crc="34eb65b1" md5="0649a3b69a20d176d3b4b421d45c30b6" sha1="ebf6534cd6501f5781a55c99160f663036583a4d"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 1).bin" size="705600" crc="d8750368" md5="c4a4ae729a192530ab77f250f094cf1e" sha1="96fbfda4afa65d5f736e90f9c1d843bedc6ce507"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 2).bin" size="5402544" crc="06f772c0" md5="7a9fe426c4050c8ed38254fa5630510c" sha1="496a35c83435f4558ced39cc66742df3ef14422b"/>
+		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 3).bin" size="1185760800" crc="9da675cd" md5="83ec1eaf9c858d9da11c62511b525633" sha1="0097fb60750e61896f7b326eedeffef4c1086ca1"/>
 	</game>
 	<game name="Virtua Fighter 4 - Evolution (Japan) (Rev A)" id="113427">
 		<category>Games</category>

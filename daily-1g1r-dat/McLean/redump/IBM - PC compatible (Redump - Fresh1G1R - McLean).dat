@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,807) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-14 10-13-14) (Retool)</description>
-		<version>2026-12-14 10-13-14</version>
-		<date>2026-12-14 17-13-40</date>
+		<description>IBM - PC compatible (13,809) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-15 21-10-58) (Retool)</description>
+		<version>2026-12-15 21-10-58</version>
+		<date>2026-12-15 21-35-32</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -39054,6 +39054,12 @@
 		<serial>DVD695D1</serial>
 		<rom name="Ginormous 10 Pack (USA).iso" size="1713143808" crc="376a69fa" md5="a05547cfc7c8599cc6608a4aa241d58b" sha1="6feb94773d1abcda3adcd13920f474802673e7af"/>
 	</game>
+	<game name="Giraffe Town (USA)" id="141106">
+		<category>Games</category>
+		<description>Giraffe Town (USA)</description>
+		<rom name="Giraffe Town (USA).bin" size="497342160" crc="f3328d66" md5="160ae7c2c784e0ea485e9b4600236bb8" sha1="e70e48ca7147bc30868d0aa7d0da121920739756"/>
+		<rom name="Giraffe Town (USA).cue" size="84" crc="7b1501df" md5="18b0f24bddbc57b403e4cd96fca362b8" sha1="8575bd4097408a08bbda5ccda5f63e4b5a714407"/>
+	</game>
 	<game name="Girl Talk - Awesome (UK)" id="132740">
 		<category>Games</category>
 		<description>Girl Talk: Awesome (UK)</description>
@@ -63432,6 +63438,7 @@
 		<category>Games</category>
 		<description>Mortimer Beckett and the Time Paradox (USA)</description>
 		<serial>70256-CD, 10950-CD v1.0 T</serial>
+		<version>v1.0</version>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).bin" size="143857728" crc="526d2d50" md5="a1d62646729a0103d1bc2456362ccbee" sha1="9cf4f7a60f919ff0c9b3327e9822950bee6db57a"/>
 		<rom name="Mortimer Beckett and the Time Paradox (USA).cue" size="109" crc="5ebd8733" md5="743daf758c021c37a612966e32fe8269" sha1="88488b4d059b30f09ec13d06c66087fa695bf0fe"/>
 	</game>
@@ -105483,6 +105490,13 @@
 		<serial>1056901L1INT</serial>
 		<version>1.3.8</version>
 		<rom name="Warhammer 40,000 - Mechanicus (Europe) (En,Ja,Fr,De,Es,Zh,Ru).iso" size="4773969920" crc="8be208c7" md5="28f230f9086df6252963e182f382bc0f" sha1="5a6a0d80fd940b9d5ea3eef24ceb9e1cf73f1ba3"/>
+	</game>
+	<game name="Warhammer 40,000 - Rites of War (UK)" id="141125">
+		<category>Games</category>
+		<description>Warhammer 40,000: Rites of War (UK)</description>
+		<serial>WAH844AB-CD</serial>
+		<rom name="Warhammer 40,000 - Rites of War (UK).bin" size="747625536" crc="2b071637" md5="2d1e02e064cb5d5bd7593da35158ecbe" sha1="64f9b4d7ab04593534522ed7998059cc89df4d8f"/>
+		<rom name="Warhammer 40,000 - Rites of War (UK).cue" size="102" crc="835d3e43" md5="910c1a183922b1c3985357dec44d01bb" sha1="10e245609d479cd2a5ac3af38dad82b162894e14"/>
 	</game>
 	<game name="Warhammer 40,000 - Space Marine (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pl,Ru,Cs) (Disc 1)" id="59434">
 		<category>Games</category>
