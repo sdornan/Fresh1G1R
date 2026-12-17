@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 2</name>
-		<description>Sony - PlayStation 2 - Datfile (11850) (2026-12-16 03-04-05)</description>
-		<version>2026-12-16 03-04-05</version>
-		<date>2026-12-16 03-04-05</date>
+		<description>Sony - PlayStation 2 - Datfile (11857) (2026-12-17 04-20-45)</description>
+		<version>2026-12-17 04-20-45</version>
+		<date>2026-12-17 04-20-45</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -41444,6 +41444,46 @@
 		<rom name="Maximo (Japan).cue" size="80" crc="6a05742c" md5="6f06cbd757edb8d2be0149338989e024" sha1="1d6bffdeb1857829930c8723f47123d62bb42408"/>
 		<rom name="Maximo (Japan).bin" size="722884848" crc="abefd8b7" md5="9f088972075dfcc9edbbf640e8921391" sha1="a8386a943c9e1f6889a5fa7061f0a890bbf5dc5d"/>
 	</game>
+	<game name="Maximo (Japan) (Beta) (v0.07) (2001-10-08)" id="141176">
+		<category>Preproduction</category>
+		<serial>SLPM-65082</serial>
+		<version>0.07</version>
+		<description>Maximo (Japan) (Beta) (v0.07) (2001-10-08)</description>
+		<rom name="Maximo (Japan) (Beta) (v0.07) (2001-10-08).cue" size="108" crc="ab95d8ad" md5="b1d25d8d4a4044beafbf251e54f93e53" sha1="4015af4aa48f893225c2ee767543413a9503be38"/>
+		<rom name="Maximo (Japan) (Beta) (v0.07) (2001-10-08).bin" size="171089184" crc="1a42755b" md5="b255b14412c1bf84f451cc309c2d244a" sha1="36b005593f47a36820a5170c7546536009b318f6"/>
+	</game>
+	<game name="Maximo (Japan) (Beta) (v0.83) (2001-10-22)" id="141178">
+		<category>Preproduction</category>
+		<serial>SLPM-62127</serial>
+		<version>0.83</version>
+		<description>Maximo (Japan) (Beta) (v0.83) (2001-10-22)</description>
+		<rom name="Maximo (Japan) (Beta) (v0.83) (2001-10-22).cue" size="108" crc="e3975573" md5="d3aff43b57bb21dd893b5a43e2ff4f31" sha1="da48ee36efa15a25d29aff208eb14f8a96144432"/>
+		<rom name="Maximo (Japan) (Beta) (v0.83) (2001-10-22).bin" size="728172144" crc="ec9ccc00" md5="96bbc2e9fc8db0b855233fe1bd1ff876" sha1="0d57859adb8dc8795aa44248503de21cd9bcd6b3"/>
+	</game>
+	<game name="Maximo (Japan) (Beta) (v0.89) (2001-11-01)" id="141180">
+		<category>Preproduction</category>
+		<serial>SLPM-62127</serial>
+		<version>0.89</version>
+		<description>Maximo (Japan) (Beta) (v0.89) (2001-11-01)</description>
+		<rom name="Maximo (Japan) (Beta) (v0.89) (2001-11-01).cue" size="108" crc="6fb8586b" md5="b9e89d324bd4b1a1134746a0a0a8c3f5" sha1="829effd032ca091aa8038ebbaa6bcae37587a001"/>
+		<rom name="Maximo (Japan) (Beta) (v0.89) (2001-11-01).bin" size="733586448" crc="550d2dda" md5="7f33ea889e4209196602022c13925f52" sha1="16b0250ff95f57b004269d4feda1045d8f5c7f7a"/>
+	</game>
+	<game name="Maximo (Japan) (Beta) (v0.92) (2001-11-07)" id="141179">
+		<category>Preproduction</category>
+		<serial>SLPM-62127</serial>
+		<version>0.92</version>
+		<description>Maximo (Japan) (Beta) (v0.92) (2001-11-07)</description>
+		<rom name="Maximo (Japan) (Beta) (v0.92) (2001-11-07).cue" size="108" crc="b3e0cffd" md5="2ff3b9b0fa1428505ba9bc8db81a10d1" sha1="73e75a1dc6b881ef414ac2d08c00f7da073ff07a"/>
+		<rom name="Maximo (Japan) (Beta) (v0.92) (2001-11-07).bin" size="723200016" crc="eb684f26" md5="6d4035fcec46c3380c1522f158254fbd" sha1="ae2f7c57e63e991db13287adfb551080329506bf"/>
+	</game>
+	<game name="Maximo (Japan) (Beta) (v0.93) (2001-11-11)" id="141181">
+		<category>Preproduction</category>
+		<serial>SLPM-62127</serial>
+		<version>0.93</version>
+		<description>Maximo (Japan) (Beta) (v0.93) (2001-11-11)</description>
+		<rom name="Maximo (Japan) (Beta) (v0.93) (2001-11-11).cue" size="108" crc="1db72f1e" md5="fa016a5c604c3cdbe470a3103e18043a" sha1="ae4484980be02be82413b92fecaf91e3810bf2d2"/>
+		<rom name="Maximo (Japan) (Beta) (v0.93) (2001-11-11).bin" size="728480256" crc="3792ff33" md5="1d2b3f8f74fd6555c4738f4cab0ac486" sha1="5050ef836a45b21062b061dede539846df613d38"/>
+	</game>
 	<game name="Maximo (Japan) (Taikenban)" id="43373">
 		<category>Demos</category>
 		<serial>SLPM 60165</serial>
@@ -41460,6 +41500,13 @@
 		<rom name="Maximo (Korea).cue" size="80" crc="1389f49c" md5="4397d7d9eb850bed6ac6ac9f84648fe2" sha1="f78d5360453168184d588e473594e09a10919c59"/>
 		<rom name="Maximo (Korea).bin" size="720735120" crc="31d269e3" md5="fe72a49756383b68424b8696d781644a" sha1="27896e2a4d861ed5a4d1091990d1c239c6496147"/>
 	</game>
+	<game name="Maximo - Ghosts to Glory (Europe) (En,Fr,De,Es,It) (Beta) (v0.119) (2002-01-14)" id="141182">
+		<category>Preproduction</category>
+		<serial>SLES-50703</serial>
+		<version>0.119</version>
+		<description>Maximo: Ghosts to Glory (Europe) (En,Fr,De,Es,It) (Beta) (v0.119) (2002-01-14)</description>
+		<rom name="Maximo - Ghosts to Glory (Europe) (En,Fr,De,Es,It) (Beta) (v0.119) (2002-01-14).iso" size="2270298112" crc="d46d2f8f" md5="f85a53f6534f22ff5f80bbfd3a238045" sha1="c1e266a4b26da3ec68b0dbdb15d24aa44adf3e31"/>
+	</game>
 	<game name="Maximo - Ghosts to Glory (Europe, Australia) (En,Fr,De,Es,It)" id="5343">
 		<category>Games</category>
 		<serial>SLES-50703</serial>
@@ -41475,13 +41522,21 @@
 		<rom name="Maximo - Ghosts to Glory (USA).cue" size="96" crc="294e43f4" md5="3be348d8536bf2d2c76177a7eafd030e" sha1="9d9f194e7d9a449f8b7052829709f22aae90d9b4"/>
 		<rom name="Maximo - Ghosts to Glory (USA).bin" size="720765696" crc="78422b6d" md5="1054cc7a8e455ee5e7c8f01d3fada398" sha1="a6a16da4a87b23615fd2da130762b8c57e237f2c"/>
 	</game>
-	<game name="Maximo - Ghosts to Glory (USA) (Beta) (2001-12-05)" id="54310">
+	<game name="Maximo - Ghosts to Glory (USA) (Beta) (v1.00) (2001-11-29)" id="141177">
+		<category>Preproduction</category>
+		<serial>SLUS-20017</serial>
+		<version>1.00</version>
+		<description>Maximo: Ghosts to Glory (USA) (Beta) (v1.00) (2001-11-29)</description>
+		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (v1.00) (2001-11-29).cue" size="124" crc="25f734fa" md5="6cc13d7f2c28f0f131cc3532f9284f1d" sha1="2e411137ca24d86403018a517d7235e693466abf"/>
+		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (v1.00) (2001-11-29).bin" size="720927984" crc="2f7a9abe" md5="25a4feee5364bb0053fcad8788f065d4" sha1="94571de2cfee087135649aa5c7a2e58d841425d5"/>
+	</game>
+	<game name="Maximo - Ghosts to Glory (USA) (Beta) (v1.01) (2001-12-05)" id="54310">
 		<category>Preproduction</category>
 		<serial>SLUS-20017</serial>
 		<version>1.01</version>
-		<description>Maximo: Ghosts to Glory (USA) (Beta) (2001-12-05)</description>
-		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (2001-12-05).cue" size="131" crc="9a4f3c62" md5="5e8cfd6b7644bdd1a9e5f1536444e1d4" sha1="9edfa1793bb872745d66b2045ac46fadb90609eb"/>
-		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (2001-12-05).bin" size="720765696" crc="c455f466" md5="f8f26de517ec7299de3fcd3c91ff31da" sha1="e51381c9bea2b73a44d28cb80f2b73e9a7b2efb5"/>
+		<description>Maximo: Ghosts to Glory (USA) (Beta) (v1.01) (2001-12-05)</description>
+		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (v1.01) (2001-12-05).cue" size="139" crc="a1679cdd" md5="eac554b72809b04005e3cde2d5b8f691" sha1="ef8250ba2a5f486d696119d073408458d4ef2aae"/>
+		<rom name="Maximo - Ghosts to Glory (USA) (Beta) (v1.01) (2001-12-05).bin" size="720765696" crc="c455f466" md5="f8f26de517ec7299de3fcd3c91ff31da" sha1="e51381c9bea2b73a44d28cb80f2b73e9a7b2efb5"/>
 	</game>
 	<game name="Maximo vs Army of Zin (Europe) (En,Fr,De,Es,It)" id="5342">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,809) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-16 00-10-58) (Retool)</description>
-		<version>2026-12-16 00-10-58</version>
-		<date>2026-12-16 13-30-21</date>
+		<description>IBM - PC compatible (13,810) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-17 01-50-50) (Retool)</description>
+		<version>2026-12-17 01-50-50</version>
+		<date>2026-12-17 08-25-02</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -29554,13 +29554,6 @@
 		<rom name="Elder Scrolls Adventures, The - Redguard (USA) (Disc 2) (Play Disc) (Track 7).bin" size="9793728" crc="0a6aefe8" md5="bd7d41b467c4dd95c7f6102db0976afb" sha1="38382916e9347af7a8ec3304735741387e6467b3"/>
 		<rom name="Elder Scrolls Adventures, The - Redguard (USA) (Disc 2) (Play Disc).cue" size="1017" crc="6f7fc780" md5="3d8430a2060bc787d43a69d36fcf3930" sha1="83f95164909e78dc3a3a28961855d53f5d7d5aee"/>
 	</game>
-	<game name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1)" id="124606">
-		<category>Games</category>
-		<description>Elder Scrolls III, The: Morrowind (Australia) (Disc 1)</description>
-		<serial>11070PCG</serial>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).bin" size="796203744" crc="68d3e7f5" md5="432b11b91918c1e11d75317c33ba7af5" sha1="0dfedc68eab87bd6209d5562586a1bd643f8bd83"/>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).cue" size="121" crc="ae3a9835" md5="8e7d680f31e63a19939ccb5aa02bcfa5" sha1="bc3df1810dc7efe62425bbc6f8129e99131f45b2"/>
-	</game>
 	<game name="Elder Scrolls III, The - Morrowind (USA, Europe) (OEM)" id="32115">
 		<category>Games</category>
 		<description>Elder Scrolls III, The: Morrowind (USA, Europe) (OEM)</description>
@@ -41347,6 +41340,12 @@
 		<description>Hades 2: Amenaza Extraterrestre (Argentina) (En,Pt) (Covermount)</description>
 		<rom name="Hades 2 - Amenaza Extraterrestre (Argentina) (En,Pt) (Covermount).bin" size="646635360" crc="cf72081c" md5="8a2f15edc1dd2bdf7a98e77e5b73ee40" sha1="99547d71d61169cdd6229ca8ac69b6bfac028aab"/>
 		<rom name="Hades 2 - Amenaza Extraterrestre (Argentina) (En,Pt) (Covermount).cue" size="131" crc="3533bb12" md5="63a193c8cf56b83d44e68dcc21ea9df1" sha1="bdf51fdbec9f5e1297c40a5cf9da318648786d67"/>
+	</game>
+	<game name="Hafen Simulator 2011 - Hamburg (Germany) (En,De)" id="141145">
+		<category>Games</category>
+		<description>Hafen Simulator 2011: Hamburg (Germany) (En,De)</description>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).bin" size="675953040" crc="715599a9" md5="0c277f80d4023a6914df3199db01750a" sha1="94b5b5333e14ce4e27258825c6f232934e34aea0"/>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).cue" size="114" crc="64f32fa9" md5="2725c78cb8dd4956f4c88413e3421f7d" sha1="252a81ae72d83aadd7c3ba3dea3cad6ddeeb2672"/>
 	</game>
 	<game name="Haiku Journey (USA)" id="130095">
 		<category>Games</category>
@@ -65155,6 +65154,13 @@
 		<rom name="NASCAR Thunder 2004 (USA).bin" size="795373488" crc="07601ffd" md5="b794adabc338eeaa33c9dce00262baa3" sha1="ec4b87fd4ac08d92333f27d7017f60da58a6759d"/>
 		<rom name="NASCAR Thunder 2004 (USA).cue" size="91" crc="0165814e" md5="06b9443f602a0caf7b6df126b2fa4355" sha1="9ca5446d692c524058e13fb16de805161d1761b0"/>
 	</game>
+	<game name="NBA 2K10 (Europe) (En,Fr,De,Es,It)" id="141142">
+		<category>Games</category>
+		<description>NBA 2K10 (Europe) (En,Fr,De,Es,It)</description>
+		<serial>5054713/DVD</serial>
+		<version>1.0.0</version>
+		<rom name="NBA 2K10 (Europe) (En,Fr,De,Es,It).iso" size="7139393536" crc="c66e2af8" md5="29ced3a2d6e36604102a8c1f4507b37e" sha1="7223ea9a995fcb76f8ea0f306162076cbfa657a3"/>
+	</game>
 	<game name="NBA 2K11 (USA)" id="108711">
 		<category>Games</category>
 		<description>NBA 2K11 (USA)</description>
@@ -71375,7 +71381,7 @@
 	<game name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)" id="132587">
 		<category>Games</category>
 		<description>Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)</description>
-		<serial>CM01081</serial>
+		<serial>CM01081, CM0106</serial>
 		<version>1.5</version>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 1).bin" size="553246848" crc="bb78d977" md5="3f18dd13572b22eb28b3106c76b8307c" sha1="d04183afe608b08b273862d8be3c038bb21e62ae"/>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 2).bin" size="68906544" crc="886a3c29" md5="d2a55549b3118a29256dbb890f2bc4c4" sha1="53f54324c84cdf4e4bd271c300007edb1742293e"/>

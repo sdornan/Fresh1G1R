@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi (Retool)</name>
-		<description>Arcade - Sega - Naomi (46) (-y) [-aAbBcefkmMoprv] (2026-12-15 19-20-53) (Retool)</description>
-		<version>2026-12-15 19-20-53</version>
-		<date>2026-12-16 13-24-55</date>
+		<description>Arcade - Sega - Naomi (48) (-y) [-aAbBcefkmMoprv] (2026-12-16 22-30-45) (Retool)</description>
+		<version>2026-12-16 22-30-45</version>
+		<date>2026-12-17 08-19-28</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -151,6 +151,16 @@
 		<rom name="Ikaruga (Japan) (Track 3).bin" size="1185760800" crc="53e7a719" md5="e7ea11bf1ef530bedb65e06e5ca87a15" sha1="ad95d926698aa8737ebadc8f61c2e0820c44b2c4"/>
 		<rom name="Ikaruga (Japan).cue" size="339" crc="55d6dcad" md5="16885716897e8663967e57175791499f" sha1="2a7f864d297a0367b522a0219506068c1c94f3a2"/>
 	</game>
+	<game name="Jingi Storm - The Arcade (Japan)" id="141143">
+		<category>Games</category>
+		<description>Jingi Storm: The Arcade (Japan)</description>
+		<serial>GDL-0037</serial>
+		<version>1.001</version>
+		<rom name="Jingi Storm - The Arcade (Japan) (Track 1).bin" size="705600" crc="7bc7c99e" md5="3856b7488e72efed97fe5a1584208eae" sha1="de9f4f269770cacb80f65c3d070d23f62fa0eaf4"/>
+		<rom name="Jingi Storm - The Arcade (Japan) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Jingi Storm - The Arcade (Japan) (Track 3).bin" size="1185760800" crc="6adaf383" md5="53e9540d1d2da2090838f20fac822c1a" sha1="62d5de18bfc188b060cd609ccbe9578838efb4ac"/>
+		<rom name="Jingi Storm - The Arcade (Japan).cue" size="390" crc="66935980" md5="03ab4df1cfa1925e9924aacc5f9ace92" sha1="f5ffeccca0dfb401652757719cbab1769f69fb37"/>
+	</game>
 	<game name="Karous (Japan)" id="139477">
 		<category>Games</category>
 		<description>Karous (Japan)</description>
@@ -200,6 +210,16 @@
 		<rom name="Kuru Kuru Chameleon (Japan) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
 		<rom name="Kuru Kuru Chameleon (Japan) (Track 3).bin" size="1185760800" crc="bf716c3e" md5="93d800acc400976cecd94d26400b874f" sha1="0020307cbd42e662f57e16ca8f69cb9cf01a175b"/>
 		<rom name="Kuru Kuru Chameleon (Japan).cue" size="375" crc="4cea89d5" md5="27866105aa878322761ca4004699c96f" sha1="894b93f76f6b98ba7278db28fc7d53013344df4d"/>
+	</game>
+	<game name="Lupin the Third - The Shooting (Japan)" id="141144">
+		<category>Games</category>
+		<description>Lupin the Third: The Shooting (Japan)</description>
+		<serial>GDS-0018</serial>
+		<version>1.004</version>
+		<rom name="Lupin the Third - The Shooting (Japan) (Track 1).bin" size="2097984" crc="5cf8750b" md5="39c49a30b051f1e717f162124dd51e21" sha1="07457cf816548bc324581829d57a570bbd1c7c7f"/>
+		<rom name="Lupin the Third - The Shooting (Japan) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Lupin the Third - The Shooting (Japan) (Track 3).bin" size="1185760800" crc="4198d3e4" md5="0f08fd2c7c9cd35632508c7c665ffae5" sha1="d6b8b1fc2661001c8f286411152216b5fc6d0c0f"/>
+		<rom name="Lupin the Third - The Shooting (Japan).cue" size="408" crc="4442090c" md5="4322e72e7f8da009a843a84d75c503ad" sha1="d65e3db3e1dfc47c7ec3a2ec86416df1a86b1a4f"/>
 	</game>
 	<game name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It)" id="69439">
 		<category>Games</category>

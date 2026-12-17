@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,887) (-y) [-aAbBcefkmMoprv] (2026-12-16 00-10-58) (Retool)</description>
-		<version>2026-12-16 00-10-58</version>
-		<date>2026-12-16 13-23-53</date>
+		<description>IBM - PC compatible (26,896) (-y) [-aAbBcefkmMoprv] (2026-12-17 01-50-50) (Retool)</description>
+		<version>2026-12-17 01-50-50</version>
+		<date>2026-12-17 08-18-44</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3922,6 +3922,14 @@
 		<description>Abenteuer auf dem Reiterhof 3: Das Erbe der Gräfin (Germany)</description>
 		<rom name="Abenteuer auf dem Reiterhof 3 - Das Erbe der Grafin (Germany).bin" size="788886672" crc="ca961166" md5="28e716b8f75753df3a31dbd44c212671" sha1="db658bbf1d5fdb51623759ea8cf777ba34e98d19"/>
 		<rom name="Abenteuer auf dem Reiterhof 3 - Das Erbe der Grafin (Germany).cue" size="127" crc="6891cd13" md5="a819479be6e694be5dfdbb5e3115dabb" sha1="97d1bad37352b1ca67ffa82cea8ba0ab360e07d3"/>
+	</game>
+	<game name="Abenteuer auf der Lego Insel (Germany)" id="92512">
+		<category>Games</category>
+		<description>Abenteuer auf der Lego Insel (Germany)</description>
+		<serial>CS090521</serial>
+		<version>1.1</version>
+		<rom name="Abenteuer auf der Lego Insel (Germany).bin" size="658609392" crc="c3f3bddf" md5="b7284e73d425fbb98a1f3478adbc94c8" sha1="033e6345586e40f75759968b86d45eabb5d2a117"/>
+		<rom name="Abenteuer auf der Lego Insel (Germany).cue" size="104" crc="c39954f2" md5="08b9071ff99025e43bba8ad54be67654" sha1="65ac332505403df4d784531f11998fda6e277a54"/>
 	</game>
 	<game name="Abierto Hasta El Amanecer (Spain)" id="56453">
 		<category>Games</category>
@@ -32522,7 +32530,7 @@
 	<game name="Close Combat - Die Brucke von Arnheim (Germany)" id="46596">
 		<category>Games</category>
 		<description>Close Combat: Die Brücke von Arnheim (Germany)</description>
-		<serial>0897 Artikelnr. 88244.DE</serial>
+		<serial>0897 Artikelnr 88244 DE</serial>
 		<rom name="Close Combat - Die Brucke von Arnheim (Germany).bin" size="615765360" crc="d91459a2" md5="11521a5bf53ce36eb6da2519768757ed" sha1="ad2ec0852db627aeed7dfb0f473c1a87ea945603"/>
 		<rom name="Close Combat - Die Brucke von Arnheim (Germany).cue" size="113" crc="e6869a96" md5="b010ca8ea1ea549afb13e3f5d8739d07" sha1="17dd8f61ad4bd76747b1a2d14177ea1d1ac6f054"/>
 	</game>
@@ -55016,13 +55024,6 @@
 		<rom name="Elder Scrolls III, The - Bloodmoon (USA).bin" size="616148736" crc="8924ea18" md5="0a1a09a53ac1764f3d617c6395f3fac4" sha1="a90d67c97908f5581612d6da91a04d7a245bd07c"/>
 		<rom name="Elder Scrolls III, The - Bloodmoon (USA).cue" size="106" crc="1fb3be5b" md5="333b314f582a0d29e7a53d7282c5cad0" sha1="8eb3f15570948b781cd59c563e4e21cfbaf3b721"/>
 	</game>
-	<game name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1)" id="124606">
-		<category>Games</category>
-		<description>Elder Scrolls III, The: Morrowind (Australia) (Disc 1)</description>
-		<serial>11070PCG</serial>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).bin" size="796203744" crc="68d3e7f5" md5="432b11b91918c1e11d75317c33ba7af5" sha1="0dfedc68eab87bd6209d5562586a1bd643f8bd83"/>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).cue" size="121" crc="ae3a9835" md5="8e7d680f31e63a19939ccb5aa02bcfa5" sha1="bc3df1810dc7efe62425bbc6f8129e99131f45b2"/>
-	</game>
 	<game name="Elder Scrolls III, The - Morrowind (USA, Europe) (OEM)" id="32115">
 		<category>Games</category>
 		<description>Elder Scrolls III, The: Morrowind (USA, Europe) (OEM)</description>
@@ -72718,6 +72719,13 @@
 		<serial>1031612</serial>
 		<rom name="Go West - A Lucky Luke Adventure (Europe) (En,Fr,De,Es,It,Nl).iso" size="3493597184" crc="2140c2af" md5="5901209d13480283a5c1f0f90d2c181c" sha1="35bf4522c9f2bbcf5ad18919920ee6dd496079ec"/>
 	</game>
+	<game name="Go-Kart Racing (Germany)" id="141155">
+		<category>Games</category>
+		<description>Go-Kart Racing (Germany)</description>
+		<serial>5691</serial>
+		<rom name="Go-Kart Racing (Germany).bin" size="53592672" crc="f0e57ebd" md5="123f8b18c1e6bca3f86b921db795c708" sha1="2b49d89e28dc0cc21c3a13c78b9aa1e32936eded"/>
+		<rom name="Go-Kart Racing (Germany).cue" size="90" crc="69a5093b" md5="fba03312737f310b13d981d2b82f3e4c" sha1="3a750467f071f81da03e6654da15445f944a39be"/>
+	</game>
 	<game name="Goa.com (Europe)" id="46319">
 		<category>Games</category>
 		<description>Goa.com (Europe)</description>
@@ -76862,6 +76870,12 @@
 		<rom name="Hafen 2011 (Germany).bin" size="597045792" crc="cdcd4250" md5="871668cbce53de3efeaafbfda844d90d" sha1="bf4900dc27dda938bb98a0b6a26611229fff09a8"/>
 		<rom name="Hafen 2011 (Germany).cue" size="86" crc="590a1122" md5="b003b34ecee10b7491f68ec1c8341bdc" sha1="989f355040711a9c60ff19079aaa55dbbe79afc7"/>
 	</game>
+	<game name="Hafen Simulator 2011 - Hamburg (Germany) (En,De)" id="141145">
+		<category>Games</category>
+		<description>Hafen Simulator 2011: Hamburg (Germany) (En,De)</description>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).bin" size="675953040" crc="715599a9" md5="0c277f80d4023a6914df3199db01750a" sha1="94b5b5333e14ce4e27258825c6f232934e34aea0"/>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).cue" size="114" crc="64f32fa9" md5="2725c78cb8dd4956f4c88413e3421f7d" sha1="252a81ae72d83aadd7c3ba3dea3cad6ddeeb2672"/>
+	</game>
 	<game name="Haidi Youxia (China) (OEM)" id="78413">
 		<category>Games</category>
 		<description>Haidi Youxia (China) (OEM)</description>
@@ -77871,6 +77885,11 @@
 		<description>Hand of Fate + IndyCar Racing &amp; Track Pack (Europe)</description>
 		<rom name="Hand of Fate + IndyCar Racing &amp; Track Pack (Europe).bin" size="249500160" crc="fbddd36e" md5="da0931c89ba56c49522109ce4bc38681" sha1="6b1456c90cb38a02c54b9f8d8dc9f57cb4ec65e7"/>
 		<rom name="Hand of Fate + IndyCar Racing &amp; Track Pack (Europe).cue" size="140" crc="0087527e" md5="51c94929b8b16eeae71be5c901271cb6" sha1="3a84eaca9ddf5de2a535d8d6f2534678360c74e9"/>
+	</game>
+	<game name="Handball Manager 2008 (Germany)" id="141146">
+		<category>Games</category>
+		<description>Handball Manager 2008 (Germany)</description>
+		<rom name="Handball Manager 2008 (Germany).iso" size="1162477568" crc="fc1ff36f" md5="59258ef4c995b44e5885ee88487c6eb3" sha1="c7b3bebea14ff3145079717d5e7573b17f4bff8b"/>
 	</game>
 	<game name="Handball Manager 2009 World Edition (Europe)" id="113437">
 		<category>Games</category>
@@ -92321,6 +92340,13 @@
 		<rom name="John Deere - Drive Green (USA).bin" size="231055776" crc="fea85ef5" md5="bf52be6af476813a0f61ff1ffb742251" sha1="3ee93f800dae423f011fb9484b18513a47a1d1fa"/>
 		<rom name="John Deere - Drive Green (USA).cue" size="96" crc="0d90bff9" md5="80baa10e7c569a400c1766681dbe1f45" sha1="55aa9b4aea64baded47821638d8288094558c9cb"/>
 	</game>
+	<game name="John Deere - Landmaschinen-Simulator (Germany)" id="141147">
+		<category>Games</category>
+		<description>John Deere: Landmaschinen-Simulator (Germany)</description>
+		<serial>P/N: 119249-G</serial>
+		<rom name="John Deere - Landmaschinen-Simulator (Germany).bin" size="191709168" crc="f82a7489" md5="4c7b42d11947b37a35d759e807bafd7c" sha1="baff22f4678dd9d481a4ac3a83630a686fc46197"/>
+		<rom name="John Deere - Landmaschinen-Simulator (Germany).cue" size="112" crc="84dd1702" md5="b7513466e85819e63899bed45e5e189b" sha1="bc3a056e7e524e868cd117a5ae61715ebd3e0f4c"/>
+	</game>
 	<game name="John Deere Landmaschinen Simulator 2011 (Germany) (En,De)" id="49824">
 		<category>Games</category>
 		<description>John Deere Landmaschinen Simulator 2011 (Germany) (En,De)</description>
@@ -94777,6 +94803,13 @@
 		<category>Games</category>
 		<description>Keepsake: Il Mistero di Dragonvale (Italy)</description>
 		<rom name="Keepsake - Il Mistero di Dragonvale (Italy).iso" size="1527054336" crc="2576cd78" md5="a700e4661213a32fd0d67666d70da1e5" sha1="4b5bb9ac446c492c5377b93490684c8a8031c90b"/>
+	</game>
+	<game name="Kehrmaschinen-Simulator 2011 (Germany)" id="141148">
+		<category>Games</category>
+		<description>Kehrmaschinen-Simulator 2011 (Germany)</description>
+		<serial>Artikel Nummer 31312</serial>
+		<rom name="Kehrmaschinen-Simulator 2011 (Germany).bin" size="671615952" crc="02ee9471" md5="b69e6b9026f7988ce6452c4aab076d79" sha1="31ad81ba58230c34b00e64f06d0b905a7dee06e1"/>
+		<rom name="Kehrmaschinen-Simulator 2011 (Germany).cue" size="104" crc="3dd04c15" md5="fe7eff06cde721a211e66012c8d10758" sha1="9a6038c5e03e6c3a37e0fb75a2876afed7eed9bb"/>
 	</game>
 	<game name="Kekkai Gensouroku - Kyou - Mythical Mirror (Japan) (Taikenban)" id="123561">
 		<category>Demos</category>
@@ -100136,14 +100169,6 @@
 		<version>1.0.6.0</version>
 		<rom name="Legion of Man (Russia).bin" size="122151120" crc="5d2f3499" md5="4598c33ac3fce2eeec1ebe0317bf45c3" sha1="245d04f7888b45716f14faf171f9b9d09ea1df93"/>
 		<rom name="Legion of Man (Russia).cue" size="88" crc="540ebbbe" md5="aa1a040ad5c7a4cce3376f47a37361e0" sha1="25622b99798a59e26229406882120b47911a81a3"/>
-	</game>
-	<game name="Lego Abenteuer auf der Insel (Germany)" id="92512">
-		<category>Games</category>
-		<description>Lego Abenteuer auf der Insel (Germany)</description>
-		<serial>CS090521</serial>
-		<version>1.1</version>
-		<rom name="Lego Abenteuer auf der Insel (Germany).bin" size="658609392" crc="c3f3bddf" md5="b7284e73d425fbb98a1f3478adbc94c8" sha1="033e6345586e40f75759968b86d45eabb5d2a117"/>
-		<rom name="Lego Abenteuer auf der Insel (Germany).cue" size="104" crc="8fed1cfb" md5="a6d5df4375c940c3a83a548b80c05c08" sha1="68f57e041ab7222302f00cca6fdb2b1e8023e2b9"/>
 	</game>
 	<game name="Lego Alpha Team (USA)" id="30046">
 		<category>Games</category>
@@ -114298,6 +114323,18 @@
 		<rom name="Microsoft Fussball International 2000 (Germany).bin" size="536107824" crc="dba4fc30" md5="8a172357e0b377de4bbabb51ec99d6b6" sha1="7e1496b91f8b360817d293e0978b2fce076da88a"/>
 		<rom name="Microsoft Fussball International 2000 (Germany).cue" size="113" crc="6d9c1b3d" md5="e06d5352fe3ba44d4dd457eb4b40dcd9" sha1="c378eb33f5686b277832c9c0ed3b42a4e39b0bfe"/>
 	</game>
+	<game name="Microsoft GameBox - Abenteuer (Germany)" id="141149">
+		<category>Games</category>
+		<description>Microsoft GameBox: Abenteuer (Germany)</description>
+		<serial>Art.-Nr. 6590</serial>
+		<rom name="Microsoft GameBox - Abenteuer (Germany).iso" size="803241984" crc="cae5caf4" md5="fd9966a276e31a9a64bfaf7859e2045f" sha1="e0752c6848f04bae3059651714193bca0c4daf74"/>
+	</game>
+	<game name="Microsoft GameBox - Racing (Germany)" id="141150">
+		<category>Games</category>
+		<description>Microsoft GameBox: Racing (Germany)</description>
+		<serial>Art.-Nr. 6589</serial>
+		<rom name="Microsoft GameBox - Racing (Germany).iso" size="582746112" crc="e2d86cdb" md5="1db9bc6c49757c3bc4e9e4e57e0cee7d" sha1="82fc8ad5273cc33c271d62607363030eb87623cc"/>
+	</game>
 	<game name="Microsoft Games &amp; Hardware Collection (Italy)" id="74970">
 		<category>Demos</category>
 		<description>Microsoft Games &amp; Hardware Collection (Italy)</description>
@@ -122287,6 +122324,13 @@
 		<version>1.0</version>
 		<rom name="NASCAR Track Pack (USA).bin" size="5120304" crc="35c1b89b" md5="852d1b5a5d024e9c7d3ee04b2865c99b" sha1="b6986813717ef6393d0eb5608bf85bd64a3ab88e"/>
 		<rom name="NASCAR Track Pack (USA).cue" size="112" crc="d2f29a9e" md5="7daaa12c72704ee7b8e8a4e0fe806b46" sha1="d024a81bb7784ac0de020335500d293f4c92a29d"/>
+	</game>
+	<game name="NBA 2K10 (Europe) (En,Fr,De,Es,It)" id="141142">
+		<category>Games</category>
+		<description>NBA 2K10 (Europe) (En,Fr,De,Es,It)</description>
+		<serial>5054713/DVD</serial>
+		<version>1.0.0</version>
+		<rom name="NBA 2K10 (Europe) (En,Fr,De,Es,It).iso" size="7139393536" crc="c66e2af8" md5="29ced3a2d6e36604102a8c1f4507b37e" sha1="7223ea9a995fcb76f8ea0f306162076cbfa657a3"/>
 	</game>
 	<game name="NBA 2K11 (USA)" id="108711">
 		<category>Games</category>
@@ -134818,7 +134862,7 @@
 	<game name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)" id="132587">
 		<category>Games</category>
 		<description>Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)</description>
-		<serial>CM01081</serial>
+		<serial>CM01081, CM0106</serial>
 		<version>1.5</version>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 1).bin" size="553246848" crc="bb78d977" md5="3f18dd13572b22eb28b3106c76b8307c" sha1="d04183afe608b08b273862d8be3c038bb21e62ae"/>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 2).bin" size="68906544" crc="886a3c29" md5="d2a55549b3118a29256dbb890f2bc4c4" sha1="53f54324c84cdf4e4bd271c300007edb1742293e"/>
@@ -144611,6 +144655,7 @@
 		<category>Games</category>
 		<description>Quest for Glory V: Drachenfeuer (Germany) (Disc 1)</description>
 		<serial>S0014306</serial>
+		<version>1.1</version>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 1).bin" size="720497568" crc="8d60a5d1" md5="2cec6f0c14069f05bc435dae7d3de6b7" sha1="9e8dcfcd59e36dfc8c8ec82793ae80cc2f29c6ad"/>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 1).cue" size="117" crc="2d55d585" md5="1a2fcdf3b4737da802a886df6428eebc" sha1="40fec1dbec483d5df032074a2b1e1886f01bed68"/>
 	</game>
@@ -144618,6 +144663,7 @@
 		<category>Games</category>
 		<description>Quest for Glory V: Drachenfeuer (Germany) (Disc 2)</description>
 		<serial>S0014307</serial>
+		<version>1.1</version>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 2).bin" size="660674448" crc="29c24193" md5="2c1f65f99f2e52ce524ff0e2c6d863da" sha1="8950273223d5b2bdcd143e0d3866961059dd14bf"/>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 2).cue" size="117" crc="2c08f354" md5="d69f19eb82307350806feb07a51e46b8" sha1="173b10437a84fba6a7da692f738a4f23b861d11f"/>
 	</game>
@@ -186460,6 +186506,12 @@
 		<rom name="Tom &amp; Jerry - Wejscie Kota (Poland) (Track 10).bin" size="5922336" crc="d9741173" md5="754e5058f783a8c361e88cb256b52556" sha1="91f2340d8a00e69c7b2ac2f8b54c8e73f84aa047"/>
 		<rom name="Tom &amp; Jerry - Wejscie Kota (Poland).cue" size="1282" crc="3d8219aa" md5="7e93d6cb0e39fe3d4958301350317513" sha1="176c094d5370ab00bbc658d1a55ffbebd465d3df"/>
 	</game>
+	<game name="Tom Clancy SSN (USA) (The Greek Island Interview) (Beta) (1996-10-02)" id="141161">
+		<category>Preproduction</category>
+		<description>Tom Clancy SSN (USA) (The Greek Island Interview) (Beta) (1996-10-02)</description>
+		<rom name="Tom Clancy SSN (USA) (The Greek Island Interview) (Beta) (1996-10-02).bin" size="551414640" crc="97df6baf" md5="c61e32a69e3c153fb7414f8f812947b7" sha1="02d7741a91d854a67adaab0e7b9a2af8e69b5fef"/>
+		<rom name="Tom Clancy SSN (USA) (The Greek Island Interview) (Beta) (1996-10-02).cue" size="135" crc="2b4a172c" md5="d1f66a04b10c200c771358e28bbb051b" sha1="2856136123878088f5617d186de7867906652dd5"/>
+	</game>
 	<game name="Tom Clancy SSN (USA, Europe)" id="63284">
 		<category>Games</category>
 		<description>Tom Clancy SSN (USA, Europe)</description>
@@ -213123,6 +213175,12 @@
 		<serial>CAT NO: EI 1073</serial>
 		<rom name="grosse Schlacht, Die - Napoleons Weg nach Waterloo (Germany).bin" size="769851936" crc="f978ef06" md5="ebc77e4ce64fe65990150df441792cbb" sha1="98926f2d6423a2125ed3fd11267c93378276cb17"/>
 		<rom name="grosse Schlacht, Die - Napoleons Weg nach Waterloo (Germany).cue" size="149" crc="ee9168ca" md5="0b1cd6cb7921193caceb51e6272cf0ac" sha1="7d39522bcad69b70fb189cdac232794e5b29e463"/>
+	</game>
+	<game name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany)" id="141174">
+		<category>Games</category>
+		<description>große Wimmelbild-Abenteuer-Sammlung, Die (Germany)</description>
+		<rom name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany).bin" size="645007776" crc="62de9337" md5="d7a8831a4fb70d70ee080f6bab50b56c" sha1="334842c3aa24483b3c5adeb1fa065a34cae31573"/>
+		<rom name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany).cue" size="117" crc="29d16a75" md5="aa21399695d0c8dd9ae8ec8bae41a421" sha1="a15890e5cbc45dc08717a1972802ce0b12e2e9c3"/>
 	</game>
 	<game name="grosse media Mahjongg-Spielesammlung, Die (Germany)" id="124447">
 		<category>Games</category>

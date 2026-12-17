@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,469) (-y) [-aAbBcdkmMpPuv] (2026-12-16 00-10-58) (Retool)</description>
-		<version>2026-12-16 00-10-58</version>
-		<date>2026-12-16 13-36-22</date>
+		<description>IBM - PC compatible (27,487) (-y) [-aAbBcdkmMpPuv] (2026-12-17 01-50-50) (Retool)</description>
+		<version>2026-12-17 01-50-50</version>
+		<date>2026-12-17 08-30-53</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3728,6 +3728,14 @@
 		<description>Abenteuer auf dem Reiterhof 3: Das Erbe der Gräfin (Germany)</description>
 		<rom name="Abenteuer auf dem Reiterhof 3 - Das Erbe der Grafin (Germany).bin" size="788886672" crc="ca961166" md5="28e716b8f75753df3a31dbd44c212671" sha1="db658bbf1d5fdb51623759ea8cf777ba34e98d19"/>
 		<rom name="Abenteuer auf dem Reiterhof 3 - Das Erbe der Grafin (Germany).cue" size="127" crc="6891cd13" md5="a819479be6e694be5dfdbb5e3115dabb" sha1="97d1bad37352b1ca67ffa82cea8ba0ab360e07d3"/>
+	</game>
+	<game name="Abenteuer auf der Lego Insel (Germany)" id="92512">
+		<category>Games</category>
+		<description>Abenteuer auf der Lego Insel (Germany)</description>
+		<serial>CS090521</serial>
+		<version>1.1</version>
+		<rom name="Abenteuer auf der Lego Insel (Germany).bin" size="658609392" crc="c3f3bddf" md5="b7284e73d425fbb98a1f3478adbc94c8" sha1="033e6345586e40f75759968b86d45eabb5d2a117"/>
+		<rom name="Abenteuer auf der Lego Insel (Germany).cue" size="104" crc="c39954f2" md5="08b9071ff99025e43bba8ad54be67654" sha1="65ac332505403df4d784531f11998fda6e277a54"/>
 	</game>
 	<game name="Abenteuerwelt der Zahlen, Die (Germany)" id="131845">
 		<category>Educational</category>
@@ -33124,7 +33132,7 @@
 	<game name="Close Combat - Die Brucke von Arnheim (Germany)" id="46596">
 		<category>Games</category>
 		<description>Close Combat: Die Brücke von Arnheim (Germany)</description>
-		<serial>0897 Artikelnr. 88244.DE</serial>
+		<serial>0897 Artikelnr 88244 DE</serial>
 		<rom name="Close Combat - Die Brucke von Arnheim (Germany).bin" size="615765360" crc="d91459a2" md5="11521a5bf53ce36eb6da2519768757ed" sha1="ad2ec0852db627aeed7dfb0f473c1a87ea945603"/>
 		<rom name="Close Combat - Die Brucke von Arnheim (Germany).cue" size="113" crc="e6869a96" md5="b010ca8ea1ea549afb13e3f5d8739d07" sha1="17dd8f61ad4bd76747b1a2d14177ea1d1ac6f054"/>
 	</game>
@@ -55925,13 +55933,6 @@
 		<rom name="Elder Scrolls III, The - Bloodmoon (USA).bin" size="616148736" crc="8924ea18" md5="0a1a09a53ac1764f3d617c6395f3fac4" sha1="a90d67c97908f5581612d6da91a04d7a245bd07c"/>
 		<rom name="Elder Scrolls III, The - Bloodmoon (USA).cue" size="106" crc="1fb3be5b" md5="333b314f582a0d29e7a53d7282c5cad0" sha1="8eb3f15570948b781cd59c563e4e21cfbaf3b721"/>
 	</game>
-	<game name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1)" id="124606">
-		<category>Games</category>
-		<description>Elder Scrolls III, The: Morrowind (Australia) (Disc 1)</description>
-		<serial>11070PCG</serial>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).bin" size="796203744" crc="68d3e7f5" md5="432b11b91918c1e11d75317c33ba7af5" sha1="0dfedc68eab87bd6209d5562586a1bd643f8bd83"/>
-		<rom name="Elder Scrolls III, The - Morrowind (Australia) (Disc 1).cue" size="121" crc="ae3a9835" md5="8e7d680f31e63a19939ccb5aa02bcfa5" sha1="bc3df1810dc7efe62425bbc6f8129e99131f45b2"/>
-	</game>
 	<game name="Elder Scrolls III, The - Morrowind (USA, Europe) (OEM)" id="32115">
 		<category>Games</category>
 		<description>Elder Scrolls III, The: Morrowind (USA, Europe) (OEM)</description>
@@ -73976,6 +73977,13 @@
 		<serial>1031612</serial>
 		<rom name="Go West - A Lucky Luke Adventure (Europe) (En,Fr,De,Es,It,Nl).iso" size="3493597184" crc="2140c2af" md5="5901209d13480283a5c1f0f90d2c181c" sha1="35bf4522c9f2bbcf5ad18919920ee6dd496079ec"/>
 	</game>
+	<game name="Go-Kart Racing (Germany)" id="141155">
+		<category>Games</category>
+		<description>Go-Kart Racing (Germany)</description>
+		<serial>5691</serial>
+		<rom name="Go-Kart Racing (Germany).bin" size="53592672" crc="f0e57ebd" md5="123f8b18c1e6bca3f86b921db795c708" sha1="2b49d89e28dc0cc21c3a13c78b9aa1e32936eded"/>
+		<rom name="Go-Kart Racing (Germany).cue" size="90" crc="69a5093b" md5="fba03312737f310b13d981d2b82f3e4c" sha1="3a750467f071f81da03e6654da15445f944a39be"/>
+	</game>
 	<game name="Goa.com (Europe)" id="46319">
 		<category>Games</category>
 		<description>Goa.com (Europe)</description>
@@ -78189,6 +78197,12 @@
 		<rom name="Hafen 2011 (Germany).bin" size="597045792" crc="cdcd4250" md5="871668cbce53de3efeaafbfda844d90d" sha1="bf4900dc27dda938bb98a0b6a26611229fff09a8"/>
 		<rom name="Hafen 2011 (Germany).cue" size="86" crc="590a1122" md5="b003b34ecee10b7491f68ec1c8341bdc" sha1="989f355040711a9c60ff19079aaa55dbbe79afc7"/>
 	</game>
+	<game name="Hafen Simulator 2011 - Hamburg (Germany) (En,De)" id="141145">
+		<category>Games</category>
+		<description>Hafen Simulator 2011: Hamburg (Germany) (En,De)</description>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).bin" size="675953040" crc="715599a9" md5="0c277f80d4023a6914df3199db01750a" sha1="94b5b5333e14ce4e27258825c6f232934e34aea0"/>
+		<rom name="Hafen Simulator 2011 - Hamburg (Germany) (En,De).cue" size="114" crc="64f32fa9" md5="2725c78cb8dd4956f4c88413e3421f7d" sha1="252a81ae72d83aadd7c3ba3dea3cad6ddeeb2672"/>
+	</game>
 	<game name="Haidi Youxia (China) (OEM)" id="78413">
 		<category>Games</category>
 		<description>Haidi Youxia (China) (OEM)</description>
@@ -79146,6 +79160,11 @@
 		<description>Hand of Fate + IndyCar Racing &amp; Track Pack (Europe)</description>
 		<rom name="Hand of Fate + IndyCar Racing &amp; Track Pack (Europe).bin" size="249500160" crc="fbddd36e" md5="da0931c89ba56c49522109ce4bc38681" sha1="6b1456c90cb38a02c54b9f8d8dc9f57cb4ec65e7"/>
 		<rom name="Hand of Fate + IndyCar Racing &amp; Track Pack (Europe).cue" size="140" crc="0087527e" md5="51c94929b8b16eeae71be5c901271cb6" sha1="3a84eaca9ddf5de2a535d8d6f2534678360c74e9"/>
+	</game>
+	<game name="Handball Manager 2008 (Germany)" id="141146">
+		<category>Games</category>
+		<description>Handball Manager 2008 (Germany)</description>
+		<rom name="Handball Manager 2008 (Germany).iso" size="1162477568" crc="fc1ff36f" md5="59258ef4c995b44e5885ee88487c6eb3" sha1="c7b3bebea14ff3145079717d5e7573b17f4bff8b"/>
 	</game>
 	<game name="Handball Manager 2009 World Edition (Europe)" id="113437">
 		<category>Games</category>
@@ -93455,6 +93474,13 @@
 		<rom name="John Deere - Drive Green (USA).bin" size="231055776" crc="fea85ef5" md5="bf52be6af476813a0f61ff1ffb742251" sha1="3ee93f800dae423f011fb9484b18513a47a1d1fa"/>
 		<rom name="John Deere - Drive Green (USA).cue" size="96" crc="0d90bff9" md5="80baa10e7c569a400c1766681dbe1f45" sha1="55aa9b4aea64baded47821638d8288094558c9cb"/>
 	</game>
+	<game name="John Deere - Landmaschinen-Simulator (Germany)" id="141147">
+		<category>Games</category>
+		<description>John Deere: Landmaschinen-Simulator (Germany)</description>
+		<serial>P/N: 119249-G</serial>
+		<rom name="John Deere - Landmaschinen-Simulator (Germany).bin" size="191709168" crc="f82a7489" md5="4c7b42d11947b37a35d759e807bafd7c" sha1="baff22f4678dd9d481a4ac3a83630a686fc46197"/>
+		<rom name="John Deere - Landmaschinen-Simulator (Germany).cue" size="112" crc="84dd1702" md5="b7513466e85819e63899bed45e5e189b" sha1="bc3a056e7e524e868cd117a5ae61715ebd3e0f4c"/>
+	</game>
 	<game name="John Deere Landmaschinen Simulator 2011 (Germany) (En,De)" id="49824">
 		<category>Games</category>
 		<description>John Deere Landmaschinen Simulator 2011 (Germany) (En,De)</description>
@@ -97023,6 +97049,13 @@
 		<category>Games</category>
 		<description>Keepsake: Il Mistero di Dragonvale (Italy)</description>
 		<rom name="Keepsake - Il Mistero di Dragonvale (Italy).iso" size="1527054336" crc="2576cd78" md5="a700e4661213a32fd0d67666d70da1e5" sha1="4b5bb9ac446c492c5377b93490684c8a8031c90b"/>
+	</game>
+	<game name="Kehrmaschinen-Simulator 2011 (Germany)" id="141148">
+		<category>Games</category>
+		<description>Kehrmaschinen-Simulator 2011 (Germany)</description>
+		<serial>Artikel Nummer 31312</serial>
+		<rom name="Kehrmaschinen-Simulator 2011 (Germany).bin" size="671615952" crc="02ee9471" md5="b69e6b9026f7988ce6452c4aab076d79" sha1="31ad81ba58230c34b00e64f06d0b905a7dee06e1"/>
+		<rom name="Kehrmaschinen-Simulator 2011 (Germany).cue" size="104" crc="3dd04c15" md5="fe7eff06cde721a211e66012c8d10758" sha1="9a6038c5e03e6c3a37e0fb75a2876afed7eed9bb"/>
 	</game>
 	<game name="Keks Shop (Russia)" id="86849">
 		<category>Games</category>
@@ -102841,14 +102874,6 @@
 		<version>1.0.6.0</version>
 		<rom name="Legion of Man (Russia).bin" size="122151120" crc="5d2f3499" md5="4598c33ac3fce2eeec1ebe0317bf45c3" sha1="245d04f7888b45716f14faf171f9b9d09ea1df93"/>
 		<rom name="Legion of Man (Russia).cue" size="88" crc="540ebbbe" md5="aa1a040ad5c7a4cce3376f47a37361e0" sha1="25622b99798a59e26229406882120b47911a81a3"/>
-	</game>
-	<game name="Lego Abenteuer auf der Insel (Germany)" id="92512">
-		<category>Games</category>
-		<description>Lego Abenteuer auf der Insel (Germany)</description>
-		<serial>CS090521</serial>
-		<version>1.1</version>
-		<rom name="Lego Abenteuer auf der Insel (Germany).bin" size="658609392" crc="c3f3bddf" md5="b7284e73d425fbb98a1f3478adbc94c8" sha1="033e6345586e40f75759968b86d45eabb5d2a117"/>
-		<rom name="Lego Abenteuer auf der Insel (Germany).cue" size="104" crc="8fed1cfb" md5="a6d5df4375c940c3a83a548b80c05c08" sha1="68f57e041ab7222302f00cca6fdb2b1e8023e2b9"/>
 	</game>
 	<game name="Lego Alpha Team (USA)" id="30046">
 		<category>Games</category>
@@ -118061,6 +118086,18 @@
 		<rom name="Microsoft Fussball International 2000 (Germany).bin" size="536107824" crc="dba4fc30" md5="8a172357e0b377de4bbabb51ec99d6b6" sha1="7e1496b91f8b360817d293e0978b2fce076da88a"/>
 		<rom name="Microsoft Fussball International 2000 (Germany).cue" size="113" crc="6d9c1b3d" md5="e06d5352fe3ba44d4dd457eb4b40dcd9" sha1="c378eb33f5686b277832c9c0ed3b42a4e39b0bfe"/>
 	</game>
+	<game name="Microsoft GameBox - Abenteuer (Germany)" id="141149">
+		<category>Games</category>
+		<description>Microsoft GameBox: Abenteuer (Germany)</description>
+		<serial>Art.-Nr. 6590</serial>
+		<rom name="Microsoft GameBox - Abenteuer (Germany).iso" size="803241984" crc="cae5caf4" md5="fd9966a276e31a9a64bfaf7859e2045f" sha1="e0752c6848f04bae3059651714193bca0c4daf74"/>
+	</game>
+	<game name="Microsoft GameBox - Racing (Germany)" id="141150">
+		<category>Games</category>
+		<description>Microsoft GameBox: Racing (Germany)</description>
+		<serial>Art.-Nr. 6589</serial>
+		<rom name="Microsoft GameBox - Racing (Germany).iso" size="582746112" crc="e2d86cdb" md5="1db9bc6c49757c3bc4e9e4e57e0cee7d" sha1="82fc8ad5273cc33c271d62607363030eb87623cc"/>
+	</game>
 	<game name="Microsoft Golf (USA, Australia) (v3.0)" id="17558">
 		<category>Games</category>
 		<description>Microsoft Golf (USA, Australia) (v3.0)</description>
@@ -126609,6 +126646,13 @@
 		<version>1.0</version>
 		<rom name="NASCAR Track Pack (USA).bin" size="5120304" crc="35c1b89b" md5="852d1b5a5d024e9c7d3ee04b2865c99b" sha1="b6986813717ef6393d0eb5608bf85bd64a3ab88e"/>
 		<rom name="NASCAR Track Pack (USA).cue" size="112" crc="d2f29a9e" md5="7daaa12c72704ee7b8e8a4e0fe806b46" sha1="d024a81bb7784ac0de020335500d293f4c92a29d"/>
+	</game>
+	<game name="NBA 2K10 (Europe) (En,Fr,De,Es,It)" id="141142">
+		<category>Games</category>
+		<description>NBA 2K10 (Europe) (En,Fr,De,Es,It)</description>
+		<serial>5054713/DVD</serial>
+		<version>1.0.0</version>
+		<rom name="NBA 2K10 (Europe) (En,Fr,De,Es,It).iso" size="7139393536" crc="c66e2af8" md5="29ced3a2d6e36604102a8c1f4507b37e" sha1="7223ea9a995fcb76f8ea0f306162076cbfa657a3"/>
 	</game>
 	<game name="NBA 2K11 (USA)" id="108711">
 		<category>Games</category>
@@ -139191,7 +139235,7 @@
 	<game name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)" id="132587">
 		<category>Games</category>
 		<description>Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It)</description>
-		<serial>CM01081</serial>
+		<serial>CM01081, CM0106</serial>
 		<version>1.5</version>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 1).bin" size="553246848" crc="bb78d977" md5="3f18dd13572b22eb28b3106c76b8307c" sha1="d04183afe608b08b273862d8be3c038bb21e62ae"/>
 		<rom name="Pete Sampras Tennis 97 (Europe) (En,Fr,De,Es,It) (Track 2).bin" size="68906544" crc="886a3c29" md5="d2a55549b3118a29256dbb890f2bc4c4" sha1="53f54324c84cdf4e4bd271c300007edb1742293e"/>
@@ -149157,6 +149201,7 @@
 		<category>Games</category>
 		<description>Quest for Glory V: Drachenfeuer (Germany) (Disc 1)</description>
 		<serial>S0014306</serial>
+		<version>1.1</version>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 1).bin" size="720497568" crc="8d60a5d1" md5="2cec6f0c14069f05bc435dae7d3de6b7" sha1="9e8dcfcd59e36dfc8c8ec82793ae80cc2f29c6ad"/>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 1).cue" size="117" crc="2d55d585" md5="1a2fcdf3b4737da802a886df6428eebc" sha1="40fec1dbec483d5df032074a2b1e1886f01bed68"/>
 	</game>
@@ -149164,6 +149209,7 @@
 		<category>Games</category>
 		<description>Quest for Glory V: Drachenfeuer (Germany) (Disc 2)</description>
 		<serial>S0014307</serial>
+		<version>1.1</version>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 2).bin" size="660674448" crc="29c24193" md5="2c1f65f99f2e52ce524ff0e2c6d863da" sha1="8950273223d5b2bdcd143e0d3866961059dd14bf"/>
 		<rom name="Quest for Glory V - Drachenfeuer (Germany) (Disc 2).cue" size="117" crc="2c08f354" md5="d69f19eb82307350806feb07a51e46b8" sha1="173b10437a84fba6a7da692f738a4f23b861d11f"/>
 	</game>
@@ -163064,7 +163110,7 @@
 	<game name="Schoolhouse Rock! Math Rock (USA)" id="84954">
 		<category>Educational</category>
 		<description>Schoolhouse Rock! Math Rock (USA)</description>
-		<serial>21010CD</serial>
+		<serial>21010CD, 21010-CD</serial>
 		<rom name="Schoolhouse Rock! Math Rock (USA).bin" size="752035536" crc="217b953c" md5="298f04fa61c84e96c8648a113d3f1cf5" sha1="0ea9c49906aade11d5364a6dd5dd7ffcbe0ac4f6"/>
 		<rom name="Schoolhouse Rock! Math Rock (USA).cue" size="99" crc="5b7960fd" md5="f6fce8a22f2f7b06522dc2a5c04eb9cb" sha1="4b2144fc84b7b1361d4a57a61ac746ae7c392ded"/>
 	</game>
@@ -174216,6 +174262,13 @@
 		<rom name="Skill Traps (USA).bin" size="60251184" crc="2b692471" md5="df809d4771a9d738bb137056bc936c64" sha1="ef0d00dc1d14e4125040993254acb3583dc44275"/>
 		<rom name="Skill Traps (USA).cue" size="106" crc="dac2c224" md5="ce27654e37863eb79033e210e09b5939" sha1="1461ca5dd49dbe7dd4df0896b954f30a4161c127"/>
 	</game>
+	<game name="Skillies und die Entdeckung der geheimnisvollen Inseln, Die (Germany)" id="141151">
+		<category>Educational</category>
+		<description>Skillies und die Entdeckung der geheimnisvollen Inseln, Die (Germany)</description>
+		<serial>Best.-Nr. 5924</serial>
+		<rom name="Skillies und die Entdeckung der geheimnisvollen Inseln, Die (Germany).bin" size="482966736" crc="5b193eaf" md5="90fee39af9b031985787a95ddbc92c06" sha1="68ce19374891d1cc424c52a518b44e684117b798"/>
+		<rom name="Skillies und die Entdeckung der geheimnisvollen Inseln, Die (Germany).cue" size="135" crc="c5ba77cd" md5="2bfa761a4b51bc91982ddfdbbb845cde" sha1="5ea248792f1f5216e1f3359e0d5e9366d57fd8a3"/>
+	</game>
 	<game name="Skins Game at Bighorn, The (USA)" id="95709">
 		<category>Games</category>
 		<description>Skins Game at Bighorn, The (USA)</description>
@@ -176674,10 +176727,52 @@
 		<rom name="Sonic's Schoolhouse (USA).bin" size="500253936" crc="6f5f9fbe" md5="ee73293872bbf63cde092068b32212a3" sha1="578d397814f7218654315b4c7da00f73e900cdac"/>
 		<rom name="Sonic's Schoolhouse (USA).cue" size="91" crc="62070efa" md5="e1d6e55a86cc30a7e86da58c8306ae55" sha1="e91af609c123a599c91fda1c0347681daf5f68b5"/>
 	</game>
+	<game name="Sonicomi - Amazon Original Digital Contents Special Costume - Idol Cosplay (Japan)" id="141162">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Amazon Original Digital Contents Special Costume: Idol Cosplay (Japan)</description>
+		<rom name="Sonicomi - Amazon Original Digital Contents Special Costume - Idol Cosplay (Japan).bin" size="279528144" crc="5e1bb39f" md5="4ece994c46a0a44c638efedd6e52ea26" sha1="bec8852158beff6e800a5488f63546be584df5ca"/>
+		<rom name="Sonicomi - Amazon Original Digital Contents Special Costume - Idol Cosplay (Japan).cue" size="148" crc="6fa26697" md5="21c55990466dd01816ed7cc3707f6fbc" sha1="26494d312d21d996caf731e755792aff9bdcc5d6"/>
+	</game>
 	<game name="Sonicomi - Communication with Sonico (Japan)" id="119165">
 		<category>Games</category>
 		<description>Sonicomi: Communication with Sonico (Japan)</description>
 		<rom name="Sonicomi - Communication with Sonico (Japan).iso" size="1978908672" crc="445f76f6" md5="78d648562e68150be381a176a2ebd448" sha1="c26285512dff237a0e998e919972b16c52b41c5e"/>
+	</game>
+	<game name="Sonicomi - Getchu.com Original Digital Contents Special Costume - Sexy Gothic (Japan)" id="141164">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Getchu.com Original Digital Contents Special Costume: Sexy Gothic (Japan)</description>
+		<rom name="Sonicomi - Getchu.com Original Digital Contents Special Costume - Sexy Gothic (Japan).bin" size="278815488" crc="47f57dd5" md5="9b9bea67922d58fd405f6f04729b6418" sha1="1be6865f812acdfc5c204da2824da75ea709043c"/>
+		<rom name="Sonicomi - Getchu.com Original Digital Contents Special Costume - Sexy Gothic (Japan).cue" size="151" crc="c56b9b3f" md5="43bd2888fa54dc18fba5ec76493cdb20" sha1="714467c1f2273b5fc379f0f40ff9b7b0fc9db085"/>
+	</game>
+	<game name="Sonicomi - Goodwill Original Digital Contents Special Costume - Pretty Waitress (Japan)" id="141165">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Goodwill Original Digital Contents Special Costume: Pretty Waitress (Japan)</description>
+		<rom name="Sonicomi - Goodwill Original Digital Contents Special Costume - Pretty Waitress (Japan).bin" size="278286288" crc="4ac4bc04" md5="58aede3f54afe291d718a02475901305" sha1="d698480a8c225e90d36b06eb482655fcf229f0e4"/>
+		<rom name="Sonicomi - Goodwill Original Digital Contents Special Costume - Pretty Waitress (Japan).cue" size="153" crc="8e4fbf5e" md5="875178e82cfb979cf6dafb3af9781f16" sha1="c4563832f22e05e5c66a8e3dc87b36a254ba6b66"/>
+	</game>
+	<game name="Sonicomi - Messe-Sanoh Original Digital Contents Special Costume - Sonico + Al Azif (Japan)" id="141166">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Messe-Sanoh Original Digital Contents Special Costume: Sonico + Al Azif (Japan)</description>
+		<rom name="Sonicomi - Messe-Sanoh Original Digital Contents Special Costume - Sonico + Al Azif (Japan).bin" size="279060096" crc="025cacd7" md5="17dbb5e12c132dedb0dbeae2e8baa987" sha1="05e0169783b396cdc69049139833b5299ae49f87"/>
+		<rom name="Sonicomi - Messe-Sanoh Original Digital Contents Special Costume - Sonico + Al Azif (Japan).cue" size="157" crc="f9b97104" md5="98a71cef621b8180f76baec909eff789" sha1="9928ba0210c55a6c6b32007444a2aa178bd3521c"/>
+	</game>
+	<game name="Sonicomi - Nitroplus Direct Original Digital Contents Special Costume - Sonico + Mayuri (Japan)" id="141167">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Nitroplus Direct Original Digital Contents Special Costume: Sonico + Mayuri (Japan)</description>
+		<rom name="Sonicomi - Nitroplus Direct Original Digital Contents Special Costume - Sonico + Mayuri (Japan).bin" size="278864880" crc="c4705a37" md5="1bec3f4313160ac68278e114a6e56f94" sha1="43cbe31ff6c19481e89957658223069491292609"/>
+		<rom name="Sonicomi - Nitroplus Direct Original Digital Contents Special Costume - Sonico + Mayuri (Japan).cue" size="161" crc="f14608dc" md5="99da402cfe2b10aa5059f03d2dcb9a5d" sha1="5eccafd6822a09bcc8b537f9aa39dac95957cc05"/>
+	</game>
+	<game name="Sonicomi - Sofmap Original Digital Contents Special Costume - Sonico + Magica (Japan)" id="141168">
+		<category>Bonus Discs</category>
+		<description>Sonicomi: Sofmap Original Digital Contents Special Costume: Sonico + Magica (Japan)</description>
+		<rom name="Sonicomi - Sofmap Original Digital Contents Special Costume - Sonico + Magica (Japan).bin" size="279758640" crc="f38249a3" md5="3aac2be5375b81327b3bd77bd1d2b4f5" sha1="1d4901898fecd19d88735170ea056dcdf27bea9f"/>
+		<rom name="Sonicomi - Sofmap Original Digital Contents Special Costume - Sonico + Magica (Japan).cue" size="151" crc="d78081cc" md5="249771d80115397da86346c26cdc8b66" sha1="e7eaab56dd824d0bb4071b5995430e2d4ef63e31"/>
+	</game>
+	<game name="Sonicomi Art Book Premium Box - Costumes CD (Japan)" id="141163">
+		<category>Bonus Discs</category>
+		<description>Sonicomi Art Book Premium Box: Costumes CD (Japan)</description>
+		<rom name="Sonicomi Art Book Premium Box - Costumes CD (Japan).bin" size="42288960" crc="25ae577e" md5="7fad76dd55d13c41fac65925b9006cea" sha1="51160b04365fc05881b8d84e63ae62b3253ca352"/>
+		<rom name="Sonicomi Art Book Premium Box - Costumes CD (Japan).cue" size="117" crc="b2e89c9d" md5="4d2bd6e74142c8726893d3ffdfbd0e60" sha1="9a08fb346d99837fb07242de4a1a0c3890fc74e4"/>
 	</game>
 	<game name="Sonny's Race for Chocolatey Taste (USA)" id="24306">
 		<category>Games</category>
@@ -184930,6 +185025,19 @@
 		<serial>SMR744AE-CD</serial>
 		<rom name="Super Solvers Reading Ages 9-12 (USA).bin" size="260434608" crc="a2a1af8d" md5="8e2a125fd04899cbf9be4cab2bb9ec37" sha1="9d6b55d21b094cc2d54516ee0c17e1c3ae96f45c"/>
 		<rom name="Super Solvers Reading Ages 9-12 (USA).cue" size="103" crc="6423a3c5" md5="40c64d606e4412174c24862da194acb3" sha1="ee7610e8bbfd7ae553f959028397e8d5ff162597"/>
+	</game>
+	<game name="Super Sonico - Phantom Vibration! (Japan) (Disc 2)" id="141170">
+		<category>Bonus Discs</category>
+		<description>Super Sonico: Phantom Vibration! (Japan) (Disc 2)</description>
+		<serial>GRN-029</serial>
+		<rom name="Super Sonico - Phantom Vibration! (Japan) (Disc 2).bin" size="27421968" crc="0c9066e0" md5="842bb194f687ce84c7a06226a7069fcd" sha1="e7b2067fbe3e46799c81cebb4d221e6da12f612c"/>
+		<rom name="Super Sonico - Phantom Vibration! (Japan) (Disc 2).cue" size="116" crc="65c6109d" md5="e4ebc451f0d8a27772c72fada4df0b00" sha1="cbeb402fde3b1b0f3c396706a5fd23fa85eb4d85"/>
+	</game>
+	<game name="Super Sonico - Special Soine Disc (Japan)" id="141171">
+		<category>Bonus Discs</category>
+		<description>Super Sonico: Special Soine Disc (Japan)</description>
+		<rom name="Super Sonico - Special Soine Disc (Japan).bin" size="75454512" crc="0b426ec9" md5="75f322e6bb6db58d4d959f2f1561e5e9" sha1="68c5f128b17471d887833fbae7a2fecacfcb1245"/>
+		<rom name="Super Sonico - Special Soine Disc (Japan).cue" size="107" crc="2941bb08" md5="6734fde67adbf48aea3dde798d5d9595" sha1="4cc34648501f7353f4dc58c12d74f5e1226610cb"/>
 	</game>
 	<game name="Super Spass Paket (Germany)" id="94107">
 		<category>Games</category>
@@ -218673,6 +218781,12 @@
 		<serial>CAT NO: EI 1073</serial>
 		<rom name="grosse Schlacht, Die - Napoleons Weg nach Waterloo (Germany).bin" size="769851936" crc="f978ef06" md5="ebc77e4ce64fe65990150df441792cbb" sha1="98926f2d6423a2125ed3fd11267c93378276cb17"/>
 		<rom name="grosse Schlacht, Die - Napoleons Weg nach Waterloo (Germany).cue" size="149" crc="ee9168ca" md5="0b1cd6cb7921193caceb51e6272cf0ac" sha1="7d39522bcad69b70fb189cdac232794e5b29e463"/>
+	</game>
+	<game name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany)" id="141174">
+		<category>Games</category>
+		<description>große Wimmelbild-Abenteuer-Sammlung, Die (Germany)</description>
+		<rom name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany).bin" size="645007776" crc="62de9337" md5="d7a8831a4fb70d70ee080f6bab50b56c" sha1="334842c3aa24483b3c5adeb1fa065a34cae31573"/>
+		<rom name="grosse Wimmelbild-Abenteuer-Sammlung, Die (Germany).cue" size="117" crc="29d16a75" md5="aa21399695d0c8dd9ae8ec8bae41a421" sha1="a15890e5cbc45dc08717a1972802ce0b12e2e9c3"/>
 	</game>
 	<game name="grosse media Mahjongg-Spielesammlung, Die (Germany)" id="124447">
 		<category>Games</category>

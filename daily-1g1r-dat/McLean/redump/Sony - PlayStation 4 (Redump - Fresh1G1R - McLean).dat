@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4 (Retool)</name>
-		<description>Sony - PlayStation 4 (1,712) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-15 01-11-24) (Retool)</description>
-		<version>2026-12-15 01-11-24</version>
-		<date>2026-12-16 13-29-36</date>
+		<description>Sony - PlayStation 4 (1,712) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-17 01-51-20) (Retool)</description>
+		<version>2026-12-17 01-51-20</version>
+		<date>2026-12-17 08-25-36</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -6288,12 +6288,12 @@
 		<version>01.00</version>
 		<rom name="Lego Ninjago Movie, The - Videogame (USA) (En,Fr,Es,Pt).iso" size="19014025216" crc="a76ddbd9" md5="3ad7713cafcba23ded89e3801f685668" sha1="4d09907b6ac19398777d6cd38e955bada5e31204"/>
 	</game>
-	<game name="Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt)" id="39256">
+	<game name="Lego Star Wars - The Force Awakens (USA, Brazil) (En,Fr,Es,Pt)" id="39256">
 		<category>Games</category>
-		<description>Lego Star Wars: The Force Awakens (USA) (En,Fr,Es,Pt)</description>
+		<description>Lego Star Wars: The Force Awakens (USA, Brazil) (En,Fr,Es,Pt)</description>
 		<serial>CUSA-03372</serial>
 		<version>01.00</version>
-		<rom name="Lego Star Wars - The Force Awakens (USA) (En,Fr,Es,Pt).iso" size="15800401920" crc="d7727b53" md5="a7aedc63f325b453b1d522f057e5c84a" sha1="9841f2c0b7cdc5a2e7f9a0415edcc958e36fdbb8"/>
+		<rom name="Lego Star Wars - The Force Awakens (USA, Brazil) (En,Fr,Es,Pt).iso" size="15800401920" crc="d7727b53" md5="a7aedc63f325b453b1d522f057e5c84a" sha1="9841f2c0b7cdc5a2e7f9a0415edcc958e36fdbb8"/>
 	</game>
 	<game name="Lego Star Wars - The Skywalker Saga (USA) (En,Fr,Es,Pt)" id="92048">
 		<category>Games</category>
@@ -11509,6 +11509,20 @@
 		<version>01.01</version>
 		<rom name="Wasteland 3 (USA) (En,Fr,De,Es,Pl,Ru).iso" size="14814216192" crc="a7fda886" md5="703749d53ab0db697155bbc231bdae64" sha1="ea3cbfdcdeac308e4631fd067f82141f2bc5f23d"/>
 	</game>
+	<game name="Watch Dogs (UAE)" id="105667">
+		<category>Games</category>
+		<description>Watch Dogs (UAE)</description>
+		<serial>CUSA-00812</serial>
+		<version>01.01</version>
+		<rom name="Watch Dogs (UAE).iso" size="25024331776" crc="ed813f43" md5="7bb52ea768a645a2f16cec1a7950879a" sha1="05896d6526c558e8a634f2b49af3caa37b7e9ca7"/>
+	</game>
+	<game name="Watch Dogs - Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu)" id="70994">
+		<category>Games</category>
+		<description>Watch Dogs: Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu)</description>
+		<serial>CUSA-01395</serial>
+		<version>01.01</version>
+		<rom name="Watch Dogs - Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu).iso" size="28767027200" crc="b8b363ed" md5="bb0c49cc5e3290b7aaa2230d6eff42d8" sha1="4c74178101a56b316dea9ccc35da47de785a701b"/>
+	</game>
 	<game name="Watch Dogs - Legion (UAE) (En,Ar)" id="110134">
 		<category>Games</category>
 		<description>Watch Dogs: Legion (UAE) (En,Ar)</description>
@@ -11523,33 +11537,19 @@
 		<version>01.00</version>
 		<rom name="Watch Dogs - Legion (USA) (En,Fr,Es,Pt).iso" size="37334089728" crc="647c6f28" md5="deb2db5683b24d576c0da9d936feb937" sha1="75316d0633141776fde89bfabb30143950d77ff6"/>
 	</game>
-	<game name="Watch_Dogs (UAE)" id="105667">
+	<game name="Watch Dogs 2 (UAE) (En,Ar)" id="112615">
 		<category>Games</category>
-		<description>Watch_Dogs (UAE)</description>
-		<serial>CUSA-00812</serial>
-		<version>01.01</version>
-		<rom name="Watch_Dogs (UAE).iso" size="25024331776" crc="ed813f43" md5="7bb52ea768a645a2f16cec1a7950879a" sha1="05896d6526c558e8a634f2b49af3caa37b7e9ca7"/>
-	</game>
-	<game name="Watch_Dogs - Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu)" id="70994">
-		<category>Games</category>
-		<description>Watch_Dogs: Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu)</description>
-		<serial>CUSA-01395</serial>
-		<version>01.01</version>
-		<rom name="Watch_Dogs - Complete Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,Cs,Hu).iso" size="28767027200" crc="b8b363ed" md5="bb0c49cc5e3290b7aaa2230d6eff42d8" sha1="4c74178101a56b316dea9ccc35da47de785a701b"/>
-	</game>
-	<game name="Watch_Dogs 2 (UAE) (En,Ar)" id="112615">
-		<category>Games</category>
-		<description>Watch_Dogs 2 (UAE) (En,Ar)</description>
+		<description>Watch Dogs 2 (UAE) (En,Ar)</description>
 		<serial>CUSA-06328</serial>
 		<version>01.00</version>
-		<rom name="Watch_Dogs 2 (UAE) (En,Ar).iso" size="29742530560" crc="f0f7649b" md5="c98bd4c766382ca6c0d11bcffb530edd" sha1="0f404503f3216dfc9adca792f8f46d31b2e24a73"/>
+		<rom name="Watch Dogs 2 (UAE) (En,Ar).iso" size="29742530560" crc="f0f7649b" md5="c98bd4c766382ca6c0d11bcffb530edd" sha1="0f404503f3216dfc9adca792f8f46d31b2e24a73"/>
 	</game>
-	<game name="Watch_Dogs 2 (USA) (En,Fr,Es,Pt)" id="58372">
+	<game name="Watch Dogs 2 (USA) (En,Fr,Es,Pt)" id="58372">
 		<category>Games</category>
-		<description>Watch_Dogs 2 (USA) (En,Fr,Es,Pt)</description>
+		<description>Watch Dogs 2 (USA) (En,Fr,Es,Pt)</description>
 		<serial>CUSA-04459</serial>
 		<version>01.00</version>
-		<rom name="Watch_Dogs 2 (USA) (En,Fr,Es,Pt).iso" size="34379923456" crc="52e16c54" md5="e4bfb7ab1dd4749bda338929bdba7320" sha1="8e818893d21dd6192f3298cbef933d952fa2c2ae"/>
+		<rom name="Watch Dogs 2 (USA) (En,Fr,Es,Pt).iso" size="34379923456" crc="52e16c54" md5="e4bfb7ab1dd4749bda338929bdba7320" sha1="8e818893d21dd6192f3298cbef933d952fa2c2ae"/>
 	</game>
 	<game name="Wattam (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru)" id="77726">
 		<category>Games</category>
