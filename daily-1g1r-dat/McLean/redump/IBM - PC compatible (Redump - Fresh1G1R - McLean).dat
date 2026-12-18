@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,810) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-17 01-50-50) (Retool)</description>
-		<version>2026-12-17 01-50-50</version>
-		<date>2026-12-17 08-25-02</date>
+		<description>IBM - PC compatible (13,810) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-18 04-43-10) (Retool)</description>
+		<version>2026-12-18 04-43-10</version>
+		<date>2026-12-18 08-09-38</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -7167,19 +7167,12 @@
 		<rom name="Astro Avenger II (USA).bin" size="50285760" crc="237f1233" md5="869a1ffdb2f30c575c5dd70ce9ba7912" sha1="115b129c1ecb32e3fe268bedfac2918f1829e4b9"/>
 		<rom name="Astro Avenger II (USA).cue" size="88" crc="427f9274" md5="5559170a334f2a8de93d38e8fa6d69a5" sha1="560b32c4a0ac422184f40dce598a64cd7f49a006"/>
 	</game>
-	<game name="Astrorock (USA)" id="129495">
+	<game name="Astrorock (USA)" id="141195">
 		<category>Games</category>
 		<description>Astrorock (USA)</description>
-		<serial>AR0744AE-CD</serial>
-		<rom name="Astrorock (USA) (Track 1).bin" size="263282880" crc="64eb8964" md5="6b642a0a4a78db30a185f15100e413c8" sha1="e45b69f6e4872364d6447bef96d85255f7df3e9b"/>
-		<rom name="Astrorock (USA) (Track 2).bin" size="19615680" crc="8bbde19d" md5="668863cd2606c06b8359e457f89f2ebb" sha1="275eb765bd9998ba5b9e9cbae8b1667ee9b4bb85"/>
-		<rom name="Astrorock (USA) (Track 3).bin" size="7495824" crc="6aaf0099" md5="fed46bf69a5264c774d029d69836403a" sha1="060812c25f81365f153b7bab1e73d04d7716003d"/>
-		<rom name="Astrorock (USA) (Track 4).bin" size="17407152" crc="77c64c1b" md5="5f063edd1237b564582a2840b9e23d08" sha1="3c13ec409b472373ab9280a21a0f2c4a2daaed5f"/>
-		<rom name="Astrorock (USA) (Track 5).bin" size="22663872" crc="8f752c04" md5="76350eca80c7979191eceaa21b283ea9" sha1="c01f39e272b231f1ef5a345c8440ca0bd0aeec2e"/>
-		<rom name="Astrorock (USA) (Track 6).bin" size="27875904" crc="baeee192" md5="e842e152f889567d21a15e24935d763e" sha1="4437f8297a8ec3c73ee2e8af3759e0871bad1ac6"/>
-		<rom name="Astrorock (USA) (Track 7).bin" size="38034192" crc="f1fda830" md5="e4e00986a29ab1dda5efb7ca0b36f975" sha1="2e584b90689823b8506049a2430851c9321dfc19"/>
-		<rom name="Astrorock (USA) (Track 8).bin" size="35903280" crc="71354dbd" md5="6c5b1f412918bf44a509cdaf2635782a" sha1="2c24064986c626f1290eb12b9ddf83f4bcfedceb"/>
-		<rom name="Astrorock (USA).cue" size="854" crc="4ef96c01" md5="2adf04ea5dad93a8d6998a6a76592a0d" sha1="bbea04d8a905eaf40d20d519bf578ffd64af6eda"/>
+		<rom name="Astrorock (USA) (Track 1).bin" size="269816736" crc="35427816" md5="1b579d88cd35747eb608787ca72c6cce" sha1="2ad4e9cb0cfe8a71667b7a5f486713b794c2c595"/>
+		<rom name="Astrorock (USA) (Track 2).bin" size="169372224" crc="3dacd352" md5="321314169537ae093f62b717e603e8b0" sha1="0633cc7888906a090f2cc8d07e250d68c9c3871b"/>
+		<rom name="Astrorock (USA).cue" size="200" crc="add6773c" md5="a3a101ae35836064b857b77fef32f45f" sha1="dea53f7a446c7ee58b8f41e51b691e704a02e5b7"/>
 	</game>
 	<game name="Astroslugs (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,Pl,Ru)" id="135422">
 		<category>Games</category>
@@ -19383,6 +19376,7 @@
 		<category>Games</category>
 		<description>Conquest of the New World: Deluxe Edition (USA)</description>
 		<serial>CD-ICD-734-0</serial>
+		<version>1.00</version>
 		<rom name="Conquest of the New World - Deluxe Edition (USA).bin" size="240955344" crc="71ee22d0" md5="5acbad69f8fb5eec447cb3d24f22616c" sha1="acdbba0965591ede21d0b66915f030d6a9d79402"/>
 		<rom name="Conquest of the New World - Deluxe Edition (USA).cue" size="114" crc="d8e34ff0" md5="03e259d56742f11986b3d2d3b7e35b2c" sha1="3e1294914af12f77080093d27253ada30b1b801e"/>
 	</game>
@@ -65321,12 +65315,12 @@
 		<rom name="NBA Live 2001 (USA).bin" size="742140672" crc="1e88c618" md5="1acc6ab985fcf927cb1cb80ac5320ef8" sha1="152b3e4497c4003ef7fee5f958f6437a1f28ba6b"/>
 		<rom name="NBA Live 2001 (USA).cue" size="85" crc="d733f10a" md5="fb0fd620faaa66f1a93fc1b865072900" sha1="0173ce7867c36989df2af6b9b7c694793ab5bc9d"/>
 	</game>
-	<game name="NBA Live 2003 (Europe)" id="137655">
+	<game name="NBA Live 2003 (USA)" id="141199">
 		<category>Games</category>
-		<description>NBA Live 2003 (Europe)</description>
-		<serial>EAE08803852D</serial>
-		<rom name="NBA Live 2003 (Europe).bin" size="753340896" crc="510f0407" md5="8b80c796174c5e25d4b40caefce3fb64" sha1="0bbd5f1dff5ba64ad3dc67687560482c9a6d2620"/>
-		<rom name="NBA Live 2003 (Europe).cue" size="88" crc="6128cb0f" md5="b5c70929535699ef1b4c56d209708721" sha1="58fb3e9b17c92b2ee70ce9b5a94cee1f442803a5"/>
+		<description>NBA Live 2003 (USA)</description>
+		<serial>1453607</serial>
+		<rom name="NBA Live 2003 (USA).bin" size="753340896" crc="151d609b" md5="d361609a746364e7fbcd209be025194d" sha1="e39312840823827ec72afefa96624e7355a627ea"/>
+		<rom name="NBA Live 2003 (USA).cue" size="85" crc="16c13ffb" md5="ef206335757d0eb5b0e89377ea06f0f2" sha1="afe211767d6510b16976e4cc9f9314c06c6bb379"/>
 	</game>
 	<game name="NBA Live 2004 (USA) (Disc 1)" id="58445">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,487) (-y) [-aAbBcdkmMpPuv] (2026-12-17 01-50-50) (Retool)</description>
-		<version>2026-12-17 01-50-50</version>
-		<date>2026-12-17 08-30-53</date>
+		<description>IBM - PC compatible (27,492) (-y) [-aAbBcdkmMpPuv] (2026-12-18 04-43-10) (Retool)</description>
+		<version>2026-12-18 04-43-10</version>
+		<date>2026-12-18 08-16-33</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -14539,19 +14539,12 @@
 		<rom name="Astro Maiden Apostle (Japan).bin" size="672114576" crc="9ec8e72d" md5="70416b1e0d7eb2220e0c7c7671734039" sha1="75c593f7c91cc737daf91386bbf884bb16392cf4"/>
 		<rom name="Astro Maiden Apostle (Japan).cue" size="94" crc="888865e4" md5="0493d76293241f31190325927b2a53ca" sha1="2e8446e226b6d7be57cd0ca17e8d0b972bce1730"/>
 	</game>
-	<game name="Astrorock (USA)" id="129495">
+	<game name="Astrorock (USA)" id="141195">
 		<category>Games</category>
 		<description>Astrorock (USA)</description>
-		<serial>AR0744AE-CD</serial>
-		<rom name="Astrorock (USA) (Track 1).bin" size="263282880" crc="64eb8964" md5="6b642a0a4a78db30a185f15100e413c8" sha1="e45b69f6e4872364d6447bef96d85255f7df3e9b"/>
-		<rom name="Astrorock (USA) (Track 2).bin" size="19615680" crc="8bbde19d" md5="668863cd2606c06b8359e457f89f2ebb" sha1="275eb765bd9998ba5b9e9cbae8b1667ee9b4bb85"/>
-		<rom name="Astrorock (USA) (Track 3).bin" size="7495824" crc="6aaf0099" md5="fed46bf69a5264c774d029d69836403a" sha1="060812c25f81365f153b7bab1e73d04d7716003d"/>
-		<rom name="Astrorock (USA) (Track 4).bin" size="17407152" crc="77c64c1b" md5="5f063edd1237b564582a2840b9e23d08" sha1="3c13ec409b472373ab9280a21a0f2c4a2daaed5f"/>
-		<rom name="Astrorock (USA) (Track 5).bin" size="22663872" crc="8f752c04" md5="76350eca80c7979191eceaa21b283ea9" sha1="c01f39e272b231f1ef5a345c8440ca0bd0aeec2e"/>
-		<rom name="Astrorock (USA) (Track 6).bin" size="27875904" crc="baeee192" md5="e842e152f889567d21a15e24935d763e" sha1="4437f8297a8ec3c73ee2e8af3759e0871bad1ac6"/>
-		<rom name="Astrorock (USA) (Track 7).bin" size="38034192" crc="f1fda830" md5="e4e00986a29ab1dda5efb7ca0b36f975" sha1="2e584b90689823b8506049a2430851c9321dfc19"/>
-		<rom name="Astrorock (USA) (Track 8).bin" size="35903280" crc="71354dbd" md5="6c5b1f412918bf44a509cdaf2635782a" sha1="2c24064986c626f1290eb12b9ddf83f4bcfedceb"/>
-		<rom name="Astrorock (USA).cue" size="854" crc="4ef96c01" md5="2adf04ea5dad93a8d6998a6a76592a0d" sha1="bbea04d8a905eaf40d20d519bf578ffd64af6eda"/>
+		<rom name="Astrorock (USA) (Track 1).bin" size="269816736" crc="35427816" md5="1b579d88cd35747eb608787ca72c6cce" sha1="2ad4e9cb0cfe8a71667b7a5f486713b794c2c595"/>
+		<rom name="Astrorock (USA) (Track 2).bin" size="169372224" crc="3dacd352" md5="321314169537ae093f62b717e603e8b0" sha1="0633cc7888906a090f2cc8d07e250d68c9c3871b"/>
+		<rom name="Astrorock (USA).cue" size="200" crc="add6773c" md5="a3a101ae35836064b857b77fef32f45f" sha1="dea53f7a446c7ee58b8f41e51b691e704a02e5b7"/>
 	</game>
 	<game name="Astroslugs (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,Pl,Ru)" id="135422">
 		<category>Games</category>
@@ -36234,6 +36227,7 @@
 		<category>Games</category>
 		<description>Conquest of the New World: Deluxe Edition (USA)</description>
 		<serial>CD-ICD-734-0</serial>
+		<version>1.00</version>
 		<rom name="Conquest of the New World - Deluxe Edition (USA).bin" size="240955344" crc="71ee22d0" md5="5acbad69f8fb5eec447cb3d24f22616c" sha1="acdbba0965591ede21d0b66915f030d6a9d79402"/>
 		<rom name="Conquest of the New World - Deluxe Edition (USA).cue" size="114" crc="d8e34ff0" md5="03e259d56742f11986b3d2d3b7e35b2c" sha1="3e1294914af12f77080093d27253ada30b1b801e"/>
 	</game>
@@ -64674,6 +64668,56 @@
 		<rom name="Film Fatale - Lights, Camera, Madness! (USA).bin" size="383361888" crc="e1677ed0" md5="f2e68041feebd5f80465a8cd5d4e63f8" sha1="4d3e6b10e30e539dd194a8861dd9fdfebb504b04"/>
 		<rom name="Film Fatale - Lights, Camera, Madness! (USA).cue" size="110" crc="89e78e77" md5="6a2ac6ef42a1cd9ff91a82d21d298b40" sha1="6ead0c833dcfb75ff2fd6fd87dcce04167c55519"/>
 	</game>
+	<game name="Filsnown - Hikari to Toki (Japan)" id="141184">
+		<category>Games</category>
+		<description>Filsnown: Hikari to Toki (Japan)</description>
+		<version>1.0</version>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 01).bin" size="33976992" crc="48289f5b" md5="e24ff3f53c193cf463bc06a87a0ccc08" sha1="aec560b7d5bd3d0f3e6dcd136734aff0f48226df"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 02).bin" size="2314368" crc="71efbb0a" md5="1d1297a711f9e096893efb566b454651" sha1="3ff7446a1b477031aef7ff69641c776e8187d8f4"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 03).bin" size="24042144" crc="0a7cbc49" md5="67582fe34bf34da5fec3297f8cee71d0" sha1="c0a8f048e557ca21e47ed70bc1eb42fde04c4ab5"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 04).bin" size="17689392" crc="421fff6e" md5="1cbdc9d9c8e245d87d3e82505343ff96" sha1="afce66fad1a4852874d7425a5307ad6390603c77"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 05).bin" size="24703056" crc="8a2f11c4" md5="7525402405bbc1144d65cee7cd21b1cf" sha1="54ca2ee10e879e393eb890c78359dbd4e49977c3"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 06).bin" size="30799440" crc="af84cbfb" md5="f46bb638ac42ba035eb2c415e50af4f4" sha1="b39edddd26d03abd0e9430cd368ca74dc54c19b3"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 07).bin" size="16200576" crc="37104538" md5="89967b4baf95b4fd8a5b79790b281579" sha1="9d3c213a06eb914d39223f1bd6f43afa21c99baf"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 08).bin" size="14239008" crc="f78d0fd3" md5="8572157c7cf6c90f77049027e8b68379" sha1="8ae1ffc1accf8280ad72d2b2404835a99fe3535e"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 09).bin" size="25380432" crc="7889b399" md5="08626c9efa492750e79cd1a8b3f1ad2a" sha1="c784ccadc4ee8ced88a5ae82ac56f25b127d869c"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 10).bin" size="19248768" crc="31dcd685" md5="d15a14fd8e515e022556d6d50f5d75ee" sha1="9e3f84f93df84df9f12986345bacc353ee4710a1"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 11).bin" size="20227200" crc="1fc98fb0" md5="d852dac236846dede73a887c4d27e71b" sha1="0a1a99adc9d99fe448fe9481635ec0255a199206"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 12).bin" size="21925344" crc="1f7f2002" md5="196eb3a99f2adea8c298f34d680c8b72" sha1="32c5be418e391d4aa82db45cb5d3b9bac1023eb0"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 13).bin" size="24931200" crc="6dce7fdb" md5="347b1ec74ff7cea867c2e1980cf04429" sha1="c471f471d27028fb9b7cbfe0bec5ee390dc56ed1"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 14).bin" size="17066112" crc="6e418cd5" md5="6e169ca864dcd101d823ee8feb1b7a1b" sha1="31bd7926679159d5ab04ec7de6de10f675bd42ed"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 15).bin" size="26556432" crc="8da633bf" md5="04297e498277376f380fb1c8335b4d04" sha1="836b555157eab59e6ed7c07a084f0be7ca34427b"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 16).bin" size="23896320" crc="0a5018c9" md5="6bc43927aecb493384c7e063adba3789" sha1="d412de0e2f688cc9b0b1c0d4301857b4496649e9"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 17).bin" size="17576496" crc="f6f914bb" md5="f195936645ecf5dfb0ecbbf8387a5c60" sha1="02771d87be514dd212771fd19820d20b1bf64a6b"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 18).bin" size="20906928" crc="824f0b06" md5="a3191496fa0fa2dea905a7a869f956ea" sha1="b69f7418686c64b7c5183d97cd5db55673067f94"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 19).bin" size="14460096" crc="71670c71" md5="4a90482349bd334f9b854df78a064ca6" sha1="2b8baefdbb393482a96c9c36f9d2b6bc6f77d236"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 20).bin" size="19759152" crc="8e5140fe" md5="f80d146f0695f165ccffd2f778356e45" sha1="dd3a0235d460c09e072d571590da466bf1d44d6b"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 21).bin" size="16217040" crc="7ed1c619" md5="cd77791b0507c82bdb014273f1444cc7" sha1="b13d654872f1113669ad70b88ff13c6f9af25267"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 22).bin" size="17075520" crc="2aab2e56" md5="8165c9b5c14ffb13a720533bf3ae9fae" sha1="a91853048d64ac6b0a6efe81245f4da5d3666008"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 23).bin" size="16464000" crc="d5986c09" md5="f49be01005b0324d7f9ef3530eb15f2e" sha1="412516a84bf9ece55037a4db76c0d91b4bcc81a0"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 24).bin" size="23868096" crc="e8c2055a" md5="fbb473c7d0ee5b287f691606ca1bef98" sha1="a006448f0fd2cd0aff1da25ba8d27f5364037173"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 25).bin" size="13465200" crc="f733fd91" md5="3a804b111b1b6fcf99ec14d881e4cbe5" sha1="12bb01622d75c38d167585ce41053306c6ec5742"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 26).bin" size="18437328" crc="e19a244f" md5="765918ac8c989da20c1669ce014c456e" sha1="6fc5e7e39ef7565f78c5e60dceafe788201300be"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 27).bin" size="16445184" crc="f771a3e4" md5="9480bc6eea1f3c21a2718d5cd8ed99c7" sha1="a83e8f497b06b145482db98ca4d30c9d81699c32"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 28).bin" size="18359712" crc="1df52862" md5="5bd57f3761ce9bef7f602d4d88cb51a6" sha1="2c966c78ec9af9722dc79ad7b4e615f4f5f5eccc"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 29).bin" size="12378576" crc="83daf6e4" md5="70f6ed93f08f64d1988c68d9a6ca392b" sha1="f8a0a745d31d743d649c291fb4d3392a80d49ca5"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 30).bin" size="20403600" crc="406a1807" md5="b6bde8d2f4486c73eee63764bfeb3630" sha1="ef0565111b55801f84490ae00d817db55eb894ca"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 31).bin" size="11498928" crc="7392d5b1" md5="b21bdf9d37748d197f07e61e6b393f70" sha1="f7aeaf730c352278d33d4dd95b4b93bacfc73f89"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 32).bin" size="14756448" crc="7a2ec85e" md5="43d6779aa74805a8d0581e5260beeeca" sha1="e278303360dfeca5bc2ae675e0719400e7cae19d"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 33).bin" size="16915584" crc="5f6cf648" md5="df09231ad9c87a68f6cbb799d53c7dfc" sha1="b99a0a09398ffafc1022975c5c31e36ed9072779"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 34).bin" size="16132368" crc="602b5b8a" md5="25c5dddbc92fbdd943a53e72f2e198ba" sha1="0508317f909186422464b2fbc928cb7ba9161368"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 35).bin" size="23084880" crc="87b54f65" md5="6f800ce555ef5d6364f3bded4ecb3652" sha1="b661c4e5f95ac0e89bdce47ea03b22b2a3d0a20b"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 36).bin" size="23176608" crc="454a5c34" md5="f96ddc194b81d1ae3d3b51448a91d7c6" sha1="34fa6d38b3f9ec76dc26e86c1dae8e371329d1e9"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 37).bin" size="32556384" crc="c44ddddd" md5="0be0ebbfae47aa85da8bc558b24d66e0" sha1="e27d7ff2c1a8eca56487ec6fb7ecbf91692a0dfd"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 38).bin" size="36479520" crc="3578704b" md5="549da144821b59097bbcb3d4ae513471" sha1="20ce3e1529f40e94691f6aea6850d7f37472dda4"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 39).bin" size="2058000" crc="dd157f47" md5="ae0aea24a865cb7a703596d440b74218" sha1="c18a8430b8a84ca7dfa50a27a65747353d4240a9"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 40).bin" size="2083872" crc="6a892435" md5="1c13d60465ff784a3e852946999c2c67" sha1="1fe6703c5047a4e0a56f9d1c33732bd2a8e39a2c"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 41).bin" size="2239104" crc="bf92659b" md5="cef903e68d13c01ae32df4ceb2c42483" sha1="9ecc931940757ed69d0b39d1d9ec8b4a0c2e6ab9"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 42).bin" size="1731072" crc="0a08dca9" md5="49b2b83d05bfdc91366e59daae6d5850" sha1="49ed90421ef2b109177f5d24fb1d87e2584d087c"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 43).bin" size="1585248" crc="983cd2ba" md5="a79d513865912be6ada28c015f3f1a33" sha1="3c27940f3325e18a0be52278185c2b424a549633"/>
+		<rom name="Filsnown - Hikari to Toki (Japan) (Track 44).bin" size="1114848" crc="e09377dd" md5="c8822ae1eb151ed23867b0a440e042fc" sha1="393b0984bc388213b85cf99291b0817e11040d12"/>
+		<rom name="Filsnown - Hikari to Toki (Japan).cue" size="4648" crc="4f3af737" md5="31bf2a83e464ec89affbd04d44d32385" sha1="13e89fd1a5c903a6024a0f2afb74bd2eb5e33bb8"/>
+	</game>
 	<game name="Fin Fin - The Real Computer Creature (USA) (Disc 1) (Installation)" id="120455">
 		<category>Games</category>
 		<description>Fin Fin: The Real Computer Creature (USA) (Disc 1) (Installation)</description>
@@ -88297,6 +88341,36 @@
 		<serial>GOR-0001</serial>
 		<rom name="InBreed (Japan).bin" size="781160352" crc="88890dc3" md5="230362aae4d511fbf30ffc7bd105f8b5" sha1="0e6a1410edd8f7c030799a7b746e567b65af5d3f"/>
 		<rom name="InBreed (Japan).cue" size="104" crc="b626ded3" md5="3c11c3ead22d7488ce10953fcc08e11d" sha1="4258fa99383cb5f49b80e0a81b5260b8ba64bfa5"/>
+	</game>
+	<game name="Inagawa de Ikou!! (Japan)" id="141183">
+		<category>Games</category>
+		<description>Inagawa de Ikou!! (Japan)</description>
+		<version>1.0</version>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 01).bin" size="318503136" crc="0b75895a" md5="948d9d2672aca0d64f05e462e7f82eda" sha1="a8f2b6f6b9de582634da133db60752696fc91881"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 02).bin" size="15288000" crc="5d180827" md5="30746607a35d01c1f23efca42472ed72" sha1="5d05caf5512cb058f7712412b5182ac9f7bc8d53"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 03).bin" size="6999552" crc="9078fd7d" md5="8e81c0f1c5bfa4fd7f3176f5e1345417" sha1="f834b0f2b9105d9203e4e095f9bc19aeb7125576"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 04).bin" size="14321328" crc="d28c1094" md5="0e36ac4a7d8350ecdab938525cfe01b5" sha1="df41f6234367568bd8c2c7f5c7211948e644073c"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 05).bin" size="17611776" crc="3907a331" md5="663b2238f1d49cab874748f932451783" sha1="1e94233553657635022b3b6251628133934346d5"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 06).bin" size="13060656" crc="05633955" md5="74f2b03cc3e7b2f000831c46b149c919" sha1="70a06412a2cc2b7f2cdfb67f3adab2bd149653e4"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 07).bin" size="12385632" crc="5e82cc47" md5="ae637405358766b7a6e4509b500ee1d9" sha1="34b60a461d230270cf8b4ee183d66fcc8da0d316"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 08).bin" size="18658416" crc="9445c224" md5="878b4a7455345d68bda7b6cd9a0614e0" sha1="0d29bcb291b30a9eab6437b7f9a4d7d68e9cebcc"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 09).bin" size="15732528" crc="338a4ad9" md5="4b7cbef3fdf4c80b6c8935b9f0157b4c" sha1="a52db4fccc31dbc4a8457a5f8d6ac22e5155a481"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 10).bin" size="10386432" crc="09a511bf" md5="fc7a33846009d7ad9ac52ed4c15e1d2d" sha1="aa20b64e7ab1b05965041c13a9e0395480aaa58c"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 11).bin" size="20039040" crc="0be9ccb3" md5="26a04aaa4cbd6ad1c23e44cb7cff61dc" sha1="0104642b4452cef2d6bf51eb7153de9f77286627"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 12).bin" size="26855136" crc="4698dd3f" md5="846247f1339e28cf3a2f125e7132f13c" sha1="7c46d434a6f982c3db548b2f7502456cf3a6d9fe"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 13).bin" size="20735232" crc="66011e67" md5="0b8e28277a0457f2aeb38ff546985edf" sha1="7ce9ea4487f117a257a4defa97611a753b33904b"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 14).bin" size="17303664" crc="4911f269" md5="e8954fa76deb36a684fdac376f17d3a4" sha1="07d778b989eba4af638a1019756fb7130120ecf3"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 15).bin" size="18761904" crc="e5e109da" md5="ef21baec99a8eab1e810fb135ca966a7" sha1="7715aa1ec0a95cd4db6baf17a85f357994aa9568"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 16).bin" size="16273488" crc="44d9ec21" md5="1d1b6ccc1fed9614d25540af9bfa9018" sha1="a2ae75572f34fdb6de36cd32a1a9c14030971f81"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 17).bin" size="22184064" crc="4e19ebde" md5="db9d14c0c3606b399ff76b7817b0e836" sha1="28f27fad47934d42bf3b6aebe8025acab9da06b8"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 18).bin" size="11969328" crc="33d2e780" md5="8a516f68d9e6fb7173eceed6885a7383" sha1="482a64aefe34a718f19e96797df20835b1d2464f"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 19).bin" size="12834864" crc="d043fe54" md5="501bc2374e6c8cf425c5217dba356928" sha1="db061bcf8a51c6ab3b0945380fd69b6362eb8dc7"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 20).bin" size="14041440" crc="fcbe0910" md5="662008621963c775a4b4b86dcd0e2ed8" sha1="1557c59b0e02f98f75e87a70baa48dea51732abf"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 21).bin" size="12416208" crc="000cb736" md5="8ae8063ae3d69df838eace3817cd1dd2" sha1="c56da0d4b4480d7efcc5726882781f17fb4ac6fd"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 22).bin" size="15927744" crc="2a298225" md5="52c85f7c004670de2085548e956a0cc7" sha1="2a6f9daaa861c5e49ce24f453877d2755fe19251"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 23).bin" size="13712160" crc="94bd7edf" md5="8948cb3ae19e8ebcb1670211595bc23a" sha1="9e6c3fb1cf460fcf218787d86a5c954cc91a495a"/>
+		<rom name="Inagawa de Ikou!! (Japan) (Track 24).bin" size="2147376" crc="cb3e1437" md5="e8bc5e198981e938735790cb3fc35c84" sha1="6b3ce3e64f7748c3e702d03acd37663aa8998774"/>
+		<rom name="Inagawa de Ikou!! (Japan).cue" size="2356" crc="3815c8fa" md5="6cfb4066de98fe932fd99ede56f9895c" sha1="313fa624fc87ce496a045256299329c9aa35adfa"/>
 	</game>
 	<game name="Inasaku Bunka Taiken Gakushuu Soft - Okomezukuri ni Chousen Shiyou (Japan)" id="88403">
 		<category>Educational</category>
@@ -126814,12 +126888,12 @@
 		<rom name="NBA Live 2001 (USA).bin" size="742140672" crc="1e88c618" md5="1acc6ab985fcf927cb1cb80ac5320ef8" sha1="152b3e4497c4003ef7fee5f958f6437a1f28ba6b"/>
 		<rom name="NBA Live 2001 (USA).cue" size="85" crc="d733f10a" md5="fb0fd620faaa66f1a93fc1b865072900" sha1="0173ce7867c36989df2af6b9b7c694793ab5bc9d"/>
 	</game>
-	<game name="NBA Live 2003 (Europe)" id="137655">
+	<game name="NBA Live 2003 (USA)" id="141199">
 		<category>Games</category>
-		<description>NBA Live 2003 (Europe)</description>
-		<serial>EAE08803852D</serial>
-		<rom name="NBA Live 2003 (Europe).bin" size="753340896" crc="510f0407" md5="8b80c796174c5e25d4b40caefce3fb64" sha1="0bbd5f1dff5ba64ad3dc67687560482c9a6d2620"/>
-		<rom name="NBA Live 2003 (Europe).cue" size="88" crc="6128cb0f" md5="b5c70929535699ef1b4c56d209708721" sha1="58fb3e9b17c92b2ee70ce9b5a94cee1f442803a5"/>
+		<description>NBA Live 2003 (USA)</description>
+		<serial>1453607</serial>
+		<rom name="NBA Live 2003 (USA).bin" size="753340896" crc="151d609b" md5="d361609a746364e7fbcd209be025194d" sha1="e39312840823827ec72afefa96624e7355a627ea"/>
+		<rom name="NBA Live 2003 (USA).cue" size="85" crc="16c13ffb" md5="ef206335757d0eb5b0e89377ea06f0f2" sha1="afe211767d6510b16976e4cc9f9314c06c6bb379"/>
 	</game>
 	<game name="NBA Live 2004 (USA) (Disc 1)" id="58445">
 		<category>Games</category>
@@ -136232,6 +136306,13 @@
 		<serial>4012927073001</serial>
 		<version>1.00.0000</version>
 		<rom name="PES 2010 - Pro Evolution Soccer (Europe) (Fr,De,Es,It,Pt).iso" size="7905116160" crc="fe15e233" md5="7d2798920a393ac8217d2463444f2d55" sha1="f086c02149f35ade83c96f2e68b1a6d34657b5c7"/>
+	</game>
+	<game name="PES 2011 - Pro Evolution Soccer (Europe) (Es,It,Pt,El)" id="141194">
+		<category>Games</category>
+		<description>PES 2011: Pro Evolution Soccer (Europe) (Es,It,Pt,El)</description>
+		<serial>4012927073582</serial>
+		<version>1.00</version>
+		<rom name="PES 2011 - Pro Evolution Soccer (Europe) (Es,It,Pt,El).iso" size="7127203840" crc="c3ceb4bd" md5="d0031940734181cc0491ed76fa561a28" sha1="164c01882540d3e881c780ca3b7e5d08a7d20840"/>
 	</game>
 	<game name="PES 2012 - Pro Evolution Soccer (Europe) (Es,It,Pt,El)" id="64557">
 		<category>Games</category>
@@ -194268,6 +194349,16 @@
 		<description>Top of the Pops: Mix Factory (Argentina)</description>
 		<rom name="Top of the Pops - Mix Factory (Argentina).bin" size="566876688" crc="bc7f8a9e" md5="246ab9dca3faca9428ef09e1bdfe7121" sha1="37b2773611cff5d9c739df078033ab5f2cfe550b"/>
 		<rom name="Top of the Pops - Mix Factory (Argentina).cue" size="107" crc="1039283d" md5="fa13b10c96d2c6a71e9c1e3f0accb3ba" sha1="2917dac308cfc52756e1897c84b883eec74ca58c"/>
+	</game>
+	<game name="TopWare's Best of Games - Strategy (Germany) (Side A)" id="141201">
+		<category>Games</category>
+		<description>TopWare's Best of Games: Strategy (Germany) (Side A)</description>
+		<rom name="TopWare's Best of Games - Strategy (Germany) (Side A).iso" size="3472982016" crc="5d566523" md5="adb2bb259a241f922ef587c24a2b887e" sha1="f7520c5c7fa918707fe9b227c8d2b91a42e1a757"/>
+	</game>
+	<game name="TopWare's Best of Games - Strategy (Germany) (Side B)" id="141202">
+		<category>Games</category>
+		<description>TopWare's Best of Games: Strategy (Germany) (Side B)</description>
+		<rom name="TopWare's Best of Games - Strategy (Germany) (Side B).iso" size="3868590080" crc="e7662a42" md5="e5da95b010f2bc5ec8464867f6b88b48" sha1="5958af0b32301f5697dc36b30cead96239fbc79a"/>
 	</game>
 	<game name="ToraBuru Hanafuda Douchuuki EX (Exerion) (Japan)" id="74949">
 		<category>Add-Ons</category>

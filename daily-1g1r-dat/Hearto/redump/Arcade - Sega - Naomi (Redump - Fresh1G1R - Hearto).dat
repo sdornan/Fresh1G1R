@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi (Retool)</name>
-		<description>Arcade - Sega - Naomi (48) (-y) [-aAbBcefkmMoprv] (2026-12-16 22-30-45) (Retool)</description>
-		<version>2026-12-16 22-30-45</version>
-		<date>2026-12-17 08-19-28</date>
+		<description>Arcade - Sega - Naomi (50) (-y) [-aAbBcefkmMoprv] (2026-12-17 18-50-45) (Retool)</description>
+		<version>2026-12-17 18-50-45</version>
+		<date>2026-12-18 08-02-37</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -221,6 +221,16 @@
 		<rom name="Lupin the Third - The Shooting (Japan) (Track 3).bin" size="1185760800" crc="4198d3e4" md5="0f08fd2c7c9cd35632508c7c665ffae5" sha1="d6b8b1fc2661001c8f286411152216b5fc6d0c0f"/>
 		<rom name="Lupin the Third - The Shooting (Japan).cue" size="408" crc="4442090c" md5="4322e72e7f8da009a843a84d75c503ad" sha1="d65e3db3e1dfc47c7ec3a2ec86416df1a86b1a4f"/>
 	</game>
+	<game name="Lupin the Third - The Typing (Japan) (Rev A)" id="141191">
+		<category>Games</category>
+		<description>Lupin the Third: The Typing (Japan) (Rev A)</description>
+		<serial>GDS-0021A</serial>
+		<version>2.001</version>
+		<rom name="Lupin the Third - The Typing (Japan) (Rev A) (Track 1).bin" size="2097984" crc="2dbcb19e" md5="6a10a15326925ec7503c72d38a989f8b" sha1="e3171165e8ad9a533bc58ff762012be2b0ca9a8d"/>
+		<rom name="Lupin the Third - The Typing (Japan) (Rev A) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Lupin the Third - The Typing (Japan) (Rev A) (Track 3).bin" size="1185760800" crc="069eecc2" md5="f59729b75aee0fe912bb2e84112e8524" sha1="568014dc7242e3bcec1b090b5b255675c19861b6"/>
+		<rom name="Lupin the Third - The Typing (Japan) (Rev A).cue" size="426" crc="8d05324a" md5="b5fc33a5e1fc2482585970915f9e5c45" sha1="275b3499d72a645b477e994065ac0288517be34b"/>
+	</game>
 	<game name="Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It)" id="69439">
 		<category>Games</category>
 		<description>Maze of the Kings, The (World) (En,Ja,Fr,De,Es,It)</description>
@@ -360,6 +370,16 @@
 		<rom name="Senko no Ronde SP (Japan, Export) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
 		<rom name="Senko no Ronde SP (Japan, Export) (Track 3).bin" size="1185760800" crc="517f9fd1" md5="35e834a486dfbbbedcca82f8a6e0fb9d" sha1="5b0708fad5418b2cc56e1f6a7a47fc256a312fad"/>
 		<rom name="Senko no Ronde SP (Japan, Export).cue" size="393" crc="86802934" md5="315b02bf4a3171fcf2a4345a86c09ddb" sha1="6dbd3eff3a6b82da8f68bfbbe2665e4476173bb5"/>
+	</game>
+	<game name="Shakatto Tambourine! (Japan) (Rev B)" id="141192">
+		<category>Games</category>
+		<description>Shakatto Tambourine! (Japan) (Rev B)</description>
+		<serial>GDS-0002B</serial>
+		<version>3.000</version>
+		<rom name="Shakatto Tambourine! (Japan) (Rev B) (Track 1).bin" size="1121904" crc="5b8ec14c" md5="1b800a0271ffc430f5f2138f9f518ea7" sha1="20fc426f72391105a16f932fc87f0273d1359b00"/>
+		<rom name="Shakatto Tambourine! (Japan) (Rev B) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Shakatto Tambourine! (Japan) (Rev B) (Track 3).bin" size="1185760800" crc="7a41b408" md5="8b88c9766e18f48c987ff3e07b18851b" sha1="4104097f3ae7638ed2cab80727a129f3f752f3fe"/>
+		<rom name="Shakatto Tambourine! (Japan) (Rev B).cue" size="402" crc="603d5a6e" md5="2a4d2cc6e9e748fd8024f8037d19b96a" sha1="b25c267ff87ab4931b8f7a22bfa620bd48752653"/>
 	</game>
 	<game name="Shikigami no Shiro II (Japan)" id="75301">
 		<category>Games</category>
