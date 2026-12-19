@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi (Retool)</name>
-		<description>Arcade - Sega - Naomi (15) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-17 18-50-45) (Retool)</description>
-		<version>2026-12-17 18-50-45</version>
-		<date>2026-12-18 08-09-58</date>
+		<description>Arcade - Sega - Naomi (16) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-18 21-06-52) (Retool)</description>
+		<version>2026-12-18 21-06-52</version>
+		<date>2026-12-19 07-49-22</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -31,15 +31,15 @@
 		<rom name="Confidential Mission (World) (En,Ja) (Track 3).bin" size="1185760800" crc="b46ea541" md5="5c982fa882c17b4777a6d293f9db4e2e" sha1="22cf04cce08f51a925dc52815a0c9a9c3c397c1e"/>
 		<rom name="Confidential Mission (World) (En,Ja).cue" size="402" crc="8d9d3012" md5="18ad7edd178bf6751ca06c3860090988" sha1="92244dfc218ace4a963090a5fca7237a538b532f"/>
 	</game>
-	<game name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A)" id="18383">
+	<game name="Dynamic Golf (World) (En,Ja) (Rev A)" id="18383">
 		<category>Games</category>
-		<description>Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A)</description>
+		<description>Dynamic Golf (World) (En,Ja) (Rev A)</description>
 		<serial>GDS-0009A</serial>
 		<version>2.002</version>
-		<rom name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A) (Track 1).bin" size="1058400" crc="3844ca3c" md5="d42339b7949585091a5a50186c96afe9" sha1="821f5cac0e29be895330c5a1bf1bdbfb4ad2466d"/>
-		<rom name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
-		<rom name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A) (Track 3).bin" size="1185760800" crc="61f4fa45" md5="8490d08f4b8b623e911f42c7620aa0b6" sha1="bb85ba2c98e19487fa761c9da1e5ee886a70f1e5"/>
-		<rom name="Dynamic Golf ~ Virtua Golf (World) (En,Ja) (Rev A).cue" size="444" crc="efe89eb4" md5="8b3bfedd027312a5d336e9485b1ed073" sha1="a754a70f00dfa8fb20ed46054bc6844944608de5"/>
+		<rom name="Dynamic Golf (World) (En,Ja) (Rev A) (Track 1).bin" size="1058400" crc="3844ca3c" md5="d42339b7949585091a5a50186c96afe9" sha1="821f5cac0e29be895330c5a1bf1bdbfb4ad2466d"/>
+		<rom name="Dynamic Golf (World) (En,Ja) (Rev A) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Dynamic Golf (World) (En,Ja) (Rev A) (Track 3).bin" size="1185760800" crc="61f4fa45" md5="8490d08f4b8b623e911f42c7620aa0b6" sha1="bb85ba2c98e19487fa761c9da1e5ee886a70f1e5"/>
+		<rom name="Dynamic Golf (World) (En,Ja) (Rev A).cue" size="402" crc="91b90d80" md5="ec961f568e9cc06f6f3bf81b9a0fcf18" sha1="59db22948b6126bdd46664e748b90d26da754d60"/>
 	</game>
 	<game name="Kidou Senshi Gundam - Renpou vs. Zeon (World) (En,Ja)" id="97823">
 		<category>Games</category>
@@ -90,6 +90,16 @@
 		<rom name="Power Smash - Sega Professional Tennis ~ Virtua Tennis - Sega Professional Tennis (World) (En,Ja) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
 		<rom name="Power Smash - Sega Professional Tennis ~ Virtua Tennis - Sega Professional Tennis (World) (En,Ja) (Track 3).bin" size="1185760800" crc="b7f65ec6" md5="343ac1301e09315aa578abfeb770b70d" sha1="7826555c28e9419505bc112c916eaf1549a358ad"/>
 		<rom name="Power Smash - Sega Professional Tennis ~ Virtua Tennis - Sega Professional Tennis (World) (En,Ja).cue" size="585" crc="302a3c0f" md5="a184b593379d54f0c53408b0c8a472bf" sha1="be660606a02010b7c08f310a083fa607db70ee6a"/>
+	</game>
+	<game name="Power Smash 2 - Sega Professional Tennis (World) (En,Ja) (Rev A)" id="141209">
+		<category>Games</category>
+		<description>Power Smash 2: Sega Professional Tennis (World) (En,Ja) (Rev A)</description>
+		<serial>GDS-0015A</serial>
+		<version>2.000</version>
+		<rom name="Power Smash 2 - Sega Professional Tennis (World) (En,Ja) (Rev A) (Track 1).bin" size="705600" crc="a4c7acf0" md5="4b5657974917d5feb2413a58e342d427" sha1="edc3a75a7aeede8b18a0d554728d7f8aca5afc87"/>
+		<rom name="Power Smash 2 - Sega Professional Tennis (World) (En,Ja) (Rev A) (Track 2).bin" size="5369616" crc="5936f07d" md5="65a39e76e9315aeae5d2fc383b8b063d" sha1="c9148e24e4254818b5b193c00777a706458dad1d"/>
+		<rom name="Power Smash 2 - Sega Professional Tennis (World) (En,Ja) (Rev A) (Track 3).bin" size="1185760800" crc="a7700eed" md5="09b247ba7960957208f83353b9b3b4e2" sha1="aff5446ed9dfff6abe11410b1831773b029ee0ad"/>
+		<rom name="Power Smash 2 - Sega Professional Tennis (World) (En,Ja) (Rev A).cue" size="486" crc="dc2b383f" md5="8b9101804a7ebe6dd9d34fb184dbba87" sha1="54492cfd2c4942426c20e2b5d5ed7230fe55ad6c"/>
 	</game>
 	<game name="Puyo Pop Fever (World)" id="54280">
 		<category>Games</category>

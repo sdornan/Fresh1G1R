@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Arcade - Sega - Naomi 2 (Retool)</name>
-		<description>Arcade - Sega - Naomi 2 (6) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-14 19-13-14) (Retool)</description>
-		<version>2026-12-14 19-13-14</version>
-		<date>2026-12-18 08-07-57</date>
+		<description>Arcade - Sega - Naomi 2 (7) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-18 19-26-52) (Retool)</description>
+		<version>2026-12-18 19-26-52</version>
+		<date>2026-12-19 07-49-10</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -60,6 +60,16 @@
 		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 2).bin" size="5402544" crc="06f772c0" md5="7a9fe426c4050c8ed38254fa5630510c" sha1="496a35c83435f4558ced39cc66742df3ef14422b"/>
 		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C) (Track 3).bin" size="1185760800" crc="9da675cd" md5="83ec1eaf9c858d9da11c62511b525633" sha1="0097fb60750e61896f7b326eedeffef4c1086ca1"/>
 		<rom name="Virtua Fighter 4 (World) (En,Ja) (Rev C).cue" size="414" crc="34eb65b1" md5="0649a3b69a20d176d3b4b421d45c30b6" sha1="ebf6534cd6501f5781a55c99160f663036583a4d"/>
+	</game>
+	<game name="Virtua Fighter 4 - Final Tuned (World) (Rev D)" id="127957">
+		<category>Games</category>
+		<description>Virtua Fighter 4: Final Tuned (World) (Rev D)</description>
+		<serial>GDS-0036D</serial>
+		<version>5.000</version>
+		<rom name="Virtua Fighter 4 - Final Tuned (World) (Rev D) (Track 1).bin" size="1058400" crc="3a168cca" md5="c864eedf2bf96c6b94d5f1186680accc" sha1="8063a1c4592cd3d932061fb745e6e4b15d12e9b4"/>
+		<rom name="Virtua Fighter 4 - Final Tuned (World) (Rev D) (Track 2).bin" size="3532704" crc="211cdb93" md5="2238142a7f82218edeeb4cc89a562ee6" sha1="80783e504e8e5db70944702b3d90aa14a9f73a41"/>
+		<rom name="Virtua Fighter 4 - Final Tuned (World) (Rev D) (Track 3).bin" size="1185760800" crc="cdb731f6" md5="8665d36c46435dabf060851b909f692f" sha1="c25346eb02016775a47f83bee0f2b8058eceaa28"/>
+		<rom name="Virtua Fighter 4 - Final Tuned (World) (Rev D).cue" size="432" crc="7245e3c5" md5="5eae4a1cb9407d06fe6289e41024602f" sha1="b3d17310266374737766ced5c03ef3477d9b0ef3"/>
 	</game>
 	<game name="Virtua Striker 3 (World) (En,Ja)" id="50977">
 		<category>Games</category>

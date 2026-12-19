@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62870) (2026-12-18 04-43-10)</description>
-		<version>2026-12-18 04-43-10</version>
-		<date>2026-12-18 04-43-10</date>
+		<description>IBM - PC compatible - Datfile (62880) (2026-12-19 07-06-52)</description>
+		<version>2026-12-19 07-06-52</version>
+		<date>2026-12-19 07-06-52</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -13785,6 +13785,13 @@
 		<description>Airline Tycoon (Germany) (Rerelease) (1999-07-08)</description>
 		<rom name="Airline Tycoon (Germany) (Rerelease) (1999-07-08).cue" size="115" crc="04a4857e" md5="1e51c42c5146611115aa4d171384833f" sha1="314a40eac5637759725268fcfdb5c052e6c6cdde"/>
 		<rom name="Airline Tycoon (Germany) (Rerelease) (1999-07-08).bin" size="824876976" crc="7e0e0a21" md5="0c8426a9910bd72e158cf7b2b3a1c06d" sha1="220d9c48ebb8a7a2d06d6e6b2cf9e8a5fc91e986"/>
+	</game>
+	<game name="Airline Tycoon (Poland)" id="141213">
+		<category>Games</category>
+		<version>1.27</version>
+		<description>Airline Tycoon (Poland)</description>
+		<rom name="Airline Tycoon (Poland).cue" size="89" crc="87a02c70" md5="5c99009db5dcec6d1aa944cab9551a31" sha1="fa71bb4fc23660d172aa544e20006e6658b79a34"/>
+		<rom name="Airline Tycoon (Poland).bin" size="816136944" crc="013c6490" md5="a73c3d20d79a738e6b77664c3a6719aa" sha1="771fd1d04f25810ddacc626267f9863bfdf39778"/>
 	</game>
 	<game name="Airline Tycoon (UK)" id="91729">
 		<category>Games</category>
@@ -133194,6 +133201,12 @@
 		<rom name="Emergency 2 - The Ultimate Fight for Life (USA) (Rev 1).cue" size="121" crc="9860c97b" md5="b3d8fe93210426c4cc1b68b16a04615a" sha1="35d2deb046d3bf439a9afcce0c8018070c5ec9b8"/>
 		<rom name="Emergency 2 - The Ultimate Fight for Life (USA) (Rev 1).bin" size="789239472" crc="0e4334c4" md5="59e8da865b7de2336a5d6e2ff0105402" sha1="d23096cf817a0122a4bbe8a1597de4a0a0c241c8"/>
 	</game>
+	<game name="Emergency 2012 (Germany)" id="141211">
+		<category>Games</category>
+		<serial>ECD008753D</serial>
+		<description>Emergency 2012 (Germany)</description>
+		<rom name="Emergency 2012 (Germany).iso" size="5212209152" crc="a2c1e64e" md5="73e2d6b9e526b937dbf24efbada7695a" sha1="3e1e76b6a837efbd8054d7a7c783a8f67b44e21e"/>
+	</game>
 	<game name="Emergency 2012 (USA)" id="139500">
 		<category>Games</category>
 		<serial>124845D1</serial>
@@ -141641,6 +141654,7 @@
 	<game name="F.E.A.R. - First Encounter Assault Recon (Germany)" id="91621">
 		<category>Games</category>
 		<serial>S1003162</serial>
+		<version>1.0</version>
 		<description>F.E.A.R.: First Encounter Assault Recon (Germany)</description>
 		<rom name="F.E.A.R. - First Encounter Assault Recon (Germany).iso" size="4461303808" crc="ea3f565a" md5="04768852b149b019d3597dc2848cd3ca" sha1="350af2e2aeb2c0468ccb8949300a7fa0251a734c"/>
 	</game>
@@ -190893,20 +190907,35 @@
 		<rom name="Harley-Davidson - Race Across America (USA) (Track 8).bin" size="27694800" crc="2361853b" md5="201cd7a7771d40d17c1261d577330bca" sha1="af4f9a10e36df982c57daffecb5e95d5da94d13d"/>
 		<rom name="Harley-Davidson - Race Across America (USA) (Track 9).bin" size="26102496" crc="bfb7df80" md5="fdbe15a9c1009f56a92dbf8d9ed266a5" sha1="4174221711b69528e5c209ab437dacb7b2894881"/>
 	</game>
-	<game name="Harley-Davidson - Race Across America (USA) (Alt)" id="87480">
+	<game name="Harley-Davidson - Race Across America (USA) (Alt 1)" id="87480">
 		<category>Games</category>
 		<serial>04-19400CD, ·04-19400CDSL</serial>
-		<description>Harley-Davidson: Race Across America (USA) (Alt)</description>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt).cue" size="1404" crc="41bc4456" md5="040ff9120e6df1e6e1029e137b7680f8" sha1="2fd1af83fca9b8a70439df8fab6a36f3e5d051dc"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 1).bin" size="162904224" crc="3a2011c4" md5="33fd72a5b5c202d1935e91f52a1139bf" sha1="d3f87d0db372dd9ab80049be1f530612eab1a1f6"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 2).bin" size="26050752" crc="078ef24a" md5="8950059983213110477c3d92ed96826c" sha1="bcd9ac6d6627ebc2f15e2a3a6912c34e1b736315"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 3).bin" size="28828464" crc="9e2782a6" md5="6023fab89b72e78f5b871b6dd8fe54fc" sha1="8a003c7beb0a9ab1899b96052bd77cb78ea6c026"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 4).bin" size="28812000" crc="bce349ac" md5="98ebea0e34a005b877e43c0367481044" sha1="c5bf67f77f8d4211c5c23583a4e25cdd8211c030"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 5).bin" size="26107200" crc="c7e5a267" md5="b9fa4fe8fce0f0ae77adbcca140ff21e" sha1="e5b882cb8bd800c512f58d66a84e88f12445b0fc"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 6).bin" size="26043696" crc="2ffbea47" md5="8bce73f404e3ae5ada7155a600a21906" sha1="a98cfed75a6ce20eb372d2c6859413a26e217995"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 7).bin" size="25627392" crc="15825e41" md5="a9518e4530cbc989096d8f15274371af" sha1="4a80f05e0035de242dcbbe47f00fe9c4f1732682"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 8).bin" size="27692448" crc="20ec86c0" md5="5c375bf9a0a800bcc24f242dfc7a816d" sha1="83a12616bff52b3a7c0188fa97156bd227d2526d"/>
-		<rom name="Harley-Davidson - Race Across America (USA) (Alt) (Track 9).bin" size="26100144" crc="50ff039f" md5="f5215b6b14f9d51b5af9eb3af554c72c" sha1="356509a342af0de0829e1fb34968ee8d01e5e4d5"/>
+		<description>Harley-Davidson: Race Across America (USA) (Alt 1)</description>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1).cue" size="1422" crc="84bcbda3" md5="517c5cd065728eef49ef68d223b7e3bd" sha1="a42b39523978d0fab1363c26435cc30fae008dc7"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 1).bin" size="162904224" crc="3a2011c4" md5="33fd72a5b5c202d1935e91f52a1139bf" sha1="d3f87d0db372dd9ab80049be1f530612eab1a1f6"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 2).bin" size="26050752" crc="078ef24a" md5="8950059983213110477c3d92ed96826c" sha1="bcd9ac6d6627ebc2f15e2a3a6912c34e1b736315"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 3).bin" size="28828464" crc="9e2782a6" md5="6023fab89b72e78f5b871b6dd8fe54fc" sha1="8a003c7beb0a9ab1899b96052bd77cb78ea6c026"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 4).bin" size="28812000" crc="bce349ac" md5="98ebea0e34a005b877e43c0367481044" sha1="c5bf67f77f8d4211c5c23583a4e25cdd8211c030"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 5).bin" size="26107200" crc="c7e5a267" md5="b9fa4fe8fce0f0ae77adbcca140ff21e" sha1="e5b882cb8bd800c512f58d66a84e88f12445b0fc"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 6).bin" size="26043696" crc="2ffbea47" md5="8bce73f404e3ae5ada7155a600a21906" sha1="a98cfed75a6ce20eb372d2c6859413a26e217995"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 7).bin" size="25627392" crc="15825e41" md5="a9518e4530cbc989096d8f15274371af" sha1="4a80f05e0035de242dcbbe47f00fe9c4f1732682"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 8).bin" size="27692448" crc="20ec86c0" md5="5c375bf9a0a800bcc24f242dfc7a816d" sha1="83a12616bff52b3a7c0188fa97156bd227d2526d"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 1) (Track 9).bin" size="26100144" crc="50ff039f" md5="f5215b6b14f9d51b5af9eb3af554c72c" sha1="356509a342af0de0829e1fb34968ee8d01e5e4d5"/>
+	</game>
+	<game name="Harley-Davidson - Race Across America (USA) (Alt 2)" id="141219">
+		<category>Games</category>
+		<serial>●04-19400CDSL</serial>
+		<description>Harley-Davidson: Race Across America (USA) (Alt 2)</description>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2).cue" size="1287" crc="b3c7362d" md5="24fe29b7c08032129f77f3e4aa72acf3" sha1="45a0db9fa6154ee8c14b35679a374735f12c2d7b"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 1).bin" size="162586704" crc="95430dd9" md5="df9cb83df3e1e7a74bd0e4771abe1c2f" sha1="5d5817911deec3c14ae99ee12cb56c94e1d787e1"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 2).bin" size="26403552" crc="0ab957dd" md5="46206e611a3493e5da4211c498fd435e" sha1="3852731b775c338de0ebeb5cc382540d40825d2e"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 3).bin" size="29181264" crc="d71e07ac" md5="29083c58447a857a262f65ff8e59a14b" sha1="bf1b7aca2c4356f9cc5ad8f4a8e8a7ddc83a77ab"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 4).bin" size="29164800" crc="94c7c414" md5="0a3216fd00e7a164f615bd62ce6ac949" sha1="91dafd33a6dd94315fbaa7494336b8a674a69289"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 5).bin" size="26457648" crc="f63892df" md5="6e5e71a89ead5228c364aa06fa407fe4" sha1="72d179a51ea7c0bde4867f8449b8f80097f3a324"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 6).bin" size="26394144" crc="5b683b32" md5="5ef94fb598b066f0aa3c7751769c0ea0" sha1="0c80bf2ee9b14c4dff90b1ea10b95a873ca17a18"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 7).bin" size="25980192" crc="39cdecea" md5="e7371bcc80edc3fcf6f40e71027299b1" sha1="0afd5439851a3cf43bbd844c3b5dab0ee5635589"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 8).bin" size="28047600" crc="17e01b78" md5="1e7945aecbc1076dd66a14b03acd4dbb" sha1="dbb97e41949c8dc53dc7762d1092bc6ed050f840"/>
+		<rom name="Harley-Davidson - Race Across America (USA) (Alt 2) (Track 9).bin" size="26450592" crc="1616f2e2" md5="884ac1b015320b416788175c8f98c507" sha1="990098bbff58075df5cc4d50b2b8b8dda9168a91"/>
 	</game>
 	<game name="Harley-Davidson - Race Around the World (USA)" id="117962">
 		<category>Games</category>
@@ -271932,6 +271961,52 @@
 		<rom name="Messiah (Russia) (Disc 2).cue" size="91" crc="536695db" md5="1d489cfebf4af5d9b195150ea5075596" sha1="ff2857835a5f6fcfa4666ba501d0514e55882fc6"/>
 		<rom name="Messiah (Russia) (Disc 2).bin" size="524157312" crc="ec852064" md5="eb88c5a5a67898dde12545cbb2e41b16" sha1="dcc24ee606ca40c908271ac6e97bca0bc50497fe"/>
 	</game>
+	<game name="Messiah (Scandinavia) (Disc 2)" id="141204">
+		<category>Audio</category>
+		<serial>177575-2</serial>
+		<description>Messiah (Scandinavia) (Disc 2)</description>
+		<rom name="Messiah (Scandinavia) (Disc 2).cue" size="3366" crc="e530b5ff" md5="ab52f389e0cf6bcc72a643c53c8b3b23" sha1="22df8a3d702026aa0c160b0d0ce3a22e90644d91"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 01).bin" size="30423120" crc="63f3e141" md5="7bd812eaa4bd52ed02f86557ff986389" sha1="2ce231381c4a9262bca90575de584a41b7220fea"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 02).bin" size="22969632" crc="1510eff9" md5="5b12cad09f7f22677e379477f606de25" sha1="e258140aafa54b99ba050f89634ee96ddd7d13b5"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 03).bin" size="54230064" crc="75030c0d" md5="561f585fe1e553f30bf0f5b6c0d9f814" sha1="26b12b8ec078b291d4edd700f87473dd77604036"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 04).bin" size="21360864" crc="b6b8c874" md5="04f48c1294e7ed0bb2c504548a904a55" sha1="73d29e68811cd547388c45de7b0dd473d60160ee"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 05).bin" size="10957968" crc="5af28e29" md5="c39e733e574cdfddd14e9629110c2934" sha1="b6683885e68380ccb6ff7d23299f15fad01d7a40"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 06).bin" size="30703008" crc="6aa4067f" md5="bc7840f06a7e00de116bc009e814f56a" sha1="bd2febc3ec0e73804382681a46ff7696380d5b9c"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 07).bin" size="52459008" crc="b1f30b45" md5="0d4605d89d134b0f8bd1bb8a7ee371e1" sha1="a11b2136db1341fc6fdef17c04357b265c08c6a9"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 08).bin" size="5470752" crc="38bac298" md5="bf17b07f6677adec05a16272d0ed584c" sha1="6c44bc01c5066dfbf5aeca2cada7916c34db9777"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 09).bin" size="14629440" crc="aa69e0f6" md5="59092f4daad13e5933d9843a60100c23" sha1="ff34f685959d3c11626698867f7dcf00ee26a5a3"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 10).bin" size="40350912" crc="df8b5524" md5="86372ce6df43e37aa4c08244b9c91b5a" sha1="b2f1df617f71919e5445a25618ce9b1731491deb"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 11).bin" size="41762112" crc="08759ab5" md5="e1cfd4f8d8468ccb6a687fc8f9f16094" sha1="e0804a4fee4cf334cd9f269e882f1790b564503f"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 12).bin" size="9222192" crc="5d6ff454" md5="c8a4abd9fffb2c2a49287ee32f710540" sha1="de11a0887db566cb383f0581158a28e4617cf334"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 13).bin" size="5891760" crc="660c0541" md5="f0cf26fc88630313a6cc4cc2515dcb92" sha1="0a39442d39279105ad9bc24cd6c944264cbaa94c"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 14).bin" size="40541424" crc="41b6385f" md5="3f694b7c6d51bc9e2a4d56781d98fea1" sha1="895cfbac2f6c3d258fbbdbd180c30c4778146087"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 15).bin" size="32010720" crc="476da34d" md5="00d0354c1a243b37ca7e8bb5bd3c28ad" sha1="c3dfb0b52c8e223d6fb918e606c889fb18b0c4bd"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 16).bin" size="31098144" crc="1a1ed058" md5="73418ba5221bfac33a1275361c372c5c" sha1="ed32427afc20ca55a39ea8a2a0219f7b63bfa603"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 17).bin" size="54467616" crc="30b17a0e" md5="bd4d31de06fa5e8a241bbca436729977" sha1="33cbcf8fb29e7f7a85243ee10242b2dc5764cb4d"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 18).bin" size="10047744" crc="1c9f75f8" md5="de58ffc5e057f35eacd87bcd53163db6" sha1="7cbc6101f091ce344c7161d7751dc361489dd4bb"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 19).bin" size="31643808" crc="227febfd" md5="2c0e521bfdc87550c344fd783920a858" sha1="c35db0b4794c3812931227c811dab57a17a98d9a"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 20).bin" size="9610272" crc="35d3df62" md5="29f647b48bf3718e9c70b207969be822" sha1="17fcab8c7c466faaf675d93c2f2157f68f65e45a"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 21).bin" size="4692240" crc="f21d14f8" md5="548ecc2d42bd00c5752f250b33c78ff5" sha1="bd81bcd7aff74744eb93ded8dffe23ab2e58774b"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 22).bin" size="14453040" crc="fb288b79" md5="31b6e4b57337187fd70c5e5d2832ce58" sha1="514eee7a8fc69be5fb4ff3f42b96b8e280819141"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 23).bin" size="13206480" crc="ca0aa11d" md5="075d484137030a8bbc836be62f98b83f" sha1="ca0d5fa4f606b7908062cc4ed027fa602989a734"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 24).bin" size="17348352" crc="fe8daf72" md5="fcf6e87afdbaa9b9eed7c1ee5849f93b" sha1="c5a592541f3c90502099edb92e78eb1b34133add"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 25).bin" size="16529856" crc="623dfa8e" md5="6aa7b7cf221199d227a587b96faed167" sha1="83e8b7ad5e21008403b7b2ef6b199c803ec8f2f3"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 26).bin" size="21287952" crc="11527036" md5="67461db50e8359ced5e3ed439ee48bba" sha1="ccac466c2b5ca5957fabe17b7a136883b0a205c4"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 27).bin" size="21292656" crc="818c771c" md5="2a57c6202f626c7fbb7ce1efd0ebe067" sha1="8f86c4b25d45c70ea3dc8ee0afc2cc9db7bf2a51"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 28).bin" size="12181008" crc="505e7cf3" md5="90303af26e7aa5cd0435c884ccb67361" sha1="0bb1232c2add2b96f916d61cb8671e29f5cb6b5b"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 29).bin" size="11590656" crc="8c9027a1" md5="e2d879e22b8d6097934f8579b48cf171" sha1="f1b3be308fb538349b88bf78dca1238d70ccdca5"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 30).bin" size="11482464" crc="46b6f35c" md5="2ab0ea866d58faf72cddad6f97a1c7d6" sha1="d1d8d4879446c0cf47f978d3a2989db71f41a9dd"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 31).bin" size="19404000" crc="84d8b5cf" md5="d6432df93c02135e7359deac4cc6719f" sha1="f4bc1db917411dd0e4e76a190ddd7be4db5293b9"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 32).bin" size="19458096" crc="0c17a069" md5="37d0d23857a687bd36ac0389e2f4c1a4" sha1="562f0f0c7a1c8e63832c7fafe0a3937e5df2d9d4"/>
+		<rom name="Messiah (Scandinavia) (Disc 2) (Track 33).bin" size="19338144" crc="b864addb" md5="1f89aa46e48ac5ad7002da3d32e01aec" sha1="0f2609a4748ae3b8e815a28ce8917b58436b3e97"/>
+	</game>
+	<game name="Messiah (Scandinavia) (En,Fr,De) (Disc 1)" id="141203">
+		<category>Games</category>
+		<serial>177575-1</serial>
+		<description>Messiah (Scandinavia) (En,Fr,De) (Disc 1)</description>
+		<rom name="Messiah (Scandinavia) (En,Fr,De) (Disc 1).cue" size="107" crc="8ecc893d" md5="314e3560502f1f59bd7b41aa6e4847b1" sha1="8678e53ed150cf3b4ded40a27b18137e149d3586"/>
+		<rom name="Messiah (Scandinavia) (En,Fr,De) (Disc 1).bin" size="684613104" crc="5e17312c" md5="e270debbb2551acdc996ff9c38086249" sha1="0e977f631d034d3ce9fe97ca6eb6b78c4066ec47"/>
+	</game>
 	<game name="Messiah (USA)" id="72790">
 		<category>Demos</category>
 		<serial>CD-C95-860-D</serial>
@@ -296193,6 +296268,12 @@
 		<description>Need for Speed: Porsche 2000 (Italy)</description>
 		<rom name="Need for Speed - Porsche 2000 (Italy).cue" size="103" crc="fef77f07" md5="be9fa85701157c7cf4823bfe17ee1812" sha1="e7df32b58c57bcd9ecf8ebf5f729775e4008088c"/>
 		<rom name="Need for Speed - Porsche 2000 (Italy).bin" size="690439008" crc="2c775d63" md5="d08acf6c3000c718a0337d6410cac518" sha1="27e21ebb8520b4f11f9258bb72513dca0cf53c2a"/>
+	</game>
+	<game name="Need for Speed - Porsche 2000 (Portugal) (Rerelease)" id="141216">
+		<category>Games</category>
+		<description>Need for Speed: Porsche 2000 (Portugal) (Rerelease)</description>
+		<rom name="Need for Speed - Porsche 2000 (Portugal) (Rerelease).cue" size="118" crc="b9e811f9" md5="829dc650a04d88d001c84b8e67c46252" sha1="12e187ffeaa6f42387d466e4914dc127a01a5c78"/>
+		<rom name="Need for Speed - Porsche 2000 (Portugal) (Rerelease).bin" size="715135008" crc="4321c270" md5="8394af7e426ee563427db54a51503729" sha1="2d17da82fb84c53c653e707bda5118d563b87707"/>
 	</game>
 	<game name="Need for Speed - Porsche Unleashed (Japan) (Rerelease)" id="104947">
 		<category>Games</category>
@@ -355880,6 +355961,12 @@
 		<rom name="Railroad Tycoon II - Platinum (Germany).cue" size="105" crc="fa8feefd" md5="aaae0c0cfa2c5157f2a632f72564d786" sha1="ee910a22c3c447aa9219a126f9a22dd0a8566981"/>
 		<rom name="Railroad Tycoon II - Platinum (Germany).bin" size="805703472" crc="61cb7199" md5="f6ec7cbec71dbc5da8c232c84695680a" sha1="df8505037448f787a27a418bb9431e8032a9b4e7"/>
 	</game>
+	<game name="Railroad Tycoon II - Platinum (Germany) (Rerelease)" id="141215">
+		<category>Games</category>
+		<description>Railroad Tycoon II: Platinum (Germany) (Rerelease)</description>
+		<rom name="Railroad Tycoon II - Platinum (Germany) (Rerelease).cue" size="117" crc="9116ce6c" md5="60f46d51dea7d312fbf3d0510122351f" sha1="5025adfa7a568da71c62403350b487be70885492"/>
+		<rom name="Railroad Tycoon II - Platinum (Germany) (Rerelease).bin" size="805703472" crc="990bbf83" md5="4f73c65d660ea9b1eb6562796a378b6e" sha1="3c45998f5ba00018e847d4e44317ec3ee7c6fec7"/>
+	</game>
 	<game name="Railroad Tycoon II - The 3 Continents (USA)" id="100693">
 		<category>Demos</category>
 		<serial>378176 CD</serial>
@@ -365825,6 +365912,7 @@
 	<game name="Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Rerelease)" id="48126">
 		<category>Games</category>
 		<serial>300012031</serial>
+		<version>1.0.0</version>
 		<description>Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Rerelease)</description>
 		<rom name="Resident Evil 4 (Germany) (En,Fr,De,Es,It) (Rerelease).iso" size="3322675200" crc="0d2cdcb6" md5="6037484af373f77ec13038261e07a2ce" sha1="93e79061a5e4429b678fb203db711381c925d975"/>
 	</game>
@@ -375073,6 +375161,13 @@
 		<description>Rugby 06 (Europe) (Disc 2)</description>
 		<rom name="Rugby 06 (Europe) (Disc 2).cue" size="92" crc="8277db49" md5="be123c0ae271a1fa18fa72f7e3b89d05" sha1="5b5ab89915d982c165ee1446c4085d7fc3b84288"/>
 		<rom name="Rugby 06 (Europe) (Disc 2).bin" size="538285776" crc="eaa59ce6" md5="e7730db9ec450c425126d39f41c3abe4" sha1="b0bdc068c7e76f69ac15fa3100c577ccd964858d"/>
+	</game>
+	<game name="Rugby 08 (Europe)" id="141212">
+		<category>Games</category>
+		<serial>EAE07705688D</serial>
+		<version>2.0.1.0</version>
+		<description>Rugby 08 (Europe)</description>
+		<rom name="Rugby 08 (Europe).iso" size="1623588864" crc="e5468ec3" md5="a47ef6294ad7df06b7459fe97a103d13" sha1="29aa7b56d12b7d5313b4f4ac1e3377a719d21507"/>
 	</game>
 	<game name="Rugby 2001 (Australia)" id="134286">
 		<category>Games</category>
@@ -433186,13 +433281,21 @@
 		<rom name="Sum of All Fears, The (Spain).cue" size="95" crc="325627ca" md5="100687972d3730786dfe8a21da427d0c" sha1="2ff3d97cbc70c22a100fd91e555c7bc17246b074"/>
 		<rom name="Sum of All Fears, The (Spain).bin" size="634830672" crc="6c7eaf6a" md5="a12226607e63e453aafff9de626bdb88" sha1="9e7e15af77d49802812b496d3d54a26bd18bb2f4"/>
 	</game>
-	<game name="Sum of All Fears, The (USA)" id="26210">
+	<game name="Sum of All Fears, The (USA) (v1.0.12.0)" id="26210">
 		<category>Games</category>
 		<serial>650362-CD</serial>
 		<version>1.0.12.0</version>
-		<description>Sum of All Fears, The (USA)</description>
-		<rom name="Sum of All Fears, The (USA).cue" size="93" crc="8532c641" md5="597e0f35709157ede787ef5dff035d54" sha1="278aff45f6e8e46e3866329101a5a1a92371776b"/>
-		<rom name="Sum of All Fears, The (USA).bin" size="788891376" crc="c27b8c05" md5="9918054ce0e3af901b46cc337f4b48ac" sha1="a27eb3f36d20ff2d2bf28a1cbded8a7583b5dfef"/>
+		<description>Sum of All Fears, The (USA) (v1.0.12.0)</description>
+		<rom name="Sum of All Fears, The (USA) (v1.0.12.0).cue" size="105" crc="2ce42246" md5="c5a040081f6d99a53a3529790fca824d" sha1="d8981c08024d613f7ae5c2d6bbde6d506fd8101e"/>
+		<rom name="Sum of All Fears, The (USA) (v1.0.12.0).bin" size="788891376" crc="c27b8c05" md5="9918054ce0e3af901b46cc337f4b48ac" sha1="a27eb3f36d20ff2d2bf28a1cbded8a7583b5dfef"/>
+	</game>
+	<game name="Sum of All Fears, The (USA) (v1.1.1.0)" id="141217">
+		<category>Games</category>
+		<serial>650362-CD</serial>
+		<version>1.1.1.0</version>
+		<description>Sum of All Fears, The (USA) (v1.1.1.0)</description>
+		<rom name="Sum of All Fears, The (USA) (v1.1.1.0).cue" size="104" crc="c4131c1e" md5="f8ce93359f6e8e5634efbec955739a95" sha1="ad03d1838ee3c88139c42ad5a0978f2e01265feb"/>
+		<rom name="Sum of All Fears, The (USA) (v1.1.1.0).bin" size="788886672" crc="217264a4" md5="fd7ffe94a7828365b320e07e08bb3cc8" sha1="a2d64d7ac25eb7c1eb192298247ae7e8b8586fff"/>
 	</game>
 	<game name="Suma Wszystkich Strachow (Poland)" id="125227">
 		<category>Games</category>
@@ -450883,22 +450986,6 @@
 		<rom name="Tom Clancy's Rainbow Six (USA) (Alt) (Track 15).bin" size="7413504" crc="1a5b36f1" md5="b10879b3ae9625c6be170411c99bc323" sha1="01041336f4efdd878f75db56b923b2acfb121857"/>
 		<rom name="Tom Clancy's Rainbow Six (USA) (Alt) (Track 16).bin" size="6355104" crc="562d5a2a" md5="6ef279e673701f84066aa95bab46a771" sha1="991d4a55a1659f54b9845c95fd1981dc687455a3"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (Rerelease)" id="72294">
-		<category>Games</category>
-		<serial>65012-CD, TCRS-0414</serial>
-		<version>1.03</version>
-		<description>Tom Clancy's Rainbow Six (USA) (Rerelease)</description>
-		<rom name="Tom Clancy's Rainbow Six (USA) (Rerelease).cue" size="108" crc="02e4dc8b" md5="46dfb3e1d317963584c1ad14ecd61705" sha1="54f6a7cfaa140252da6df5e35b5feb4c39e0bc5b"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (Rerelease).bin" size="458816400" crc="f948905d" md5="e4838267188d5a2d5233d5e840f43636" sha1="eaa5efdf838878a7c9980dfcb36cf970a62dcc27"/>
-	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (Rerelease) (Alt)" id="34943">
-		<category>Games</category>
-		<serial>02488</serial>
-		<version>1.03</version>
-		<description>Tom Clancy's Rainbow Six (USA) (Rerelease) (Alt)</description>
-		<rom name="Tom Clancy's Rainbow Six (USA) (Rerelease) (Alt).cue" size="114" crc="04e65645" md5="f2f7ffd7fcc8dad677c1c3158a5fd297" sha1="984b27c18cb895c55ecc4b01af43a899448074c3"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (Rerelease) (Alt).bin" size="458816400" crc="d683f0d8" md5="9e5bdb7e959fd992703f43d1eec20a38" sha1="371360b5a123881e9839bd25f7cabfcedce48bfd"/>
-	</game>
 	<game name="Tom Clancy's Rainbow Six (USA) (v1.03)" id="11400">
 		<category>Games</category>
 		<version>1.03</version>
@@ -450920,6 +451007,28 @@
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 14).bin" size="5301408" crc="93ae5de3" md5="d11b4b58eb541024b3a00a21a698da2f" sha1="d5155805a2b4f5669c1d7d802f212b49eb0f2e60"/>
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 15).bin" size="7771008" crc="6eabfe81" md5="af2c9cde835617f480ffda6784758e7d" sha1="143c00a31d65ad57ff5ba94cb39d574d5f350cc2"/>
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 16).bin" size="6712608" crc="21d88a09" md5="76d758c0a69ee9c07bff28c3b11d7248" sha1="897c6699ce054d349c49bf3f55424d9caa7481ee"/>
+	</game>
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1)" id="37476">
+		<category>Games</category>
+		<version>1.03</version>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1)</description>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1).cue" size="2238" crc="c08c0070" md5="5df3af87b571457854ac8916646f50c6" sha1="5c546b09956c8ea28de04bf34dcac94c81600ccb"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 01).bin" size="457732128" crc="5d6f4eba" md5="6adbcdbbdb8032afdc37e4bcaf711c9c" sha1="753b7236c3a4a88ac03a36159f696d85358fb5ab"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 02).bin" size="16943808" crc="0f91380f" md5="9df49e049d0c9f7b261ff8a29d0edc3d" sha1="8b2622840ce56aeb263da63f73367ab3824b062f"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 03).bin" size="5125008" crc="76a805f7" md5="a8fe2ed9009cd6fef0d554bf3f396373" sha1="e06cb8b4c6e2fef1ee041516070e729a0af2921f"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 04).bin" size="5830608" crc="b5d01b53" md5="14bcb731e642043fb19af3880434c310" sha1="4982c992ecfad3d9fd1c9f452f6e7ea8db036567"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 05).bin" size="6712608" crc="7bc5d7e5" md5="bcdbd3241fcc2f6bcb12e296e5d2e047" sha1="50880bb0979a574a588c65d0d8b08b5b9f47f67d"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 06).bin" size="5830608" crc="1f3ca34b" md5="0e3f7103d3fc56efb70cb7e044a496e8" sha1="aa3cc38a1cb6e09bb3b4879bbcac23314d10025d"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 07).bin" size="24352608" crc="a285fce8" md5="0dd0baf5f4f00b68e67279ca9acf4dd8" sha1="e22d7925923db13436835764f9d0db0fbf36cc98"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 08).bin" size="23647008" crc="663f9b37" md5="93d701852bdce1fe4b3a677552db71cc" sha1="dd638e7fb031d93455a54ba6055a0c48f2a7ec28"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 09).bin" size="22059408" crc="597cef75" md5="a9b854213c8254b4c17174f826796e41" sha1="39899b03e2e0e36a1157a0026e2e6b3ed7659267"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 10).bin" size="24705408" crc="62088eae" md5="c96b6d014ebbe2e58ebc899a9ab27bce" sha1="8358ca2bf2d3ba9febc03943f89fa2b8820ef95f"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 11).bin" size="25940208" crc="58eed9f7" md5="4da1ba44179fffaa0663971afcb5164b" sha1="d50be478421ccfc0e56b798c7a6f6d1c9fb31054"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 12).bin" size="6359808" crc="aa5e0cb5" md5="d8bf30456b0fbd4489d68754ccd216f9" sha1="41545d55b7109ff824e447161be6f582f81b6815"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 13).bin" size="4419408" crc="5cd28547" md5="586c3a3a2b1263c9e1af19c231b2a2e4" sha1="7ed452295535692d38b48003557565ac59f789b6"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 14).bin" size="5301408" crc="bde2a1b8" md5="66525b28cdb6ee8b9a0716141364ec06" sha1="b39e472828ca154520797aa33ba17d685ca7938d"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 15).bin" size="7771008" crc="d30e9c76" md5="35602592688fdd1cec971088cfe2ddf1" sha1="e2abf161ec111f91db5658851fb8a8b4570e707d"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 1) (Track 16).bin" size="6712608" crc="ac10af0b" md5="42b21f39440e944512ccd8244f740501" sha1="9a33bf05708eaf48fc4bf38ecd4a03ded273d243"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 2)" id="16614">
 		<category>Games</category>
@@ -450943,27 +451052,29 @@
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 2) (Track 15).bin" size="7771008" crc="6eabfe81" md5="af2c9cde835617f480ffda6784758e7d" sha1="143c00a31d65ad57ff5ba94cb39d574d5f350cc2"/>
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt 2) (Track 16).bin" size="6712608" crc="9f74936c" md5="b86f1db94699e23984ce1f308319e564" sha1="efda04a7c4985e975c6cd3cdd1766fc4e8ba3389"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt)" id="37476">
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease)" id="72294">
 		<category>Games</category>
+		<serial>65012-CD, TCRS-0414</serial>
 		<version>1.03</version>
-		<description>Tom Clancy's Rainbow Six (USA) (v1.03) (Alt)</description>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt).cue" size="2206" crc="873dd79c" md5="ce5bcb4e5d052bd9b285b52b43d72597" sha1="bebd837b9ff007379fc0252a620d09592ea2eb37"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 01).bin" size="457732128" crc="5d6f4eba" md5="6adbcdbbdb8032afdc37e4bcaf711c9c" sha1="753b7236c3a4a88ac03a36159f696d85358fb5ab"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 02).bin" size="16943808" crc="0f91380f" md5="9df49e049d0c9f7b261ff8a29d0edc3d" sha1="8b2622840ce56aeb263da63f73367ab3824b062f"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 03).bin" size="5125008" crc="76a805f7" md5="a8fe2ed9009cd6fef0d554bf3f396373" sha1="e06cb8b4c6e2fef1ee041516070e729a0af2921f"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 04).bin" size="5830608" crc="b5d01b53" md5="14bcb731e642043fb19af3880434c310" sha1="4982c992ecfad3d9fd1c9f452f6e7ea8db036567"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 05).bin" size="6712608" crc="7bc5d7e5" md5="bcdbd3241fcc2f6bcb12e296e5d2e047" sha1="50880bb0979a574a588c65d0d8b08b5b9f47f67d"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 06).bin" size="5830608" crc="1f3ca34b" md5="0e3f7103d3fc56efb70cb7e044a496e8" sha1="aa3cc38a1cb6e09bb3b4879bbcac23314d10025d"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 07).bin" size="24352608" crc="a285fce8" md5="0dd0baf5f4f00b68e67279ca9acf4dd8" sha1="e22d7925923db13436835764f9d0db0fbf36cc98"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 08).bin" size="23647008" crc="663f9b37" md5="93d701852bdce1fe4b3a677552db71cc" sha1="dd638e7fb031d93455a54ba6055a0c48f2a7ec28"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 09).bin" size="22059408" crc="597cef75" md5="a9b854213c8254b4c17174f826796e41" sha1="39899b03e2e0e36a1157a0026e2e6b3ed7659267"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 10).bin" size="24705408" crc="62088eae" md5="c96b6d014ebbe2e58ebc899a9ab27bce" sha1="8358ca2bf2d3ba9febc03943f89fa2b8820ef95f"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 11).bin" size="25940208" crc="58eed9f7" md5="4da1ba44179fffaa0663971afcb5164b" sha1="d50be478421ccfc0e56b798c7a6f6d1c9fb31054"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 12).bin" size="6359808" crc="aa5e0cb5" md5="d8bf30456b0fbd4489d68754ccd216f9" sha1="41545d55b7109ff824e447161be6f582f81b6815"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 13).bin" size="4419408" crc="5cd28547" md5="586c3a3a2b1263c9e1af19c231b2a2e4" sha1="7ed452295535692d38b48003557565ac59f789b6"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 14).bin" size="5301408" crc="bde2a1b8" md5="66525b28cdb6ee8b9a0716141364ec06" sha1="b39e472828ca154520797aa33ba17d685ca7938d"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 15).bin" size="7771008" crc="d30e9c76" md5="35602592688fdd1cec971088cfe2ddf1" sha1="e2abf161ec111f91db5658851fb8a8b4570e707d"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Alt) (Track 16).bin" size="6712608" crc="ac10af0b" md5="42b21f39440e944512ccd8244f740501" sha1="9a33bf05708eaf48fc4bf38ecd4a03ded273d243"/>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease)</description>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease).cue" size="116" crc="a44d311f" md5="7b7b4f6646a2228f9a7ad062e9be85af" sha1="7136d4efb0e42fd85c12aedfd8622f1e4efb7683"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease).bin" size="458816400" crc="f948905d" md5="e4838267188d5a2d5233d5e840f43636" sha1="eaa5efdf838878a7c9980dfcb36cf970a62dcc27"/>
+	</game>
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt)" id="34943">
+		<category>Games</category>
+		<serial>02488</serial>
+		<version>1.03</version>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt)</description>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt).cue" size="122" crc="bfc37623" md5="c308e4a8cda29a52659c349931caa796" sha1="9e9174973a9fec5c2f293b91f7ae56cafb7cae07"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt).bin" size="458816400" crc="d683f0d8" md5="9e5bdb7e959fd992703f43d1eec20a38" sha1="371360b5a123881e9839bd25f7cabfcedce48bfd"/>
+	</game>
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)" id="141218">
+		<category>Games</category>
+		<serial>240043-CD</serial>
+		<version>1.05</version>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)</description>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).cue" size="116" crc="89564575" md5="d89cbbec9ad50b7dd801925960dbf5af" sha1="26eb5c36ffc2fc1022be3dbb8089104b99dbdd7f"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Covert Ops Essentials (Europe) (Disc 2) (Mission Disc)" id="1963">
 		<category>Games</category>
@@ -451710,32 +451821,25 @@
 		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (UK) (Rerelease) (Alt) (Track 14).bin" size="6785520" crc="0d4a5046" md5="956cf4657499faf34190b8847d9590e1" sha1="ec78c31014195329e102a01bfe2fc6741d8e5d79"/>
 		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (UK) (Rerelease) (Alt) (Track 15).bin" size="7909776" crc="71bec656" md5="b2024909322cb3f135899adc6ef00d84" sha1="d4617ea46aba08a115424e77b0607d76a9cc3dd7"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA)" id="44897">
+	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02)" id="44897">
 		<category>Games</category>
 		<version>2.02</version>
-		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA)</description>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA).cue" size="1652" crc="dd32ac91" md5="b956f6a0a45b5be73c28116e3e0f4269" sha1="cb37621c6565d082111f6b0cc356095fb6188228"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 01).bin" size="636580560" crc="7591cc11" md5="2840ad13b8fa3f9ea95f1fd2abfab665" sha1="07028189266cba78107e620be8d1e4223479fccf"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 02).bin" size="18126864" crc="6ecc03f2" md5="a03272fb5f03fe7425e8586da07cb926" sha1="39c29c18cf7fdd482827a372643831ec7f07b2e5"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 03).bin" size="4635792" crc="cdec2453" md5="4f493c1c98fafdf2eece1cc3c0a3bb4c" sha1="518edd675a0e523e3485c2182535dbfdf223a7a4"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 04).bin" size="5402544" crc="543b9e51" md5="e65c116cc368f00128a831b1c3e731b3" sha1="90e53d5080b4b56dabe8f5d937279ce840857b3a"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 05).bin" size="6197520" crc="c28098bf" md5="28963aa4a42b60cf7340c6c398a02445" sha1="a7bfdf2e1be704908b5751f45c8c365d069d59a7"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 06).bin" size="6825504" crc="902bcaa4" md5="91f99b2210f5f88dbe537336ff0c4061" sha1="db1c424ee4fc67d11e0b195f8a3368e51d1359b4"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 07).bin" size="21631344" crc="d9e50954" md5="263b21e715fd903dac587659295a0c01" sha1="692840f2b1faac25cf98991bcedb3be8d5f4690c"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 08).bin" size="23096640" crc="342017c7" md5="e312efa286353be3763c08a673200bd7" sha1="0aa2bd3cb098702ea6f9e33380cef5cafca0dc14"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 09).bin" size="7178304" crc="3814205d" md5="caaea51ec342a58295e376dc8b326d46" sha1="695775abbedaba25182a1cad5c6556ddda769d32"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 10).bin" size="6312768" crc="cdd3263b" md5="99a8176396834f3cb9454ac72d1e0493" sha1="9dc7ed7bf938e0989178e27e361824bb955f82ac"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 11).bin" size="6689088" crc="1dc36a7c" md5="e6cbc67a90c85d3bd47bd5795fb6ff75" sha1="a560b892e2c83c9109952cb8026178554cddb681"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 12).bin" size="7260624" crc="b821c7fe" md5="440b232684aefbff5fafd126454e18d6" sha1="b83b45d903c69fd4d722708ca13615bc9b0b1486"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 13).bin" size="6439776" crc="1d6c9ade" md5="08377bfb7d149c3c0a96fb35506a9f54" sha1="6bab0965ea53e1b9e948b49d196d1f279d088b54"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Track 14).bin" size="7914480" crc="42362665" md5="465217590a40885b417e7d0869c69593" sha1="aef9d4065f5a9b9c07c5efbb76d2085daa0c4b84"/>
-	</game>
-	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Rerelease)" id="111586">
-		<category>Games</category>
-		<serial>500093-CD, 500109-CD</serial>
-		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA) (Rerelease)</description>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Rerelease).cue" size="122" crc="3d163171" md5="c9c3a7c241e02acb65728865814c0299" sha1="219bb1a85f7674b29e2d93c5a22fd68e01d043e1"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (Rerelease).bin" size="788886672" crc="089a55c3" md5="6f418e38b5200ad3deb8ed4857636cde" sha1="6fb93211f8c830f713060af552d59a8580bbe5fe"/>
+		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA) (v2.02)</description>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02).cue" size="1764" crc="f305b6aa" md5="5097b6be0e74e157aa4af3a1e38fa92a" sha1="3f64d8c675403d0da1362ed93f75ea5dae0c9b1e"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 01).bin" size="636580560" crc="7591cc11" md5="2840ad13b8fa3f9ea95f1fd2abfab665" sha1="07028189266cba78107e620be8d1e4223479fccf"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 02).bin" size="18126864" crc="6ecc03f2" md5="a03272fb5f03fe7425e8586da07cb926" sha1="39c29c18cf7fdd482827a372643831ec7f07b2e5"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 03).bin" size="4635792" crc="cdec2453" md5="4f493c1c98fafdf2eece1cc3c0a3bb4c" sha1="518edd675a0e523e3485c2182535dbfdf223a7a4"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 04).bin" size="5402544" crc="543b9e51" md5="e65c116cc368f00128a831b1c3e731b3" sha1="90e53d5080b4b56dabe8f5d937279ce840857b3a"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 05).bin" size="6197520" crc="c28098bf" md5="28963aa4a42b60cf7340c6c398a02445" sha1="a7bfdf2e1be704908b5751f45c8c365d069d59a7"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 06).bin" size="6825504" crc="902bcaa4" md5="91f99b2210f5f88dbe537336ff0c4061" sha1="db1c424ee4fc67d11e0b195f8a3368e51d1359b4"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 07).bin" size="21631344" crc="d9e50954" md5="263b21e715fd903dac587659295a0c01" sha1="692840f2b1faac25cf98991bcedb3be8d5f4690c"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 08).bin" size="23096640" crc="342017c7" md5="e312efa286353be3763c08a673200bd7" sha1="0aa2bd3cb098702ea6f9e33380cef5cafca0dc14"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 09).bin" size="7178304" crc="3814205d" md5="caaea51ec342a58295e376dc8b326d46" sha1="695775abbedaba25182a1cad5c6556ddda769d32"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 10).bin" size="6312768" crc="cdd3263b" md5="99a8176396834f3cb9454ac72d1e0493" sha1="9dc7ed7bf938e0989178e27e361824bb955f82ac"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 11).bin" size="6689088" crc="1dc36a7c" md5="e6cbc67a90c85d3bd47bd5795fb6ff75" sha1="a560b892e2c83c9109952cb8026178554cddb681"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 12).bin" size="7260624" crc="b821c7fe" md5="440b232684aefbff5fafd126454e18d6" sha1="b83b45d903c69fd4d722708ca13615bc9b0b1486"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 13).bin" size="6439776" crc="1d6c9ade" md5="08377bfb7d149c3c0a96fb35506a9f54" sha1="6bab0965ea53e1b9e948b49d196d1f279d088b54"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.02) (Track 14).bin" size="7914480" crc="42362665" md5="465217590a40885b417e7d0869c69593" sha1="aef9d4065f5a9b9c07c5efbb76d2085daa0c4b84"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05)" id="4558">
 		<category>Games</category>
@@ -451776,6 +451880,14 @@
 		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Alt) (Track 12).bin" size="7260624" crc="b821c7fe" md5="440b232684aefbff5fafd126454e18d6" sha1="b83b45d903c69fd4d722708ca13615bc9b0b1486"/>
 		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Alt) (Track 13).bin" size="6439776" crc="1d6c9ade" md5="08377bfb7d149c3c0a96fb35506a9f54" sha1="6bab0965ea53e1b9e948b49d196d1f279d088b54"/>
 		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Alt) (Track 14).bin" size="7914480" crc="42362665" md5="465217590a40885b417e7d0869c69593" sha1="aef9d4065f5a9b9c07c5efbb76d2085daa0c4b84"/>
+	</game>
+	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06)" id="111586">
+		<category>Games</category>
+		<serial>500093-CD, 500109-CD</serial>
+		<version>2.06</version>
+		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA) (v2.06)</description>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06).cue" size="118" crc="381ebdbe" md5="c5f6b27b5d751a682cf79f2bcc9e081f" sha1="5843e201464a4e9e3706e2d90867b92d1c3d29c9"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06).bin" size="788886672" crc="089a55c3" md5="6f418e38b5200ad3deb8ed4857636cde" sha1="6fb93211f8c830f713060af552d59a8580bbe5fe"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Rogue Spear - Black Thorn (Europe)" id="30737">
 		<category>Games</category>

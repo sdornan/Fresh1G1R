@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 5 (Retool)</name>
-		<description>Sony - PlayStation 5 (411) (-y) [-aAbBcefkmMoprv] (2026-12-16 22-10-45) (Retool)</description>
-		<version>2026-12-16 22-10-45</version>
-		<date>2026-12-18 08-01-00</date>
+		<description>Sony - PlayStation 5 (412) (-y) [-aAbBcefkmMoprv] (2026-12-18 18-26-52) (Retool)</description>
+		<version>2026-12-18 18-26-52</version>
+		<date>2026-12-19 07-42-38</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -655,12 +655,12 @@
 		<version>01.02</version>
 		<rom name="Disney Epic Mickey - Rebrushed (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Zh,Ko,Pl).iso" size="40008351744" crc="48321d29" md5="5a8b9fdd978ebafe3afc60603e89be2d" sha1="91fc4536ff9cd1d4709aa769b8578a19d43c9b7f"/>
 	</game>
-	<game name="Doom - The Dark Ages (USA)" id="130873">
+	<game name="Doom - The Dark Ages (USA, Japan)" id="130873">
 		<category>Games</category>
-		<description>Doom: The Dark Ages (USA)</description>
-		<serial>PPSA-20560</serial>
+		<description>Doom: The Dark Ages (USA, Japan)</description>
+		<serial>PPSA-20560, ELJM 30669</serial>
 		<version>01.00</version>
-		<rom name="Doom - The Dark Ages (USA).iso" size="40008351744" crc="1b18846b" md5="3c5ad7cbab14333d796a50256306c22c" sha1="0bfa1b53664b1dce6fda9fb39d40e88c5a8b1914"/>
+		<rom name="Doom - The Dark Ages (USA, Japan).iso" size="40008351744" crc="1b18846b" md5="3c5ad7cbab14333d796a50256306c22c" sha1="0bfa1b53664b1dce6fda9fb39d40e88c5a8b1914"/>
 	</game>
 	<game name="Dragon Age - The Veilguard (USA, Europe) (En,Fr,De,Es,It,Nl,Pl)" id="134337">
 		<category>Games</category>
@@ -1656,6 +1656,13 @@
 		<version>01.03</version>
 		<rom name="Minecraft (USA, Europe).iso" size="40008351744" crc="9c01a655" md5="3da3a936b3ea87e312ae1f5c7499cfc9" sha1="6d3b38fb48d1ad3346de0b9713fcd3a9d914bdb4"/>
 	</game>
+	<game name="Minecraft Dungeons II - Deluxe Edition (Germany)" id="141208">
+		<category>Games</category>
+		<description>Minecraft Dungeons II: Deluxe Edition (Germany)</description>
+		<serial>PPSA-16064/EU</serial>
+		<version>01.02</version>
+		<rom name="Minecraft Dungeons II - Deluxe Edition (Germany).iso" size="40008351744" crc="c70fab0b" md5="13c56b9ef5223c0a7998b21d5cf9f757" sha1="4bf853b47cad7752a7adb5768eedf0e78a7c2beb"/>
+	</game>
 	<game name="Minecraft Legends (Japan)" id="125711">
 		<category>Games</category>
 		<description>Minecraft Legends (Japan)</description>
@@ -1963,12 +1970,12 @@
 		<version>01.00</version>
 		<rom name="Prince of Persia - The Lost Crown (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Ar,Fa).iso" size="40008351744" crc="ef7a1ce5" md5="33bb6d92d617f4ab65fdd4a4524bc41e" sha1="98e474f0b94b2d81a1c7551e0b703c6528ccece8"/>
 	</game>
-	<game name="Professional Baseball Spirits 2024-2025 (Japan)" id="140733">
+	<game name="Pro Yakyuu Spirits 2024-2025 (Japan)" id="140733">
 		<category>Games</category>
-		<description>Professional Baseball Spirits 2024-2025 (Japan)</description>
+		<description>Pro Yakyuu Spirits 2024-2025 (Japan)</description>
 		<serial>ELJM 30459</serial>
 		<version>01.01</version>
-		<rom name="Professional Baseball Spirits 2024-2025 (Japan).iso" size="40008351744" crc="67a7f36f" md5="e2d3c4ccf63a31aa6246350c96d09ff7" sha1="1180f7c7570aeee47391e4fbf1df41310bb3edea"/>
+		<rom name="Pro Yakyuu Spirits 2024-2025 (Japan).iso" size="40008351744" crc="67a7f36f" md5="e2d3c4ccf63a31aa6246350c96d09ff7" sha1="1180f7c7570aeee47391e4fbf1df41310bb3edea"/>
 	</game>
 	<game name="Puyo Puyo Tetris 2 (USA)" id="132332">
 		<category>Games</category>

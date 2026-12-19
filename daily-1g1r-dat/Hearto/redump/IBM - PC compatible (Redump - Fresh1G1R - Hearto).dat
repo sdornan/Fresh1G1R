@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,901) (-y) [-aAbBcefkmMoprv] (2026-12-18 04-43-10) (Retool)</description>
-		<version>2026-12-18 04-43-10</version>
-		<date>2026-12-18 08-02-16</date>
+		<description>IBM - PC compatible (26,902) (-y) [-aAbBcefkmMoprv] (2026-12-19 07-06-52) (Retool)</description>
+		<version>2026-12-19 07-06-52</version>
+		<date>2026-12-19 07-43-11</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -153429,6 +153429,13 @@
 		<rom name="Rugby 06 (Europe) (Disc 2).bin" size="538285776" crc="eaa59ce6" md5="e7730db9ec450c425126d39f41c3abe4" sha1="b0bdc068c7e76f69ac15fa3100c577ccd964858d"/>
 		<rom name="Rugby 06 (Europe) (Disc 2).cue" size="92" crc="8277db49" md5="be123c0ae271a1fa18fa72f7e3b89d05" sha1="5b5ab89915d982c165ee1446c4085d7fc3b84288"/>
 	</game>
+	<game name="Rugby 08 (Europe)" id="141212">
+		<category>Games</category>
+		<description>Rugby 08 (Europe)</description>
+		<serial>EAE07705688D</serial>
+		<version>2.0.1.0</version>
+		<rom name="Rugby 08 (Europe).iso" size="1623588864" crc="e5468ec3" md5="a47ef6294ad7df06b7459fe97a103d13" sha1="29aa7b56d12b7d5313b4f4ac1e3377a719d21507"/>
+	</game>
 	<game name="Rugby 2001 (Australia)" id="134286">
 		<category>Games</category>
 		<description>Rugby 2001 (Australia)</description>
@@ -178744,13 +178751,13 @@
 		<rom name="Suikoden - Tenmei no Chikai (Japan) (Track 19).bin" size="21697200" crc="2d092ac1" md5="ae13889bebbd1a19b0504466ea01f9c5" sha1="c03609cb6fa31e6efcd89206a5713e1ea4765acf"/>
 		<rom name="Suikoden - Tenmei no Chikai (Japan).cue" size="2475" crc="e5d845d4" md5="0346536882e6aa8fcb4e59cad3f17b93" sha1="2040f57a030111903ef180e94319ef15d98e28ec"/>
 	</game>
-	<game name="Sum of All Fears, The (USA)" id="26210">
+	<game name="Sum of All Fears, The (USA) (v1.1.1.0)" id="141217">
 		<category>Games</category>
-		<description>Sum of All Fears, The (USA)</description>
+		<description>Sum of All Fears, The (USA) (v1.1.1.0)</description>
 		<serial>650362-CD</serial>
-		<version>1.0.12.0</version>
-		<rom name="Sum of All Fears, The (USA).bin" size="788891376" crc="c27b8c05" md5="9918054ce0e3af901b46cc337f4b48ac" sha1="a27eb3f36d20ff2d2bf28a1cbded8a7583b5dfef"/>
-		<rom name="Sum of All Fears, The (USA).cue" size="93" crc="8532c641" md5="597e0f35709157ede787ef5dff035d54" sha1="278aff45f6e8e46e3866329101a5a1a92371776b"/>
+		<version>1.1.1.0</version>
+		<rom name="Sum of All Fears, The (USA) (v1.1.1.0).bin" size="788886672" crc="217264a4" md5="fd7ffe94a7828365b320e07e08bb3cc8" sha1="a2d64d7ac25eb7c1eb192298247ae7e8b8586fff"/>
+		<rom name="Sum of All Fears, The (USA) (v1.1.1.0).cue" size="104" crc="c4131c1e" md5="f8ce93359f6e8e5634efbec955739a95" sha1="ad03d1838ee3c88139c42ad5a0978f2e01265feb"/>
 	</game>
 	<game name="Sumeragi no Mikotachi (Japan) (Disc 1) (Install Disc)" id="118231">
 		<category>Games</category>
@@ -186815,27 +186822,13 @@
 		<rom name="Tom Clancy's Rainbow Six (Europe) (Disc 1) (Installation &amp; Game) (Xplosiv).bin" size="479619840" crc="6ea8a551" md5="042bf5254b20b5d977cce83e8fc6c19f" sha1="ae9925501d22212d570a2c11caff15b4f1324066"/>
 		<rom name="Tom Clancy's Rainbow Six (Europe) (Disc 1) (Installation &amp; Game) (Xplosiv).cue" size="140" crc="1b49bcda" md5="f6d80ad9c45a7b6a750143d6f5dfc578" sha1="5d4ebb4e8cca1c11dbe5a2fd68b2c266c3d5707d"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (v1.03)" id="11400">
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)" id="141218">
 		<category>Games</category>
-		<description>Tom Clancy's Rainbow Six (USA) (v1.03)</description>
-		<version>1.03</version>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 01).bin" size="457732128" crc="5d6f4eba" md5="6adbcdbbdb8032afdc37e4bcaf711c9c" sha1="753b7236c3a4a88ac03a36159f696d85358fb5ab"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 02).bin" size="16943808" crc="e5f35be8" md5="c8d032eb393fa37ef24d694a19cca130" sha1="1ecfe5ff4f92d8c2a8d61b3800f73078aa26d796"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 03).bin" size="5125008" crc="b919595c" md5="6ddc2b3b4bef21cb6142ad6584c719f3" sha1="8f7c161f64d5a69e4ff4f002773b000b42d3eeda"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 04).bin" size="5830608" crc="43fdbf97" md5="e4dbe2c7e17904163c95d309872db490" sha1="ed90662c5fd121da78aefffd6ae83bfaeb9af9c4"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 05).bin" size="6712608" crc="6e75a51d" md5="9e9b4a0ba9f23b82a85685c02975ab69" sha1="cf0732606d379c12854959458b8435f217181d55"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 06).bin" size="5830608" crc="5a027d59" md5="0ed9ca0154a6ebd9e42732f5279b9787" sha1="6f2352f58a9943236b6acc43ae919d3e025ca5f0"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 07).bin" size="24352608" crc="f45ecfd1" md5="ead75b076658455fdb1efdc99035b076" sha1="6050043ba4dd1616b4faad34640ebc649c74258d"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 08).bin" size="23647008" crc="0ffd31e7" md5="630851291f697d3b9c2b027f66f63403" sha1="a219a155e60aaed4887b3e78acceec55345d3e4f"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 09).bin" size="22059408" crc="58336f8e" md5="793c0cfcb48d6db6af734fb743bbc35c" sha1="048b150b282a743e2bbf72b846aa0c46283c1dec"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 10).bin" size="24705408" crc="319e81d1" md5="7f040f642d823f36e5b2c58eecce4873" sha1="0039790bd16d11c7d6ec8182585c70f5f04285b6"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 11).bin" size="25940208" crc="b7a638ba" md5="026aa250c991a07beaa5c803d0dccb41" sha1="91ed4a1d1c54a5285d2cf9889eb28a57e1ee02a2"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 12).bin" size="6359808" crc="12ea10ba" md5="9d52319b2f1b94c7c0de90857c21616e" sha1="6a1b208902b01a54904af7f3028755711d1b7226"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 13).bin" size="4419408" crc="94bbbc2c" md5="081dad50994ece198f821558c8f1890d" sha1="a32e6cb44475f2699f20c5689d0e30e1ccd21b71"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 14).bin" size="5301408" crc="93ae5de3" md5="d11b4b58eb541024b3a00a21a698da2f" sha1="d5155805a2b4f5669c1d7d802f212b49eb0f2e60"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 15).bin" size="7771008" crc="6eabfe81" md5="af2c9cde835617f480ffda6784758e7d" sha1="143c00a31d65ad57ff5ba94cb39d574d5f350cc2"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Track 16).bin" size="6712608" crc="21d88a09" md5="76d758c0a69ee9c07bff28c3b11d7248" sha1="897c6699ce054d349c49bf3f55424d9caa7481ee"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03).cue" size="2110" crc="7377a72a" md5="a91faff8b7866ffe695efa92199483da" sha1="376c8e45b8e5595796d3e30263021e11a1391434"/>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)</description>
+		<serial>240043-CD</serial>
+		<version>1.05</version>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).cue" size="116" crc="89564575" md5="d89cbbec9ad50b7dd801925960dbf5af" sha1="26eb5c36ffc2fc1022be3dbb8089104b99dbdd7f"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Covert Ops Essentials (Korea) (Training Disc)" id="133013">
 		<category>Games</category>
@@ -186939,25 +186932,13 @@
 		<description>Tom Clancy's Rainbow Six: Lockdown (USA) (En,Fr,De,Es,It) (Rerelease)</description>
 		<rom name="Tom Clancy's Rainbow Six - Lockdown (USA) (En,Fr,De,Es,It) (Rerelease).iso" size="3913940992" crc="d784caa3" md5="6582e46eedd918b33ea066738ac8dbc4" sha1="f933b69007a1e0d7dff319027f5b47bf50038058"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05)" id="4558">
+	<game name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06)" id="111586">
 		<category>Games</category>
-		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA) (v2.05)</description>
-		<version>2.05</version>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 01).bin" size="623277648" crc="16174d1a" md5="95a37de8b4b5b98569d404a093698997" sha1="bb953ddfdcacdd8b27f1ed2f653fb541796c3f43"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 02).bin" size="18126864" crc="0ac862f2" md5="e6acd1448542bc500685cc910fe042a5" sha1="af0da67bfb2b56faab85f0705d7a24b71394102d"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 03).bin" size="4635792" crc="cdec2453" md5="4f493c1c98fafdf2eece1cc3c0a3bb4c" sha1="518edd675a0e523e3485c2182535dbfdf223a7a4"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 04).bin" size="5402544" crc="543b9e51" md5="e65c116cc368f00128a831b1c3e731b3" sha1="90e53d5080b4b56dabe8f5d937279ce840857b3a"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 05).bin" size="6197520" crc="c28098bf" md5="28963aa4a42b60cf7340c6c398a02445" sha1="a7bfdf2e1be704908b5751f45c8c365d069d59a7"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 06).bin" size="6825504" crc="902bcaa4" md5="91f99b2210f5f88dbe537336ff0c4061" sha1="db1c424ee4fc67d11e0b195f8a3368e51d1359b4"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 07).bin" size="21631344" crc="d9e50954" md5="263b21e715fd903dac587659295a0c01" sha1="692840f2b1faac25cf98991bcedb3be8d5f4690c"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 08).bin" size="23096640" crc="342017c7" md5="e312efa286353be3763c08a673200bd7" sha1="0aa2bd3cb098702ea6f9e33380cef5cafca0dc14"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 09).bin" size="7178304" crc="3814205d" md5="caaea51ec342a58295e376dc8b326d46" sha1="695775abbedaba25182a1cad5c6556ddda769d32"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 10).bin" size="6312768" crc="cdd3263b" md5="99a8176396834f3cb9454ac72d1e0493" sha1="9dc7ed7bf938e0989178e27e361824bb955f82ac"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 11).bin" size="6689088" crc="1dc36a7c" md5="e6cbc67a90c85d3bd47bd5795fb6ff75" sha1="a560b892e2c83c9109952cb8026178554cddb681"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 12).bin" size="7260624" crc="b821c7fe" md5="440b232684aefbff5fafd126454e18d6" sha1="b83b45d903c69fd4d722708ca13615bc9b0b1486"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 13).bin" size="6439776" crc="1d6c9ade" md5="08377bfb7d149c3c0a96fb35506a9f54" sha1="6bab0965ea53e1b9e948b49d196d1f279d088b54"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05) (Track 14).bin" size="7914480" crc="42362665" md5="465217590a40885b417e7d0869c69593" sha1="aef9d4065f5a9b9c07c5efbb76d2085daa0c4b84"/>
-		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.05).cue" size="1764" crc="2bbaef1d" md5="42e0dbeb72d84665c07aaaf6489cbbe2" sha1="5b1d508ebba8c2d3a703fe9d19c95d47924b5165"/>
+		<description>Tom Clancy's Rainbow Six: Rogue Spear (USA) (v2.06)</description>
+		<serial>500093-CD, 500109-CD</serial>
+		<version>2.06</version>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06).bin" size="788886672" crc="089a55c3" md5="6f418e38b5200ad3deb8ed4857636cde" sha1="6fb93211f8c830f713060af552d59a8580bbe5fe"/>
+		<rom name="Tom Clancy's Rainbow Six - Rogue Spear (USA) (v2.06).cue" size="118" crc="381ebdbe" md5="c5f6b27b5d751a682cf79f2bcc9e081f" sha1="5843e201464a4e9e3706e2d90867b92d1c3d29c9"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Rogue Spear - Black Thorn (USA, Europe) (OEM)" id="34039">
 		<category>Games</category>
