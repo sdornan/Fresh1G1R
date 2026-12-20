@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62880) (2026-12-19 07-06-52)</description>
-		<version>2026-12-19 07-06-52</version>
-		<date>2026-12-19 07-06-52</date>
+		<description>IBM - PC compatible - Datfile (62884) (2026-12-20 01-06-52)</description>
+		<version>2026-12-20 01-06-52</version>
+		<date>2026-12-20 01-06-52</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -1287,12 +1287,19 @@
 		<rom name="18 Wheels of Steel - Haulin' (USA).cue" size="100" crc="8934c522" md5="d58360c5c35705d8842c72ccd7f75223" sha1="15df73a0dabe9b396d09760186ef7a4d9481dd3f"/>
 		<rom name="18 Wheels of Steel - Haulin' (USA).bin" size="350017584" crc="91a4cd59" md5="7e07c7dbcf8a0a55b82500de95ce7557" sha1="056e026581421671302e7a4ebd8a2978301bc5e4"/>
 	</game>
-	<game name="18 Wheels of Steel - Haulin' (USA) (Rerelease)" id="81286">
+	<game name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2007-07-26)" id="141228">
+		<category>Games</category>
+		<serial>P/N: 10488-A</serial>
+		<description>18 Wheels of Steel: Haulin' (USA) (Rerelease) (2007-07-26)</description>
+		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2007-07-26).cue" size="125" crc="924f5dde" md5="91e50616c3febe08b5562cb0e4ad77e4" sha1="232361c536a53fde92cbc8173c2f2cb292210fdf"/>
+		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2007-07-26).bin" size="229964448" crc="c01aaa01" md5="5bb32eca9413ef3fc93292ba8b3efe0b" sha1="a73d7664f55970e0ac7ef11bab772480cbd17209"/>
+	</game>
+	<game name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2008-01-22)" id="81286">
 		<category>Games</category>
 		<serial>BIP18WHAULINCDRV1</serial>
-		<description>18 Wheels of Steel: Haulin' (USA) (Rerelease)</description>
-		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease).cue" size="112" crc="6c8ff8b1" md5="2568ad0b9828690ca6da77c4d42f29c2" sha1="48b9d9040c2524ec343b0c31eaaba3e68662f2c5"/>
-		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease).bin" size="229964448" crc="461aa733" md5="f5b801402ab78c5a1510528760d68ddf" sha1="9f8dbe86d216eb58c792a7948b57bd5274815cd6"/>
+		<description>18 Wheels of Steel: Haulin' (USA) (Rerelease) (2008-01-22)</description>
+		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2008-01-22).cue" size="125" crc="ece33736" md5="c771fe490453b155472f943a63d8db78" sha1="b37eef2049ee926ad0122465a6de49478a2316e0"/>
+		<rom name="18 Wheels of Steel - Haulin' (USA) (Rerelease) (2008-01-22).bin" size="229964448" crc="461aa733" md5="f5b801402ab78c5a1510528760d68ddf" sha1="9f8dbe86d216eb58c792a7948b57bd5274815cd6"/>
 	</game>
 	<game name="18 Wheels of Steel - Pedal to the Metal (Germany)" id="110709">
 		<category>Games</category>
@@ -26533,6 +26540,14 @@
 		<description>Armor Command (Italy)</description>
 		<rom name="Armor Command (Italy).cue" size="87" crc="01fb32a4" md5="e59574b6459a8c7516609fea0474b22a" sha1="c36564f55ec5a4ce38a08272f6eeb1adf32c88e7"/>
 		<rom name="Armor Command (Italy).bin" size="739755744" crc="c6d4c085" md5="ae56b850baf2e61c7900e30ef2fb6256" sha1="f62c1e27c071e62b44410ff9450592394164dd72"/>
+	</game>
+	<game name="Armor Command (Scandinavia)" id="141227">
+		<category>Games</category>
+		<serial>900803</serial>
+		<version>1.03</version>
+		<description>Armor Command (Scandinavia)</description>
+		<rom name="Armor Command (Scandinavia).cue" size="93" crc="a77e7702" md5="f3ed87887afb941a395151e85f93c8e1" sha1="bf21784eda108278a008b3d09c57bbfd7da9c28e"/>
+		<rom name="Armor Command (Scandinavia).bin" size="705675264" crc="0dbf2d57" md5="765022d52cc7cbbd1f027e22babc6f63" sha1="8e9fc87efe6e8a6ae68c2d1d31e189257f270e8f"/>
 	</game>
 	<game name="Armor Command (USA) (Demo)" id="137219">
 		<category>Demos</category>
@@ -346704,12 +346719,6 @@
 		<rom name="Prisoner of Ice (Brazil) (Es,It,Pt) (Covermount).cue" size="137" crc="cdc7f759" md5="2bbbec1761d7f69989fb6e6ce08a0f3b" sha1="3e0896d4cb13f67afb8fa5db388dd1880b0d4896"/>
 		<rom name="Prisoner of Ice (Brazil) (Es,It,Pt) (Covermount).bin" size="430401888" crc="6a322ca5" md5="9c07e2cad5717f0a06b111ac27b3d3f0" sha1="1433877ce6cc57ee0e68da1777a52f0ff5f85492"/>
 	</game>
-	<game name="Prisoner of Ice (Europe)" id="122359">
-		<category>Games</category>
-		<description>Prisoner of Ice (Europe)</description>
-		<rom name="Prisoner of Ice (Europe).cue" size="90" crc="b16c6628" md5="8ec2273df50c59682fa1a0a4972a88d3" sha1="ce9522c361c303452992ab913c422552e41b2719"/>
-		<rom name="Prisoner of Ice (Europe).bin" size="338255232" crc="7e849f90" md5="cecf95ca0158c6d09679c99fd7c9a343" sha1="3dfb3398b122426463e0ed1d18a33922c7d3b262"/>
-	</game>
 	<game name="Prisoner of Ice (Europe) (En,Fr,De,Nl,Sv)" id="2886">
 		<category>Games</category>
 		<serial>DMM 001204</serial>
@@ -346736,6 +346745,12 @@
 		<description>Prisoner of Ice (Taiwan)</description>
 		<rom name="Prisoner of Ice (Taiwan).cue" size="113" crc="30db81d4" md5="b4cbe271f728d420ac6b20e62fa0f18b" sha1="0e687b0d5e407398c117529b2eeeace02072c791"/>
 		<rom name="Prisoner of Ice (Taiwan).bin" size="271881792" crc="cad2ca60" md5="6fc81c5811ed1078b258d026cc9da2c7" sha1="8fd504ceec3b56d5715cc68048df0bedc9072e17"/>
+	</game>
+	<game name="Prisoner of Ice (USA)" id="122359">
+		<category>Games</category>
+		<description>Prisoner of Ice (USA)</description>
+		<rom name="Prisoner of Ice (USA).cue" size="87" crc="657bf8b2" md5="f6e3d1f1b0d77937323dc3db4dedadc9" sha1="cace52fb63bdbb5c6d5459713b68f59b1b3efde8"/>
+		<rom name="Prisoner of Ice (USA).bin" size="338255232" crc="7e849f90" md5="cecf95ca0158c6d09679c99fd7c9a343" sha1="3dfb3398b122426463e0ed1d18a33922c7d3b262"/>
 	</game>
 	<game name="Prisoner of War (Europe) (En,Fr,De,Es,It)" id="35385">
 		<category>Games</category>
@@ -411398,6 +411413,13 @@
 		<rom name="Solitaire Master 5 (USA).cue" size="90" crc="0249caa9" md5="b5bded4612961df6938b925cf3c33ef9" sha1="8ee7e719374a09b51a196a2d86f2c6d7204054da"/>
 		<rom name="Solitaire Master 5 (USA).bin" size="280628880" crc="0b66b0a4" md5="eb6fe677d7df6a0e2d3a1e6be06582fa" sha1="1d34503c4566da929841fea7d95cc0e2cd5dd189"/>
 	</game>
+	<game name="Solitaire Pop (USA)" id="141229">
+		<category>Games</category>
+		<serial>CDR1101D1, SJ091507</serial>
+		<description>Solitaire Pop (USA)</description>
+		<rom name="Solitaire Pop (USA).cue" size="85" crc="8b952cf0" md5="c2760337743c6dac0480c6e21ce25214" sha1="296b1ff585b01d08ed1566d8aae57691489fe798"/>
+		<rom name="Solitaire Pop (USA).bin" size="407260560" crc="2a345d98" md5="3e7ed42b98a4fb074b9d828684ee8b51" sha1="4e47b4d47710f07269fd55ef94c72591fb1dc58a"/>
+	</game>
 	<game name="Solitaire XXL (Germany)" id="104476">
 		<category>Games</category>
 		<serial>Artikelnr. 11028</serial>
@@ -427509,11 +427531,11 @@
 		<rom name="StarCraft - Brood War (Expansion Set) (Germany) (Alt).cue" size="119" crc="53a8bbe9" md5="071bd9058d1490c5d1cbfd2be71fc1fe" sha1="7555c244810f0404599c30605600ffa4370fa0e3"/>
 		<rom name="StarCraft - Brood War (Expansion Set) (Germany) (Alt).bin" size="822953040" crc="bfce088b" md5="d3c74232df710ac247dbaa915235e802" sha1="4a2ea8d74613f2bc251e9a35ffd43f7e7992d8d8"/>
 	</game>
-	<game name="Starcraft - Brood War (Expansion Set) (Germany) (Covermount)" id="138792">
+	<game name="StarCraft - Brood War (Expansion Set) (Germany) (Covermount)" id="138792">
 		<category>Games</category>
-		<description>Starcraft: Brood War (Expansion Set) (Germany) (Covermount)</description>
-		<rom name="Starcraft - Brood War (Expansion Set) (Germany) (Covermount).cue" size="126" crc="5bca490c" md5="43290d1c1e6812dc3539e35ac06b5e3c" sha1="8797f1660d6f69953f60cea78369340c33687f58"/>
-		<rom name="Starcraft - Brood War (Expansion Set) (Germany) (Covermount).bin" size="822950688" crc="9f7affda" md5="414b9c8dadcefb29aa9ce1571014a0ad" sha1="3756a8ec219a4d1ec9735292a66d41ab712edf51"/>
+		<description>StarCraft: Brood War (Expansion Set) (Germany) (Covermount)</description>
+		<rom name="StarCraft - Brood War (Expansion Set) (Germany) (Covermount).cue" size="126" crc="68c6940c" md5="443847b6b7a96dc3de63816e497c9c7d" sha1="6baf2296cec91f0ceb6d6ca949b2b471b49ced90"/>
+		<rom name="StarCraft - Brood War (Expansion Set) (Germany) (Covermount).bin" size="822950688" crc="9f7affda" md5="414b9c8dadcefb29aa9ce1571014a0ad" sha1="3756a8ec219a4d1ec9735292a66d41ab712edf51"/>
 	</game>
 	<game name="StarCraft - Brood War (Expansion Set) (Germany) (Rerelease) (2001-10-05)" id="79123">
 		<category>Add-Ons</category>
@@ -451068,13 +451090,13 @@
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt).cue" size="122" crc="bfc37623" md5="c308e4a8cda29a52659c349931caa796" sha1="9e9174973a9fec5c2f293b91f7ae56cafb7cae07"/>
 		<rom name="Tom Clancy's Rainbow Six (USA) (v1.03) (Rerelease) (Alt).bin" size="458816400" crc="d683f0d8" md5="9e5bdb7e959fd992703f43d1eec20a38" sha1="371360b5a123881e9839bd25f7cabfcedce48bfd"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)" id="141218">
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.05)" id="141218">
 		<category>Games</category>
 		<serial>240043-CD</serial>
 		<version>1.05</version>
-		<description>Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)</description>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).cue" size="116" crc="89564575" md5="d89cbbec9ad50b7dd801925960dbf5af" sha1="26eb5c36ffc2fc1022be3dbb8089104b99dbdd7f"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.05)</description>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05).cue" size="104" crc="eacf2678" md5="e9162365bc849e212f8e7c3abbb5a255" sha1="5c60f2d7ef8b6b00b20e476f87d6088edf692a7a"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Covert Ops Essentials (Europe) (Disc 2) (Mission Disc)" id="1963">
 		<category>Games</category>
@@ -464579,6 +464601,12 @@
 		<description>Trophy Bass (Europe)</description>
 		<rom name="Trophy Bass (Europe).cue" size="109" crc="f6736899" md5="60fca7bbaaa4a513037ae803bc056b72" sha1="80dfcdfeffef3b107af8823032c45eb17cf85ae8"/>
 		<rom name="Trophy Bass (Europe).bin" size="415882992" crc="f2338cf5" md5="d0690a9f10a982f5ed1a70cea34fb537" sha1="8567302a12470e98a55f81bc824c8f2795fb595a"/>
+	</game>
+	<game name="Trophy Bass (USA)" id="141230">
+		<category>Games</category>
+		<description>Trophy Bass (USA)</description>
+		<rom name="Trophy Bass (USA).cue" size="106" crc="9f84f517" md5="3a46fb0b4a58bc02539e8817a2929195" sha1="98632335f6c7d31e43cbe470fb89175e024142e8"/>
+		<rom name="Trophy Bass (USA).bin" size="415880640" crc="6d1e1edf" md5="d9cef7968278f88c8f654b7057ff007a" sha1="da4a734088af2cca88b25c99d8e2f7c09e2e67a3"/>
 	</game>
 	<game name="Trophy Bass (USA) (Rerelease) (1997-01-13)" id="91501">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,811) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-19 07-06-52) (Retool)</description>
-		<version>2026-12-19 07-06-52</version>
-		<date>2026-12-19 07-48-36</date>
+		<description>IBM - PC compatible (13,812) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-20 01-06-52) (Retool)</description>
+		<version>2026-12-20 01-06-52</version>
+		<date>2026-12-20 07-54-26</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -74610,12 +74610,11 @@
 		<rom name="Prison Tycoon 4 - Supermax (USA).bin" size="565190304" crc="243ca554" md5="e6652398f11d57665f5623d5c61105c2" sha1="7760fbe6d0ebad1245e573bf42f8fc4df1b48f8b"/>
 		<rom name="Prison Tycoon 4 - Supermax (USA).cue" size="98" crc="af3e1af1" md5="3645b313438911c98c91ae150066ea7b" sha1="8f4a8f3ead16af1f0724289576594da5ba7b0f97"/>
 	</game>
-	<game name="Prisoner of Ice (Europe) (En,Fr,De,Nl,Sv)" id="2886">
+	<game name="Prisoner of Ice (USA)" id="122359">
 		<category>Games</category>
-		<description>Prisoner of Ice (Europe) (En,Fr,De,Nl,Sv)</description>
-		<serial>DMM 001204</serial>
-		<rom name="Prisoner of Ice (Europe) (En,Fr,De,Nl,Sv).bin" size="626231760" crc="e524d931" md5="0c6d2f2b40eeee05dc415ffb334e7389" sha1="8acff8f4bcfe713c4a7c9ec006a72bf37f374807"/>
-		<rom name="Prisoner of Ice (Europe) (En,Fr,De,Nl,Sv).cue" size="107" crc="302b7943" md5="ecfa34727dc204d76ff3d814d48b2389" sha1="c0ee304cd2702d40b8c55d3eb1070d2aea24239d"/>
+		<description>Prisoner of Ice (USA)</description>
+		<rom name="Prisoner of Ice (USA).bin" size="338255232" crc="7e849f90" md5="cecf95ca0158c6d09679c99fd7c9a343" sha1="3dfb3398b122426463e0ed1d18a33922c7d3b262"/>
+		<rom name="Prisoner of Ice (USA).cue" size="87" crc="657bf8b2" md5="f6e3d1f1b0d77937323dc3db4dedadc9" sha1="cace52fb63bdbb5c6d5459713b68f59b1b3efde8"/>
 	</game>
 	<game name="Prisoner of War (USA) (En,Fr,De,Es,It)" id="102821">
 		<category>Games</category>
@@ -88200,6 +88199,13 @@
 		<rom name="Solitaire Master 5 (USA).bin" size="280628880" crc="0b66b0a4" md5="eb6fe677d7df6a0e2d3a1e6be06582fa" sha1="1d34503c4566da929841fea7d95cc0e2cd5dd189"/>
 		<rom name="Solitaire Master 5 (USA).cue" size="90" crc="0249caa9" md5="b5bded4612961df6938b925cf3c33ef9" sha1="8ee7e719374a09b51a196a2d86f2c6d7204054da"/>
 	</game>
+	<game name="Solitaire Pop (USA)" id="141229">
+		<category>Games</category>
+		<description>Solitaire Pop (USA)</description>
+		<serial>CDR1101D1, SJ091507</serial>
+		<rom name="Solitaire Pop (USA).bin" size="407260560" crc="2a345d98" md5="3e7ed42b98a4fb074b9d828684ee8b51" sha1="4e47b4d47710f07269fd55ef94c72591fb1dc58a"/>
+		<rom name="Solitaire Pop (USA).cue" size="85" crc="8b952cf0" md5="c2760337743c6dac0480c6e21ce25214" sha1="296b1ff585b01d08ed1566d8aae57691489fe798"/>
+	</game>
 	<game name="Someone's in the Kitchen! (USA)" id="131842">
 		<category>Games</category>
 		<description>Someone's in the Kitchen! (USA)</description>
@@ -97490,13 +97496,13 @@
 		<rom name="Tom Clancy's Rainbow Six (Europe) (Disc 1) (Installation &amp; Game) (Xplosiv).bin" size="479619840" crc="6ea8a551" md5="042bf5254b20b5d977cce83e8fc6c19f" sha1="ae9925501d22212d570a2c11caff15b4f1324066"/>
 		<rom name="Tom Clancy's Rainbow Six (Europe) (Disc 1) (Installation &amp; Game) (Xplosiv).cue" size="140" crc="1b49bcda" md5="f6d80ad9c45a7b6a750143d6f5dfc578" sha1="5d4ebb4e8cca1c11dbe5a2fd68b2c266c3d5707d"/>
 	</game>
-	<game name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)" id="141218">
+	<game name="Tom Clancy's Rainbow Six (USA) (v1.05)" id="141218">
 		<category>Games</category>
-		<description>Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease)</description>
+		<description>Tom Clancy's Rainbow Six (USA) (v1.05)</description>
 		<serial>240043-CD</serial>
 		<version>1.05</version>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
-		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05) (Rerelease).cue" size="116" crc="89564575" md5="d89cbbec9ad50b7dd801925960dbf5af" sha1="26eb5c36ffc2fc1022be3dbb8089104b99dbdd7f"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05).bin" size="788886672" crc="6799b93c" md5="b5c655a5dd1a161dbd337435fe650183" sha1="b5a1e0a9a705d95a7dc7a8368fd8f293053f0b19"/>
+		<rom name="Tom Clancy's Rainbow Six (USA) (v1.05).cue" size="104" crc="eacf2678" md5="e9162365bc849e212f8e7c3abbb5a255" sha1="5c60f2d7ef8b6b00b20e476f87d6088edf692a7a"/>
 	</game>
 	<game name="Tom Clancy's Rainbow Six - Covert Ops Essentials (Netherlands) (Rerelease)" id="72960">
 		<category>Games</category>
@@ -100230,12 +100236,11 @@
 		<rom name="Tron 2.0 (USA) (Disc 2).bin" size="328235712" crc="de94ba43" md5="9d64037ada673ba17c6eb0e142f87940" sha1="2bea3501f6e80c3319a83b0ea0821706b28fccda"/>
 		<rom name="Tron 2.0 (USA) (Disc 2).cue" size="89" crc="35f2123c" md5="4c7f8baed713f5d37691b93dbf4df864" sha1="f6c0509b522d3b4b916463723e6a7408d5b6705c"/>
 	</game>
-	<game name="Trophy Bass (USA) (Rerelease) (1998-09-08)" id="15351">
+	<game name="Trophy Bass (USA)" id="141230">
 		<category>Games</category>
-		<description>Trophy Bass (USA) (Rerelease) (1998-09-08)</description>
-		<version>1.20</version>
-		<rom name="Trophy Bass (USA) (Rerelease) (1998-09-08).bin" size="424084416" crc="99b41512" md5="a23d494c7f25f322392da43295070809" sha1="203a107358be4206635b08b58647215f5273db6c"/>
-		<rom name="Trophy Bass (USA) (Rerelease) (1998-09-08).cue" size="131" crc="f3ec38fb" md5="c8058c8737917044e65d32c5e5cb5c1e" sha1="fb2ec9fa64a23c24d4a20197da90440a49dc6f44"/>
+		<description>Trophy Bass (USA)</description>
+		<rom name="Trophy Bass (USA).bin" size="415880640" crc="6d1e1edf" md5="d9cef7968278f88c8f654b7057ff007a" sha1="da4a734088af2cca88b25c99d8e2f7c09e2e67a3"/>
+		<rom name="Trophy Bass (USA).cue" size="106" crc="9f84f517" md5="3a46fb0b4a58bc02539e8817a2929195" sha1="98632335f6c7d31e43cbe470fb89175e024142e8"/>
 	</game>
 	<game name="Trophy Bass 2 (USA)" id="81185">
 		<category>Games</category>
