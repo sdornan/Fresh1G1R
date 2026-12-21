@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,903) (-y) [-aAbBcefkmMoprv] (2026-12-20 01-06-52) (Retool)</description>
-		<version>2026-12-20 01-06-52</version>
-		<date>2026-12-20 07-49-57</date>
+		<description>IBM - PC compatible (26,922) (-y) [-aAbBcefkmMoprv] (2026-12-21 03-05-38) (Retool)</description>
+		<version>2026-12-21 03-05-38</version>
+		<date>2026-12-21 08-41-23</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3103,12 +3103,12 @@
 		<rom name="A IV Networks - Il Potere Sara Nelle Tue Mani (Italy) (Rerelease) (Track 13).bin" size="40581408" crc="46129a93" md5="3d479cecc64719b6960de0efce676373" sha1="8ba504701e39a21967e2b57d905d205cc21dc957"/>
 		<rom name="A IV Networks - Il Potere Sara Nelle Tue Mani (Italy) (Rerelease).cue" size="1809" crc="3ff8a73b" md5="45cfe5530688e7d193708cee626c6353" sha1="ee96e29b62cf0cb288bc844ddd5265143b3dd3d4"/>
 	</game>
-	<game name="A Lieche 7 Wanquanban (Asia)" id="81803">
+	<game name="A Lieche 7 Wanquanban (Hong Kong)" id="81803">
 		<category>Games</category>
-		<description>A Lieche 7 Wanquanban (Asia)</description>
+		<description>A Lieche 7 Wanquanban (Hong Kong)</description>
 		<version>1.00 Build 006</version>
-		<rom name="A Lieche 7 Wanquanban (Asia).bin" size="347265744" crc="b51f8d66" md5="69c858adc70ee55e31601d6f9c506a60" sha1="d1f94deee680c875d4a3dc57397d1db6f405691a"/>
-		<rom name="A Lieche 7 Wanquanban (Asia).cue" size="94" crc="2bf687b9" md5="f4259056acc3092caa2f39b10ce3230c" sha1="4bdcdc7930b2f39f1164161341d716635c02ac69"/>
+		<rom name="A Lieche 7 Wanquanban (Hong Kong).bin" size="347265744" crc="b51f8d66" md5="69c858adc70ee55e31601d6f9c506a60" sha1="d1f94deee680c875d4a3dc57397d1db6f405691a"/>
+		<rom name="A Lieche 7 Wanquanban (Hong Kong).cue" size="99" crc="d644ee08" md5="861e9729da34424110855a0b996901d0" sha1="24db4dbbe985fb546eb9ba52f1bd5c8c6f7c4a86"/>
 	</game>
 	<game name="A Mao A Gou (China) (Disc 1)" id="70291">
 		<category>Games</category>
@@ -15143,6 +15143,12 @@
 		<rom name="Aura - Fate of the Ages (USA, Canada) (Disc 3).bin" size="776726832" crc="48629aef" md5="237bb1473abd804b8359635f0106d507" sha1="dd92f43f6eda5519112ff822beca50aea97fbcc0"/>
 		<rom name="Aura - Fate of the Ages (USA, Canada) (Disc 3).cue" size="112" crc="2da2331a" md5="27d37b573a1a77c6048a64ed0d7a38a9" sha1="643054ead5efa279037b1f7313e9bb98c98f0e78"/>
 	</game>
+	<game name="Aura 2 - Die heiligen Ringe (Germany)" id="141238">
+		<category>Games</category>
+		<description>Aura 2: Die heiligen Ringe (Germany)</description>
+		<serial>AUR2LABGER</serial>
+		<rom name="Aura 2 - Die heiligen Ringe (Germany).iso" size="3414654976" crc="a2a2a189" md5="faeb965be6edd7244fd0175f83b14e79" sha1="95beb07cbc381f49e2386c7193ae6083050123fd"/>
+	</game>
 	<game name="Aurora Watching (Italy)" id="60823">
 		<category>Games</category>
 		<description>Aurora Watching (Italy)</description>
@@ -19883,11 +19889,11 @@
 		<rom name="Beneath a Steel Sky (USA) (En,Fr,De,Es,It,Pt,Sv).bin" size="84690816" crc="592d1788" md5="63e79a8422367c7ebe8c44cccb2c2a3b" sha1="5ec58815dcb33f3718adfe537eef2b6fc71fc553"/>
 		<rom name="Beneath a Steel Sky (USA) (En,Fr,De,Es,It,Pt,Sv).cue" size="137" crc="f8a0db7f" md5="101b0dee5ecd4671a4dd70eaba094a57" sha1="4c594c8fdfe59358eee4fe3eee5757c007a48a3e"/>
 	</game>
-	<game name="Beneath the Crust (Asia)" id="83627">
+	<game name="Beneath the Crust (Hong Kong)" id="83627">
 		<category>Games</category>
-		<description>Beneath the Crust (Asia)</description>
-		<rom name="Beneath the Crust (Asia).bin" size="21452592" crc="8188efb4" md5="0113d322655ed11c959e40eab39f707f" sha1="142bfbdfc737fe8cf7b6298316cc2eaff0ea320d"/>
-		<rom name="Beneath the Crust (Asia).cue" size="90" crc="fbdb3e71" md5="f849e34f183aea6949c373172e3cdbbd" sha1="4035c1e2ab77b1e7ad57f3f2a9d4b6a86b6b8868"/>
+		<description>Beneath the Crust (Hong Kong)</description>
+		<rom name="Beneath the Crust (Hong Kong).bin" size="21452592" crc="8188efb4" md5="0113d322655ed11c959e40eab39f707f" sha1="142bfbdfc737fe8cf7b6298316cc2eaff0ea320d"/>
+		<rom name="Beneath the Crust (Hong Kong).cue" size="95" crc="def65cae" md5="b1ddbb43caa032ec502b0f36198a4177" sha1="0f3cda15c6791752d7cdc59af06272533ee97381"/>
 	</game>
 	<game name="Bengal - Game of Gods (USA)" id="100976">
 		<category>Games</category>
@@ -24036,6 +24042,13 @@
 		<version>1.0</version>
 		<rom name="Boob Wars - Big Breasts vs. Flat Chests (USA).iso" size="791445504" crc="a27c00fd" md5="76c43c2d4e8f73dbf70219f25927b44d" sha1="d4ba9f713780009bc80a6b1a2645f895e2b78163"/>
 	</game>
+	<game name="Book Tales (USA)" id="141259">
+		<category>Games</category>
+		<description>Book Tales (USA)</description>
+		<serial>MPSI44737</serial>
+		<rom name="Book Tales (USA).bin" size="19874400" crc="cb104188" md5="4a39b1d27816c352e8fe3be497545f5d" sha1="9f9659c6cf639030aa28271d8185d36fe0ad928d"/>
+		<rom name="Book Tales (USA).cue" size="82" crc="7039161a" md5="1e6f580395b9c8619277cbfe4656b0de" sha1="c5f0b5fc1922f7999d8644f321d46141dadf6e95"/>
+	</game>
 	<game name="Book of Legends (USA)" id="82003">
 		<category>Games</category>
 		<description>Book of Legends (USA)</description>
@@ -24496,6 +24509,12 @@
 		<serial>SAN BD1303</serial>
 		<rom name="BrainDead 13 (USA, Europe).bin" size="618383136" crc="ae459dd2" md5="96329a1b9dda97d38777f83359c2ccb3" sha1="886eb3b181285a57868bcd256847e7a5d861e654"/>
 		<rom name="BrainDead 13 (USA, Europe).cue" size="115" crc="53d4101e" md5="402fa556d0c07446ccf1f887c342004c" sha1="7a5aaf691d37f344aeb221c5aaa1880537482f51"/>
+	</game>
+	<game name="Brainiacs (USA)" id="141260">
+		<category>Games</category>
+		<description>Brainiacs (USA)</description>
+		<rom name="Brainiacs (USA).bin" size="9614976" crc="c8d7f0c5" md5="568dfd8740efd68618da41819eab254f" sha1="cf94e4d29ad753020938f1adbd6fc7d991a2ee8a"/>
+		<rom name="Brainiacs (USA).cue" size="104" crc="db03acf0" md5="dc3e1b277841118664d5b8d452b7a7dc" sha1="72b583c05d9f0e04e97dbb576770cf890fca19f1"/>
 	</game>
 	<game name="Brainstorm! The Ultimate I.Q. Challenge (USA)" id="126762">
 		<category>Games</category>
@@ -26043,19 +26062,19 @@
 		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 1).bin" size="306453840" crc="c6118bed" md5="ea5903df5400f17c01dcb4961ec716d9" sha1="82e9669b85f4a9cb5ec15d1661497ed249968a5e"/>
 		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 1).cue" size="148" crc="a4f69d2a" md5="6101b05d9ac6f1f487bc249945860651" sha1="308045210fa99556fa24119e750fee213e29cf02"/>
 	</game>
-	<game name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2)" id="88485">
+	<game name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2) (Rev 1)" id="88485">
 		<category>Games</category>
-		<description>Buried in Time: Verschollen in der Zeit (Germany) (Disc 2)</description>
+		<description>Buried in Time: Verschollen in der Zeit (Germany) (Disc 2) (Rev 1)</description>
 		<serial>SW1210 USGBITG110995</serial>
-		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2).bin" size="712068000" crc="1d0f48f9" md5="7d4293d456569380a58aa4535c669544" sha1="e91e41942d92e880275241cb8d2190ecdc401129"/>
-		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2).cue" size="148" crc="a5abbbfb" md5="cb016279798c7077c9117b1435df4e01" sha1="585a22a17361603f17e98f68c94fb46ddab967f9"/>
+		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2) (Rev 1).bin" size="712068000" crc="1d0f48f9" md5="7d4293d456569380a58aa4535c669544" sha1="e91e41942d92e880275241cb8d2190ecdc401129"/>
+		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 2) (Rev 1).cue" size="156" crc="4c45ce17" md5="dab11cb107590f6121d14430ac98b1b8" sha1="77baa99180e498c262c5782519f462d82a3cba3e"/>
 	</game>
-	<game name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3)" id="88486">
+	<game name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3) (Rev 1)" id="88486">
 		<category>Games</category>
-		<description>Buried in Time: Verschollen in der Zeit (Germany) (Disc 3)</description>
+		<description>Buried in Time: Verschollen in der Zeit (Germany) (Disc 3) (Rev 1)</description>
 		<serial>SW1210 USGBITG110995</serial>
-		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3).bin" size="718020912" crc="fbcb1409" md5="de37f49cd702662cf7e2ff0b9a1a65ba" sha1="944a059a6e151bd424789c8f872ac0ccb70a96c0"/>
-		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3).cue" size="148" crc="13b05b8b" md5="42ee17f602c8e0250b7001d09253dc2d" sha1="b6cd438e582fbebd7522b41c8fbbfbf353267502"/>
+		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3) (Rev 1).bin" size="718020912" crc="fbcb1409" md5="de37f49cd702662cf7e2ff0b9a1a65ba" sha1="944a059a6e151bd424789c8f872ac0ccb70a96c0"/>
+		<rom name="Buried in Time - Verschollen in der Zeit (Germany) (Disc 3) (Rev 1).cue" size="156" crc="1523f67c" md5="a2ab5a88cd23a8e56f759c697612e2c1" sha1="bc204154e445daad1921d352df7892d2d2ed34ac"/>
 	</game>
 	<game name="Burn (Europe)" id="52596">
 		<category>Games</category>
@@ -26624,6 +26643,7 @@
 	<game name="CART Precision Racing + Monster Truck Madness 2 (USA)" id="25447">
 		<category>Games</category>
 		<description>CART Precision Racing + Monster Truck Madness 2 (USA)</description>
+		<serial>0798 Part No. X03-85450</serial>
 		<rom name="CART Precision Racing + Monster Truck Madness 2 (USA).bin" size="736382976" crc="0d582f21" md5="ca34c8bf592204bdb6b210cebc6300e7" sha1="73cdf79f22f95e14ee8e941c31a5c9a93c79a344"/>
 		<rom name="CART Precision Racing + Monster Truck Madness 2 (USA).cue" size="119" crc="d64fa9cb" md5="4314f6f4def468aaf7d505419d0cc5c4" sha1="ac63ef3b60c3b143ac7dca8fffc9f99df6a22a28"/>
 	</game>
@@ -51113,6 +51133,13 @@
 		<rom name="DragonSpire (USA).bin" size="61645920" crc="59cb83e8" md5="ac0e0b97781f103bc38f6ac37485e621" sha1="ee7259d32b8241004708c8bb39d487f34e68fc29"/>
 		<rom name="DragonSpire (USA).cue" size="83" crc="8d666058" md5="d3a7529a3a4a5058f5913c072d874461" sha1="84ea7b2168d748cc7cdb8112c81e9a4cb176e47f"/>
 	</game>
+	<game name="Dragonblade - Cursed Lands' Treasure (Germany)" id="141235">
+		<category>Games</category>
+		<description>Dragonblade: Cursed Lands' Treasure (Germany)</description>
+		<serial>ROK 05</serial>
+		<rom name="Dragonblade - Cursed Lands' Treasure (Germany).bin" size="730733472" crc="e470247e" md5="e7e64491d80f2eadd9e14c113b5b8e7f" sha1="c8a1c094ebdc2a96a55a89f5bae7ade91ac8d9d9"/>
+		<rom name="Dragonblade - Cursed Lands' Treasure (Germany).cue" size="112" crc="1a02bded" md5="610c6de3209a1f5a44b83fde770f4aa8" sha1="05ed63d196787c7be030105e26f0db84208dec95"/>
+	</game>
 	<game name="Dragonblade - Klinok vozmezdiya (Russia) (Disc 1)" id="74771">
 		<category>Games</category>
 		<description>Dragonblade: Klinok vozmezdiya (Russia) (Disc 1)</description>
@@ -67923,11 +67950,11 @@
 		<rom name="Furby - Big Fun in Furbyland! (USA).bin" size="427464240" crc="58858fb9" md5="b242389e9a9a1fe8faf2bdd503203bc5" sha1="74327bbdbec5d8141bf17b727b6c287d30cebe77"/>
 		<rom name="Furby - Big Fun in Furbyland! (USA).cue" size="101" crc="681e23c5" md5="27f2303870cf37f34d61844b0628c9f7" sha1="3e4b849a4b43cb3f62518976f89cd5ac3fb932fd"/>
 	</game>
-	<game name="Furnace Frenzy (Asia)" id="83632">
+	<game name="Furnace Frenzy (Hong Kong)" id="83632">
 		<category>Games</category>
-		<description>Furnace Frenzy (Asia)</description>
-		<rom name="Furnace Frenzy (Asia).bin" size="21977088" crc="c0cfd66b" md5="7ec05af24c5c8ec8f683f7b63ea2ac3f" sha1="fc2b2ca3a01a88d47ab2fc141b0944fa0248bc55"/>
-		<rom name="Furnace Frenzy (Asia).cue" size="87" crc="ec774868" md5="b0acf6fafd2f717d67a005ca78b5a3b8" sha1="e69a19b281c22c54afe25106684559c16529eab5"/>
+		<description>Furnace Frenzy (Hong Kong)</description>
+		<rom name="Furnace Frenzy (Hong Kong).bin" size="21977088" crc="c0cfd66b" md5="7ec05af24c5c8ec8f683f7b63ea2ac3f" sha1="fc2b2ca3a01a88d47ab2fc141b0944fa0248bc55"/>
+		<rom name="Furnace Frenzy (Hong Kong).cue" size="92" crc="28b3768f" md5="96bd919a4a2e26f90b14af6e4224e6fc" sha1="5b78e6ebf11f9509f2234746e7918c76110c68f3"/>
 	</game>
 	<game name="Furore sui Mari (Italy)" id="64873">
 		<category>Games</category>
@@ -71446,6 +71473,14 @@
 		<version>1.0</version>
 		<rom name="Gemini Rue (USA).bin" size="444085824" crc="246c488a" md5="c135b7d4ffc23547460a2e7fd2406a2a" sha1="4c9bd6294f9d7d25148f6edd7ba87ead89ce500b"/>
 		<rom name="Gemini Rue (USA).cue" size="82" crc="bb35a6ab" md5="bbf5bb04f77701dc9afe733c5a2886eb" sha1="d4fff5c7dab94ceb60592af8fb23021e816385cc"/>
+	</game>
+	<game name="Gemini Rue - Verschworung auf Barracus (Germany) (En,De)" id="141262">
+		<category>Games</category>
+		<description>Gemini Rue: Verschwörung auf Barracus (Germany) (En,De)</description>
+		<serial>EuroVideo-Artikel-Nummer 501983</serial>
+		<version>1.1</version>
+		<rom name="Gemini Rue - Verschworung auf Barracus (Germany) (En,De).bin" size="717190656" crc="1d285b1c" md5="f831ce3ddcac1a961020938b7bd07f93" sha1="b5ba606c695f6681a41fe170045126feb3c97ed7"/>
+		<rom name="Gemini Rue - Verschworung auf Barracus (Germany) (En,De).cue" size="122" crc="35fe5469" md5="dbda83862df42e6ef20b9f00707680aa" sha1="3f36b284ebac1a1e6361c146be11db75bcfefde8"/>
 	</game>
 	<game name="Gender Wars (USA)" id="67880">
 		<category>Games</category>
@@ -76313,6 +76348,12 @@
 		<version>1.0.1.25215</version>
 		<rom name="Guitar Hero World Tour (Europe) (En,Fr,De,Es,It).iso" size="6587285504" crc="eb388765" md5="be7ccfc9f02fee063b48508cca21c484" sha1="fd83ac8cf0f01fee9af9df8dbc351f0b0b9794a8"/>
 	</game>
+	<game name="Guitar Praise Expansion Pack 1 (USA)" id="141263">
+		<category>Add-Ons</category>
+		<description>Guitar Praise Expansion Pack 1 (USA)</description>
+		<rom name="Guitar Praise Expansion Pack 1 (USA).bin" size="666514464" crc="375dbbd6" md5="29278353be83fcbf7a5d62601b129a03" sha1="3a122561e0eec76e989040eb0d8fd288e868ace4"/>
+		<rom name="Guitar Praise Expansion Pack 1 (USA).cue" size="102" crc="49cbae33" md5="698320fca0ce1d26712e7ff1efab2af7" sha1="7874803d43c87afc634b9bc377691f2a3d502f3e"/>
+	</game>
 	<game name="Guiwu Moying - Siwang Jiexian (Taiwan)" id="85075">
 		<category>Games</category>
 		<description>Guiwu Moying: Siwang Jiexian (Taiwan)</description>
@@ -79087,6 +79128,12 @@
 		<rom name="Haunted Legends - The Queen of Spades (USA) (Collector's Edition).bin" size="657983760" crc="4be656ca" md5="87ca70c19ee44497530af523d1006066" sha1="cb69ac5eb863bc243e574174d7d13980a673a732"/>
 		<rom name="Haunted Legends - The Queen of Spades (USA) (Collector's Edition).cue" size="131" crc="40273360" md5="e8a697a6786983bd0d94cd715e91376e" sha1="835df03ef050566f6be117c9f3a76af1a0a1827d"/>
 	</game>
+	<game name="Haunted, The - Hells Reach (USA)" id="141264">
+		<category>Games</category>
+		<description>Haunted, The: Hells Reach (USA)</description>
+		<serial>P/N: 128773</serial>
+		<rom name="Haunted, The - Hells Reach (USA).iso" size="2139455488" crc="a0cc593a" md5="13b9438c378bcf2f1fcfe8f1c2d030f7" sha1="1ef2dc424b1912d72d2259d8771ef09965f67f0a"/>
+	</game>
 	<game name="Haus Anubis, Das - Das Geheimnis Des Osiris (Germany)" id="104449">
 		<category>Games</category>
 		<description>Haus Anubis, Das: Das Geheimnis Des Osiris (Germany)</description>
@@ -81037,6 +81084,7 @@
 	<game name="Heroes of Might and Magic IV - Zlota Edycja (Poland) (Rerelease)" id="132018">
 		<category>Games</category>
 		<description>Heroes of Might and Magic IV: Złota Edycja (Poland) (Rerelease)</description>
+		<version>3.0.0.2</version>
 		<rom name="Heroes of Might and Magic IV - Zlota Edycja (Poland) (Rerelease).iso" size="1081311232" crc="8c5acfe3" md5="db612896b6387e124b2d5550d2c3a329" sha1="d4f01f8d191e053a13ae6b1cd878873fd544c091"/>
 	</game>
 	<game name="Heroes of Might and Magic V (Europe) (En,Fr,De,Es,It)" id="87588">
@@ -92729,6 +92777,14 @@
 		<rom name="Journey of Hope (Europe).bin" size="244739712" crc="4d92d14c" md5="0d8181117abc64f2b92c1735ccb3c1ea" sha1="5555a82e721d4346447c5d4ecad18e542a791aaf"/>
 		<rom name="Journey of Hope (Europe).cue" size="90" crc="f4bb8e25" md5="d64ca1189589e2ea8519148815f9f58a" sha1="ff97e969636567643bd5d0c15de4fe834fe51e9b"/>
 	</game>
+	<game name="Journey to Stonehenge (USA) (En,Fr,De,Es,It)" id="141267">
+		<category>Games</category>
+		<description>Journey to Stonehenge (USA) (En,Fr,De,Es,It)</description>
+		<serial>CDRAZ882D1 SJ011505</serial>
+		<version>2.0 X</version>
+		<rom name="Journey to Stonehenge (USA) (En,Fr,De,Es,It).bin" size="54801600" crc="8d7fbcbb" md5="1a141d8d5a9bb0d11bb043dd4de927a1" sha1="3ec435a4cbdccc3348dca8aa0cf1ed53a80cffc2"/>
+		<rom name="Journey to Stonehenge (USA) (En,Fr,De,Es,It).cue" size="110" crc="a132a646" md5="52f1ecac44f433bf4d3e1547d2db24ea" sha1="96290c289640ca29b0f1b5b29717772d2e45a0ab"/>
+	</game>
 	<game name="Journey to Wild Divine, The - Wisdom Quest (USA) (Disc 1)" id="129746">
 		<category>Games</category>
 		<description>Journey to Wild Divine, The: Wisdom Quest (USA) (Disc 1)</description>
@@ -93008,6 +93064,22 @@
 		<description>Juggernaut Corps: First Assault (Europe)</description>
 		<rom name="Juggernaut Corps - First Assault (Europe).bin" size="113171184" crc="57b3fce7" md5="ca742d4372b7a6ddad2837f7c367b13f" sha1="4971dd78a3ea6f5b6e9c97c8da9a88aa6f2313dc"/>
 		<rom name="Juggernaut Corps - First Assault (Europe).cue" size="107" crc="91d60004" md5="dafa176d96c9fe69d95a20a74e670e90" sha1="cdefb0dc0291bef9036289833a0db01a1380d525"/>
+	</game>
+	<game name="Jugular Street Luge Racing (USA)" id="141265">
+		<category>Games</category>
+		<description>Jugular Street Luge Racing (USA)</description>
+		<serial>21327.101.US</serial>
+		<version>1.0</version>
+		<rom name="Jugular Street Luge Racing (USA) (Track 1).bin" size="171133872" crc="8318ab64" md5="c17fd0171f58aacb7b9f8234cfa1b2ea" sha1="98b1bcc8089618aed161f9530107c5ffbe274b15"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 2).bin" size="20850480" crc="7eb3f9a6" md5="e99a7ce261c9099a236263ece242f192" sha1="251671f06636bf6b287493e218b8ad980f71ce8f"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 3).bin" size="31032288" crc="bc48f0c5" md5="98a7c93c9cd42af20192ea7ee246e20e" sha1="1f7bdfe26bec9149602a93ffb8679f2e7c6a2eb5"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 4).bin" size="19832064" crc="92e03118" md5="352a288509c3c88699bf9958d9fccae9" sha1="498dec08922e9cebb35b47c94220d50f4faa0915"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 5).bin" size="30296112" crc="d1c4c0f5" md5="44019939bc64502b54f9bbe283d22eb9" sha1="7302fbf42078b74aad2c00f361175c0d09d80f41"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 6).bin" size="26953920" crc="14c5bf02" md5="174e6f725966bffd4647e9a2c9debee7" sha1="8acad4a17b2738d58a8e5d6472753ef16cfa4b19"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 7).bin" size="26549376" crc="98045e8c" md5="c52e69d1bf0b561622af3c6048270750" sha1="c8e650fbe77f9049c3597352cd7b541d98a359f8"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 8).bin" size="29635200" crc="a780b5c2" md5="2b2ae4aedd6cbf5682d4bee4bf065943" sha1="9c9184249eb3d4a8ab644d482d21a27936e26636"/>
+		<rom name="Jugular Street Luge Racing (USA) (Track 9).bin" size="29703408" crc="6ce1612c" md5="2f026aa9eb2a5f83494824e2286e55e6" sha1="a51ecc588ad502444a2f30a27b4ddac2abd9c5db"/>
+		<rom name="Jugular Street Luge Racing (USA).cue" size="978" crc="e2ad8c84" md5="8248e321de8ed6b0de460e8af0ba663f" sha1="cdd629a3f4e16516862f63def2f72b3f1f574734"/>
 	</game>
 	<game name="Juiced (Australia) (Demo)" id="71831">
 		<category>Demos</category>
@@ -93502,12 +93574,12 @@
 		<rom name="Jurek Ogorek czyli ortografia na wesolo (Poland).bin" size="791798448" crc="bcc1d5fa" md5="9838849caf5c4517f35b7622f247d39b" sha1="2422a6875ca4ed5a2d7d97993856cd1b025003d7"/>
 		<rom name="Jurek Ogorek czyli ortografia na wesolo (Poland).cue" size="114" crc="45d6e416" md5="acf0eaa332d77c25dd043ab73ed97079" sha1="91fa2613cf52f1227b9cda5eddf2f04eae081097"/>
 	</game>
-	<game name="Just Cause (Europe, Australia) (En,Fr,De,Es,It)" id="54830">
+	<game name="Just Cause (USA) (En,Fr,De,Es,It)" id="141257">
 		<category>Games</category>
-		<description>Just Cause (Europe, Australia) (En,Fr,De,Es,It)</description>
-		<serial>13619, PJUSTVIT84</serial>
-		<version>1.00.000</version>
-		<rom name="Just Cause (Europe, Australia) (En,Fr,De,Es,It).iso" size="6752534528" crc="c9ca6d71" md5="fb171203f4cd294dd00239b2363dc200" sha1="dea7692e757d4989b1d37c8cedcac22b14c3ca7f"/>
+		<description>Just Cause (USA) (En,Fr,De,Es,It)</description>
+		<serial>MJUSTPUS01</serial>
+		<version>1.0</version>
+		<rom name="Just Cause (USA) (En,Fr,De,Es,It).iso" size="6758727680" crc="b388edda" md5="c3d4556d2604af9a8cdb024f33df982f" sha1="d12546955caf2bdadce119b41c285bc1e9bae18d"/>
 	</game>
 	<game name="Just Cause 2 (World) (En,Fr,De,Es,It,Pl,Ru)" id="21326">
 		<category>Games</category>
@@ -94396,6 +94468,13 @@
 		<serial>CDRS416CD1</serial>
 		<rom name="Kar Racing &amp; Mini Golf (Europe).bin" size="465427872" crc="d9f4fe96" md5="9c8910feed63733324250ddbda2677ad" sha1="ff1f63e4f5b6747ed92a31e7a38540a62c65f26c"/>
 		<rom name="Kar Racing &amp; Mini Golf (Europe).cue" size="97" crc="239bb9fa" md5="1d9bec8e46dc2f0851dae88a8fa11b05" sha1="29b417d84c0b24ce35df6ebdd1d6adac28ba22da"/>
+	</game>
+	<game name="Kar Racing (USA)" id="141266">
+		<category>Games</category>
+		<description>Kar Racing (USA)</description>
+		<serial>CDRA885D1 SJ012005</serial>
+		<rom name="Kar Racing (USA).bin" size="518665392" crc="f72d47f3" md5="82a9db57c91d46348e321b1706decd53" sha1="017f9562d903d87fad4cf19eb50231f590f84173"/>
+		<rom name="Kar Racing (USA).cue" size="82" crc="32786444" md5="588d9d60cdeb6f6052df064075314873" sha1="2b1f558a2fdf2e1513301971da2f3f3d73dafebb"/>
 	</game>
 	<game name="Kara no Shojo (USA)" id="129833">
 		<category>Games</category>
@@ -98408,6 +98487,27 @@
 		<rom name="L.E.D. Wars, The (USA) (Track 8).bin" size="34245120" crc="9c046d29" md5="02370c7d09df49fe610198c7ab33900c" sha1="7cabe396373ad45f946b7c1664fca8434ec421a2"/>
 		<rom name="L.E.D. Wars, The (USA).cue" size="841" crc="9c338ce5" md5="8d1153ef8bd56e5da2a25e4f07b3aef4" sha1="b6457bf53515fe6ef191e6714e76067370c5e5be"/>
 	</game>
+	<game name="L.L. Bean Adventure Series - Infinite Air (USA)" id="141268">
+		<category>Games</category>
+		<description>L.L. Bean Adventure Series: Infinite Air (USA)</description>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 01).bin" size="82451712" crc="31705f6f" md5="55812f06a3473d59aaaf6ca4c2af6cca" sha1="6fcb5f15bd471a3329dc3b40f14a54c8854ef103"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 02).bin" size="20151936" crc="a9fff449" md5="448ec9cd30a77160c2435b17a04193a5" sha1="f504ab6d63891121a93f3af18c5871f32e35cb28"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 03).bin" size="18180960" crc="f661b1c1" md5="7324a9ec52bfb37b64b4134d6d1d5a88" sha1="121b8745cea2da8826c40c50da142bad398cec7a"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 04).bin" size="24877104" crc="efc5768d" md5="f21fa7e474a559572af900df13f9bbcc" sha1="6e10456347e7ebfe4e51da91b53aa15fa1f675e7"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 05).bin" size="22059408" crc="0220f2fb" md5="a178512ed29d4322f95aea31d5da5ec3" sha1="102156861d484def15d60c2f0005e90511dc6e68"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 06).bin" size="22527456" crc="734af8d4" md5="5c8b4a3d024e4f80770d2c22e3bab35a" sha1="57bcd234c9115fb8bc0bde4c7acb5a489c0042ea"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 07).bin" size="23360064" crc="a2d7b3c9" md5="1cbc6d71d469819fcba15380c3eddf31" sha1="c747543c86e083559bd8f4ac3862701e42f4c774"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 08).bin" size="21880656" crc="0df0e1fb" md5="48b7b1495c938a8db9b437b9edee23fe" sha1="36dd6e4ed122e78c6e519b255ef38f8eaef858e8"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 09).bin" size="22233456" crc="cb357b7b" md5="d594fa616d4bdc8083803969f3feb6b7" sha1="6d5c67e7b4fdd5a396000ab1d848f7f4fc4086e9"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 10).bin" size="23997456" crc="bd23b92d" md5="5e7076dbd0460296f051af4353f64fbf" sha1="befdebbc4758e2ee445cec5929bb7402c737faf1"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 11).bin" size="22593312" crc="1731f84c" md5="0529e78f618f7381446d6df4587469d2" sha1="5343395955175b8429fe65338822904904d3072a"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 12).bin" size="21530208" crc="2aac1ac1" md5="247d8dd5adfa03398e3a538ea1203559" sha1="7e92dccbe6f8deab779e0fdce385de6f9003c8cb"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 13).bin" size="24550176" crc="e58bd268" md5="b9b4ae46c53a11972bec42ea919243d4" sha1="113ddc4f3f122ef8eae4612668d47b99d6124706"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 14).bin" size="20904576" crc="fbff5706" md5="ca47af29af903c9b6e7570e10636faec" sha1="bf445ad7517aa2648b23ee8b69733b8e60294474"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 15).bin" size="19100592" crc="5c40f1da" md5="68128c9a42332f9565db569a3006d7a8" sha1="b97c5d91f86c596df482172aaebaea2b079db148"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA) (Track 16).bin" size="18599616" crc="ebe47869" md5="4e3a149606c3fd356bea57adb6137b8a" sha1="18af5b9a31623f3387250a7df7e4f9fbd764ec7c"/>
+		<rom name="L.L. Bean Adventure Series - Infinite Air (USA).cue" size="2471" crc="eea6a53b" md5="1c49b7e992a782f79e63b9e3e5efb193" sha1="2c693be8406256689ac93a8d4e88f8c9bd9963b6"/>
+	</game>
 	<game name="L.U.X. Spirit of Ghost Universe (Japan)" id="125271">
 		<category>Games</category>
 		<description>L.U.X. Spirit of Ghost Universe (Japan)</description>
@@ -98483,26 +98583,26 @@
 		<rom name="LVF 2004 Volleyball (Italy) (En,It).bin" size="136300752" crc="a88e3170" md5="cf73c95b0d865dd986065bddcb83c52e" sha1="042591738fa0d9c78eb44f64be3cdf0037a86c0e"/>
 		<rom name="LVF 2004 Volleyball (Italy) (En,It).cue" size="101" crc="a27b56e1" md5="02540449b77aac028d854b5186b04384" sha1="1a18da6c4b1309015697e4fe9c4aeb3a251f8bed"/>
 	</game>
-	<game name="Laapbat Siusan (Asia)" id="81922">
+	<game name="Laapbat Siusan (Hong Kong)" id="81922">
 		<category>Games</category>
-		<description>Laapbat Siusan (Asia)</description>
+		<description>Laapbat Siusan (Hong Kong)</description>
 		<version>1.00</version>
-		<rom name="Laapbat Siusan (Asia) (Track 01).bin" size="64691760" crc="bb26155e" md5="180c4d7891dba6f6f94450efc60f0678" sha1="80d2203b394b502a4d15e0780f558156f1d722f9"/>
-		<rom name="Laapbat Siusan (Asia) (Track 02).bin" size="29202432" crc="067abbea" md5="c83155c33fa0c4ff1867c298abef1179" sha1="db3427bc03d5d47024b47282febd655f2cb42e06"/>
-		<rom name="Laapbat Siusan (Asia) (Track 03).bin" size="8911728" crc="04465f6c" md5="cceae7ab3ad967037875bcd1a0c361ad" sha1="b645d0c2596cf7fef114752b92196125dcaa095a"/>
-		<rom name="Laapbat Siusan (Asia) (Track 04).bin" size="46854192" crc="4946966a" md5="2b9feda60b87a1453e1433b4c0b64699" sha1="4390bb6a9b511ed83b3e857706314a1d37ba5ccf"/>
-		<rom name="Laapbat Siusan (Asia) (Track 05).bin" size="51438240" crc="ce4cbad6" md5="2fcafca2f4baa9ba1f4bdeb71f212b87" sha1="6b5d894cb552a18cb9603f95accae6cfcb3f49d8"/>
-		<rom name="Laapbat Siusan (Asia) (Track 06).bin" size="45562944" crc="041ab88b" md5="25becced888e96ccacacd0499c6605f8" sha1="23ffda0b579ec6fc51cb838d88765706989bfa6d"/>
-		<rom name="Laapbat Siusan (Asia) (Track 07).bin" size="49189728" crc="655fe80f" md5="602262c98fc8a9113228f61a07feef63" sha1="b902ee4b292ef1dbdc2cc9433a34cc89460ce678"/>
-		<rom name="Laapbat Siusan (Asia) (Track 08).bin" size="44102352" crc="b93ee817" md5="8c8ba605d2afbec165e6a531d346d1cc" sha1="5f084bf247692080b98477680ef575eb6243127a"/>
-		<rom name="Laapbat Siusan (Asia) (Track 09).bin" size="44671536" crc="ca6ed0c8" md5="403d128aa0991f71f9cf533fb1273db2" sha1="d5628281f5e9100bb225749bdeda1063a1ec3abe"/>
-		<rom name="Laapbat Siusan (Asia) (Track 10).bin" size="64414224" crc="e56078bc" md5="a821ca6d567e42ab26a62693d4cb0227" sha1="772117cd2d9421bc232d298f72e8ca83e89426a8"/>
-		<rom name="Laapbat Siusan (Asia) (Track 11).bin" size="37984800" crc="d0d6dc03" md5="bd1bd45e5a106dc533a062aee1fcbeb0" sha1="5a6d766e0936f9287c01c8a7458979eca4e74f77"/>
-		<rom name="Laapbat Siusan (Asia) (Track 12).bin" size="20128416" crc="407e1a37" md5="4a9cfdb861baa7377d3af810a33198a4" sha1="c55d299b4ad7f24a03391b7c690f9cd635cc3446"/>
-		<rom name="Laapbat Siusan (Asia) (Track 13).bin" size="16050048" crc="c430413e" md5="c8fe60f8bdf1c7125546620957fdb797" sha1="072fe4c0b5ebf1b5d96ef77440fdef7330cb992d"/>
-		<rom name="Laapbat Siusan (Asia) (Track 14).bin" size="2848272" crc="16b576fe" md5="18650ccedf79c3974ba4cf4bc70b0ba7" sha1="db677f8ccc723bc26cfa11dda6d5e0e83ebc37b5"/>
-		<rom name="Laapbat Siusan (Asia) (Track 15).bin" size="5604816" crc="3ef59b2e" md5="98f734f669c462ee3f3e7d874d901865" sha1="1acf59a2759fcf4f3fc342fed9cf16b4e017220b"/>
-		<rom name="Laapbat Siusan (Asia).cue" size="1745" crc="8620445c" md5="52edbd50e8f059976df6b5b623d1cd26" sha1="4732a39bc4b3d51b5e50270abb82956443b25c05"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 01).bin" size="64691760" crc="bb26155e" md5="180c4d7891dba6f6f94450efc60f0678" sha1="80d2203b394b502a4d15e0780f558156f1d722f9"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 02).bin" size="29202432" crc="067abbea" md5="c83155c33fa0c4ff1867c298abef1179" sha1="db3427bc03d5d47024b47282febd655f2cb42e06"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 03).bin" size="8911728" crc="04465f6c" md5="cceae7ab3ad967037875bcd1a0c361ad" sha1="b645d0c2596cf7fef114752b92196125dcaa095a"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 04).bin" size="46854192" crc="4946966a" md5="2b9feda60b87a1453e1433b4c0b64699" sha1="4390bb6a9b511ed83b3e857706314a1d37ba5ccf"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 05).bin" size="51438240" crc="ce4cbad6" md5="2fcafca2f4baa9ba1f4bdeb71f212b87" sha1="6b5d894cb552a18cb9603f95accae6cfcb3f49d8"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 06).bin" size="45562944" crc="041ab88b" md5="25becced888e96ccacacd0499c6605f8" sha1="23ffda0b579ec6fc51cb838d88765706989bfa6d"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 07).bin" size="49189728" crc="655fe80f" md5="602262c98fc8a9113228f61a07feef63" sha1="b902ee4b292ef1dbdc2cc9433a34cc89460ce678"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 08).bin" size="44102352" crc="b93ee817" md5="8c8ba605d2afbec165e6a531d346d1cc" sha1="5f084bf247692080b98477680ef575eb6243127a"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 09).bin" size="44671536" crc="ca6ed0c8" md5="403d128aa0991f71f9cf533fb1273db2" sha1="d5628281f5e9100bb225749bdeda1063a1ec3abe"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 10).bin" size="64414224" crc="e56078bc" md5="a821ca6d567e42ab26a62693d4cb0227" sha1="772117cd2d9421bc232d298f72e8ca83e89426a8"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 11).bin" size="37984800" crc="d0d6dc03" md5="bd1bd45e5a106dc533a062aee1fcbeb0" sha1="5a6d766e0936f9287c01c8a7458979eca4e74f77"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 12).bin" size="20128416" crc="407e1a37" md5="4a9cfdb861baa7377d3af810a33198a4" sha1="c55d299b4ad7f24a03391b7c690f9cd635cc3446"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 13).bin" size="16050048" crc="c430413e" md5="c8fe60f8bdf1c7125546620957fdb797" sha1="072fe4c0b5ebf1b5d96ef77440fdef7330cb992d"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 14).bin" size="2848272" crc="16b576fe" md5="18650ccedf79c3974ba4cf4bc70b0ba7" sha1="db677f8ccc723bc26cfa11dda6d5e0e83ebc37b5"/>
+		<rom name="Laapbat Siusan (Hong Kong) (Track 15).bin" size="5604816" crc="3ef59b2e" md5="98f734f669c462ee3f3e7d874d901865" sha1="1acf59a2759fcf4f3fc342fed9cf16b4e017220b"/>
+		<rom name="Laapbat Siusan (Hong Kong).cue" size="1820" crc="263a7942" md5="eac8338dc24448b55a03a18991924b50" sha1="f6b7a8823963707504c7dade1acc183928901810"/>
 	</game>
 	<game name="Labi Xiaoxin 2 (China)" id="77829">
 		<category>Games</category>
@@ -121911,6 +122011,13 @@
 		<rom name="Mystery of the Nautilus, The (USA).bin" size="751162944" crc="0d6d1e31" md5="6d8c6ce386949bc28a9040a9cdf3e27f" sha1="5d0a99758783c84c6cdad52092e0bac847a9623d"/>
 		<rom name="Mystery of the Nautilus, The (USA).cue" size="100" crc="2061db9a" md5="0ebb640dc403c6d0e04e6233b928c647" sha1="a1d886bf490a06a8850da270b74621c9edb33ed2"/>
 	</game>
+	<game name="Mystery of the Persian Carpet, The (UK)" id="141233">
+		<category>Games</category>
+		<description>Mystery of the Persian Carpet, The (UK)</description>
+		<serial>2189A</serial>
+		<rom name="Mystery of the Persian Carpet, The (UK).bin" size="117581184" crc="053db0da" md5="80bd5aa18ce74a35d152f605652d0772" sha1="b1f6a1614623ee1c2cefe53a5b3e6af3206c64f7"/>
+		<rom name="Mystery of the Persian Carpet, The (UK).cue" size="105" crc="d3439683" md5="8f3f966511a04c0e76880519b86ef52b" sha1="40c6492ebb8a5cd37b1c75b8d71ae7ae0c2d18cc"/>
+	</game>
 	<game name="Mysteryville (USA)" id="125727">
 		<category>Games</category>
 		<description>Mysteryville (USA)</description>
@@ -122674,6 +122781,12 @@
 		<serial>2212410-590001/I017</serial>
 		<rom name="NCAA Basketball Final Four 97 (USA) (OEM).bin" size="337853040" crc="424717fa" md5="5ccbdead1179158b8c4b1e5db0b72ab2" sha1="fe889c9ad02a01a4ee7b51fc8204ae82a9793fdd"/>
 		<rom name="NCAA Basketball Final Four 97 (USA) (OEM).cue" size="107" crc="c1f377b8" md5="5e2d698f50ba2d1af1bf02dd823a9ba0" sha1="74f5596cc054ea7195130ad4e55f8e09fe366123"/>
+	</game>
+	<game name="NCAA Championship Basketball (USA)" id="141269">
+		<category>Games</category>
+		<description>NCAA Championship Basketball (USA)</description>
+		<rom name="NCAA Championship Basketball (USA).bin" size="490208544" crc="8902987a" md5="eefccd4904e29d08aebf54dbbf23daf9" sha1="932cdc2cc6ac5512cb39ffdc741de96806c54cd6"/>
+		<rom name="NCAA Championship Basketball (USA).cue" size="100" crc="dd7fbe55" md5="c0b4b4de435c116c1834a0aea57dd1fa" sha1="434ed76dad9492e90a3d7357f9a56bbe5c5f3bd9"/>
 	</game>
 	<game name="NCAA Football 99 (USA)" id="23727">
 		<category>Games</category>
@@ -125203,6 +125316,12 @@
 		<serial>DMO-3980.101.US</serial>
 		<rom name="NetStorm - Islands at War (USA) (Demo).bin" size="373445856" crc="aaa5481d" md5="6deb9d5d49ca07c5f06412a6a5717d49" sha1="515be4c4b799bca930a45e0bb9e8b0d05c33b968"/>
 		<rom name="NetStorm - Islands at War (USA) (Demo).cue" size="127" crc="a51800d4" md5="91cb7ac14d49f6a372e3be3f406d359d" sha1="03a70bbe7fb1c2b0af96c9319af5edfd1a7ee52b"/>
+	</game>
+	<game name="NetTRON (Germany)" id="141241">
+		<category>Games</category>
+		<description>NetTRON (Germany)</description>
+		<rom name="NetTRON (Germany).bin" size="240964752" crc="4ff7b13c" md5="1cc2f0050a934d6831fce9ba8e40e096" sha1="681db3e23b69f84331e58ccf01f31323e3cc68da"/>
+		<rom name="NetTRON (Germany).cue" size="83" crc="d123d3ff" md5="91372d857feb78f944b9c812796e00ce" sha1="2deecb1942e28f5c70acb7c7ef3aff13e52ca811"/>
 	</game>
 	<game name="NetWar (USA)" id="100753">
 		<category>Games</category>
@@ -163826,6 +163945,14 @@
 		<rom name="Shoot the Bullet for Busy Person. Tengu Without Increased Scarlet Devil Mansion (Japan).bin" size="497372736" crc="c1e21bec" md5="d12aa94e5de491d2ba24faf30e76a708" sha1="27f248997bfa539ce050216c12e3458c4ebcc4ed"/>
 		<rom name="Shoot the Bullet for Busy Person. Tengu Without Increased Scarlet Devil Mansion (Japan).cue" size="153" crc="a86beabc" md5="135b1d130b26d0e725e32e805e2ea1ec" sha1="a696448a6d88f77069b060b39d4299fdc8aaa0d0"/>
 	</game>
+	<game name="Shoot the Roach (USA)" id="141270">
+		<category>Games</category>
+		<description>Shoot the Roach (USA)</description>
+		<serial>02-0400-10 Version 1.0</serial>
+		<version>1.0</version>
+		<rom name="Shoot the Roach (USA).bin" size="175633248" crc="fce1d208" md5="55c0a28c9b6c9c3705f37fc3e3a41f3a" sha1="92e270c190fea9825373576802a8a623288eb3b2"/>
+		<rom name="Shoot the Roach (USA).cue" size="87" crc="c9f3dd85" md5="4af01461bbc21274f94099f032155c07" sha1="90f93634613fc8d3c4eb0a5d04077d350915b1d9"/>
+	</game>
 	<game name="Shootery Wszechczasow (Poland)" id="84832">
 		<category>Games</category>
 		<description>Shootery Wszechczasów (Poland)</description>
@@ -167708,10 +167835,10 @@
 		<rom name="Sims Online, The (USA) (Disc 1) (Charter Edition).cue" size="115" crc="7cb851a0" md5="cd9fcd61305dfb48193aa733d9668a4e" sha1="439d40a8531ee6827506cb35dda49acf22a523b1"/>
 	</game>
 	<game name="Sims Online, The (USA) (Disc 1) (Play Test)" id="139786">
-		<category>Games</category>
+		<category>Preproduction</category>
 		<description>Sims Online, The (USA) (Disc 1) (Play Test)</description>
 		<serial>4026607</serial>
-		<version>1.3.2.144</version>
+		<version>1.3.2.114</version>
 		<rom name="Sims Online, The (USA) (Disc 1) (Play Test).bin" size="764811600" crc="01206c76" md5="8c4f01118e6856bdaf286a78ec329f0d" sha1="c0fefe31457e4f5c3411c85d34a24f7786cbfbd1"/>
 		<rom name="Sims Online, The (USA) (Disc 1) (Play Test).cue" size="109" crc="e3ad906a" md5="12457ead9ccc99628fb1b6c28f7f9ed3" sha1="f67e65a5d2056e0062fa95d8c01b0d0d2eee7952"/>
 	</game>
@@ -167732,10 +167859,10 @@
 		<rom name="Sims Online, The (USA) (Disc 2) (Charter Edition).cue" size="115" crc="58d0f99f" md5="b8928d3730ec62cdd252f67ab20a7ad3" sha1="74f7d90bcbf39c5be0f44fba8f72790fd31c592d"/>
 	</game>
 	<game name="Sims Online, The (USA) (Disc 2) (Play Test)" id="139787">
-		<category>Games</category>
+		<category>Preproduction</category>
 		<description>Sims Online, The (USA) (Disc 2) (Play Test)</description>
 		<serial>4026617</serial>
-		<version>1.3.2.144</version>
+		<version>1.3.2.114</version>
 		<rom name="Sims Online, The (USA) (Disc 2) (Play Test).bin" size="716644992" crc="2e92eb9c" md5="98e32873fdc94e6776ba738d501db8c2" sha1="860425a5bc622a634600b5aeb1166d6a0cfbe596"/>
 		<rom name="Sims Online, The (USA) (Disc 2) (Play Test).cue" size="109" crc="110cb5c6" md5="e727c3a5ffc0d26e4ca7c133a1c1a087" sha1="14f5479d30b4dcdaa88443071a29796806503419"/>
 	</game>
@@ -170195,6 +170322,17 @@
 		<version>1.1.2.178</version>
 		<rom name="Soldaty Anarxii (Russia).bin" size="790629504" crc="c495879d" md5="899fc6d9eb7340a3bb3b5c64b76e4370" sha1="06ed2d510b9c1347740f86ee87d09d444b7c3985"/>
 		<rom name="Soldaty Anarxii (Russia).cue" size="90" crc="f93cc1ad" md5="52b9702e35c35c14f192ec621b0766c0" sha1="33d6015f9dd5d2d93ea49d02e4d0a168f27429e8"/>
+	</game>
+	<game name="Soldier (Russia) (En,Ru)" id="141271">
+		<category>Games</category>
+		<description>Soldier (Russia) (En,Ru)</description>
+		<rom name="Soldier (Russia) (En,Ru) (Track 1).bin" size="599317824" crc="1ebc6a99" md5="53fe909356c335db70ba65f1b644f1cf" sha1="596379857d5d553b79eee607d0cef96f24faf7bb"/>
+		<rom name="Soldier (Russia) (En,Ru) (Track 2).bin" size="34529712" crc="1632d2d8" md5="95419ae756953266fa7eee463da252b3" sha1="7ad8f53a0e68a15275545f84f7e7ea148e265eac"/>
+		<rom name="Soldier (Russia) (En,Ru) (Track 3).bin" size="34882512" crc="2b7720dc" md5="edc3ffe99e6109cef3adec52fe0736f3" sha1="d1103be69bfb504864eec4992099b8d44145e7cb"/>
+		<rom name="Soldier (Russia) (En,Ru) (Track 4).bin" size="33090288" crc="18d20971" md5="c9a430359001fb99ff8708d38630c41d" sha1="21f7ee113a2fd843a2d0db37ef929f6c55f490e6"/>
+		<rom name="Soldier (Russia) (En,Ru) (Track 5).bin" size="40515552" crc="6da465c5" md5="f84aa48a2cd0d7b1282fbb538cf7dcc6" sha1="d00fb31af92ed2c4a910346ea798f1ded86777cf"/>
+		<rom name="Soldier (Russia) (En,Ru) (Track 6).bin" size="36239616" crc="76c9c345" md5="d4f6715a58cdc94dd8465c0cb3b70e01" sha1="5f9b866a24160ccb8b030c4de75d791a0d9b5ecd"/>
+		<rom name="Soldier (Russia) (En,Ru).cue" size="598" crc="1b6f42b4" md5="dfe1e810fae881d602876c755d0f86a7" sha1="74a714a3dc82eb2f6330bf753bc72243415646c9"/>
 	</game>
 	<game name="Soldier Elite (USA)" id="135817">
 		<category>Games</category>
@@ -179554,11 +179692,12 @@
 		<rom name="Super Taxi Driver (Europe) (En,Fr,De,Es,It,Nl).bin" size="233109072" crc="ae2b5b12" md5="22d1bc1c99468c064355014e86eed578" sha1="ce651c3abc732607b5614a44e72203fe382d058f"/>
 		<rom name="Super Taxi Driver (Europe) (En,Fr,De,Es,It,Nl).cue" size="112" crc="dee41753" md5="64e040043559bff78926c78e187170d0" sha1="223fe4f4e4be2b63f1dc73fa0fac458cfb303b12"/>
 	</game>
-	<game name="Super Taxi Driver 2006 (Russia)" id="138234">
+	<game name="Super Taxi Driver 2006 (USA)" id="141273">
 		<category>Games</category>
-		<description>Super Taxi Driver 2006 (Russia)</description>
-		<rom name="Super Taxi Driver 2006 (Russia).bin" size="182893872" crc="e600598f" md5="2463d4ca90310d44349ad7e49249296f" sha1="bb6fbde3eecb2fa311141889cf3b963479f435a1"/>
-		<rom name="Super Taxi Driver 2006 (Russia).cue" size="97" crc="4533b7f2" md5="8e4a8f2a17d818a8656ae2b76fdbdb9d" sha1="6d379721fe248e658948f3cc7e6f2d5fc5ac3ce0"/>
+		<description>Super Taxi Driver 2006 (USA)</description>
+		<version>1.0</version>
+		<rom name="Super Taxi Driver 2006 (USA).bin" size="170294208" crc="5cda1957" md5="fb66ee61e755ca74420d617278834ad1" sha1="be980490ad16fe1c0dd81fa044b21c4cf1dc681f"/>
+		<rom name="Super Taxi Driver 2006 (USA).cue" size="94" crc="8f6613e2" md5="e541d696f29d767fabd2c8e779dc6dc7" sha1="b48bee8f749b0023105b513699e3b04fcb770c5b"/>
 	</game>
 	<game name="Super Tetris 2 + Bombliss (Japan)" id="136272">
 		<category>Games</category>
@@ -181125,6 +181264,13 @@
 		<serial>EDR-287</serial>
 		<rom name="Table Tennis Pro (Europe).bin" size="44532768" crc="ba726eb6" md5="e3d66a96978c38dea2dafdc3905fc462" sha1="37a0981ac9fd6b9d3e08a23bb222fa7d4b47b73f"/>
 		<rom name="Table Tennis Pro (Europe).cue" size="91" crc="ca865d86" md5="a35837ab0fbc7b63d918351f07726125" sha1="0853c4ebcbfcf109d9264c661b5fcb1b0476534c"/>
+	</game>
+	<game name="Tabloid Tycoon (USA)" id="141274">
+		<category>Games</category>
+		<description>Tabloid Tycoon (USA)</description>
+		<serial>BIPTABTYCCDRV1</serial>
+		<rom name="Tabloid Tycoon (USA).bin" size="186363072" crc="2794e425" md5="ba3ab41e26bc72dcd115b85e4b461fcd" sha1="fb00e66ddfadb7c804998843a24dc4f88ab82a44"/>
+		<rom name="Tabloid Tycoon (USA).cue" size="86" crc="39833528" md5="2fc20fc0ec6fa998ef842097ae928757" sha1="efcd9f24a95a0b0c0428a07c8f1678643870aaf3"/>
 	</game>
 	<game name="Tachki 2 (Russia)" id="97264">
 		<category>Games</category>
@@ -190491,6 +190637,11 @@
 		<rom name="Train Empire (Europe).bin" size="65719584" crc="470d0154" md5="c943bcf034c8f1ea063fe5477c535a07" sha1="b8cd7a7582c52f2e7901f667c10d36a42be8bc81"/>
 		<rom name="Train Empire (Europe).cue" size="87" crc="55d16ce2" md5="f36d2ed5faac532cccb0710eac4c20a9" sha1="402b0ab1c80d6d6f2ee9908f76975f12766b622f"/>
 	</game>
+	<game name="Train Giant, The - A-Train 9 (USA)" id="141276">
+		<category>Games</category>
+		<description>Train Giant, The: A-Train 9 (USA)</description>
+		<rom name="Train Giant, The - A-Train 9 (USA).iso" size="896663552" crc="cb774f7a" md5="cbc520c88d087a81eb47fca7259c6646" sha1="392a968579e7ca12aa342ba7bbc04a0933e9319b"/>
+	</game>
 	<game name="Train Sim - The Activities (USA)" id="131536">
 		<category>Add-Ons</category>
 		<description>Train Sim: The Activities (USA)</description>
@@ -191399,6 +191550,13 @@
 		<serial>1427207</serial>
 		<rom name="Triple Play Baseball (USA) (OEM).bin" size="705882240" crc="cd9beba1" md5="864d17d594bb15f02d1aae4911f68caf" sha1="ebefae9325283d697ddcdcfcb1e81362a688ba7d"/>
 		<rom name="Triple Play Baseball (USA) (OEM).cue" size="98" crc="28b8d864" md5="40db9862f3e115f342763e048f3c12e6" sha1="384d700913e871e42b6cb9f8b4bd4518b31a2ea9"/>
+	</game>
+	<game name="Triple Threat (USA)" id="141277">
+		<category>Games</category>
+		<description>Triple Threat (USA)</description>
+		<serial>59H7720</serial>
+		<rom name="Triple Threat (USA).bin" size="19855584" crc="cfda6708" md5="9925ee5a0a21486b5babca64907f2b8e" sha1="b0d820058e74fb11653e1d1961076d47e53af594"/>
+		<rom name="Triple Threat (USA).cue" size="108" crc="9ff47ee6" md5="8207d1b8b443f84e094e4f91e5f9b467" sha1="23f2aa001aa437015c7c8777c021ee340147ddd1"/>
 	</game>
 	<game name="Triple Train Pak (USA)" id="129508">
 		<category>Games</category>
@@ -208306,76 +208464,6 @@
 		<rom name="Xin Shendiao Xialu (Taiwan) (Disc 4) (Di-Si Juan) (Track 30).bin" size="34762560" crc="9c6bfd84" md5="bd43c1016f681b496f8e06e87cea74b2" sha1="0bc2bb78521b528263111b81a2579c9a05378274"/>
 		<rom name="Xin Shendiao Xialu (Taiwan) (Disc 4) (Di-Si Juan).cue" size="4302" crc="19e611c0" md5="677379455da9542f157110aa19f52560" sha1="22105805595c8cb8977bd04d3c8dea8d4da82fcd"/>
 	</game>
-	<game name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San)" id="97353">
-		<category>Games</category>
-		<description>Xin Shendiao Xialü Wanjiepian (Asia) (Disc 3) (San)</description>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 01).bin" size="1411200" crc="7796c70d" md5="95393576530767d72c2a49323c350764" sha1="c964f6dfacaa72fb5093e23b1d00bed228b49cb3"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 02).bin" size="20260128" crc="24122939" md5="a54d699b678ffcd68aa0dcef8638414e" sha1="ddf480ddccc1d60bfea91dadaff9f6b45054b9d2"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 03).bin" size="21774816" crc="d5cfee79" md5="be5cd73aeb5e2080ed61a7528e99dd71" sha1="02a9eee7e5c5991c34b7ac5875821d38b15810cf"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 04).bin" size="21774816" crc="030d7672" md5="ba9d524ad95caf981b34d064b41eb744" sha1="9d14bad8e44bf53f86734ad8619c78a061043d26"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 05).bin" size="21774816" crc="36a68afa" md5="ae9a4fa7eb95561ad27063cd0e1e1a14" sha1="4410e6590a66c1b05be0256ff154f2224987daae"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 06).bin" size="27245568" crc="6c44dac4" md5="ee86d930b19fe16c62b615b9614bddee" sha1="19ea916d187d24e9e3e574cb912fa2133904363b"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 07).bin" size="20154288" crc="16a018dc" md5="1abb93f5afb12538f848b63d76983384" sha1="7cbae281ac9cb1b3a0c8633f62fdbea0f3eff12b"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 08).bin" size="21487872" crc="0f295e3a" md5="20013bc5197fc573e3894d00d4215047" sha1="ecfe5e61c258d60998fdd8f947341917c3b14a30"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 09).bin" size="21295008" crc="cec2ba26" md5="3334e42af1d6ca776ae8c48641a6bc37" sha1="53a78200470ab3d9f88347289a1e42b2229e350c"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 10).bin" size="26097792" crc="5201bb15" md5="737539718e5baf07582d230de0c05528" sha1="24551b499cc022b16b15d25d862cee0f271aed8b"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 11).bin" size="20215440" crc="82d829c9" md5="9a371d9d1d107dac20a8a28a5ca78fbe" sha1="f76fa98156af070ec44ab8ab2b7c12c40d836acf"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 12).bin" size="22207584" crc="bf637bcf" md5="5a2efaa0712579214e00d7140ad907e3" sha1="4e78c349cc238c83afaffec8f5c87cdb69a6b528"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 13).bin" size="25443936" crc="83dc3be0" md5="03a383afec328453cdd056857a38f20d" sha1="644a1e75da2bb6a6b6380ee146744ccce4827784"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 14).bin" size="24519600" crc="1d5bf9fa" md5="351112cf41634dadf1f846b9662a55f3" sha1="ce9cfc27f655d8e1cb319ae096560c81c483a54f"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 15).bin" size="24430224" crc="f18f0639" md5="a6343b647d84b6e3be6c71e888411e0c" sha1="51161ceec37e1174e3c0d65e8bf9f72228a9e5c4"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 16).bin" size="27365520" crc="67dc61b0" md5="83e2241aafaacc8a94eecf408956c373" sha1="5ad4f130281dff318effd3cb40061c1f32d6a8db"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 17).bin" size="21883008" crc="234ea9f2" md5="12d133b34e92a5fa669bd26665ff01cf" sha1="716c334847a50b66645181108b48d0ce3bf03a6c"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 18).bin" size="24089184" crc="08afb73b" md5="a5da115c514d6530a1551e449389f803" sha1="19eaaf34da215863084a824b19807e43a268748d"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 19).bin" size="26930400" crc="0671b53c" md5="cd6a032a6fc637e3f420a113baf2cda1" sha1="1f5f7fd5d67f5212cf2ddb4e218e9f9eda184cc7"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 20).bin" size="27104448" crc="235741e8" md5="e6c782763e26e0924c20ecc52c4ce7cd" sha1="9dcfacaff6a843d1792ea592d764d2b18e2949c9"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 21).bin" size="27833568" crc="64e86403" md5="8ba7938296e41f0c3fede4cb92ccf9a5" sha1="b64d9c13a251a257834b51767f93c8302e5509f7"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 22).bin" size="24787728" crc="c1b85fac" md5="9c94e53b9e234a2954c83961f9fb8832" sha1="82551658929a5940e33134d7a6dd9d894f73e610"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 23).bin" size="18813648" crc="a35292b6" md5="507dacb801ba8f55024982d027910471" sha1="ba5edde19e5e115b21c6619d105edaeffda2c7d3"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 24).bin" size="24282048" crc="3719c755" md5="07f18e7d95fd15cb7520c09e30b6be5f" sha1="c3130299b5780a29acafb2ab13668bde5f87fe92"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 25).bin" size="26714016" crc="969d1d33" md5="2ede8bbd0ce5ce5c66e11350644b9143" sha1="4ec3dc13eedc77b396d852398296ca5058c9a314"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 26).bin" size="26843376" crc="bb3c2846" md5="08a999c3a4b39df3eb9628b6e4813f7d" sha1="97474525bdd7497820ecb7d036a64a50a3e6b136"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 27).bin" size="23658768" crc="92a365d5" md5="5f7c13de1c47ffa1ede931c366c35784" sha1="a81e58dbc1a6b15a2148769dc371adfeacc16569"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 28).bin" size="23846928" crc="741f6340" md5="ea0300b60493b8662cff896f76e99f84" sha1="6ea621ed72f8f7c0d1e4f73e68d62687d614605d"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 29).bin" size="26316528" crc="77d3e35a" md5="cd7b18f78daafc0d125eef39464e2415" sha1="8e36bd87ceafdd232df851a58a0d5ca1f773fdf8"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San) (Track 30).bin" size="27365520" crc="c78d617c" md5="f4ec7f974a60cc804b9156ad4d5fdeae" sha1="4e3d7f2b51417dacfdbf4e6b89fbbb40aeee5841"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 3) (San).cue" size="4362" crc="2c6eff6e" md5="673b7f536fc0d73d6a0acc608957a8ec" sha1="98266c9f85d1c4c4ee10e01bb89f12aaacfcbfbe"/>
-	</game>
-	<game name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si)" id="97354">
-		<category>Games</category>
-		<description>Xin Shendiao Xialü Wanjiepian (Asia) (Disc 4) (Si)</description>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 01).bin" size="494228112" crc="b138cbae" md5="09b3fe1c8b4e4e728b483fae0ed0c14c" sha1="cb587c6fe78d369d5686c1028cc3296ca2c1e16f"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 02).bin" size="20260128" crc="9a3d9f41" md5="b27329137d67472b1f309bc3e4ea3d90" sha1="a1a13b70bd17d196858faa142c0c02d07fb80420"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 03).bin" size="21774816" crc="1bd841de" md5="1e3b1d3bc3e21fba868794926822d0e8" sha1="65b154b457ea0580510dfa17f4f8508b05820562"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 04).bin" size="21774816" crc="cfcf3486" md5="9da2ea3923725da70c679dca2b33378d" sha1="94bf3f2e77be99686247f57f58e286f073cd5aa1"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 05).bin" size="21777168" crc="ab6125c6" md5="d2f0f59bbce264217216eaffe5fcebf7" sha1="b890e72bb9358ca59e3a5d2c25a19cd5ca0a95d2"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 06).bin" size="1232448" crc="d3f9f761" md5="0657858f4cf6e87878d2e52d4c38cf58" sha1="91fd0242aad2b084eaf91e12d26c50979b11ad94"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 07).bin" size="20154288" crc="dc983f1b" md5="e3955475e11e1cc8a055096b7f2aaabe" sha1="825fa13bba3b9f9583323b4660ec64599849d105"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 08).bin" size="1234800" crc="54e65019" md5="58195ea107993f36269ed108063c7e64" sha1="ffc95d0086632ba50891f26092d66dafe7522f93"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 09).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 10).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 11).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 12).bin" size="22207584" crc="70b98cdf" md5="a2ab104b3ee7e1c26ef04a896ec01e79" sha1="dab4f64403f983f69c1f208b7ce0b5f196bdc2d0"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 13).bin" size="1234800" crc="79d6acd0" md5="c33764f058ac03c6324817eb9dddf9d2" sha1="17bc9072ee503c2a3d2a9890eacf936c04b983d8"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 14).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 15).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 16).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 17).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 18).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 19).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 20).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 21).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 22).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 23).bin" size="18813648" crc="24075c66" md5="2e283d531208c4b84c078b39e4c90b4f" sha1="3627b005d1122258353dc919fbafdce659596e7a"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 24).bin" size="1234800" crc="153ecfdc" md5="442f04ec5c6e00cb69c14a68f32f7f75" sha1="ae71fd92367a83da9adac060bcabc9d953d1a48e"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 25).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 26).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 27).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 28).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 29).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si) (Track 30).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
-		<rom name="Xin Shendiao Xialu Wanjiepian (Asia) (Disc 4) (Si).cue" size="4332" crc="db87b453" md5="28af5d41b5feb54d5eca208bc9a65877" sha1="e00d555d0e17117ffc40ee917691ed9e3580ca90"/>
-	</game>
 	<game name="Xin Shendiao Xialu Wanjiepian (Export) (Disc 1) (Yi)" id="97355">
 		<category>Games</category>
 		<description>Xin Shendiao Xialü Wanjiepian (Export) (Disc 1) (Yi)</description>
@@ -208387,6 +208475,76 @@
 		<description>Xin Shendiao Xialü Wanjiepian (Export) (Disc 2) (Er)</description>
 		<rom name="Xin Shendiao Xialu Wanjiepian (Export) (Disc 2) (Er).bin" size="375920160" crc="e3d0040a" md5="eee073bbb277ab10fc9153912f013297" sha1="17bb43794eea874c8ad3f3ab65b66979eba911cf"/>
 		<rom name="Xin Shendiao Xialu Wanjiepian (Export) (Disc 2) (Er).cue" size="118" crc="549ebd8a" md5="78a80938de63e00cb2a31f2c0a63e81b" sha1="84826d4335e569f752b8ae73fcc2ca56511bd134"/>
+	</game>
+	<game name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San)" id="97353">
+		<category>Games</category>
+		<description>Xin Shendiao Xialü Wanjiepian (Hong Kong) (Disc 3) (San)</description>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 01).bin" size="1411200" crc="7796c70d" md5="95393576530767d72c2a49323c350764" sha1="c964f6dfacaa72fb5093e23b1d00bed228b49cb3"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 02).bin" size="20260128" crc="24122939" md5="a54d699b678ffcd68aa0dcef8638414e" sha1="ddf480ddccc1d60bfea91dadaff9f6b45054b9d2"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 03).bin" size="21774816" crc="d5cfee79" md5="be5cd73aeb5e2080ed61a7528e99dd71" sha1="02a9eee7e5c5991c34b7ac5875821d38b15810cf"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 04).bin" size="21774816" crc="030d7672" md5="ba9d524ad95caf981b34d064b41eb744" sha1="9d14bad8e44bf53f86734ad8619c78a061043d26"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 05).bin" size="21774816" crc="36a68afa" md5="ae9a4fa7eb95561ad27063cd0e1e1a14" sha1="4410e6590a66c1b05be0256ff154f2224987daae"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 06).bin" size="27245568" crc="6c44dac4" md5="ee86d930b19fe16c62b615b9614bddee" sha1="19ea916d187d24e9e3e574cb912fa2133904363b"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 07).bin" size="20154288" crc="16a018dc" md5="1abb93f5afb12538f848b63d76983384" sha1="7cbae281ac9cb1b3a0c8633f62fdbea0f3eff12b"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 08).bin" size="21487872" crc="0f295e3a" md5="20013bc5197fc573e3894d00d4215047" sha1="ecfe5e61c258d60998fdd8f947341917c3b14a30"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 09).bin" size="21295008" crc="cec2ba26" md5="3334e42af1d6ca776ae8c48641a6bc37" sha1="53a78200470ab3d9f88347289a1e42b2229e350c"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 10).bin" size="26097792" crc="5201bb15" md5="737539718e5baf07582d230de0c05528" sha1="24551b499cc022b16b15d25d862cee0f271aed8b"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 11).bin" size="20215440" crc="82d829c9" md5="9a371d9d1d107dac20a8a28a5ca78fbe" sha1="f76fa98156af070ec44ab8ab2b7c12c40d836acf"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 12).bin" size="22207584" crc="bf637bcf" md5="5a2efaa0712579214e00d7140ad907e3" sha1="4e78c349cc238c83afaffec8f5c87cdb69a6b528"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 13).bin" size="25443936" crc="83dc3be0" md5="03a383afec328453cdd056857a38f20d" sha1="644a1e75da2bb6a6b6380ee146744ccce4827784"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 14).bin" size="24519600" crc="1d5bf9fa" md5="351112cf41634dadf1f846b9662a55f3" sha1="ce9cfc27f655d8e1cb319ae096560c81c483a54f"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 15).bin" size="24430224" crc="f18f0639" md5="a6343b647d84b6e3be6c71e888411e0c" sha1="51161ceec37e1174e3c0d65e8bf9f72228a9e5c4"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 16).bin" size="27365520" crc="67dc61b0" md5="83e2241aafaacc8a94eecf408956c373" sha1="5ad4f130281dff318effd3cb40061c1f32d6a8db"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 17).bin" size="21883008" crc="234ea9f2" md5="12d133b34e92a5fa669bd26665ff01cf" sha1="716c334847a50b66645181108b48d0ce3bf03a6c"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 18).bin" size="24089184" crc="08afb73b" md5="a5da115c514d6530a1551e449389f803" sha1="19eaaf34da215863084a824b19807e43a268748d"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 19).bin" size="26930400" crc="0671b53c" md5="cd6a032a6fc637e3f420a113baf2cda1" sha1="1f5f7fd5d67f5212cf2ddb4e218e9f9eda184cc7"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 20).bin" size="27104448" crc="235741e8" md5="e6c782763e26e0924c20ecc52c4ce7cd" sha1="9dcfacaff6a843d1792ea592d764d2b18e2949c9"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 21).bin" size="27833568" crc="64e86403" md5="8ba7938296e41f0c3fede4cb92ccf9a5" sha1="b64d9c13a251a257834b51767f93c8302e5509f7"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 22).bin" size="24787728" crc="c1b85fac" md5="9c94e53b9e234a2954c83961f9fb8832" sha1="82551658929a5940e33134d7a6dd9d894f73e610"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 23).bin" size="18813648" crc="a35292b6" md5="507dacb801ba8f55024982d027910471" sha1="ba5edde19e5e115b21c6619d105edaeffda2c7d3"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 24).bin" size="24282048" crc="3719c755" md5="07f18e7d95fd15cb7520c09e30b6be5f" sha1="c3130299b5780a29acafb2ab13668bde5f87fe92"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 25).bin" size="26714016" crc="969d1d33" md5="2ede8bbd0ce5ce5c66e11350644b9143" sha1="4ec3dc13eedc77b396d852398296ca5058c9a314"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 26).bin" size="26843376" crc="bb3c2846" md5="08a999c3a4b39df3eb9628b6e4813f7d" sha1="97474525bdd7497820ecb7d036a64a50a3e6b136"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 27).bin" size="23658768" crc="92a365d5" md5="5f7c13de1c47ffa1ede931c366c35784" sha1="a81e58dbc1a6b15a2148769dc371adfeacc16569"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 28).bin" size="23846928" crc="741f6340" md5="ea0300b60493b8662cff896f76e99f84" sha1="6ea621ed72f8f7c0d1e4f73e68d62687d614605d"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 29).bin" size="26316528" crc="77d3e35a" md5="cd7b18f78daafc0d125eef39464e2415" sha1="8e36bd87ceafdd232df851a58a0d5ca1f773fdf8"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San) (Track 30).bin" size="27365520" crc="c78d617c" md5="f4ec7f974a60cc804b9156ad4d5fdeae" sha1="4e3d7f2b51417dacfdbf4e6b89fbbb40aeee5841"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 3) (San).cue" size="4512" crc="578de410" md5="8e22331b5b95ad259d29ece5b8497f19" sha1="4d788bd77b9bfb06ed5af5b496e802e06d2f7059"/>
+	</game>
+	<game name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si)" id="97354">
+		<category>Games</category>
+		<description>Xin Shendiao Xialü Wanjiepian (Hong Kong) (Disc 4) (Si)</description>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 01).bin" size="494228112" crc="b138cbae" md5="09b3fe1c8b4e4e728b483fae0ed0c14c" sha1="cb587c6fe78d369d5686c1028cc3296ca2c1e16f"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 02).bin" size="20260128" crc="9a3d9f41" md5="b27329137d67472b1f309bc3e4ea3d90" sha1="a1a13b70bd17d196858faa142c0c02d07fb80420"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 03).bin" size="21774816" crc="1bd841de" md5="1e3b1d3bc3e21fba868794926822d0e8" sha1="65b154b457ea0580510dfa17f4f8508b05820562"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 04).bin" size="21774816" crc="cfcf3486" md5="9da2ea3923725da70c679dca2b33378d" sha1="94bf3f2e77be99686247f57f58e286f073cd5aa1"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 05).bin" size="21777168" crc="ab6125c6" md5="d2f0f59bbce264217216eaffe5fcebf7" sha1="b890e72bb9358ca59e3a5d2c25a19cd5ca0a95d2"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 06).bin" size="1232448" crc="d3f9f761" md5="0657858f4cf6e87878d2e52d4c38cf58" sha1="91fd0242aad2b084eaf91e12d26c50979b11ad94"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 07).bin" size="20154288" crc="dc983f1b" md5="e3955475e11e1cc8a055096b7f2aaabe" sha1="825fa13bba3b9f9583323b4660ec64599849d105"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 08).bin" size="1234800" crc="54e65019" md5="58195ea107993f36269ed108063c7e64" sha1="ffc95d0086632ba50891f26092d66dafe7522f93"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 09).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 10).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 11).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 12).bin" size="22207584" crc="70b98cdf" md5="a2ab104b3ee7e1c26ef04a896ec01e79" sha1="dab4f64403f983f69c1f208b7ce0b5f196bdc2d0"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 13).bin" size="1234800" crc="79d6acd0" md5="c33764f058ac03c6324817eb9dddf9d2" sha1="17bc9072ee503c2a3d2a9890eacf936c04b983d8"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 14).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 15).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 16).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 17).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 18).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 19).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 20).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 21).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 22).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 23).bin" size="18813648" crc="24075c66" md5="2e283d531208c4b84c078b39e4c90b4f" sha1="3627b005d1122258353dc919fbafdce659596e7a"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 24).bin" size="1234800" crc="153ecfdc" md5="442f04ec5c6e00cb69c14a68f32f7f75" sha1="ae71fd92367a83da9adac060bcabc9d953d1a48e"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 25).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 26).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 27).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 28).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 29).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si) (Track 30).bin" size="1234800" crc="d42c677c" md5="e0c43bd80fcf62f0a3d3a4ed930312f1" sha1="37276f79e8923d659b24ed3ab916b9191e89f5c6"/>
+		<rom name="Xin Shendiao Xialu Wanjiepian (Hong Kong) (Disc 4) (Si).cue" size="4482" crc="ebce33f9" md5="874da1a02f470841ec965d65fd5847d2" sha1="267d46906ae98bb0de777268acdf2af1b1b760c1"/>
 	</game>
 	<game name="Xin Shiji Fuyin Zhanshi - Gangtie Girlfriend (Taiwan) (Disc A)" id="90444">
 		<category>Games</category>
