@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Commodore - Amiga CDTV</name>
-		<description>Commodore - Amiga CDTV - Datfile (65) (2026-12-20 11-09-14)</description>
-		<version>2026-12-20 11-09-14</version>
-		<date>2026-12-20 11-09-14</date>
+		<description>Commodore - Amiga CDTV - Datfile (68) (2026-12-21 18-55-38)</description>
+		<version>2026-12-21 18-55-38</version>
+		<date>2026-12-21 18-55-38</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -239,6 +239,13 @@
 		<rom name="CDTV Demo Disc (Europe) (Disc 2) (Amiga CDTV - Amiga 600 - Amiga 600 HD).cue" size="138" crc="444bae45" md5="54e0dbcf821780c8d5ce91646e5194f0" sha1="97e42a7e2bd4f621510cdb11d915051079834acf"/>
 		<rom name="CDTV Demo Disc (Europe) (Disc 2) (Amiga CDTV - Amiga 600 - Amiga 600 HD).bin" size="81144000" crc="d8a48e3c" md5="fce0a1df485e9e5ac538fdc06e29b68b" sha1="c6b52e93fb7cae4048cf5c47c0ed54f8d6ddff82"/>
 	</game>
+	<game name="CDTV Interactive Point of Sale Compact Disc, The (Europe)" id="141304">
+		<category>Applications</category>
+		<description>CDTV Interactive Point of Sale Compact Disc, The (Europe)</description>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe).cue" size="261" crc="6a4a4c93" md5="5bb45a115cd9cd7e492b2ab4affa820b" sha1="d6921e8c72ffb6417bfb33232d9514dc84394098"/>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe) (Track 1).bin" size="150116400" crc="543ad246" md5="f74f3d8d55405576fc9917a01d82a01f" sha1="0fe8c3eebaf38cc7b23d3400eac62ebcdc2113b0"/>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe) (Track 2).bin" size="131947200" crc="bd278cfd" md5="7fab6e68802eaab59041f0fd3b9c277f" sha1="8a4e618c4c80d1e7e24174e7ab74aa61c8ff1cc9"/>
+	</game>
 	<game name="Cinderella - The Original Fairy Tale (USA) (En,Fr,De,Es,It)" id="16293">
 		<category>Educational</category>
 		<serial>CDRM 735100</serial>
@@ -251,6 +258,12 @@
 		<description>Classic Board Games (Europe) (En,Ja,Fr,De,Es,It)</description>
 		<rom name="Classic Board Games (Europe) (En,Ja,Fr,De,Es,It).cue" size="114" crc="2a14355f" md5="cb64d8efa755b6dae5634b4a4fd71053" sha1="28d8e8e1ee93cff118663a3bfa00ebc331e70868"/>
 		<rom name="Classic Board Games (Europe) (En,Ja,Fr,De,Es,It).bin" size="113926176" crc="5540a1d9" md5="343851d323c2d708ceb39208f98d712d" sha1="3080a6870e2f574672d8349562df52b4014b8427"/>
+	</game>
+	<game name="Classic Board Games (USA)" id="141303">
+		<category>Games</category>
+		<description>Classic Board Games (USA)</description>
+		<rom name="Classic Board Games (USA).cue" size="91" crc="9049bb3b" md5="7cee8d6ed8d2f6583f28fa5530209eea" sha1="cf6440ed4587e719a7db7bb412e46809dc0418de"/>
+		<rom name="Classic Board Games (USA).bin" size="114189600" crc="2927bfe6" md5="691579e9b3e97526a783673180a62dd0" sha1="cb113c61cbd8ea9ff25761ddf292f19d29660bab"/>
 	</game>
 	<game name="Curse of Ra, The (Germany)" id="3046">
 		<category>Games</category>
@@ -414,6 +427,12 @@
 		<description>Log!cal (Europe)</description>
 		<rom name="Log!cal (Europe).cue" size="82" crc="fad771da" md5="ffde14e09e6466114b3b0f15f9a2e145" sha1="f7ec454633127a2547f4fd9017cfc29cc6c0b08c"/>
 		<rom name="Log!cal (Europe).bin" size="20815200" crc="9005c890" md5="cbe25fd3c5bcf9e6edcff7c9e940b864" sha1="200f812cb38236840c3189c71108c63d8bc41d24"/>
+	</game>
+	<game name="Long Hard Day on the Ranch, A (USA)" id="141302">
+		<category>Multimedia</category>
+		<description>Long Hard Day on the Ranch, A (USA)</description>
+		<rom name="Long Hard Day on the Ranch, A (USA).cue" size="101" crc="f6f535ea" md5="f8655372881f78d5ba4319487debb5bf" sha1="f9fabdcab8449cb98a39c4982036d166f8870c5f"/>
+		<rom name="Long Hard Day on the Ranch, A (USA).bin" size="204054816" crc="c2331ba6" md5="e663b5e4495e09bdd3e2883bf1a33ff7" sha1="cc5548fff31d1b78ece54c67b0b31701f9e93828"/>
 	</game>
 	<game name="Mud Puddle (USA) (En,Fr,De,Es,It)" id="16292">
 		<category>Educational</category>

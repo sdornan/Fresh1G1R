@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,822) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-21 03-05-38) (Retool)</description>
-		<version>2026-12-21 03-05-38</version>
-		<date>2026-12-21 08-47-18</date>
+		<description>IBM - PC compatible (13,822) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-22 02-15-38) (Retool)</description>
+		<version>2026-12-22 02-15-38</version>
+		<date>2026-12-22 08-53-03</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -41462,7 +41462,7 @@
 		<description>Half-Life: Counter-Strike (USA, Asia)</description>
 		<version>1.0.0.0</version>
 		<rom name="Half-Life - Counter-Strike (USA, Asia).bin" size="530686464" crc="795fadf7" md5="02f391db43d871ee807ea6e020561d59" sha1="c63eb9b4f3110ab27f72b0ee95c8c317b6363af2"/>
-		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="104" crc="4db52c9d" md5="9869323e89e63ce48ba871e892e9f2f8" sha1="aeb8947cc429de941d05f85962a0c1dc64b6bf79"/>
+		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="127" crc="8451b648" md5="6567ff9a359a76da3154f29b0285fa48" sha1="59c83cc8a1b5583ec4caddbf73d220cad63d8e84"/>
 	</game>
 	<game name="Half-Life - Initial Encounter (USA) (Alt)" id="91759">
 		<category>Games</category>
@@ -41481,32 +41481,31 @@
 		<rom name="Half-Life - Initial Encounter (USA) (Alt) (Track 11).bin" size="14594160" crc="05219c36" md5="b2a788bd6934a4a29cdb7cb074fdbf84" sha1="fc9d921cb6ee7478a84802af20d36a6612d67a3d"/>
 		<rom name="Half-Life - Initial Encounter (USA) (Alt).cue" size="1271" crc="9c1c8807" md5="b5ff3ab4786d1b29919e28af52deb9ce" sha1="bcf4c3b8fece8cb3c5352ca681f4ef07032c9e68"/>
 	</game>
-	<game name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2)" id="94785">
+	<game name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4)" id="141310">
 		<category>Games</category>
-		<description>Half-Life: Opposing Force (USA) (Rev 1) (Alt 2)</description>
-		<serial>S7117630</serial>
+		<description>Half-Life: Opposing Force (USA) (Rev 1) (Alt 4)</description>
 		<version>1.0.0.1</version>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 01).bin" size="378171024" crc="a8e3a12b" md5="2d6de0ed782043d0ae52f19cc20a684e" sha1="ebbcde093c718e5ba2f31086022a8bd977bd68aa"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 02).bin" size="3031728" crc="ff1fc686" md5="a9dbec006726803760de985c0533847f" sha1="52bfb5bb7c05ab13f1690075f5b612ddd1affd3b"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 03).bin" size="12557328" crc="bc44e1f0" md5="bda0fb2395bf6a8774bb84e54ca428c9" sha1="a6cd3e2f7fbab63321488ddf9f8adb51882d9a75"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 04).bin" size="20069616" crc="6e071c5d" md5="f578bb55fa9aa3ca98e890a5a69f19dc" sha1="985b0dba55290dd9512d24162a14f7b57329d86c"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 05).bin" size="3062304" crc="11028872" md5="818d122d6ad81168cfa107d4da4c4ff8" sha1="c2f4385373da89f5fce6db8e6fe62d60a60bfd7e"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 06).bin" size="11030880" crc="9fa92806" md5="8704620ba6017f7f06ccd4e8349d2291" sha1="9854834614193aaf94f2edde0d89ee5983110790"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 07).bin" size="17324832" crc="9d62648f" md5="20d510e02398007a0178b31a7eaf76ef" sha1="cdcc2ad691668af5ed7827b8c2dadea41f72843e"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 08).bin" size="14043792" crc="25323210" md5="4224a06bdff43555fd4a89a0b58ef13a" sha1="08b2b9e6ab18ce186c4bbdf336b258ab225803b1"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 09).bin" size="19208784" crc="b56d7d22" md5="2bf6cbbe57b1dff4dcd45d0a58ef50ba" sha1="6575cec783eb359b69dba072ef3e5f87728bd38a"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 10).bin" size="22405152" crc="dcd3e884" md5="527ddded59605657597081fd65190d47" sha1="1064c656ae52fe28a3a5f66f39fbb21129b3ac36"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 11).bin" size="14434224" crc="f4a8893f" md5="686ce74943338c3fe9de5633ca363ab4" sha1="ccd9406947672562717c4b0f4165801dc04859ed"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 12).bin" size="13524000" crc="93475d71" md5="3f3a616b3dc72ce8dcd73ac7cee38a37" sha1="1dda318c66594b2c7408376a363172adfaaad3d9"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 13).bin" size="15384432" crc="6a2cdd9b" md5="9306b494e78ecc781bdc112f5e2fd969" sha1="2e2c61305e3c2d8290c36b09b49dc7fb677367e1"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 14).bin" size="9447984" crc="5e5d9cc9" md5="1abfc61ff6c157d8462d344bfacd71c2" sha1="37eb2916452283e8b4df857232dde7398e5a5ef1"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 15).bin" size="14970480" crc="3f930530" md5="dea1f47e2b792764a1d6fa39253f8c2e" sha1="25eecd4c40ed5c023a48987c85fc21fbec2c237c"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 16).bin" size="15215088" crc="0788e201" md5="26bc32df4809de418bee95ac7bc0fa1c" sha1="d87deb134b95530e268ccf9f4ffddbdadd77bebf"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 17).bin" size="21073920" crc="43cd235b" md5="4705b1e86c5d34434a5faaa134ef8ad5" sha1="5e50642ee36e6673e4b5c7650ec4d8970ff236bf"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 18).bin" size="10412304" crc="0f1c57d4" md5="e84d9fa701cb9d9a8ea737adef0dfe6b" sha1="8e577454af24d375406ed2e7dd109fd9eea3da45"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 19).bin" size="22002960" crc="eb05fceb" md5="1550de2353d6c1015099b69f300e1063" sha1="f83916f72b1bbcf6c6307183cbbe048d3b8d7c2a"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2) (Track 20).bin" size="16487520" crc="a179cef7" md5="2bff3caa749768bf64435072e484b603" sha1="7effab2903697f813397810c01d4b025343569c4"/>
-		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 2).cue" size="2842" crc="a864e8a6" md5="251750c4cb68f677e0748f887caca20f" sha1="e7d758d5f8634f7f99189362a2cea5a2c41d9972"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 01).bin" size="378163968" crc="15c214d7" md5="012d3eaa8837d1f5b1a8bdae3176b2fa" sha1="b25b0ce3a6021fad84b89c686868c6cd1fdf6e63"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 02).bin" size="3027024" crc="089c2414" md5="d9267a108c301cb3ee7346e5cc0e7764" sha1="958d298cf44f6dbb926e136e7a7942e242d41788"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 03).bin" size="8530704" crc="74c6e057" md5="9ac09d8c328c566b3ce6a494d9a8fefb" sha1="e3d61087b8ec0407abbdc6ecfbc47d0eda47dc77"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 04).bin" size="23903376" crc="c0eb5097" md5="fac81029d01cb4c6e7456cdd9fe59222" sha1="e12c13a81bfdb1533440d35be669f74e49af7fe4"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 05).bin" size="3255168" crc="4231c708" md5="a6fcaad5a7c700867c07279a6428f15c" sha1="8a7fafabf68b03bab999f5ad802afb6cb059ae22"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 06).bin" size="10750992" crc="f6b75bdb" md5="3646ac35efee981a54f3733507b5dca8" sha1="14294f6947aab8411eb14a3dad93637cac737f7e"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 07).bin" size="17604720" crc="2ce61d4c" md5="e4b2c24b79b8720d02243abda58bac7b" sha1="5eb6023b16191352209ad057c4b9bbd7c7006e11"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 08).bin" size="13865040" crc="23f3fc1a" md5="0e6ba4b540038fbb3081fa3da3bdf349" sha1="6b62106782d5dd25f915b658b7c06f5b4a805ef8"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 09).bin" size="19387536" crc="6f3947a6" md5="a3bdfccbd4c7f53f5699bdac3bebf191" sha1="e7ddb6feeeefee057cb599aa9abb63beec07c118"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 10).bin" size="22405152" crc="972161b8" md5="d1ac01c287aeff1dacfdded0a61b3c65" sha1="749accb21f752e3ac7d1eaef51b1f3e34d6fca23"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 11).bin" size="14422464" crc="cf1ec541" md5="9c2dd87975d8772c8c56e691c6b11790" sha1="6c2b66e7bb0ba670430dbd21bb96cbceec79cad2"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 12).bin" size="13535760" crc="1350a112" md5="98a9e955cf546129fac491d6092d64cd" sha1="5bb46c1cf05d0293671fdafb57d096da0522467d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 13).bin" size="15349152" crc="12d01ce3" md5="963100af4642428bb7f63f85a2118e2d" sha1="d8a0f35547c438bf8520c81588445d9e0d499a9d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 14).bin" size="9483264" crc="50b48a15" md5="a99c38afaa3ab5aebdaca0aeeecc718b" sha1="27afb04362c9016757c9e24132caf424d26f0bf1"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 15).bin" size="14958720" crc="a19979f7" md5="5f86ec88a0ab5e762eccc446fda72144" sha1="425fd8732420880609ec5811d1562230bd9ba3ad"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 16).bin" size="15224496" crc="59cc5e81" md5="b1b8541faf828eec57adadb01c5fc2cd" sha1="2d949105b168b67b1cceb97cc33c182d8ab5583d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 17).bin" size="16600416" crc="0789591f" md5="af4a575d7e3eaa7be18a8ac0cb4ccc44" sha1="ce1bbedb1e7ed8250613844fb0f05574e2d64cac"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 18).bin" size="14888160" crc="33accfab" md5="b1c4eaec8e5666a82a5e385fa91439fb" sha1="aba5e8f5a46b54323431aa0fb3364565efaf7a9e"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 19).bin" size="13592208" crc="836b0c7a" md5="a1ecf0ab16cfd3b560b6a1461fbd37a5" sha1="25c37903d7186d609c07a67a395f936659fd44e7"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 20).bin" size="24907680" crc="fb97513d" md5="6ea8f77189c1fe7f9158f9357a2f64d1" sha1="22251fcb23bbd1d04e7965b6dbc383f19df3c115"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4).cue" size="2842" crc="3f2666fc" md5="2e8575abec2772ce6f32174ea522663e" sha1="b4c559c2123b9661b9c1a1648f3943b56c701c8d"/>
 	</game>
 	<game name="Half-Life 1 Anthology (Russia) (Disc 1)" id="104790">
 		<category>Games</category>
@@ -46347,12 +46346,12 @@
 		<rom name="IGT Slots - Texa$ Tea (USA).bin" size="520384704" crc="cda31204" md5="1921ac2a5fdb1bc24a2864183f860628" sha1="2289f17c9d70ddc6d28d31fd055fee3b9049129e"/>
 		<rom name="IGT Slots - Texa$ Tea (USA).cue" size="93" crc="ca2f3583" md5="d7ebfe0c6d8a2cf85580abf293f445b6" sha1="76adf2fe81ab1222c32bc09bc7960d8dfa5e6e25"/>
 	</game>
-	<game name="IGT Slots - Wolf Run (USA) (v1.0.1)" id="117754">
+	<game name="IGT Slots - Wolf Run (USA) (v1.0.3)" id="141301">
 		<category>Games</category>
-		<description>IGT Slots: Wolf Run (USA) (v1.0.1)</description>
-		<version>1.0.1</version>
-		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).bin" size="443561328" crc="951ecb06" md5="61a2bd93821a4101c6aac7290d00d0bd" sha1="7bd8b7a9f9300083326890a117120b2d4a1b6e03"/>
-		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).cue" size="101" crc="a0e1d549" md5="89a6176e40551f1c432f88eb2bc77d6b" sha1="7044ea8d02b149103f94a8a1acbc65d44a06608b"/>
+		<description>IGT Slots: Wolf Run (USA) (v1.0.3)</description>
+		<version>1.0.3</version>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).bin" size="444090528" crc="8a3f9bd1" md5="dc9bf6ff11e34a7a04028ceb5ddf48db" sha1="aa6e471e6e9d7cbfb9a5207b4cd290f00b904072"/>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).cue" size="101" crc="17a713e8" md5="58e86632a59134cd0a075513fb456715" sha1="c144ba322d4527f409e43c63c0338f2065915874"/>
 	</game>
 	<game name="IGT Slots Lucky Larry's Lobstermania (USA)" id="63922">
 		<category>Games</category>

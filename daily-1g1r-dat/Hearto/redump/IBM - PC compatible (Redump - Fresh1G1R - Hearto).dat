@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,922) (-y) [-aAbBcefkmMoprv] (2026-12-21 03-05-38) (Retool)</description>
-		<version>2026-12-21 03-05-38</version>
-		<date>2026-12-21 08-41-23</date>
+		<description>IBM - PC compatible (26,928) (-y) [-aAbBcefkmMoprv] (2026-12-22 02-15-38) (Retool)</description>
+		<version>2026-12-22 02-15-38</version>
+		<date>2026-12-22 08-44-31</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -36996,6 +36996,13 @@
 		<rom name="Creatures - Norm-tachi no Sekai (Japan).bin" size="165957120" crc="cd85465b" md5="6556de81a4c3d7cc154abac89396d2d5" sha1="26a0d2058d8dba4f083fe02d2e7801e8d91cd241"/>
 		<rom name="Creatures - Norm-tachi no Sekai (Japan).cue" size="105" crc="19131372" md5="e421414e92f1e9d17f2b97f350af86c2" sha1="4021e429c87e150826ff778b5227630c5666b619"/>
 	</game>
+	<game name="Creatures - Pokorenie kosmosa (Russia)" id="141312">
+		<category>Games</category>
+		<description>Creatures: Pokorenie kosmosa (Russia)</description>
+		<serial>RUSSOBIT-M 2004/554</serial>
+		<rom name="Creatures - Pokorenie kosmosa (Russia).bin" size="750513792" crc="f6de0be1" md5="eaade9283045036b60b41f574f9fa8b4" sha1="d81bafd07ba82b351d0b5a6918ae8b05815c06d7"/>
+		<rom name="Creatures - Pokorenie kosmosa (Russia).cue" size="104" crc="acd9c52e" md5="eda672daf11f244cf9a4a3b139af28bd" sha1="34eb3a113c0e645f33802aed36a7f2d63c782795"/>
+	</game>
 	<game name="Creatures - The Albian Years (Germany)" id="67058">
 		<category>Games</category>
 		<description>Creatures: The Albian Years (Germany)</description>
@@ -54568,12 +54575,12 @@
 		<rom name="Egypt III - The Fate of Ramses (Europe) (Disc 3).bin" size="797803104" crc="8457bd43" md5="99a1075b99bb24bc18e848ca08a577a8" sha1="c8f7306b277f160b1562f934e6e3f6eda490f602"/>
 		<rom name="Egypt III - The Fate of Ramses (Europe) (Disc 3).cue" size="114" crc="5580ddbd" md5="306af30afd6c94d1d82c638bf30d522c" sha1="0e7b076ca4c86383bb43970fe211e86f9434843d"/>
 	</game>
-	<game name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France)" id="134663">
+	<game name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France)" id="134663">
 		<category>Games</category>
-		<description>Égypte : 1156 av. J.-C. - L'Énigme de la tombe royale (France)</description>
+		<description>Égypte : 1156 AV. J.-C. - L'Énigme de la Tombe Royale (France)</description>
 		<serial>EGYFRPC-CD/b</serial>
-		<rom name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France).bin" size="534216816" crc="8d951887" md5="227b1993864632ca9d4ac81d4c853c9f" sha1="3b11807a500fbc5bc422df0fa214b2636f71a6a2"/>
-		<rom name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France).cue" size="151" crc="c13b6f61" md5="d2d7456ce8e8646e625314162e7c13ea" sha1="41308027568a6c6304276bb0e5e600473b16f071"/>
+		<rom name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France).bin" size="534216816" crc="8d951887" md5="227b1993864632ca9d4ac81d4c853c9f" sha1="3b11807a500fbc5bc422df0fa214b2636f71a6a2"/>
+		<rom name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France).cue" size="151" crc="9531a822" md5="c3c5c1366340389c5309ede37ec9c551" sha1="45c538208f8b2d1dd740c4adb8eee59df07ebdec"/>
 	</game>
 	<game name="Egypte - 1156 voor Christus - Het Raadsel van de Koninklijke Tombe (Netherlands)" id="97065">
 		<category>Games</category>
@@ -67892,6 +67899,20 @@
 		<rom name="FunPack 3D (USA).bin" size="83954640" crc="2f5c2bca" md5="bc3bf305df0ec970e2722e7ca4dcd7ec" sha1="97800c43e44c815b2c42c3d80963081c8d61b2d3"/>
 		<rom name="FunPack 3D (USA).cue" size="82" crc="0d3b46a1" md5="ebeb50639d7d451d76835cc3edd7ebc0" sha1="ce664f3c747814de6c27e476a04a6db58c43c3a6"/>
 	</game>
+	<game name="Funfte Dimension, Die (Germany) (Disc 1)" id="141290">
+		<category>Games</category>
+		<description>Fünfte Dimension, Die (Germany) (Disc 1)</description>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 1).bin" size="749116704" crc="6d46f8fb" md5="3c37f44032130833634cafbc7096c65f" sha1="216d91dbf3cf3419cfd086570b666dba18490f18"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 2).bin" size="7615776" crc="109484f2" md5="a1ef2737de27bceb3c68639b99e821f8" sha1="81fde36f6b2ee214f493c5b643c9ff5cae4ac0da"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 3).bin" size="8573040" crc="0fda6aa0" md5="842596e4775f7c7cbd9fe97b8c5403fe" sha1="83834e3910b30db44745cd940960215838b31b95"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1).cue" size="417" crc="d0b09122" md5="a7b6c1e7be07e95b7af21fa027709c73" sha1="61ffcb3e103c298af313a1ddcc557e19cd8a24b1"/>
+	</game>
+	<game name="Funfte Dimension, Die (Germany) (Disc 2)" id="141291">
+		<category>Games</category>
+		<description>Fünfte Dimension, Die (Germany) (Disc 2)</description>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 2).bin" size="781233264" crc="d7e429a8" md5="a27d9ce55418f16ec04d676864c6014a" sha1="7132aae813adc7a46fb7d31e130b4045f1cc7474"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 2).cue" size="129" crc="a8b0910a" md5="15fc0a4cae7e811f95949c0d104e0e89" sha1="b6560fae168d0a758a9651db4c6c5cdaa7af9098"/>
+	</game>
 	<game name="Funfte Element, Das (Germany) (Rerelease)" id="83269">
 		<category>Games</category>
 		<description>Fünfte Element, Das (Germany) (Rerelease)</description>
@@ -77147,7 +77168,7 @@
 		<description>Half-Life: Counter-Strike (USA, Asia)</description>
 		<version>1.0.0.0</version>
 		<rom name="Half-Life - Counter-Strike (USA, Asia).bin" size="530686464" crc="795fadf7" md5="02f391db43d871ee807ea6e020561d59" sha1="c63eb9b4f3110ab27f72b0ee95c8c317b6363af2"/>
-		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="104" crc="4db52c9d" md5="9869323e89e63ce48ba871e892e9f2f8" sha1="aeb8947cc429de941d05f85962a0c1dc64b6bf79"/>
+		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="127" crc="8451b648" md5="6567ff9a359a76da3154f29b0285fa48" sha1="59c83cc8a1b5583ec4caddbf73d220cad63d8e84"/>
 	</game>
 	<game name="Half-Life - Day One (USA) (1999-02-25)" id="122261">
 		<category>Demos</category>
@@ -85946,12 +85967,12 @@
 		<rom name="IGT Slots - Texa$ Tea (USA).bin" size="520384704" crc="cda31204" md5="1921ac2a5fdb1bc24a2864183f860628" sha1="2289f17c9d70ddc6d28d31fd055fee3b9049129e"/>
 		<rom name="IGT Slots - Texa$ Tea (USA).cue" size="93" crc="ca2f3583" md5="d7ebfe0c6d8a2cf85580abf293f445b6" sha1="76adf2fe81ab1222c32bc09bc7960d8dfa5e6e25"/>
 	</game>
-	<game name="IGT Slots - Wolf Run (USA) (v1.0.1)" id="117754">
+	<game name="IGT Slots - Wolf Run (USA) (v1.0.3)" id="141301">
 		<category>Games</category>
-		<description>IGT Slots: Wolf Run (USA) (v1.0.1)</description>
-		<version>1.0.1</version>
-		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).bin" size="443561328" crc="951ecb06" md5="61a2bd93821a4101c6aac7290d00d0bd" sha1="7bd8b7a9f9300083326890a117120b2d4a1b6e03"/>
-		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).cue" size="101" crc="a0e1d549" md5="89a6176e40551f1c432f88eb2bc77d6b" sha1="7044ea8d02b149103f94a8a1acbc65d44a06608b"/>
+		<description>IGT Slots: Wolf Run (USA) (v1.0.3)</description>
+		<version>1.0.3</version>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).bin" size="444090528" crc="8a3f9bd1" md5="dc9bf6ff11e34a7a04028ceb5ddf48db" sha1="aa6e471e6e9d7cbfb9a5207b4cd290f00b904072"/>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).cue" size="101" crc="17a713e8" md5="58e86632a59134cd0a075513fb456715" sha1="c144ba322d4527f409e43c63c0338f2065915874"/>
 	</game>
 	<game name="IGT Slots Lucky Larry's Lobstermania (USA)" id="63922">
 		<category>Games</category>
@@ -94422,6 +94443,13 @@
 		<rom name="KaoKao, Los (Spain, Portugal) (Es,Pt) (Track 2).bin" size="526815072" crc="8f59da33" md5="48b46d3a19bc6896d3647d0f21aae815" sha1="4606293668d4168f2eaf8ba309f8f87010678cdb"/>
 		<rom name="KaoKao, Los (Spain, Portugal) (Es,Pt).cue" size="253" crc="49f8d6d1" md5="f1fa125a9a23c72b65b773d0d62c8c2e" sha1="a08596811e3be3234a11dda093b8896efcd296b3"/>
 	</game>
+	<game name="Kapitan Klyk (Russia)" id="141313">
+		<category>Games</category>
+		<description>Kapitan Klyk (Russia)</description>
+		<serial>RUSSOBIT-M 2003/397</serial>
+		<rom name="Kapitan Klyk (Russia).bin" size="470355312" crc="2f79df80" md5="f7960d6c817eb98c5678ac67ec050afa" sha1="35523487b572fb9d13648dfbd66d7106112c6884"/>
+		<rom name="Kapitan Klyk (Russia).cue" size="87" crc="3acd90f4" md5="798df8fe3597bed8b611ad5bb93b6908" sha1="676c242eda109ea901d0fb1b44643ec2e9608bd3"/>
+	</game>
 	<game name="Kapitan Pazur - Drapiezna Edycja (Poland)" id="55099">
 		<category>Games</category>
 		<description>Kapitan Pazur: Drapieżna Edycja (Poland)</description>
@@ -98091,6 +98119,13 @@
 		<category>Games</category>
 		<description>Kuon no Kizuna Sairinshou Full Voice-ban (Japan)</description>
 		<rom name="Kuon no Kizuna Sairinshou Full Voice-ban (Japan).iso" size="2029291520" crc="3468953b" md5="e398079317303bef5e8804a3c0981bca" sha1="0434cdbb415d409623748ecaea7b331a458aadb4"/>
+	</game>
+	<game name="Kurageddon (Russia)" id="141314">
+		<category>Games</category>
+		<description>Kurageddon (Russia)</description>
+		<serial>RUSSOBIT-M 2003/399</serial>
+		<rom name="Kurageddon (Russia).bin" size="817188288" crc="6472f086" md5="3ac35bf461ad0a2af74b9d966d041d53" sha1="2c2f19c07a6b19311c8580d8316ee58e29531828"/>
+		<rom name="Kurageddon (Russia).cue" size="85" crc="b2f9512d" md5="ab5bd306dbb376dde8829c5d392a9b30" sha1="42036d27d3146399e12d4b97ca3aaad0c79f3d03"/>
 	</game>
 	<game name="Kurczakowy Pakiet Wyscigowy (Poland)" id="75645">
 		<category>Games</category>
@@ -124440,6 +124475,13 @@
 		<description>Need For Russia: Sdelano v SSSR (Russia)</description>
 		<rom name="Need For Russia - Sdelano v SSSR (Russia).bin" size="527588880" crc="3c085cc0" md5="0d99e3a0b69da32c6299992705ce64f9" sha1="0295360f56a01e3caa3c2c1ab497e6c1c5346b09"/>
 		<rom name="Need For Russia - Sdelano v SSSR (Russia).cue" size="107" crc="8269bd59" md5="18b6d36e5826688991de8b8f8959d4ab" sha1="c1af1345e42fb5889527fb6793d368425f3c3763"/>
+	</game>
+	<game name="Need for Eat (Russia)" id="141315">
+		<category>Games</category>
+		<description>Need for Eat (Russia)</description>
+		<serial>RUSSOBIT-M 2003/370</serial>
+		<rom name="Need for Eat (Russia).bin" size="808003728" crc="a1a0c02c" md5="196a874356ec04baa476483a8e065c6b" sha1="4ecd2d5d4ffc8c7449f819e5e323770a74d340d5"/>
+		<rom name="Need for Eat (Russia).cue" size="87" crc="3b7229a9" md5="c37171161709379c5a30172fd0b7832b" sha1="3430dd557f2cf7ffb71f27111937fb0b38f2460e"/>
 	</game>
 	<game name="Need for Russia 4 - Belye nochi (Russia)" id="139124">
 		<category>Games</category>
@@ -152407,6 +152449,12 @@
 		<rom name="Rockman 123 (Taiwan).bin" size="243093312" crc="f828e7e6" md5="e8c070d621acbf0eb01cf74ce801e9f1" sha1="9b873f92b050af25534b40ad9a318ed07443d97d"/>
 		<rom name="Rockman 123 (Taiwan).cue" size="86" crc="3ef28062" md5="fdc28373444f2fd808e9b92d39fcea07" sha1="2a6b900e2a8aae766262f8de4bf311fb374d26d1"/>
 	</game>
+	<game name="Rockman Dash (China)" id="79282">
+		<category>Games</category>
+		<description>Rockman Dash (China)</description>
+		<rom name="Rockman Dash (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
+		<rom name="Rockman Dash (China).cue" size="86" crc="e9692b7a" md5="dca4361e39335693e2ece27331388911" sha1="669ff79a15b7282e871638c7dc68547e4f402d41"/>
+	</game>
 	<game name="Rockman Dash - Hagane no Boukenshin (Japan)" id="58228">
 		<category>Games</category>
 		<description>Rockman Dash: Hagane no Boukenshin (Japan)</description>
@@ -152465,12 +152513,6 @@
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 27).bin" size="16816800" crc="9fcde843" md5="955577f40016b6db429e8ac22a3a2dd2" sha1="c94d88be73fee5956f45c1a211a8fef51611ddfb"/>
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 28).bin" size="1625232" crc="75f0de93" md5="bb1e33d916938bc989dad726f380afa0" sha1="71e4d9ba7c66126d240c9ff4f640362c1a7c6a64"/>
 		<rom name="Rockman Strategy (China) (Disc 2).cue" size="3566" crc="c0206e92" md5="a3ac383f390db263d920a21d7e72fd8e" sha1="10944ed8d87850ffc314ed13d74ec37f613f5661"/>
-	</game>
-	<game name="Rockman Weiji (China)" id="79282">
-		<category>Games</category>
-		<description>Rockman Weiji (China)</description>
-		<rom name="Rockman Weiji (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
-		<rom name="Rockman Weiji (China).cue" size="87" crc="04527363" md5="1b0f0cae1f9bb78ea5c91b9e49ca539a" sha1="dcf54fdc4fca40f06638c5e72525e21c7af18817"/>
 	</game>
 	<game name="Rockman X (Japan)" id="16383">
 		<category>Games</category>

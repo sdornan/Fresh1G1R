@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62919) (2026-12-21 03-05-38)</description>
-		<version>2026-12-21 03-05-38</version>
-		<date>2026-12-21 03-05-38</date>
+		<description>IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38)</description>
+		<version>2026-12-22 02-15-38</version>
+		<date>2026-12-22 02-15-38</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -31733,6 +31733,12 @@
 		<rom name="Babes &amp; Balls - Xtreme Beach Soccer (Germany) (En,Fr,De).cue" size="122" crc="b9f4dce4" md5="9fae1da415cf40040129f60d2b494b81" sha1="809cf8260b588ea59d13999ed8017839c87ef8c5"/>
 		<rom name="Babes &amp; Balls - Xtreme Beach Soccer (Germany) (En,Fr,De).bin" size="226297680" crc="87f728e7" md5="3f9adcc8fa2f43979e78c27bd1e0fcd0" sha1="889e2062620cb81169da238b86437bb25bdd1fbe"/>
 	</game>
+	<game name="Babes in Toyland - An Interactive Adventure (USA)" id="141316">
+		<category>Educational</category>
+		<description>Babes in Toyland: An Interactive Adventure (USA)</description>
+		<rom name="Babes in Toyland - An Interactive Adventure (USA).cue" size="115" crc="5b52ce86" md5="7a5cd512bb1b443de836d95dcb79497a" sha1="0b3f7240361fc9ff38c16cde618531f321eccb13"/>
+		<rom name="Babes in Toyland - An Interactive Adventure (USA).bin" size="89801712" crc="5beb90b3" md5="4416b17dbf0d99884a5f176bcaeca5a1" sha1="ba777ad51b3b59e9ee38002e7a1c3c384c90a4c6"/>
+	</game>
 	<game name="Baby Einstein - Baby Newton - Fun with Shapes (USA)" id="80895">
 		<category>Educational</category>
 		<serial>H8470</serial>
@@ -45331,11 +45337,6 @@
 		<description>BGamer 111 (Portugal) (Side B)</description>
 		<rom name="BGamer 111 (Portugal) (Side B).iso" size="4367515648" crc="41943b5d" md5="aeac4a3439f3ddff5ab48509eacc89a5" sha1="29e8466cbf691caf21c4a3052dd4380f5c30545e"/>
 	</game>
-	<game name="BGamer 112 (Portugal) (Side A)" id="92669">
-		<category>Coverdiscs</category>
-		<description>BGamer 112 (Portugal) (Side A)</description>
-		<rom name="BGamer 112 (Portugal) (Side A).iso" size="1508048896" crc="90d2c1f6" md5="92e1a931af12e575185a6088c10d5666" sha1="71be19253bcafdd58e07d0e2e9cfa67def8b0684"/>
-	</game>
 	<game name="BGamer 112 (Portugal) (Side B)" id="92668">
 		<category>Coverdiscs</category>
 		<description>BGamer 112 (Portugal) (Side B)</description>
@@ -45786,11 +45787,6 @@
 		<category>Coverdiscs</category>
 		<description>BGamer 191 (Portugal)</description>
 		<rom name="BGamer 191 (Portugal).iso" size="2146140160" crc="e6493bcb" md5="fa69b0714a9d9b3a6e29bf92a044bc3d" sha1="a4b18a540c8cd022e80aa127bef39b897b776505"/>
-	</game>
-	<game name="BGamer 193 (Portugal)" id="92147">
-		<category>Coverdiscs</category>
-		<description>BGamer 193 (Portugal)</description>
-		<rom name="BGamer 193 (Portugal).iso" size="4269080576" crc="52d55b0d" md5="e5c5a04cb33a136d691b8d933bef096d" sha1="6e9d056d41ed413588256b37e90ee1ca8d71d83d"/>
 	</game>
 	<game name="BGamer Extra - Action 2003 (Portugal)" id="104318">
 		<category>Coverdiscs</category>
@@ -91115,6 +91111,13 @@
 		<rom name="Creatures - Norm-tachi no Sekai (Japan).cue" size="105" crc="19131372" md5="e421414e92f1e9d17f2b97f350af86c2" sha1="4021e429c87e150826ff778b5227630c5666b619"/>
 		<rom name="Creatures - Norm-tachi no Sekai (Japan).bin" size="165957120" crc="cd85465b" md5="6556de81a4c3d7cc154abac89396d2d5" sha1="26a0d2058d8dba4f083fe02d2e7801e8d91cd241"/>
 	</game>
+	<game name="Creatures - Pokorenie kosmosa (Russia)" id="141312">
+		<category>Games</category>
+		<serial>RUSSOBIT-M 2004/554</serial>
+		<description>Creatures: Pokorenie kosmosa (Russia)</description>
+		<rom name="Creatures - Pokorenie kosmosa (Russia).cue" size="104" crc="acd9c52e" md5="eda672daf11f244cf9a4a3b139af28bd" sha1="34eb3a113c0e645f33802aed36a7f2d63c782795"/>
+		<rom name="Creatures - Pokorenie kosmosa (Russia).bin" size="750513792" crc="f6de0be1" md5="eaade9283045036b60b41f574f9fa8b4" sha1="d81bafd07ba82b351d0b5a6918ae8b05815c06d7"/>
+	</game>
 	<game name="Creatures - The Albian Years (Germany)" id="67058">
 		<category>Games</category>
 		<description>Creatures: The Albian Years (Germany)</description>
@@ -130783,12 +130786,12 @@
 		<rom name="Egypt Kids (Italy).cue" size="84" crc="38f64364" md5="10db189d9a3531d0710420f429ad420e" sha1="b702df68753dfc64a5e7b0fe7e36131494d15ce9"/>
 		<rom name="Egypt Kids (Italy).bin" size="605618832" crc="382342b7" md5="4d273db37039ed87d399208e101336f5" sha1="7dcc2a7142ba91f4bcc1cfa09287a762a82644f9"/>
 	</game>
-	<game name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France)" id="134663">
+	<game name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France)" id="134663">
 		<category>Games</category>
 		<serial>EGYFRPC-CD/b</serial>
-		<description>Égypte : 1156 av. J.-C. - L'Énigme de la tombe royale (France)</description>
-		<rom name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France).cue" size="151" crc="c13b6f61" md5="d2d7456ce8e8646e625314162e7c13ea" sha1="41308027568a6c6304276bb0e5e600473b16f071"/>
-		<rom name="Egypte - 1156 av. J.-C. - L'Enigme de la tombe royale (France).bin" size="534216816" crc="8d951887" md5="227b1993864632ca9d4ac81d4c853c9f" sha1="3b11807a500fbc5bc422df0fa214b2636f71a6a2"/>
+		<description>Égypte : 1156 AV. J.-C. - L'Énigme de la Tombe Royale (France)</description>
+		<rom name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France).cue" size="151" crc="9531a822" md5="c3c5c1366340389c5309ede37ec9c551" sha1="45c538208f8b2d1dd740c4adb8eee59df07ebdec"/>
+		<rom name="Egypte - 1156 AV. J.-C. - L'Enigme de la Tombe Royale (France).bin" size="534216816" crc="8d951887" md5="227b1993864632ca9d4ac81d4c853c9f" sha1="3b11807a500fbc5bc422df0fa214b2636f71a6a2"/>
 	</game>
 	<game name="Egypte - 1156 voor Christus - Het Raadsel van de Koninklijke Tombe (Netherlands)" id="97065">
 		<category>Games</category>
@@ -159407,6 +159410,20 @@
 		<rom name="FunCom - CD 4 (Europe).cue" size="111" crc="4d3c9e03" md5="6ce586f4189565e8569127e5dc500d37" sha1="21217642b86146893431e26120950485a69d5bf4"/>
 		<rom name="FunCom - CD 4 (Europe).bin" size="175456848" crc="5e65cbfe" md5="bb603d7cc69e5ee9b269f5686b935903" sha1="820ea3ac8417e92c883540897eea1db2046f937b"/>
 	</game>
+	<game name="Funfte Dimension, Die (Germany) (Disc 1)" id="141290">
+		<category>Games</category>
+		<description>Fünfte Dimension, Die (Germany) (Disc 1)</description>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1).cue" size="417" crc="d0b09122" md5="a7b6c1e7be07e95b7af21fa027709c73" sha1="61ffcb3e103c298af313a1ddcc557e19cd8a24b1"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 1).bin" size="749116704" crc="6d46f8fb" md5="3c37f44032130833634cafbc7096c65f" sha1="216d91dbf3cf3419cfd086570b666dba18490f18"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 2).bin" size="7615776" crc="109484f2" md5="a1ef2737de27bceb3c68639b99e821f8" sha1="81fde36f6b2ee214f493c5b643c9ff5cae4ac0da"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 1) (Track 3).bin" size="8573040" crc="0fda6aa0" md5="842596e4775f7c7cbd9fe97b8c5403fe" sha1="83834e3910b30db44745cd940960215838b31b95"/>
+	</game>
+	<game name="Funfte Dimension, Die (Germany) (Disc 2)" id="141291">
+		<category>Games</category>
+		<description>Fünfte Dimension, Die (Germany) (Disc 2)</description>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 2).cue" size="129" crc="a8b0910a" md5="15fc0a4cae7e811f95949c0d104e0e89" sha1="b6560fae168d0a758a9651db4c6c5cdaa7af9098"/>
+		<rom name="Funfte Dimension, Die (Germany) (Disc 2).bin" size="781233264" crc="d7e429a8" md5="a27d9ce55418f16ec04d676864c6014a" sha1="7132aae813adc7a46fb7d31e130b4045f1cc7474"/>
+	</game>
 	<game name="Funfte Element, Das (Germany) (Rerelease)" id="83269">
 		<category>Games</category>
 		<serial>CD442</serial>
@@ -187622,6 +187639,40 @@
 		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 3) (Track 27).bin" size="3419808" crc="d353f682" md5="b2ea583ad97a1604521b2a1eee7e79f9" sha1="a12129e597c23403a32e806658b78563d1b0780a"/>
 		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 3) (Track 28).bin" size="1484112" crc="aa062450" md5="e62796ede5dc536412c9156fe883fea1" sha1="04f6a37381b9857288c7ac297fa6f383aca2915a"/>
 	</game>
+	<game name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4)" id="141309">
+		<category>Games</category>
+		<version>1.0.0.9</version>
+		<description>Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4)</description>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4).cue" size="4406" crc="6458122d" md5="84af1199ce0c9765cd5bc564b9dc6450" sha1="ae1a21e81fcaf19b864536cc3abac9cfe029e492"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 01).bin" size="353357424" crc="6eac70f2" md5="f615594cb411449b77f00c09a46bc1a4" sha1="e8ec7064aa9559dec0571cff1c4772acc86d594c"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 02).bin" size="23265984" crc="b1ccf6fb" md5="f55314de2df903074f140950a626a1be" sha1="cca39e69d74dfc1597c64d7b2202bd8e7ea8cea6"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 03).bin" size="23599968" crc="345b046c" md5="fcf37ce001873b8dba4d1c4e6ec78318" sha1="b1ea5248a60582e1c78a501b30383bb1c356f4c9"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 04).bin" size="10960320" crc="57021005" md5="af2eca2bb172ad0308f65e8ac5917bb1" sha1="1633302d8ddb72848e42879f53c294f16c54bef4"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 05).bin" size="17310720" crc="6fd8c830" md5="44b3cc5f633663267bb3d65fbe9e7b00" sha1="50ea7db9ff923946685196ece08f025a218c3386"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 06).bin" size="17988096" crc="aaf2f6f9" md5="3250755b519f6838a6ca3849c5768ed9" sha1="fdacc488d6b320019058f597a147f1707ee98895"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 07).bin" size="4449984" crc="24a1f0d4" md5="66bdc9e6bb84e0d8da6f6a47bb45c58c" sha1="788fccc6dc5274bf1ae411f1d4b76e8599d0608a"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 08).bin" size="1909824" crc="fe820ad4" md5="eeecf150ce7aa2fb1c01ec1f4b7db59e" sha1="09ecf0b676efbc1ad3de220c22ef8bd2f77eb2eb"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 09).bin" size="16800336" crc="843f1f18" md5="de8059606edc351e92440bffc62e3786" sha1="755b12cfe2c5b0c8a1625ee7f296638860ec9634"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 10).bin" size="18790128" crc="98d89af8" md5="f5d4ebc98aa54c1d5823dd66de69e591" sha1="60838798f2a785a666c49433e36862af3e912383"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 11).bin" size="14951664" crc="3a9f5210" md5="40ff4786b4477525a718b72f779473a3" sha1="410f4acf23781a30434f1004024f4e6a8756b528"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 12).bin" size="22971984" crc="1c1c2548" md5="d3fafb69d390551c09a3e8c07161d8e9" sha1="ab01a05b7160324288e166b166cc7699431a0296"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 13).bin" size="6750240" crc="221b10ac" md5="b9da504aa7fb9a360c936bf4d7f6da44" sha1="a5a1558a0013f9d91cbb9416421621d342e364f5"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 14).bin" size="13220592" crc="48c20756" md5="42313562b143f0be27eae8fa4507a40e" sha1="08ba436902682091b00fd40e05ccd34e1a45c3c9"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 15).bin" size="21603120" crc="f4ebce3f" md5="26149220bda85c48a380b7d7de954a76" sha1="84582b8c676a6f3c4479161620a7ec7cec370093"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 16).bin" size="3217536" crc="468f669b" md5="53361a0b5adc225ea9170dc3fd1ad09e" sha1="b1d49cd64f3ae65d82a0f4b72b47df61a5c6c4d6"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 17).bin" size="22216992" crc="26af2926" md5="938e924d5c263bee5c0256af96cde40f" sha1="5b4bd15153de7050e6ab7a2905f22b9531cd1d0f"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 18).bin" size="18065712" crc="c1d70f59" md5="9a80b273038bc375d54e52740de69ca9" sha1="03588ce226252777cb21a0f3816a9a7ca1b4a6ae"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 19).bin" size="20751696" crc="675391c6" md5="2c0f832664fc022ab8345843730f6082" sha1="3b4d6cf9a9898c1b64f176468a2d80ef938bd9b7"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 20).bin" size="15295056" crc="1adb65b8" md5="a2cd35ca989dcddc3004e85f4ed20981" sha1="19e9c1421e00c28fdd8ab918d836ca2ede1f39ce"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 21).bin" size="15273888" crc="e7750339" md5="290baa7614c0ceb2c321413927856985" sha1="422c06f29cbb33ed3d8f67c0f96dff24d2291ff6"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 22).bin" size="14577696" crc="db634f0a" md5="b34da4d32bdbb954348dffc909bc94d5" sha1="d8adbc645e3f980ec7c4829f14338bcdfda5194b"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 23).bin" size="19707408" crc="20199707" md5="7a854f169cdd68571986bb6dee47922e" sha1="9e73cc368cf6749fc4396932f56b7612218f16ac"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 24).bin" size="14008512" crc="c1c98951" md5="871517582a292b8bb04a574f48e5387b" sha1="5937aee8154ffacbab664461ce0bd8b46fef628c"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 25).bin" size="17898720" crc="b913f815" md5="3126d30f0f35296aa1e92cfda753f0e7" sha1="7c3d178035f91776241abbab3f9c570b472af5b5"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 26).bin" size="6968976" crc="56f507d9" md5="a4370e3c3db58c8ede8f7e907b11e480" sha1="467dd20c4e02da6821e84f8e74e976f17bb86ef7"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 27).bin" size="3419808" crc="893794a9" md5="3588f4bfe6f9562958a3d1b4f25b2a39" sha1="1d2c92b67ee2868617d253c808b21e78712c7ba4"/>
+		<rom name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt 4) (Track 28).bin" size="1484112" crc="eea8914b" md5="d76fd38eaefeec10582f0b4e8987acd6" sha1="6257314733ca1cf2ee4d887d9f74980871cafb65"/>
+	</game>
 	<game name="Half-Life (USA) (Game of the Year Edition) (1999-09-13) (Alt)" id="16573">
 		<category>Games</category>
 		<serial>S7096515</serial>
@@ -188044,6 +188095,32 @@
 		<rom name="Half-Life - Blue Shift (USA) (Track 19).bin" size="13500480" crc="d483d24c" md5="7e25361394edfeb90f27b34370ef5134" sha1="7cf8488b49118c1f5d206ce91389d993c73f3b6f"/>
 		<rom name="Half-Life - Blue Shift (USA) (Track 20).bin" size="18964176" crc="cc724e11" md5="a49fd7c45a935028cba046fe9525c1c1" sha1="5d10e1770f3f840c392851fd99e4e40093db9e31"/>
 	</game>
+	<game name="Half-Life - Blue Shift (USA) (Alt)" id="141311">
+		<category>Games</category>
+		<version>1.0.0.0</version>
+		<description>Half-Life: Blue Shift (USA) (Alt)</description>
+		<rom name="Half-Life - Blue Shift (USA) (Alt).cue" size="2148" crc="a11b1a21" md5="9a8d93158a218ce4b5f8bcf2b6ed60db" sha1="c32533c0d3e59b5d9ccf48d4c537a3ce8cc9789a"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 01).bin" size="471752400" crc="f1bd77fc" md5="664e2c4b5beac24f2dbdca13258ff0b4" sha1="d0a63de8f9124b25c10340bdc778df86c20595db"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 02).bin" size="22153488" crc="5a938f1d" md5="93dad80ea982e9e9056b122296a69e69" sha1="15cd2f3012c9a4c38cdbca376ad75d4b8c44ffc1"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 03).bin" size="14057904" crc="ace722ff" md5="b3ef6d1b5ff38426df6e0da81202554c" sha1="f6cd269b03ebf22e7e0d90e2e038dafeab23e3c9"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 04).bin" size="12564384" crc="fe5040f6" md5="ad08b2c93701490638bbe58fa1b38fd4" sha1="e8ef1bfdfe98e7b87a0f04c5276d9d569973f50a"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 05).bin" size="15003408" crc="0d3ef1fb" md5="ff14d6fa96e4beaf5e6c0c273011ed66" sha1="8b9c11bbc9bcb9963986662bbd62103a736b3c9f"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 06).bin" size="9106944" crc="a34cab81" md5="436ed3d0c057516e5f253ee03a9c57d5" sha1="b8c9c8f548527ee1b8fc3595cbf1124e1e845564"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 07).bin" size="14509488" crc="bddafb6b" md5="5021d83d87a212cbe92c0747ca4251c6" sha1="df7bcdffaebf9802a6ef3bdb3db1a67835eaafb3"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 08).bin" size="14871696" crc="bf343e5d" md5="d4a3b5cb54492ba95ff500e0c20dfb77" sha1="70404b7bd66780d09fe0bf08fe1ffc5d8286d146"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 09).bin" size="16235856" crc="549151fc" md5="425fe93d8069caf5e991cf46bd4c6164" sha1="11e25489739788c6bd4b7d986f3e56eb78f1b2ec"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 10).bin" size="10071264" crc="4c501fe8" md5="d98e14ac5e8fab2ccd9f8931221f7d5a" sha1="e38278138f176a5496d2c174773d7b6c56bfd797"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 11).bin" size="13230000" crc="72d6fc64" md5="a2d946a7cd39a401d3b5242f0a016913" sha1="fc4a164d924721a6e5647c3cd4237b52f758b720"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 12).bin" size="2688336" crc="b5f2822d" md5="7ee9005da5942259645eeea2e075dec9" sha1="38bedba754fd4e493d35950b2c4233f2088d1de9"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 13).bin" size="16042992" crc="2abaac43" md5="c6f22dd24cfa16210db832ff09c92f41" sha1="8c90e0ea9912e174747fae62d88db29bf9e0d576"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 14).bin" size="8166144" crc="e04d0ca8" md5="8c39ce81e0bfd2ab78e9868405cef152" sha1="3bfcb37b3d9d638e538d1dbc24025b4cfde1189e"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 15).bin" size="19509840" crc="207901a8" md5="71bffd87778c805a94d4be89d2fbb9c8" sha1="d0081e7f6be0cd0543142b13eaa37695b485ed17"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 16).bin" size="2718912" crc="122c9a83" md5="f35577fa1264bcedfb75679bbdbc7e5f" sha1="7504db757b96ad983e3233a5112d98cb84287604"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 17).bin" size="1063104" crc="e760a5a9" md5="cf8e1469d90870e3b5b39eb84334550c" sha1="acc45eefd887464d6c9d16a7982324bc4a0029f7"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 18).bin" size="16983792" crc="57e19ecd" md5="2ba24f9ce58fcfcbaa740109cb6ed023" sha1="3075822e2cce0f5d3be84ea5fe708632a5e3b523"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 19).bin" size="13500480" crc="d483d24c" md5="7e25361394edfeb90f27b34370ef5134" sha1="7cf8488b49118c1f5d206ce91389d993c73f3b6f"/>
+		<rom name="Half-Life - Blue Shift (USA) (Alt) (Track 20).bin" size="18964176" crc="cc724e11" md5="a49fd7c45a935028cba046fe9525c1c1" sha1="5d10e1770f3f840c392851fd99e4e40093db9e31"/>
+	</game>
 	<game name="Half-Life - Counter-Strike (Canada)" id="90112">
 		<category>Games</category>
 		<version>1.0.0.0</version>
@@ -188155,7 +188232,7 @@
 		<category>Games</category>
 		<version>1.0.0.0</version>
 		<description>Half-Life: Counter-Strike (USA, Asia)</description>
-		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="104" crc="4db52c9d" md5="9869323e89e63ce48ba871e892e9f2f8" sha1="aeb8947cc429de941d05f85962a0c1dc64b6bf79"/>
+		<rom name="Half-Life - Counter-Strike (USA, Asia).cue" size="127" crc="8451b648" md5="6567ff9a359a76da3154f29b0285fa48" sha1="59c83cc8a1b5583ec4caddbf73d220cad63d8e84"/>
 		<rom name="Half-Life - Counter-Strike (USA, Asia).bin" size="530686464" crc="795fadf7" md5="02f391db43d871ee807ea6e020561d59" sha1="c63eb9b4f3110ab27f72b0ee95c8c317b6363af2"/>
 	</game>
 	<game name="Half-Life - Counter-Strike (USA, Asia) (Alt)" id="23722">
@@ -188829,6 +188906,32 @@
 		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 3) (Track 18).bin" size="10412304" crc="56613f76" md5="3393067174493c2d70b710b78e82eca9" sha1="e2d2ea68c0f0adbaad04c21a51ed8a23f7b8c246"/>
 		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 3) (Track 19).bin" size="22002960" crc="d814c393" md5="7d2e15f609fa1b5e18d1d25ba980c542" sha1="cb590effc4004502ccc92f439248fbc537c91c62"/>
 		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 3) (Track 20).bin" size="16487520" crc="53625073" md5="e76403a8e7439619410203782fe39ab0" sha1="d4651c8869e0cbf89cde90473c64fdd997755975"/>
+	</game>
+	<game name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4)" id="141310">
+		<category>Games</category>
+		<version>1.0.0.1</version>
+		<description>Half-Life: Opposing Force (USA) (Rev 1) (Alt 4)</description>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4).cue" size="2842" crc="3f2666fc" md5="2e8575abec2772ce6f32174ea522663e" sha1="b4c559c2123b9661b9c1a1648f3943b56c701c8d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 01).bin" size="378163968" crc="15c214d7" md5="012d3eaa8837d1f5b1a8bdae3176b2fa" sha1="b25b0ce3a6021fad84b89c686868c6cd1fdf6e63"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 02).bin" size="3027024" crc="089c2414" md5="d9267a108c301cb3ee7346e5cc0e7764" sha1="958d298cf44f6dbb926e136e7a7942e242d41788"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 03).bin" size="8530704" crc="74c6e057" md5="9ac09d8c328c566b3ce6a494d9a8fefb" sha1="e3d61087b8ec0407abbdc6ecfbc47d0eda47dc77"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 04).bin" size="23903376" crc="c0eb5097" md5="fac81029d01cb4c6e7456cdd9fe59222" sha1="e12c13a81bfdb1533440d35be669f74e49af7fe4"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 05).bin" size="3255168" crc="4231c708" md5="a6fcaad5a7c700867c07279a6428f15c" sha1="8a7fafabf68b03bab999f5ad802afb6cb059ae22"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 06).bin" size="10750992" crc="f6b75bdb" md5="3646ac35efee981a54f3733507b5dca8" sha1="14294f6947aab8411eb14a3dad93637cac737f7e"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 07).bin" size="17604720" crc="2ce61d4c" md5="e4b2c24b79b8720d02243abda58bac7b" sha1="5eb6023b16191352209ad057c4b9bbd7c7006e11"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 08).bin" size="13865040" crc="23f3fc1a" md5="0e6ba4b540038fbb3081fa3da3bdf349" sha1="6b62106782d5dd25f915b658b7c06f5b4a805ef8"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 09).bin" size="19387536" crc="6f3947a6" md5="a3bdfccbd4c7f53f5699bdac3bebf191" sha1="e7ddb6feeeefee057cb599aa9abb63beec07c118"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 10).bin" size="22405152" crc="972161b8" md5="d1ac01c287aeff1dacfdded0a61b3c65" sha1="749accb21f752e3ac7d1eaef51b1f3e34d6fca23"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 11).bin" size="14422464" crc="cf1ec541" md5="9c2dd87975d8772c8c56e691c6b11790" sha1="6c2b66e7bb0ba670430dbd21bb96cbceec79cad2"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 12).bin" size="13535760" crc="1350a112" md5="98a9e955cf546129fac491d6092d64cd" sha1="5bb46c1cf05d0293671fdafb57d096da0522467d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 13).bin" size="15349152" crc="12d01ce3" md5="963100af4642428bb7f63f85a2118e2d" sha1="d8a0f35547c438bf8520c81588445d9e0d499a9d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 14).bin" size="9483264" crc="50b48a15" md5="a99c38afaa3ab5aebdaca0aeeecc718b" sha1="27afb04362c9016757c9e24132caf424d26f0bf1"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 15).bin" size="14958720" crc="a19979f7" md5="5f86ec88a0ab5e762eccc446fda72144" sha1="425fd8732420880609ec5811d1562230bd9ba3ad"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 16).bin" size="15224496" crc="59cc5e81" md5="b1b8541faf828eec57adadb01c5fc2cd" sha1="2d949105b168b67b1cceb97cc33c182d8ab5583d"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 17).bin" size="16600416" crc="0789591f" md5="af4a575d7e3eaa7be18a8ac0cb4ccc44" sha1="ce1bbedb1e7ed8250613844fb0f05574e2d64cac"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 18).bin" size="14888160" crc="33accfab" md5="b1c4eaec8e5666a82a5e385fa91439fb" sha1="aba5e8f5a46b54323431aa0fb3364565efaf7a9e"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 19).bin" size="13592208" crc="836b0c7a" md5="a1ecf0ab16cfd3b560b6a1461fbd37a5" sha1="25c37903d7186d609c07a67a395f936659fd44e7"/>
+		<rom name="Half-Life - Opposing Force (USA) (Rev 1) (Alt 4) (Track 20).bin" size="24907680" crc="fb97513d" md5="6ea8f77189c1fe7f9158f9357a2f64d1" sha1="22251fcb23bbd1d04e7965b6dbc383f19df3c115"/>
 	</game>
 	<game name="Half-Life - Opposing Force (USA) (Rev 1) (Alt)" id="68800">
 		<category>Games</category>
@@ -208034,6 +208137,13 @@
 		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).cue" size="101" crc="a0e1d549" md5="89a6176e40551f1c432f88eb2bc77d6b" sha1="7044ea8d02b149103f94a8a1acbc65d44a06608b"/>
 		<rom name="IGT Slots - Wolf Run (USA) (v1.0.1).bin" size="443561328" crc="951ecb06" md5="61a2bd93821a4101c6aac7290d00d0bd" sha1="7bd8b7a9f9300083326890a117120b2d4a1b6e03"/>
 	</game>
+	<game name="IGT Slots - Wolf Run (USA) (v1.0.3)" id="141301">
+		<category>Games</category>
+		<version>1.0.3</version>
+		<description>IGT Slots: Wolf Run (USA) (v1.0.3)</description>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).cue" size="101" crc="17a713e8" md5="58e86632a59134cd0a075513fb456715" sha1="c144ba322d4527f409e43c63c0338f2065915874"/>
+		<rom name="IGT Slots - Wolf Run (USA) (v1.0.3).bin" size="444090528" crc="8a3f9bd1" md5="dc9bf6ff11e34a7a04028ceb5ddf48db" sha1="aa6e471e6e9d7cbfb9a5207b4cd290f00b904072"/>
+	</game>
 	<game name="IGT Slots Lucky Larry's Lobstermania (USA)" id="63922">
 		<category>Games</category>
 		<version>1.0.1</version>
@@ -211549,6 +211659,12 @@
 		<description>Indiana Jones and the Fate of Atlantis (Italy) (Rerelease)</description>
 		<rom name="Indiana Jones and the Fate of Atlantis (Italy) (Rerelease).cue" size="147" crc="22b4fcd2" md5="fc05622b3dd3b9ab3c3efc38a914aaca" sha1="f5f215af8b934ba0f714c884a60c6a43a3add446"/>
 		<rom name="Indiana Jones and the Fate of Atlantis (Italy) (Rerelease).bin" size="12018720" crc="e4ac2853" md5="d54e907f64e30a72bdb7829a40931e8b" sha1="e9e349ea4b9ddc67c9b19ee3a91f19186dfdfe7a"/>
+	</game>
+	<game name="Indiana Jones and the Fate of Atlantis (Italy) (Rerelease) (Alt)" id="141307">
+		<category>Games</category>
+		<description>Indiana Jones and the Fate of Atlantis (Italy) (Rerelease) (Alt)</description>
+		<rom name="Indiana Jones and the Fate of Atlantis (Italy) (Rerelease) (Alt).cue" size="153" crc="54af6f2f" md5="a91e882c2cff84ab094c6a9813130831" sha1="d2a1c632095ecb2555d92af6b2a0918afcd1735d"/>
+		<rom name="Indiana Jones and the Fate of Atlantis (Italy) (Rerelease) (Alt).bin" size="18649008" crc="957a9bcc" md5="b5b33233cecd1c8f9d7504fd00ffec92" sha1="e16be563e78958ac6eabdaf4fa247e604773a9d2"/>
 	</game>
 	<game name="Indiana Jones and the Fate of Atlantis (Japan)" id="109865">
 		<category>Games</category>
@@ -225078,6 +225194,13 @@
 		<rom name="KaoKao, Los (Spain, Portugal) (Es,Pt) (Track 1).bin" size="11451888" crc="5989f3d0" md5="b4854af5330c9baf6e21503c29346d0f" sha1="c3e7f163f22190c922140a9af9565bc5666c0d56"/>
 		<rom name="KaoKao, Los (Spain, Portugal) (Es,Pt) (Track 2).bin" size="526815072" crc="8f59da33" md5="48b46d3a19bc6896d3647d0f21aae815" sha1="4606293668d4168f2eaf8ba309f8f87010678cdb"/>
 	</game>
+	<game name="Kapitan Klyk (Russia)" id="141313">
+		<category>Games</category>
+		<serial>RUSSOBIT-M 2003/397</serial>
+		<description>Kapitan Klyk (Russia)</description>
+		<rom name="Kapitan Klyk (Russia).cue" size="87" crc="3acd90f4" md5="798df8fe3597bed8b611ad5bb93b6908" sha1="676c242eda109ea901d0fb1b44643ec2e9608bd3"/>
+		<rom name="Kapitan Klyk (Russia).bin" size="470355312" crc="2f79df80" md5="f7960d6c817eb98c5678ac67ec050afa" sha1="35523487b572fb9d13648dfbd66d7106112c6884"/>
+	</game>
 	<game name="Kapitan Pazur - Drapiezna Edycja (Poland)" id="55099">
 		<category>Games</category>
 		<version>1.30</version>
@@ -233993,6 +234116,13 @@
 		<category>Games</category>
 		<description>Kuon no Kizuna Sairinshou Full Voice-ban (Japan)</description>
 		<rom name="Kuon no Kizuna Sairinshou Full Voice-ban (Japan).iso" size="2029291520" crc="3468953b" md5="e398079317303bef5e8804a3c0981bca" sha1="0434cdbb415d409623748ecaea7b331a458aadb4"/>
+	</game>
+	<game name="Kurageddon (Russia)" id="141314">
+		<category>Games</category>
+		<serial>RUSSOBIT-M 2003/399</serial>
+		<description>Kurageddon (Russia)</description>
+		<rom name="Kurageddon (Russia).cue" size="85" crc="b2f9512d" md5="ab5bd306dbb376dde8829c5d392a9b30" sha1="42036d27d3146399e12d4b97ca3aaad0c79f3d03"/>
+		<rom name="Kurageddon (Russia).bin" size="817188288" crc="6472f086" md5="3ac35bf461ad0a2af74b9d966d041d53" sha1="2c2f19c07a6b19311c8580d8316ee58e29531828"/>
 	</game>
 	<game name="Kurczakowy Pakiet Wyscigowy (Poland)" id="75645">
 		<category>Games</category>
@@ -255271,6 +255401,41 @@
 		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Track 27).bin" size="1324176" crc="b8bd1c9d" md5="065b77ba67614f76b296230c724d8399" sha1="0d8190ed8b2fe8cc4a3c7fd34b9c51655e685f4c"/>
 		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Track 28).bin" size="971376" crc="e2de1e41" md5="e81de671ef53a0341ca0120f6f4e9104" sha1="fdf5c1e9bc685c0475be9d8aae84a170646d9b86"/>
 	</game>
+	<game name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt)" id="141296">
+		<category>Games</category>
+		<serial>7623, PN 1713310048</serial>
+		<version>Beta - Sep 06 1995</version>
+		<description>Magic Carpet 2: The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt)</description>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt).cue" size="4032" crc="000bf576" md5="3c2399b4930120c92ec4a4fc29067ed9" sha1="b9ed1d7aa28dbf8e65fa37522bad21947e5b7eba"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 01).bin" size="200538576" crc="8beb46b5" md5="2a422d1f18bdfc0a0f3963d2bc39009f" sha1="dbd9a601a71626008678e2b649415774e586dcc3"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 02).bin" size="9537360" crc="14b2b195" md5="0fc72b48f12023630d7b1ec715a1933f" sha1="9a876b37665daef48c67e788076a40309ebf8835"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 03).bin" size="11028528" crc="44c89b30" md5="505a3dea7dcc45d10fa15ebfe08e51d5" sha1="522a0a89f053aabd1e2becc00ae2962d92a50043"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 04).bin" size="9572640" crc="5128f18f" md5="6a8d1b002c7d52059188ce848d61e0b2" sha1="da96fe3cc5d2deef77277b5f310eba4bab978f25"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 05).bin" size="5496624" crc="8a440a69" md5="65505787e2afedd84c36ccfe9fb1d000" sha1="0ec6a23560a0dca6d383245712c7c074a7b8b2e1"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 06).bin" size="6039936" crc="fdb8d281" md5="b103f16cb35cdf854b5175a60b5e585c" sha1="500b5df203303a943fed200321bad70b9d5e4050"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 07).bin" size="8476608" crc="272706c2" md5="82b186fc77165a3dd29475b8cd8fedf6" sha1="c08feac7cbcb1e6ccac8d1b06b63807b5cceb3ff"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 08).bin" size="5654208" crc="bcae5487" md5="8264a80e8bb80b25d685d5718552f07d" sha1="695f1c8b7035f4de87800afb0a3a65013dfa69b0"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 09).bin" size="10616928" crc="c06a75a2" md5="d91d9c6df74a080b9ca1d49590ec21a5" sha1="808b51d2e83d7d003fd6278f5cb9d74cb35cab7e"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 10).bin" size="9377424" crc="f9a30667" md5="d7ecdc94c94f2d879e949c8135194c12" sha1="7e6a903c2bfe93bb3ab154525cf76ff198afa5e2"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 11).bin" size="8497776" crc="62e4a791" md5="e3ccaafff3f7b36e9de2d1dbe91ed1bd" sha1="f509108d34e9e4601e4e305cbedab3811ae02c6b"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 12).bin" size="7625184" crc="d63631dd" md5="ebd9a1065888bab7011c07dcca3e7b6c" sha1="aa7ce34b21e2dc060e640d7ce5f527b7e16930a4"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 13).bin" size="7279440" crc="cb31a9d2" md5="309bf0ff0009e2d4f162ddab634ae7da" sha1="58e9a1d15ecfbaf8aa6570f584857d546fd00bcf"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 14).bin" size="8260224" crc="272cd885" md5="747cf9a1f383f2ac797e5ae53109f1e9" sha1="bf22b7ab3f5c65eb56abd06c2ab36402024bea82"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 15).bin" size="9172800" crc="6ceeb6b8" md5="18cd23483717f6ad53ceacc3f657bf01" sha1="913e00fd125b68058544e28065a480f06f64cafd"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 16).bin" size="6759648" crc="338cfb0c" md5="501d5e455dbf7a73abf24b792ad9d4b2" sha1="8492d31370fcacb555eac11761c5c2d516bee426"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 17).bin" size="8446032" crc="80b3483a" md5="812b026cff46e65ee86a2d359e90e6bc" sha1="23acea6f5ef3d1d081f32808e40a4a656f5dcf68"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 18).bin" size="5108544" crc="231bcb2d" md5="ec61ce2052fb5cd0476f3a4dfb6d593f" sha1="76ffeeb98187431e75f6960fa3bf7a39cb8361b5"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 19).bin" size="9417408" crc="f697c600" md5="302608750f13e4001f273217ad3282ed" sha1="51f2ce12c3261dc9dec0c5d141dc3487afba2dc4"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 20).bin" size="3363360" crc="0991185e" md5="eb4cca2cfb45d118d7214a5c88d08f37" sha1="29df2561d66282ff620d4041fb7e039f54d60887"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 21).bin" size="6552672" crc="acfe429a" md5="277e95f7db1ff303bea694a7796c9670" sha1="42f464c4e2264d78490673ced8c4e42171e2e2d8"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 22).bin" size="7248864" crc="bcf0c9c2" md5="53a2da7a3c2c2aa2ee012399ab2012fe" sha1="ba857afcf8c0594187c94d8384c30ed7c70f76df"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 23).bin" size="6552672" crc="0d236cd6" md5="d1f462b16fad8e19161000c2f67a792b" sha1="e12b599aab464eee098564a8ea37c0cc1410f2b5"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 24).bin" size="11120256" crc="fbba8c29" md5="6b1650df2c63cdc75b53dcb94239bfde" sha1="2858599abf80dc5d4cbafeba2c86e48b5697b79f"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 25).bin" size="8742384" crc="c80d03f0" md5="2252e4f8081fcb9bef68f3f5d699e1da" sha1="363cfac062761e23e932db4726b2d6687b860dca"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 26).bin" size="9186912" crc="31d521dd" md5="ee18a53093db0e0910e09bd4a78caaf4" sha1="6a69d1a7fc66b5207f53ddaee042bebdec926a8b"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 27).bin" size="1324176" crc="72b9a323" md5="b7ef5143df7ee60413230b18314a53c0" sha1="a8f4c7fa136c205903679543f41aa1fce06bfc22"/>
+		<rom name="Magic Carpet 2 - The Netherworlds (USA) (En,Fr,De,Es,It,Sv) (OEM) (Alt) (Track 28).bin" size="971376" crc="84cfe244" md5="a18deafda717b76852c26f907aedfd38" sha1="c8c09dc9d939d5c26e4e9343a4c3ee2cca172c3b"/>
+	</game>
 	<game name="Magic Carpet 2 - The Netherworlds (USA) (Rerelease)" id="67881">
 		<category>Games</category>
 		<serial>5857</serial>
@@ -259153,6 +259318,11 @@
 		<description>Mark of Kri, The: Press Information (Europe)</description>
 		<rom name="Mark of Kri, The - Press Information (Europe).cue" size="111" crc="2aab3efb" md5="ad2e15976f718fde3c51643b82f6880e" sha1="584b5dd74e1706ff82a0b6c3d17ff13b29a94483"/>
 		<rom name="Mark of Kri, The - Press Information (Europe).bin" size="566149920" crc="4cae4f79" md5="2be9f9519f6ad2019723f25c29f6a043" sha1="c40971b5b4a56fa027f7377944f8eb2111bff909"/>
+	</game>
+	<game name="Mark, The (Europe) (Beta) (2006-11-03)" id="141293">
+		<category>Preproduction</category>
+		<description>Mark, The (Europe) (Beta) (2006-11-03)</description>
+		<rom name="Mark, The (Europe) (Beta) (2006-11-03).iso" size="1076166656" crc="ffa6959a" md5="3a314297fe471cb41d7d8dc930c31843" sha1="60d0ad05d52e6aa36dfd18641fa8ef8dc3cc0e81"/>
 	</game>
 	<game name="Mark, The (Europe) (En,Fr,De,Es,It)" id="101439">
 		<category>Games</category>
@@ -283376,6 +283546,12 @@
 		<rom name="Montezuma's Return! (USA).cue" size="91" crc="75315383" md5="7a2b8352f44e264e3e3f573d6ab6c3b4" sha1="33a63790c2179f65e38196f534628a713c8c4915"/>
 		<rom name="Montezuma's Return! (USA).bin" size="292979232" crc="75583c80" md5="28a2ff080a0ef32364551c0c8b278075" sha1="b81b08241e2c57c5f813e003fccb5a32df7baf35"/>
 	</game>
+	<game name="Monty Python and the Quest for the Holy Grail (Germany)" id="141292">
+		<category>Games</category>
+		<description>Monty Python and the Quest for the Holy Grail (Germany)</description>
+		<rom name="Monty Python and the Quest for the Holy Grail (Germany).cue" size="121" crc="ddef62d9" md5="802dc39a86cc00fbffb0e920b86cb376" sha1="0b79d8c3d63edbb30a444636170f3f3c0bb99266"/>
+		<rom name="Monty Python and the Quest for the Holy Grail (Germany).bin" size="623630448" crc="3943d0cc" md5="fa5922382da5de091e9f2588b3adb638" sha1="e5d698767212d2cc08a3319b525f594cf7777e85"/>
+	</game>
 	<game name="Monty Python and the Quest for the Holy Grail (Japan)" id="115320">
 		<category>Games</category>
 		<serial>PCRW-00013</serial>
@@ -295870,6 +296046,13 @@
 		<description>Nedetskie skazki (Russia)</description>
 		<rom name="Nedetskie skazki (Russia).cue" size="91" crc="491e7291" md5="ea0ba9ee931c64e971e55ab0ff1847aa" sha1="737e97b403b564f020cd85727e6c7f4cfdce6221"/>
 		<rom name="Nedetskie skazki (Russia).bin" size="731961216" crc="7e3ee26e" md5="ddead538900362a6df8016da9cd24a7e" sha1="2e2d8bafb78461c4ed34d98eb12ae5068bde811b"/>
+	</game>
+	<game name="Need for Eat (Russia)" id="141315">
+		<category>Games</category>
+		<serial>RUSSOBIT-M 2003/370</serial>
+		<description>Need for Eat (Russia)</description>
+		<rom name="Need for Eat (Russia).cue" size="87" crc="3b7229a9" md5="c37171161709379c5a30172fd0b7832b" sha1="3430dd557f2cf7ffb71f27111937fb0b38f2460e"/>
+		<rom name="Need for Eat (Russia).bin" size="808003728" crc="a1a0c02c" md5="196a874356ec04baa476483a8e065c6b" sha1="4ecd2d5d4ffc8c7449f819e5e323770a74d340d5"/>
 	</game>
 	<game name="Need for Russia - Greatest Cars from CCCP &amp; Bug Mania (Lithuania)" id="91966">
 		<category>Games</category>
@@ -308756,6 +308939,12 @@
 		<description>Operation Flashpoint: Red River (Japan)</description>
 		<rom name="Operation Flashpoint - Red River (Japan).iso" size="4306665472" crc="015f80fc" md5="4405e663cc9bab2080d3fda0368ae3f1" sha1="615e8017b7c662cedb9afa76019b41f84b951c5e"/>
 	</game>
+	<game name="Operation Flashpoint - Red River (Portugal) (En,Fr,De,Es,It) (Covermount)" id="92147">
+		<category>Games</category>
+		<version>1.00.0000.130</version>
+		<description>Operation Flashpoint: Red River (Portugal) (En,Fr,De,Es,It) (Covermount)</description>
+		<rom name="Operation Flashpoint - Red River (Portugal) (En,Fr,De,Es,It) (Covermount).iso" size="4269080576" crc="52d55b0d" md5="e5c5a04cb33a136d691b8d933bef096d" sha1="6e9d056d41ed413588256b37e90ee1ca8d71d83d"/>
+	</game>
 	<game name="Operation Flashpoint - Red River (USA)" id="85847">
 		<category>Games</category>
 		<serial>MOFP3CDUS00</serial>
@@ -311265,6 +311454,7 @@
 	<game name="OutRun 2006 - Coast 2 Coast (Portugal) (En,Fr,De,Es,It)" id="113573">
 		<category>Games</category>
 		<serial>SEGA-PC029</serial>
+		<version>1.00</version>
 		<description>OutRun 2006: Coast 2 Coast (Portugal) (En,Fr,De,Es,It)</description>
 		<rom name="OutRun 2006 - Coast 2 Coast (Portugal) (En,Fr,De,Es,It).iso" size="1035698176" crc="9ec262dc" md5="c62a3cb017b27ea38ca9d3193f5edf65" sha1="01b0a585a23f24c5b9a3e7e67dbd4afc48b855b4"/>
 	</game>
@@ -368364,6 +368554,12 @@
 		<description>Richard Burns Rally (Europe) (En,Fr,De)</description>
 		<rom name="Richard Burns Rally (Europe) (En,Fr,De).iso" size="1509163008" crc="3350316e" md5="512c03d744d6ad8d624f580383454dd6" sha1="31adb6e449eea41b5dd10920edc201c7a5506a58"/>
 	</game>
+	<game name="Richard Burns Rally (Portugal) (En,Fr,De) (Covermount)" id="92669">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>Richard Burns Rally (Portugal) (En,Fr,De) (Covermount)</description>
+		<rom name="Richard Burns Rally (Portugal) (En,Fr,De) (Covermount).iso" size="1508048896" crc="90d2c1f6" md5="92e1a931af12e575185a6088c10d5666" sha1="71be19253bcafdd58e07d0e2e9cfa67def8b0684"/>
+	</game>
 	<game name="Richard Garriott's Tabula Rasa (Russia)" id="104836">
 		<category>Games</category>
 		<serial>TR-RUSS-DVD-JC</serial>
@@ -369699,6 +369895,38 @@
 		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 1).cue" size="117" crc="f1ab2df7" md5="bcb7dcc1a416c10f2ee5b53431e07d55" sha1="6e9274c78cbb6086f312efb87b426a5f060fe17a"/>
 		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 1).bin" size="728778960" crc="cb9b77e5" md5="d97d2938ab8114c160351cd8ca596b56" sha1="fc444e1fe36b1f81ef572d110c2906600e6c1b16"/>
 	</game>
+	<game name="Rise of Nations - Rise of Legends (Europe) (Disc 1) (Rev 1)" id="140394">
+		<category>Games</category>
+		<serial>0206 Part No. X12-04350-01</serial>
+		<version>0.0604.2001.0000.13.0</version>
+		<description>Rise of Nations: Rise of Legends (Europe) (Disc 1) (Rev 1)</description>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 1) (Rev 1).cue" size="125" crc="5a61f155" md5="4e9f21fccbc94707ee036c22c8a32dab" sha1="48cae841b8d9e0910df0728f24bb92441934f7c8"/>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 1) (Rev 1).bin" size="731156832" crc="3eb1bf28" md5="9e997e3bf87434ae1a2c62f05036aa80" sha1="1d87079775362317364b850b6a452d6809154cf7"/>
+	</game>
+	<game name="Rise of Nations - Rise of Legends (Europe) (Disc 2) (Rev 1)" id="140395">
+		<category>Games</category>
+		<serial>0206 Part No. X12-04351-01</serial>
+		<version>0.0604.2001.0000.13.0</version>
+		<description>Rise of Nations: Rise of Legends (Europe) (Disc 2) (Rev 1)</description>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 2) (Rev 1).cue" size="125" crc="b1cbb9e8" md5="66b5171d9105ac5b69e4db4ba79c07ed" sha1="db5fb74502adc66c043120e65e966610881af70a"/>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 2) (Rev 1).bin" size="732782064" crc="89ab3179" md5="b9d57550e5772d157b6bd820e09464ad" sha1="cef9def57db12f59c9701af9ae44c874c07a3827"/>
+	</game>
+	<game name="Rise of Nations - Rise of Legends (Europe) (Disc 3) (Rev 1)" id="140396">
+		<category>Games</category>
+		<serial>0206 Part No. X12-04352-01</serial>
+		<version>0.0604.2001.0000.13.0</version>
+		<description>Rise of Nations: Rise of Legends (Europe) (Disc 3) (Rev 1)</description>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 3) (Rev 1).cue" size="125" crc="e8ad8183" md5="d1680b186a4245287fb56430b3ae0e29" sha1="e82726b13c453c36b2dadfbe53bbf75835c70e9d"/>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 3) (Rev 1).bin" size="641674992" crc="5be1088f" md5="e8c994276cc6d419ee70e9a9cebc2f7d" sha1="db5683b78059af92f3eb10821b9785b3ea5512e2"/>
+	</game>
+	<game name="Rise of Nations - Rise of Legends (Europe) (Disc 4) (Rev 1)" id="140397">
+		<category>Games</category>
+		<serial>0206 Part No. X12-04353-01</serial>
+		<version>0.0604.2001.0000.13.0</version>
+		<description>Rise of Nations: Rise of Legends (Europe) (Disc 4) (Rev 1)</description>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 4) (Rev 1).cue" size="125" crc="bdee2ed3" md5="31272534f2feeb0c46920166c713afb4" sha1="95edb6b8d8b577d01073981204578fdcf34bc602"/>
+		<rom name="Rise of Nations - Rise of Legends (Europe) (Disc 4) (Rev 1).bin" size="726657456" crc="6b566953" md5="f43f0fa7006779f9ce4b2ae071f62f9b" sha1="e69f12dec9f293f8d687bc3a77454ae957bc442c"/>
+	</game>
 	<game name="Rise of Nations - Rise of Legends (Japan) (Disc 1)" id="83548">
 		<category>Games</category>
 		<serial>0406 Part No. X12-17072-01</serial>
@@ -369754,38 +369982,6 @@
 		<version>0.0612.1201.0000.13.0</version>
 		<description>Rise of Nations: Rise of Legends (Poland) (Rerelease)</description>
 		<rom name="Rise of Nations - Rise of Legends (Poland) (Rerelease).iso" size="2774138880" crc="9127ebf5" md5="df876c94ad0779f1cfadc1a3fac7a2ff" sha1="4d20803f764890ae83c306f86847536bfcc8c92c"/>
-	</game>
-	<game name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 1)" id="140394">
-		<category>Games</category>
-		<serial>0206 Part No. X12-04350-01</serial>
-		<version>0.13.04.2001</version>
-		<description>Rise of Nations: Rise of Legends (Scandinavia) (Disc 1)</description>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 1).cue" size="122" crc="1d36ca12" md5="91308c91678c5d789aa5d37bc2b77c69" sha1="691a78a4b3b9fa22aa8f37f52c83df8ef7c3a7c6"/>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 1).bin" size="731156832" crc="3eb1bf28" md5="9e997e3bf87434ae1a2c62f05036aa80" sha1="1d87079775362317364b850b6a452d6809154cf7"/>
-	</game>
-	<game name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 2)" id="140395">
-		<category>Games</category>
-		<serial>0206 Part No. X12-04351-01</serial>
-		<version>0.13.04.2001</version>
-		<description>Rise of Nations: Rise of Legends (Scandinavia) (Disc 2)</description>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 2).cue" size="122" crc="1c6becc3" md5="fa433e98f605ffe747f4be28e3fca05d" sha1="1b0fa4fb370a8e04e1e2d27fa9f05c24c46c869d"/>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 2).bin" size="732782064" crc="89ab3179" md5="b9d57550e5772d157b6bd820e09464ad" sha1="cef9def57db12f59c9701af9ae44c874c07a3827"/>
-	</game>
-	<game name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 3)" id="140396">
-		<category>Games</category>
-		<serial>0206 Part No. X12-04352-01</serial>
-		<version>0.13.04.2001</version>
-		<description>Rise of Nations: Rise of Legends (Scandinavia) (Disc 3)</description>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 3).cue" size="122" crc="aa700cb3" md5="cf2596ceec144cfe5fc7da6b7ba999c9" sha1="73fdbd99c3b8797f9febf0533a08b1c3ca51d7f1"/>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 3).bin" size="641674992" crc="5be1088f" md5="e8c994276cc6d419ee70e9a9cebc2f7d" sha1="db5683b78059af92f3eb10821b9785b3ea5512e2"/>
-	</game>
-	<game name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 4)" id="140397">
-		<category>Games</category>
-		<serial>0206 Part No. X12-04353-01</serial>
-		<version>0.13.04.2001</version>
-		<description>Rise of Nations: Rise of Legends (Scandinavia) (Disc 4)</description>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 4).cue" size="122" crc="1ed1a161" md5="04f355f1001002b5e7094eac87db06a2" sha1="91a8170622998253b9924c345b32613ac7292b86"/>
-		<rom name="Rise of Nations - Rise of Legends (Scandinavia) (Disc 4).bin" size="726657456" crc="6b566953" md5="f43f0fa7006779f9ce4b2ae071f62f9b" sha1="e69f12dec9f293f8d687bc3a77454ae957bc442c"/>
 	</game>
 	<game name="Rise of Nations - Rise of Legends (USA) (Demo)" id="117790">
 		<category>Demos</category>
@@ -372583,6 +372779,12 @@
 		<rom name="Rockman 123 (Taiwan).cue" size="86" crc="3ef28062" md5="fdc28373444f2fd808e9b92d39fcea07" sha1="2a6b900e2a8aae766262f8de4bf311fb374d26d1"/>
 		<rom name="Rockman 123 (Taiwan).bin" size="243093312" crc="f828e7e6" md5="e8c070d621acbf0eb01cf74ce801e9f1" sha1="9b873f92b050af25534b40ad9a318ed07443d97d"/>
 	</game>
+	<game name="Rockman Dash (China)" id="79282">
+		<category>Games</category>
+		<description>Rockman Dash (China)</description>
+		<rom name="Rockman Dash (China).cue" size="86" crc="e9692b7a" md5="dca4361e39335693e2ece27331388911" sha1="669ff79a15b7282e871638c7dc68547e4f402d41"/>
+		<rom name="Rockman Dash (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
+	</game>
 	<game name="Rockman Dash - Hagane no Boukenshin (Japan)" id="58228">
 		<category>Games</category>
 		<serial>MKW-093</serial>
@@ -372648,12 +372850,6 @@
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 26).bin" size="10885056" crc="64db0430" md5="c0a7b8e53e2c482bb01d1d136a29c5da" sha1="12c31e43e25c11b1b91f47fa6100c320290e5df7"/>
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 27).bin" size="16816800" crc="9fcde843" md5="955577f40016b6db429e8ac22a3a2dd2" sha1="c94d88be73fee5956f45c1a211a8fef51611ddfb"/>
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 28).bin" size="1625232" crc="75f0de93" md5="bb1e33d916938bc989dad726f380afa0" sha1="71e4d9ba7c66126d240c9ff4f640362c1a7c6a64"/>
-	</game>
-	<game name="Rockman Weiji (China)" id="79282">
-		<category>Games</category>
-		<description>Rockman Weiji (China)</description>
-		<rom name="Rockman Weiji (China).cue" size="87" crc="04527363" md5="1b0f0cae1f9bb78ea5c91b9e49ca539a" sha1="dcf54fdc4fca40f06638c5e72525e21c7af18817"/>
-		<rom name="Rockman Weiji (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
 	</game>
 	<game name="Rockman X (Japan)" id="16383">
 		<category>Games</category>
@@ -409502,6 +409698,13 @@
 		<description>SN Systems Installation Disc v2.0 (UK)</description>
 		<rom name="SN Systems Installation Disc v2.0 (UK).cue" size="127" crc="af4b750e" md5="d15ddd6c78920972aea0a465af49a7f4" sha1="c60be3ebf81ab16046e346750aaf307d460f6987"/>
 		<rom name="SN Systems Installation Disc v2.0 (UK).bin" size="55086192" crc="3cbe83bb" md5="d031016bca451690367f856e3a5e8449" sha1="0bbece08bfa4f9351752c459b5419764ad7fa573"/>
+	</game>
+	<game name="Snajper (Poland)" id="141287">
+		<category>Games</category>
+		<serial>Cenega 118</serial>
+		<description>Snajper (Poland)</description>
+		<rom name="Snajper (Poland).cue" size="82" crc="dd3fb7be" md5="c9ddd1c465492625137bdd8c726789b1" sha1="dc1a0639330ea78845c424db464c42af1a634922"/>
+		<rom name="Snajper (Poland).bin" size="817590480" crc="ce100918" md5="2faa4483b7641fe8ed6a89033cb6b8e2" sha1="ee58d111cc72dbc85bbedfbe95dd6c448f574992"/>
 	</game>
 	<game name="Snajper (Poland) (Rerelease)" id="103759">
 		<category>Games</category>
@@ -449825,6 +450028,13 @@
 		<serial>MRD3CDUK00</serial>
 		<description>TOCA Race Driver 3 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="TOCA Race Driver 3 (Europe) (En,Fr,De,Es,It).iso" size="4571561984" crc="c0a78370" md5="4b1d6bbaabcd47d1ef216a2962118044" sha1="a0ebd299f6e47558b2077245cc3eadf397220b4f"/>
+	</game>
+	<game name="TOCA Race Driver 3 (Europe) (En,Fr,De,Es,It) (Rerelease)" id="141294">
+		<category>Games</category>
+		<serial>MRD03CDUK50</serial>
+		<version>1.00</version>
+		<description>TOCA Race Driver 3 (Europe) (En,Fr,De,Es,It) (Rerelease)</description>
+		<rom name="TOCA Race Driver 3 (Europe) (En,Fr,De,Es,It) (Rerelease).iso" size="4613734400" crc="834deef9" md5="3a61031b518773bf29e5686a991c9eae" sha1="bd08eb64673e7c138968c4529e357c33a5a832c6"/>
 	</game>
 	<game name="TOCA Race Driver 3 (Poland)" id="20796">
 		<category>Games</category>
