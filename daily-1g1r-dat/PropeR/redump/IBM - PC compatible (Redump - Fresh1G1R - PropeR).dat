@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (27,519) (-y) [-aAbBcdkmMpPuv] (2026-12-22 02-15-38) (Retool)</description>
-		<version>2026-12-22 02-15-38</version>
-		<date>2026-12-22 09-00-59</date>
+		<description>IBM - PC compatible (27,522) (-y) [-aAbBcdkmMpPuv] (2026-12-23 03-45-07) (Retool)</description>
+		<version>2026-12-23 03-45-07</version>
+		<date>2026-12-23 08-48-16</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -9344,6 +9344,13 @@
 		<serial>WPT 004</serial>
 		<rom name="Amazonator - The Nation of Power (Japan).bin" size="522717888" crc="ac22db29" md5="7e3991f6cfcd6c5c405f3800992b3581" sha1="48b0aa35ecb47fdf71e3d01918fef0844d1a728b"/>
 		<rom name="Amazonator - The Nation of Power (Japan).cue" size="106" crc="7b4975d0" md5="62486515732e48d879ef7928ce31f44e" sha1="a793f0dc04141fb57b1b191e4c4f4189b1cb56b5"/>
+	</game>
+	<game name="Amazonia (USA)" id="141321">
+		<category>Games</category>
+		<description>Amazonia (USA)</description>
+		<serial>P/N: 124053-G</serial>
+		<rom name="Amazonia (USA).bin" size="486005520" crc="83df2f10" md5="417ace54f438b5fe60742002d1c647b5" sha1="71d1a6215b76fa57ff1a2db05bf73f5becd45ba2"/>
+		<rom name="Amazonia (USA).cue" size="80" crc="21c89c5f" md5="acaa91d909834a64fd16e527153ec704" sha1="1eeabf71a1843ff5845c62e7aacb19552f290e51"/>
 	</game>
 	<game name="Amazons &amp; Aliens (USA)" id="78298">
 		<category>Games</category>
@@ -49282,13 +49289,13 @@
 		<rom name="Disney-Pixar Monsters, Inc. - Pinball Panic (USA).bin" size="372547392" crc="b3298c51" md5="7264ba8e22641dc5e11ee95cdef0c1d0" sha1="d3e24d6fb50af3a33a4196a1364c234ea1d662a9"/>
 		<rom name="Disney-Pixar Monsters, Inc. - Pinball Panic (USA).cue" size="115" crc="14c9f9cb" md5="cd175ab8a540015e14b46da2fc3196dd" sha1="78209d1d87ff6bbe01e626671fee205a729b4e22"/>
 	</game>
-	<game name="Disney-Pixar Monsters, Inc. - Scare Island (USA)" id="59665">
+	<game name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada)" id="59665">
 		<category>Games</category>
-		<description>Disney/Pixar Monsters, Inc.: Scare Island (USA)</description>
+		<description>Disney/Pixar Monsters, Inc.: Scare Island (USA, Canada)</description>
 		<serial>G2934</serial>
 		<version>1.0.0.0</version>
-		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA).bin" size="548759232" crc="10119a09" md5="7224bcc14484cd122f4a562a1b0c7e83" sha1="2f25a3556cc09ec60913be9e11f6ec22bf52bb67"/>
-		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA).cue" size="114" crc="567e6946" md5="10a6879ee17376401d19b10b97d6a7cf" sha1="ce10f7cc3ae441da2e3dec16776de1b2fc246bb3"/>
+		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada).bin" size="548759232" crc="10119a09" md5="7224bcc14484cd122f4a562a1b0c7e83" sha1="2f25a3556cc09ec60913be9e11f6ec22bf52bb67"/>
+		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada).cue" size="122" crc="c7f16d56" md5="8e3b1af222157a3c63095ff6c9039f67" sha1="aca6fb3875e975bfcd441f4ef49959dd0dc62e13"/>
 	</game>
 	<game name="Disney-Pixar Monsters, Inc. - Scream Alley (UK)" id="49521">
 		<category>Games</category>
@@ -73691,6 +73698,7 @@
 	<game name="Giraffe Town (USA)" id="141106">
 		<category>Games</category>
 		<description>Giraffe Town (USA)</description>
+		<version>5.4</version>
 		<rom name="Giraffe Town (USA).bin" size="497342160" crc="f3328d66" md5="160ae7c2c784e0ea485e9b4600236bb8" sha1="e70e48ca7147bc30868d0aa7d0da121920739756"/>
 		<rom name="Giraffe Town (USA).cue" size="84" crc="7b1501df" md5="18b0f24bddbc57b403e4cd96fca362b8" sha1="8575bd4097408a08bbda5ccda5f63e4b5a714407"/>
 	</game>
@@ -108507,6 +108515,12 @@
 		<category>Games</category>
 		<description>Luntik poznaet mir (Russia)</description>
 		<rom name="Luntik poznaet mir (Russia).iso" size="1475084288" crc="9455aa25" md5="f7f30f85128dead3cbfc40b82c481542" sha1="316cf1877624a546e000e9d928be07c62fe2612f"/>
+	</game>
+	<game name="Luokeren X5 (China)" id="79368">
+		<category>Games</category>
+		<description>Luokeren X5 (China)</description>
+		<rom name="Luokeren X5 (China).bin" size="241867920" crc="a8df0137" md5="e647e0e5cec2ccc1ce8e38990cf9ad38" sha1="acbbf80ab9abaa89d85dfe815c4c5165c6093585"/>
+		<rom name="Luokeren X5 (China).cue" size="85" crc="96e9779f" md5="887d36c09c5e4414a73d8fc9886517f6" sha1="5d62b1ce3ac6dd4b77f210cd942bb2dd7c604349"/>
 	</game>
 	<game name="Lupin the 3rd - Typing Soft - 26 + Alpha no Kagi (Japan)" id="92380">
 		<category>Games</category>
@@ -156702,7 +156716,7 @@
 	<game name="Risen 2 - Dark Waters - Gold Edition (Germany)" id="71320">
 		<category>Games</category>
 		<description>Risen 2: Dark Waters: Gold Edition (Germany)</description>
-		<serial>ECD009111D 13022013-01</serial>
+		<serial>ECD009111D, 13022013-01</serial>
 		<rom name="Risen 2 - Dark Waters - Gold Edition (Germany).iso" size="7228489728" crc="87488240" md5="085b669d999bbe9d3601ba24df03c7d7" sha1="cded103485b3f38a5682b4176674b76232582329"/>
 	</game>
 	<game name="Risen 2 - Dark Waters - __Sozdanie igry__ (Russia) (En,Ru)" id="140364">
@@ -180307,13 +180321,13 @@
 		<rom name="Star Stable - Sommarryttaren (Sweden).bin" size="460705056" crc="51c786d9" md5="a6708e3dd29d08598eadd39a065bc4b8" sha1="07760f8923ce8e08b312768fd33ff34ac0e69b27"/>
 		<rom name="Star Stable - Sommarryttaren (Sweden).cue" size="103" crc="86c4bb3a" md5="7b41c9f560ab9cbed0a9cdde39739c87" sha1="d095c4334e0029955519081c6b1a133cbb9c4db4"/>
 	</game>
-	<game name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu)" id="61994">
+	<game name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu)" id="61994">
 		<category>Games</category>
-		<description>Star Stable: The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu)</description>
-		<serial>61-0803 04</serial>
+		<description>Star Stable: The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu)</description>
+		<serial>61-0803 04, 31-0803 04</serial>
 		<version>1.00.0000</version>
-		<rom name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu).bin" size="320074272" crc="60d8f156" md5="5c4028e1399f66b2b1d368e8b1e30d18" sha1="6c52ce6d5f1ab06f0ef857cfc6dd3632ce29086a"/>
-		<rom name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu).cue" size="126" crc="6f7d9e33" md5="9ca9880b8e7d08f8e0ab424c33600418" sha1="e332df5e15f161da07333a5d558066c8dc179a73"/>
+		<rom name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu).bin" size="320074272" crc="60d8f156" md5="5c4028e1399f66b2b1d368e8b1e30d18" sha1="6c52ce6d5f1ab06f0ef857cfc6dd3632ce29086a"/>
+		<rom name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu).cue" size="135" crc="888a5526" md5="ddc7fae97f351d4e4a376ab6e86df909" sha1="bc2c6df4738ce906e1e7c377c666bc03f329718f"/>
 	</game>
 	<game name="Star Stable - Vinterryttaren (Sweden)" id="137407">
 		<category>Games</category>
@@ -218998,6 +219012,12 @@
 		<serial>ESS 96 100 509</serial>
 		<rom name="fortrollade staden, Den (Sweden) (En,Sv,No,Da).bin" size="75047616" crc="531a282c" md5="efa08221795ff621f38a39f6bca7f274" sha1="e7a95d49d43f854ac93005a8018635ef1de4a2f1"/>
 		<rom name="fortrollade staden, Den (Sweden) (En,Sv,No,Da).cue" size="135" crc="f649e77d" md5="4a1cf338e9441b32b9879544e0c9057b" sha1="3d20ed5769b14ed33222ca1aeb2c436aa67fd2fa"/>
+	</game>
+	<game name="galaxias ton arithmon, O (Greece) (Disc 1)" id="141317">
+		<category>Educational</category>
+		<description>galaxias ton arithmon, O (Greece) (Disc 1)</description>
+		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).bin" size="775343856" crc="68675031" md5="e9b3bcae41e235f00e03613b7bf9b087" sha1="f0b87361cf7824bb4fdc9330723ee415beeee64c"/>
+		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).cue" size="131" crc="3fed27d1" md5="979b9d76f3aa9e9f1932baf6b31e508f" sha1="1c9df358f476fcde21eeb277c92086442e7a3451"/>
 	</game>
 	<game name="grosse Abenteuer, Das (Germany) (En,Fr,De,Es,It)" id="130824">
 		<category>Games</category>

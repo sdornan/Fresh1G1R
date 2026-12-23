@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62936) (2026-12-22 02-15-38)</description>
-		<version>2026-12-22 02-15-38</version>
-		<date>2026-12-22 02-15-38</date>
+		<description>IBM - PC compatible - Datfile (62939) (2026-12-23 03-45-07)</description>
+		<version>2026-12-23 03-45-07</version>
+		<date>2026-12-23 03-45-07</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -20401,6 +20401,13 @@
 		<description>Amazonator: The Nation of Power (Japan)</description>
 		<rom name="Amazonator - The Nation of Power (Japan).cue" size="106" crc="7b4975d0" md5="62486515732e48d879ef7928ce31f44e" sha1="a793f0dc04141fb57b1b191e4c4f4189b1cb56b5"/>
 		<rom name="Amazonator - The Nation of Power (Japan).bin" size="522717888" crc="ac22db29" md5="7e3991f6cfcd6c5c405f3800992b3581" sha1="48b0aa35ecb47fdf71e3d01918fef0844d1a728b"/>
+	</game>
+	<game name="Amazonia (USA)" id="141321">
+		<category>Games</category>
+		<serial>P/N: 124053-G</serial>
+		<description>Amazonia (USA)</description>
+		<rom name="Amazonia (USA).cue" size="80" crc="21c89c5f" md5="acaa91d909834a64fd16e527153ec704" sha1="1eeabf71a1843ff5845c62e7aacb19552f290e51"/>
+		<rom name="Amazonia (USA).bin" size="486005520" crc="83df2f10" md5="417ace54f438b5fe60742002d1c647b5" sha1="71d1a6215b76fa57ff1a2db05bf73f5becd45ba2"/>
 	</game>
 	<game name="Amazons &amp; Aliens (USA)" id="78298">
 		<category>Games</category>
@@ -116852,13 +116859,13 @@
 		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (UK).cue" size="113" crc="8e503227" md5="3710193f555ec498791ad8b183de5cb9" sha1="dfc459d1bd1654d91fe58fc648ff78c73c4e52de"/>
 		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (UK).bin" size="544356288" crc="b9e704c0" md5="f61142ae94068aa6c7e9ea53268359f6" sha1="913b0d25cb9f537da1ec8df79b85972d6c70e894"/>
 	</game>
-	<game name="Disney-Pixar Monsters, Inc. - Scare Island (USA)" id="59665">
+	<game name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada)" id="59665">
 		<category>Games</category>
 		<serial>G2934</serial>
 		<version>1.0.0.0</version>
-		<description>Disney/Pixar Monsters, Inc.: Scare Island (USA)</description>
-		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA).cue" size="114" crc="567e6946" md5="10a6879ee17376401d19b10b97d6a7cf" sha1="ce10f7cc3ae441da2e3dec16776de1b2fc246bb3"/>
-		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA).bin" size="548759232" crc="10119a09" md5="7224bcc14484cd122f4a562a1b0c7e83" sha1="2f25a3556cc09ec60913be9e11f6ec22bf52bb67"/>
+		<description>Disney/Pixar Monsters, Inc.: Scare Island (USA, Canada)</description>
+		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada).cue" size="122" crc="c7f16d56" md5="8e3b1af222157a3c63095ff6c9039f67" sha1="aca6fb3875e975bfcd441f4ef49959dd0dc62e13"/>
+		<rom name="Disney-Pixar Monsters, Inc. - Scare Island (USA, Canada).bin" size="548759232" crc="10119a09" md5="7224bcc14484cd122f4a562a1b0c7e83" sha1="2f25a3556cc09ec60913be9e11f6ec22bf52bb67"/>
 	</game>
 	<game name="Disney-Pixar Monsters, Inc. - Scream Alley (UK)" id="49521">
 		<category>Games</category>
@@ -162090,6 +162097,12 @@
 		<rom name="Galax Empires (Germany) (Track 6).bin" size="23298912" crc="a1534fa9" md5="853ed6c88912415245d14c75138e9138" sha1="45520b7176f8ec50d317c536214e823088b5b3c4"/>
 		<rom name="Galax Empires (Germany) (Track 7).bin" size="59978352" crc="80c6c99c" md5="26c4921d6a2edb338469a29860bf0303" sha1="7e43c7396c21fc3544339723b8b19084de4cc537"/>
 	</game>
+	<game name="galaxias ton arithmon, O (Greece) (Disc 1)" id="141317">
+		<category>Educational</category>
+		<description>galaxias ton arithmon, O (Greece) (Disc 1)</description>
+		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).cue" size="131" crc="3fed27d1" md5="979b9d76f3aa9e9f1932baf6b31e508f" sha1="1c9df358f476fcde21eeb277c92086442e7a3451"/>
+		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).bin" size="775343856" crc="68675031" md5="e9b3bcae41e235f00e03613b7bf9b087" sha1="f0b87361cf7824bb4fdc9330723ee415beeee64c"/>
+	</game>
 	<game name="Galaxy Angel (Japan) (Disc 1)" id="96562">
 		<category>Games</category>
 		<serial>PBGP-0006A</serial>
@@ -176245,6 +176258,7 @@
 	</game>
 	<game name="Giraffe Town (USA)" id="141106">
 		<category>Games</category>
+		<version>5.4</version>
 		<description>Giraffe Town (USA)</description>
 		<rom name="Giraffe Town (USA).cue" size="84" crc="7b1501df" md5="18b0f24bddbc57b403e4cd96fca362b8" sha1="8575bd4097408a08bbda5ccda5f63e4b5a714407"/>
 		<rom name="Giraffe Town (USA).bin" size="497342160" crc="f3328d66" md5="160ae7c2c784e0ea485e9b4600236bb8" sha1="e70e48ca7147bc30868d0aa7d0da121920739756"/>
@@ -191438,7 +191452,8 @@
 	</game>
 	<game name="Harry Potter and the Deathly Hallows - Part 1 (Europe, Brazil) (En,Fr,De,Es,It,Pl,Ru)" id="101225">
 		<category>Games</category>
-		<serial>EAX07707374D, 1579007</serial>
+		<serial>EAX07707374D, 1579007, 136646</serial>
+		<version>1.0.0.0</version>
 		<description>Harry Potter and the Deathly Hallows: Part 1 (Europe, Brazil) (En,Fr,De,Es,It,Pl,Ru)</description>
 		<rom name="Harry Potter and the Deathly Hallows - Part 1 (Europe, Brazil) (En,Fr,De,Es,It,Pl,Ru).iso" size="7508721664" crc="4b1bb6f6" md5="c87f9256e4482e5b182d416e72e61a6f" sha1="b4c2d7bdd4eb7418be6ee0081220099b7f773ffb"/>
 	</game>
@@ -199936,11 +199951,11 @@
 		<rom name="Hitman - Contracts (Netherlands) (Disc 2) (Rerelease).cue" size="119" crc="0206af22" md5="c8fd97acf561d194cbb11f8f3daa35ec" sha1="5f6d613270bfb264d6c839259917d7fe6105a81c"/>
 		<rom name="Hitman - Contracts (Netherlands) (Disc 2) (Rerelease).bin" size="443250864" crc="81d5dca8" md5="0265cb963eebb5e629d0d7b9895ff518" sha1="4487843c7fa1ca09f05cf46f7c5d0831c9224965"/>
 	</game>
-	<game name="Hitman - Contracts (Portugal, Scandinavia) (Rerelease) (Alt)" id="92965">
+	<game name="Hitman - Contracts (Portugal, Scandinavia)" id="92965">
 		<category>Games</category>
 		<version>1.0.0.174</version>
-		<description>Hitman: Contracts (Portugal, Scandinavia) (Rerelease) (Alt)</description>
-		<rom name="Hitman - Contracts (Portugal, Scandinavia) (Rerelease) (Alt).iso" size="937033728" crc="c7957503" md5="0c64711196cf2b91317d568298aad335" sha1="fd3f292d00f2afde3209a960f2454b4570a9d536"/>
+		<description>Hitman: Contracts (Portugal, Scandinavia)</description>
+		<rom name="Hitman - Contracts (Portugal, Scandinavia).iso" size="937033728" crc="c7957503" md5="0c64711196cf2b91317d568298aad335" sha1="fd3f292d00f2afde3209a960f2454b4570a9d536"/>
 	</game>
 	<game name="Hitman - Contracts (USA) (Disc 1)" id="10585">
 		<category>Games</category>
@@ -227674,10 +227689,10 @@
 		<description>King's Bounty: Princessa v dospexax (Russia) (Alt)</description>
 		<rom name="King's Bounty - Princessa v dospexax (Russia) (Alt).iso" size="4325376000" crc="8610c40e" md5="81effb7e1fbf56746cf0e1ebdcfcf739" sha1="e2f5a1ecc21183b415f1da07646a477dbdf56c05"/>
 	</game>
-	<game name="King's Bounty - The Legend (Europe)" id="91776">
+	<game name="King's Bounty - The Legend (Europe) (En,Fr,De,Es)" id="91776">
 		<category>Games</category>
-		<description>King's Bounty: The Legend (Europe)</description>
-		<rom name="King's Bounty - The Legend (Europe).iso" size="2225405952" crc="3917c255" md5="877530065d12abb4be439717d5af1ea9" sha1="dac01386212c019bd4661732be263bd047fcb817"/>
+		<description>King's Bounty: The Legend (Europe) (En,Fr,De,Es)</description>
+		<rom name="King's Bounty - The Legend (Europe) (En,Fr,De,Es).iso" size="2225405952" crc="3917c255" md5="877530065d12abb4be439717d5af1ea9" sha1="dac01386212c019bd4661732be263bd047fcb817"/>
 	</game>
 	<game name="King's Bounty - The Legend (Italy)" id="53432">
 		<category>Games</category>
@@ -232668,14 +232683,14 @@
 		<rom name="Konung - Legend of the North (USA).cue" size="100" crc="8889e386" md5="6307db6a6c75c5f10906dcfac18fba34" sha1="980df659709a91ba84f83c536fa3c51298d61f24"/>
 		<rom name="Konung - Legend of the North (USA).bin" size="407091216" crc="41da6e35" md5="daa1fc1f6caab2adff061853ceced9a5" sha1="7a406e76d13340877c185443faebb7d4b97b6a00"/>
 	</game>
-	<game name="Konung - Legenda Polnocy (Poland)" id="87178">
+	<game name="Konung - Legenda Polnocy (Poland)" id="141328">
 		<category>Games</category>
 		<description>Konung: Legenda Północy (Poland)</description>
 		<rom name="Konung - Legenda Polnocy (Poland).cue" size="1390" crc="c2dceea7" md5="7f9195563aa46d58fab031ec9d43bd55" sha1="fca2cdd55e250016b978ede0fe2fa55e86263950"/>
 		<rom name="Konung - Legenda Polnocy (Poland) (Track 01).bin" size="433607664" crc="47a09d78" md5="6d935a756a5fdcd057b638f37db71cd0" sha1="c56584671bf88db5dc549084d5b1601add0ff0e5"/>
-		<rom name="Konung - Legenda Polnocy (Poland) (Track 02).bin" size="26782224" crc="e5189200" md5="ac40ac3f948638c006628f8b7fc4a992" sha1="41277d8030ac141a3d2276beb2cf1cab845a335f"/>
+		<rom name="Konung - Legenda Polnocy (Poland) (Track 02).bin" size="26782224" crc="c2e3fc35" md5="f6a779e4f14ba3a0c2391ed28433b4d7" sha1="d7b9cc6ac0c40592d42155e76f4f40700778bddb"/>
 		<rom name="Konung - Legenda Polnocy (Poland) (Track 03).bin" size="26848080" crc="c54c82ed" md5="781507cd1ca4818d82544495bd70def2" sha1="206f01d1a82961eab59ec5282385caf4eab1d4bd"/>
-		<rom name="Konung - Legenda Polnocy (Poland) (Track 04).bin" size="26187168" crc="76d6a8eb" md5="9030fa5de929f49d490e34c8b90ab96a" sha1="c8c776389c2fff5e8bbfb2cc6e4184956f76cdfc"/>
+		<rom name="Konung - Legenda Polnocy (Poland) (Track 04).bin" size="26187168" crc="6daf29eb" md5="2dca700cf70cd2865035302729d2a469" sha1="bd1af261dbec755d13a9aa9b4a44be4a1031d5e7"/>
 		<rom name="Konung - Legenda Polnocy (Poland) (Track 05).bin" size="26478816" crc="4a7db3cf" md5="7acb6d490120d984a1725981ccfb5fb5" sha1="d7e69ee4b6a55b39388d7b7b0ce8016ad87d1b58"/>
 		<rom name="Konung - Legenda Polnocy (Poland) (Track 06).bin" size="26706960" crc="87e40433" md5="03866a364063f5392a9448c20a9cede6" sha1="bfdfca3c37624a092e50276ed7107a8d4029088e"/>
 		<rom name="Konung - Legenda Polnocy (Poland) (Track 07).bin" size="27438432" crc="aed13d69" md5="34acd3a07678cc009c14d7474e210138" sha1="d7c856dba20fadc0f7c31c16ad775fed47253d0f"/>
@@ -251910,6 +251925,12 @@
 		<category>Games</category>
 		<description>Luntik poznaet mir (Russia)</description>
 		<rom name="Luntik poznaet mir (Russia).iso" size="1475084288" crc="9455aa25" md5="f7f30f85128dead3cbfc40b82c481542" sha1="316cf1877624a546e000e9d928be07c62fe2612f"/>
+	</game>
+	<game name="Luokeren X5 (China)" id="79368">
+		<category>Games</category>
+		<description>Luokeren X5 (China)</description>
+		<rom name="Luokeren X5 (China).cue" size="85" crc="96e9779f" md5="887d36c09c5e4414a73d8fc9886517f6" sha1="5d62b1ce3ac6dd4b77f210cd942bb2dd7c604349"/>
+		<rom name="Luokeren X5 (China).bin" size="241867920" crc="a8df0137" md5="e647e0e5cec2ccc1ce8e38990cf9ad38" sha1="acbbf80ab9abaa89d85dfe815c4c5165c6093585"/>
 	</game>
 	<game name="Lupin the 3rd - Typing Soft - 26 + Alpha no Kagi (Japan)" id="92380">
 		<category>Games</category>
@@ -370413,7 +370434,7 @@
 	</game>
 	<game name="Risen 2 - Dark Waters - Gold Edition (Germany)" id="71320">
 		<category>Games</category>
-		<serial>ECD009111D 13022013-01</serial>
+		<serial>ECD009111D, 13022013-01</serial>
 		<description>Risen 2: Dark Waters: Gold Edition (Germany)</description>
 		<rom name="Risen 2 - Dark Waters - Gold Edition (Germany).iso" size="7228489728" crc="87488240" md5="085b669d999bbe9d3601ba24df03c7d7" sha1="cded103485b3f38a5682b4176674b76232582329"/>
 	</game>
@@ -372878,12 +372899,6 @@
 		<rom name="Rockman X4 (Japan) (Rerelease).cue" size="96" crc="c3f29861" md5="0b9143cb32d056a8d0e099359984ed4a" sha1="a306d93a229f6817b3be356e1253d7428de0f43d"/>
 		<rom name="Rockman X4 (Japan) (Rerelease).bin" size="513488640" crc="88342eae" md5="e26c1eca5e056136f7154213a0d46ebe" sha1="80da445495adfba22b5f23554eaffafbe5ad83ba"/>
 	</game>
-	<game name="Rockman X5 (China)" id="79368">
-		<category>Games</category>
-		<description>Rockman X5 (China)</description>
-		<rom name="Rockman X5 (China).cue" size="84" crc="43c15b09" md5="d65951d0b48bd19eeb94c82983ee44f6" sha1="b18ea44ef8ad175c2860918e3e3fd60fae6eacb5"/>
-		<rom name="Rockman X5 (China).bin" size="241867920" crc="a8df0137" md5="e647e0e5cec2ccc1ce8e38990cf9ad38" sha1="acbbf80ab9abaa89d85dfe815c4c5165c6093585"/>
-	</game>
 	<game name="Rockman X5 (Japan)" id="107927">
 		<category>Games</category>
 		<description>Rockman X5 (Japan)</description>
@@ -373810,18 +373825,19 @@
 		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1).cue" size="128" crc="528b49fe" md5="894b95611018c9e885277528953b7de7" sha1="177b3f601ff33d7010d6c1a8774695ef206d3150"/>
 		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Rev 1).bin" size="755537664" crc="49ea8c56" md5="0c6295809cd1f1e1e38b8da3cf281079" sha1="5c01c224d3d80545818e86126da9f07defda3ceb"/>
 	</game>
-	<game name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software)" id="87429">
-		<category>Games</category>
-		<serial>SOC001250</serial>
-		<description>RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software)</description>
-		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software).cue" size="140" crc="8ed1bd20" md5="7979e26ec4205cb6cdb353102071bb45" sha1="ea45db50565d1582462d1bb605f1e8df51175f32"/>
-		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software).bin" size="826422240" crc="9a9605fc" md5="9987a6541d421863f354f59de0c3f4f4" sha1="8cc3ef07d3fec64a7e139b2253b809be97fb2440"/>
-	</game>
 	<game name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (World of RollerCoaster Tycoon)" id="10316">
 		<category>Games</category>
 		<description>RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (World of RollerCoaster Tycoon)</description>
 		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (World of RollerCoaster Tycoon).cue" size="152" crc="4be2748d" md5="fc51e61cae72b4bc2257ef9165436d9a" sha1="647ded0fc2a20d93e26e9b00089da710b314e62f"/>
 		<rom name="RollerCoaster Tycoon 2 (Europe) (En,Fr,De,Es,It,Nl,Sv) (World of RollerCoaster Tycoon).bin" size="833024304" crc="db10ab38" md5="60016bc583b61931d1a271482bcf3794" sha1="45afcd34ec48279fba735995772ea8e7f92583cf"/>
+	</game>
+	<game name="RollerCoaster Tycoon 2 (Europe, UK) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software)" id="87429">
+		<category>Games</category>
+		<serial>SOC001250-D</serial>
+		<version>2.01.032</version>
+		<description>RollerCoaster Tycoon 2 (Europe, UK) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software)</description>
+		<rom name="RollerCoaster Tycoon 2 (Europe, UK) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software).cue" size="144" crc="73f9c564" md5="c71d911b973268d1a888f24a0d809e02" sha1="27b232748f7d3592533b1720720a3ee705071244"/>
+		<rom name="RollerCoaster Tycoon 2 (Europe, UK) (En,Fr,De,Es,It,Nl,Sv) (Sold Out Software).bin" size="826422240" crc="9a9605fc" md5="9987a6541d421863f354f59de0c3f4f4" sha1="8cc3ef07d3fec64a7e139b2253b809be97fb2440"/>
 	</game>
 	<game name="RollerCoaster Tycoon 2 (Russia)" id="117322">
 		<category>Games</category>
@@ -420490,13 +420506,13 @@
 		<rom name="Star Stable - Sommarryttaren (Sweden).cue" size="103" crc="86c4bb3a" md5="7b41c9f560ab9cbed0a9cdde39739c87" sha1="d095c4334e0029955519081c6b1a133cbb9c4db4"/>
 		<rom name="Star Stable - Sommarryttaren (Sweden).bin" size="460705056" crc="51c786d9" md5="a6708e3dd29d08598eadd39a065bc4b8" sha1="07760f8923ce8e08b312768fd33ff34ac0e69b27"/>
 	</game>
-	<game name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu)" id="61994">
+	<game name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu)" id="61994">
 		<category>Games</category>
-		<serial>61-0803 04</serial>
+		<serial>61-0803 04, 31-0803 04</serial>
 		<version>1.00.0000</version>
-		<description>Star Stable: The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu)</description>
-		<rom name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu).cue" size="126" crc="6f7d9e33" md5="9ca9880b8e7d08f8e0ab424c33600418" sha1="e332df5e15f161da07333a5d558066c8dc179a73"/>
-		<rom name="Star Stable - The Autumn Riders (USA) (En,De,Sv,No,Fi,Cs,Hu).bin" size="320074272" crc="60d8f156" md5="5c4028e1399f66b2b1d368e8b1e30d18" sha1="6c52ce6d5f1ab06f0ef857cfc6dd3632ce29086a"/>
+		<description>Star Stable: The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu)</description>
+		<rom name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu).cue" size="135" crc="888a5526" md5="ddc7fae97f351d4e4a376ab6e86df909" sha1="bc2c6df4738ce906e1e7c377c666bc03f329718f"/>
+		<rom name="Star Stable - The Autumn Riders (USA, Germany) (En,De,Sv,No,Fi,Cs,Hu).bin" size="320074272" crc="60d8f156" md5="5c4028e1399f66b2b1d368e8b1e30d18" sha1="6c52ce6d5f1ab06f0ef857cfc6dd3632ce29086a"/>
 	</game>
 	<game name="Star Stable - Vinterryttaren (Sweden)" id="137407">
 		<category>Games</category>
@@ -499346,7 +499362,7 @@
 	</game>
 	<game name="X3 - Reunion 2.0 (Germany)" id="39187">
 		<category>Games</category>
-		<serial>ECD008334D 00070111-202D</serial>
+		<serial>ECD008334D, 00070111-202D</serial>
 		<version>2.0.02</version>
 		<description>X3: Reunion 2.0 (Germany)</description>
 		<rom name="X3 - Reunion 2.0 (Germany).iso" size="4635492352" crc="27b589de" md5="cb816ab048953c5198db5ecc4d71fef2" sha1="c3dde419fe4484c8ae9b668bfbe3de7641f10b14"/>
@@ -499620,6 +499636,12 @@
 		<serial>XBW67/08/08</serial>
 		<description>Xbox 360 World 67 (UK) (Side B)</description>
 		<rom name="Xbox 360 World 67 (UK) (Side B).iso" size="4070309888" crc="09d92342" md5="4785cf6417bd676730c3b245de225880" sha1="2907eed57c824c59f6199ddea19a175e5e81ea9a"/>
+	</game>
+	<game name="Xbox 360 World 69 (UK) (Side B)" id="141325">
+		<category>Coverdiscs</category>
+		<serial>XBW69/10/08</serial>
+		<description>Xbox 360 World 69 (UK) (Side B)</description>
+		<rom name="Xbox 360 World 69 (UK) (Side B).iso" size="4521459712" crc="f872ccb2" md5="1f2ad3c6cdfbe01a3eb7ba2a86d051d4" sha1="3b211bda069ed49f3015d1d75ead6fbd73c0bff2"/>
 	</game>
 	<game name="Xbox 360 World 71 (UK) (Side B)" id="76428">
 		<category>Multimedia</category>

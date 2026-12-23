@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 5 (Retool)</name>
-		<description>Sony - PlayStation 5 (352) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-21 15-56-04) (Retool)</description>
-		<version>2026-12-21 15-56-04</version>
-		<date>2026-12-22 08-53-36</date>
+		<description>Sony - PlayStation 5 (353) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-22 22-45-33) (Retool)</description>
+		<version>2026-12-22 22-45-33</version>
+		<date>2026-12-23 08-41-25</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -522,12 +522,12 @@
 		<version>01.00</version>
 		<rom name="Digimon Story - Time Stranger (USA).iso" size="40008351744" crc="d6769ac2" md5="d37ddb459c0fee095bef7c6d54b01c98" sha1="ba2014fe1f638c26904327df0989957b3000e194"/>
 	</game>
-	<game name="Disney - Pixar Toy Story - Retro Roundup! + Toy Story 3 Complete Edition (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl)" id="139979">
+	<game name="Disney - Pixar Toy Story - Retro Roundup! + Toy Story 3 Complete Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl)" id="139979">
 		<category>Games</category>
-		<description>Disney · Pixar Toy Story: Retro Roundup! + Toy Story 3 Complete Edition (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl)</description>
-		<serial>PPSA-39067/EU</serial>
+		<description>Disney · Pixar Toy Story: Retro Roundup! + Toy Story 3 Complete Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl)</description>
+		<serial>PPSA-39067/EU, PPSA-39067/US</serial>
 		<version>01.00</version>
-		<rom name="Disney - Pixar Toy Story - Retro Roundup! + Toy Story 3 Complete Edition (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl).iso" size="40008351744" crc="b9ae2e3e" md5="071bbefdfea8be64e80b0e420707d0a6" sha1="2dc74790b42c39db9412d93bd2fc18216d9938cc"/>
+		<rom name="Disney - Pixar Toy Story - Retro Roundup! + Toy Story 3 Complete Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl).iso" size="40008351744" crc="b9ae2e3e" md5="071bbefdfea8be64e80b0e420707d0a6" sha1="2dc74790b42c39db9412d93bd2fc18216d9938cc"/>
 	</game>
 	<game name="Disney Epic Mickey - Rebrushed (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Zh,Ko,Pl)" id="133868">
 		<category>Games</category>
@@ -1228,6 +1228,13 @@
 		<serial>PPSA-06455</serial>
 		<version>01.00</version>
 		<rom name="Like a Dragon - Ishin! (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).iso" size="40008351744" crc="4c75c665" md5="c648c909754ca82a9d7fd790b00031dc" sha1="287536d2285fbd2dcb155a897f05b9b7c3e7a12e"/>
+	</game>
+	<game name="Little Nightmares III (Europe)" id="141322">
+		<category>Games</category>
+		<description>Little Nightmares III (Europe)</description>
+		<serial>PPSA-05143/EU</serial>
+		<version>01.00</version>
+		<rom name="Little Nightmares III (Europe).iso" size="40008351744" crc="95de2ad4" md5="84e1646cd6454793ff2cf1a838b45601" sha1="89bcd1e7f57bc558477a908ecdaea148f7084217"/>
 	</game>
 	<game name="Lord of the Rings, The - Gollum (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru,Tr)" id="134361">
 		<category>Games</category>
