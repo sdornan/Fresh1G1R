@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62939) (2026-12-23 03-45-07)</description>
-		<version>2026-12-23 03-45-07</version>
-		<date>2026-12-23 03-45-07</date>
+		<description>IBM - PC compatible - Datfile (62942) (2026-12-24 07-43-26)</description>
+		<version>2026-12-24 07-43-26</version>
+		<date>2026-12-24 07-43-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -88083,6 +88083,12 @@
 		<rom name="Cops 2170 - The Power of Law (Germany) (Disc 2).cue" size="113" crc="025d18d1" md5="2ac6cf675ba74be48fc75f5802273bd8" sha1="6b667485aa1f34d67142526505d20a5e41afa1dd"/>
 		<rom name="Cops 2170 - The Power of Law (Germany) (Disc 2).bin" size="371380800" crc="439d2b04" md5="24d7d1d18bf37e54574fd06a9fb49d6e" sha1="63ddbd264b5a78756f5b3df6bd7408f7b4ca2cba"/>
 	</game>
+	<game name="Copy Protection CD (Germany)" id="141333">
+		<category>Applications</category>
+		<description>Copy Protection CD (Germany)</description>
+		<rom name="Copy Protection CD (Germany).cue" size="94" crc="c0fac82a" md5="4039add3ce1d962bbd8cbe6e2fb57c55" sha1="bbf5fbfca33e9b25ccf8c989948fb4b5231d68a1"/>
+		<rom name="Copy Protection CD (Germany).bin" size="788886672" crc="79ca9c72" md5="497399c28c281938587981e10763a23c" sha1="c50dcdaa2d9d6662cd15367601907f6ac82d24af"/>
+	</game>
 	<game name="Corel Arcade Mania (USA, Canada)" id="104872">
 		<category>Games</category>
 		<description>Corel Arcade Mania (USA, Canada)</description>
@@ -89602,6 +89608,12 @@
 		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 1).cue" size="114" crc="51704c9c" md5="37c0195c5924687166d3448a2e86e7ca" sha1="75c7315e6ace8704adacc0920e62e0eb07615ef0"/>
 		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 1).bin" size="711284784" crc="54801dfc" md5="d17130d131736db4aa3044e9694fa945" sha1="d7c5988162e8199bf893381ead56fb0024d8ef43"/>
 	</game>
+	<game name="Cossacks II - Napoleonic Wars (Germany) (Disc 1) (Beta) (2004-11-22)" id="141334">
+		<category>Preproduction</category>
+		<description>Cossacks II: Napoleonic Wars (Germany) (Disc 1) (Beta) (2004-11-22)</description>
+		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 1) (Beta) (2004-11-22).cue" size="134" crc="4a50a5e1" md5="45c9dbf5c44d5410314394561d16a40d" sha1="a637cfd3806ecaa9620fa5453059ff33b43394fc"/>
+		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 1) (Beta) (2004-11-22).bin" size="823665696" crc="5c3d9686" md5="54aee8d152ca192579146e78bda2c4e5" sha1="36f80eed7e7949981310b1eb14c7ac4961be4d40"/>
+	</game>
 	<game name="Cossacks II - Napoleonic Wars (Germany) (Disc 2)" id="45204">
 		<category>Games</category>
 		<serial>PF5001</serial>
@@ -89609,6 +89621,12 @@
 		<description>Cossacks II: Napoleonic Wars (Germany) (Disc 2)</description>
 		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 2).cue" size="114" crc="502d6a4d" md5="ae9100f34e8c2f4ffcbcbb7edf686e3b" sha1="f0bb5449dfe2515cf6805be003a56643d8027b29"/>
 		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 2).bin" size="818187888" crc="51c89eb2" md5="3a4f066a7f02e5e0cfad9a171327b793" sha1="abdc33b9a171ac03cead9bc9eb60c3b6a9371dad"/>
+	</game>
+	<game name="Cossacks II - Napoleonic Wars (Germany) (Disc 2) (Beta) (2004-11-22)" id="141335">
+		<category>Preproduction</category>
+		<description>Cossacks II: Napoleonic Wars (Germany) (Disc 2) (Beta) (2004-11-22)</description>
+		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 2) (Beta) (2004-11-22).cue" size="134" crc="ca83806f" md5="452d7a1026c93a4297f6f879e251d2b0" sha1="e7b2d18f86cc5f235fc06f2a7cd7911ff651eb3b"/>
+		<rom name="Cossacks II - Napoleonic Wars (Germany) (Disc 2) (Beta) (2004-11-22).bin" size="821633568" crc="208f5f61" md5="b43c15e8d03296196b5ee38788b8463e" sha1="efe5fcc0d65e938a931fd30ea4cb217e93961773"/>
 	</game>
 	<game name="Cossacks II - Napoleonic Wars (Italy) (Covermount)" id="77547">
 		<category>Games</category>
@@ -162097,11 +162115,11 @@
 		<rom name="Galax Empires (Germany) (Track 6).bin" size="23298912" crc="a1534fa9" md5="853ed6c88912415245d14c75138e9138" sha1="45520b7176f8ec50d317c536214e823088b5b3c4"/>
 		<rom name="Galax Empires (Germany) (Track 7).bin" size="59978352" crc="80c6c99c" md5="26c4921d6a2edb338469a29860bf0303" sha1="7e43c7396c21fc3544339723b8b19084de4cc537"/>
 	</game>
-	<game name="galaxias ton arithmon, O (Greece) (Disc 1)" id="141317">
+	<game name="galaxias ton arithmon, O (Greece)" id="141317">
 		<category>Educational</category>
-		<description>galaxias ton arithmon, O (Greece) (Disc 1)</description>
-		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).cue" size="131" crc="3fed27d1" md5="979b9d76f3aa9e9f1932baf6b31e508f" sha1="1c9df358f476fcde21eeb277c92086442e7a3451"/>
-		<rom name="galaxias ton arithmon, O (Greece) (Disc 1).bin" size="775343856" crc="68675031" md5="e9b3bcae41e235f00e03613b7bf9b087" sha1="f0b87361cf7824bb4fdc9330723ee415beeee64c"/>
+		<description>galaxias ton arithmon, O (Greece)</description>
+		<rom name="galaxias ton arithmon, O (Greece).cue" size="122" crc="bf6ffc9a" md5="4ecc53655c7e8137bf2a2a05c68ce318" sha1="b08e47cb26bf371fe313b8409630d2a5cb20529c"/>
+		<rom name="galaxias ton arithmon, O (Greece).bin" size="775343856" crc="68675031" md5="e9b3bcae41e235f00e03613b7bf9b087" sha1="f0b87361cf7824bb4fdc9330723ee415beeee64c"/>
 	</game>
 	<game name="Galaxy Angel (Japan) (Disc 1)" id="96562">
 		<category>Games</category>
