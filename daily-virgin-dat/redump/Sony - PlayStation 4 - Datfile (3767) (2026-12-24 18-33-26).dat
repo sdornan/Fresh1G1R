@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4</name>
-		<description>Sony - PlayStation 4 - Datfile (3767) (2026-12-24 06-53-26)</description>
-		<version>2026-12-24 06-53-26</version>
-		<date>2026-12-24 06-53-26</date>
+		<description>Sony - PlayStation 4 - Datfile (3767) (2026-12-24 18-33-26)</description>
+		<version>2026-12-24 18-33-26</version>
+		<date>2026-12-24 18-33-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -6037,12 +6037,12 @@
 		<description>Disney/Pixar Cars 3: Driven to Win (USA) (En,Fr,Es)</description>
 		<rom name="Disney-Pixar Cars 3 - Driven to Win (USA) (En,Fr,Es).iso" size="25024331776" crc="df8ba46c" md5="4eb2d302eaf51d620fd144047e712c29" sha1="05505da840bef1e04854c43f8be5b5ba92c741b0"/>
 	</game>
-	<game name="Dissidia Final Fantasy NT (Asia) (Zh,Ko)" id="107495">
+	<game name="Dissidia Final Fantasy NT (Asia, Korea) (Zh,Ko)" id="107495">
 		<category>Games</category>
 		<serial>PCAS 05048, PCKS 10031</serial>
 		<version>01.02</version>
-		<description>Dissidia Final Fantasy NT (Asia) (Zh,Ko)</description>
-		<rom name="Dissidia Final Fantasy NT (Asia) (Zh,Ko).iso" size="23035379712" crc="0b95d094" md5="592356951917f6e3f30239371ed2a3a0" sha1="f8d6919c53010c21a63c34cb7596a13cb5f1fa17"/>
+		<description>Dissidia Final Fantasy NT (Asia, Korea) (Zh,Ko)</description>
+		<rom name="Dissidia Final Fantasy NT (Asia, Korea) (Zh,Ko).iso" size="23035379712" crc="0b95d094" md5="592356951917f6e3f30239371ed2a3a0" sha1="f8d6919c53010c21a63c34cb7596a13cb5f1fa17"/>
 	</game>
 	<game name="Dissidia Final Fantasy NT (Europe)" id="68495">
 		<category>Games</category>
@@ -6093,12 +6093,12 @@
 		<description>Divinity: Original Sin II: Definitive Edition (USA)</description>
 		<rom name="Divinity - Original Sin II - Definitive Edition (USA).iso" size="25024331776" crc="01ca04fe" md5="f6ae588df38bd74d61db81b12541d568" sha1="3a74cb69b9b840e442edf00eddcf370105e40c84"/>
 	</game>
-	<game name="DJMAX Respect (Asia) (En,Ko)" id="111301">
+	<game name="DJMAX Respect (Asia, Korea) (En,Ko)" id="111301">
 		<category>Games</category>
 		<serial>PCAS 05006, PCKS 10005</serial>
 		<version>01.06</version>
-		<description>DJMAX Respect (Asia) (En,Ko)</description>
-		<rom name="DJMAX Respect (Asia) (En,Ko).iso" size="38789775360" crc="fe7071cc" md5="8f2e3501e5eaa84611a2f2f5559b5700" sha1="fc2df69d6a7c8033de5a862ed84e784399beb855"/>
+		<description>DJMAX Respect (Asia, Korea) (En,Ko)</description>
+		<rom name="DJMAX Respect (Asia, Korea) (En,Ko).iso" size="38789775360" crc="fe7071cc" md5="8f2e3501e5eaa84611a2f2f5559b5700" sha1="fc2df69d6a7c8033de5a862ed84e784399beb855"/>
 	</game>
 	<game name="DJMAX Respect (Japan)" id="116078">
 		<category>Games</category>
@@ -9655,6 +9655,13 @@
 		<description>God of War (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Pl,Ru)</description>
 		<rom name="God of War (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Pl,Ru).iso" size="45074743296" crc="3ce8becb" md5="a1fb39b0b9cec32650b5920a8920a828" sha1="5d73e79a9cedbc99dcb5384daf598f154836fdfc"/>
 	</game>
+	<game name="God of War (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It)" id="56553">
+		<category>Games</category>
+		<serial>CUSA-07410, CUSA-07410/ANZ, CUSA-07410/H, CUSA-07410/H/ANZ</serial>
+		<version>01.00</version>
+		<description>God of War (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It)</description>
+		<rom name="God of War (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It).iso" size="45074743296" crc="19873d2a" md5="6c8cca0a27d4bb1c54134b6da98454b6" sha1="b884a85bfe796df59966f5548e99bd5f8d56f1c1"/>
+	</game>
 	<game name="God of War (Japan) (En,Ja)" id="69308">
 		<category>Games</category>
 		<serial>PCJS 66019</serial>
@@ -9669,26 +9676,12 @@
 		<description>God of War (USA) (En,Fr,Es,Pt)</description>
 		<rom name="God of War (USA) (En,Fr,Es,Pt).iso" size="45074743296" crc="920bcfa4" md5="f09be8e3a1f0f18660b78eea196484e3" sha1="d72a52059e287dddee17bb6543adf1ca0d7c537c"/>
 	</game>
-	<game name="God of War (World) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It)" id="56553">
-		<category>Games</category>
-		<serial>CUSA-07410, CUSA-07410/ANZ, CUSA-07410/H</serial>
-		<version>01.00</version>
-		<description>God of War (World) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It)</description>
-		<rom name="God of War (World) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru,El,Hr,Cs,Hu,Tr) (En,Fr,De,It).iso" size="45074743296" crc="19873d2a" md5="6c8cca0a27d4bb1c54134b6da98454b6" sha1="b884a85bfe796df59966f5548e99bd5f8d56f1c1"/>
-	</game>
 	<game name="God of War - Ragnarok (Europe) (Data Disc) (CUSA-34387)" id="99468">
 		<category>Games</category>
 		<serial>CUSA-34387</serial>
 		<version>01.00</version>
 		<description>God of War: Ragnarok (Europe) (Data Disc) (CUSA-34387)</description>
 		<rom name="God of War - Ragnarok (Europe) (Data Disc) (CUSA-34387).iso" size="47450554368" crc="6ed36ea7" md5="fbf0dd708452cbc866546a69951fa40e" sha1="15ddf09188bfc2a5f97d989472610e57eecac886"/>
-	</game>
-	<game name="God of War - Ragnarok (Europe) (Data Disc) (CUSA-34391)" id="123538">
-		<category>Games</category>
-		<serial>CUSA-34391</serial>
-		<version>01.00</version>
-		<description>God of War: Ragnarok (Europe) (Data Disc) (CUSA-34391)</description>
-		<rom name="God of War - Ragnarok (Europe) (Data Disc) (CUSA-34391).iso" size="47450554368" crc="99e9fb43" md5="f273dff66b66fc18777719069c42c4d0" sha1="e51e39f47e80c0f48b01a37a7620b50f84543eec"/>
 	</game>
 	<game name="God of War - Ragnarok (Europe) (Play Disc) (CUSA-34386)" id="99469">
 		<category>Games</category>
@@ -9697,12 +9690,19 @@
 		<description>God of War: Ragnarok (Europe) (Play Disc) (CUSA-34386)</description>
 		<rom name="God of War - Ragnarok (Europe) (Play Disc) (CUSA-34386).iso" size="49481252864" crc="a42310f7" md5="3e620e015ba0745fb37ecdf606dac69b" sha1="2d3624a3dc8669b03b4b76af3b70f63b0c70f164"/>
 	</game>
-	<game name="God of War - Ragnarok (Europe) (Play Disc) (CUSA-34390)" id="123537">
+	<game name="God of War - Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Data Disc)" id="123538">
+		<category>Games</category>
+		<serial>CUSA-34391</serial>
+		<version>01.00</version>
+		<description>God of War: Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Data Disc)</description>
+		<rom name="God of War - Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Data Disc).iso" size="47450554368" crc="99e9fb43" md5="f273dff66b66fc18777719069c42c4d0" sha1="e51e39f47e80c0f48b01a37a7620b50f84543eec"/>
+	</game>
+	<game name="God of War - Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Play Disc)" id="123537">
 		<category>Games</category>
 		<serial>CUSA-34390</serial>
 		<version>01.00</version>
-		<description>God of War: Ragnarok (Europe) (Play Disc) (CUSA-34390)</description>
-		<rom name="God of War - Ragnarok (Europe) (Play Disc) (CUSA-34390).iso" size="49488592896" crc="1045ecc5" md5="c21db41aee538956883e10dccb34d64e" sha1="d2f7ef584cf12ccefd904a746dbf9061ec4c1c0a"/>
+		<description>God of War: Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Play Disc)</description>
+		<rom name="God of War - Ragnarok (Europe, UAE) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Play Disc).iso" size="49488592896" crc="1045ecc5" md5="c21db41aee538956883e10dccb34d64e" sha1="d2f7ef584cf12ccefd904a746dbf9061ec4c1c0a"/>
 	</game>
 	<game name="God of War - Ragnarok (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,El,Hr,Cs,Hu,Ar,Th,Tr) (Data Disc)" id="99321">
 		<category>Games</category>
@@ -13010,12 +13010,12 @@
 		<description>Last of Us, The: Part II (USA) (En,Fr,Es,Pt) (Play Disc)</description>
 		<rom name="Last of Us, The - Part II (USA) (En,Fr,Es,Pt) (Play Disc).iso" size="49765351424" crc="ca045314" md5="e8ef44c12896675cf64b14139f7a0121" sha1="2635d6cac6a941723ee2c92df18854dc78216195"/>
 	</game>
-	<game name="Last of Us, The - Remastered (Asia) (En,Zh,Ko)" id="33465">
+	<game name="Last of Us, The - Remastered (Asia, Korea) (En,Zh,Ko)" id="33465">
 		<category>Games</category>
 		<serial>PCAS 02004, PCAS 20001, PCKS 70001</serial>
 		<version>01.00</version>
-		<description>Last of Us, The: Remastered (Asia) (En,Zh,Ko)</description>
-		<rom name="Last of Us, The - Remastered (Asia) (En,Zh,Ko).iso" size="40280129536" crc="1fe8334e" md5="e1defb90e92410705050d8f9a81f85b1" sha1="1779921499fbf3c52b4e233e05df3f2a93a45ef5"/>
+		<description>Last of Us, The: Remastered (Asia, Korea) (En,Zh,Ko)</description>
+		<rom name="Last of Us, The - Remastered (Asia, Korea) (En,Zh,Ko).iso" size="40280129536" crc="1fe8334e" md5="e1defb90e92410705050d8f9a81f85b1" sha1="1779921499fbf3c52b4e233e05df3f2a93a45ef5"/>
 	</game>
 	<game name="Last of Us, The - Remastered (Europe)" id="33221">
 		<category>Games</category>
@@ -15096,12 +15096,12 @@
 		<description>MLB 15: The Show (USA)</description>
 		<rom name="MLB 15 - The Show (USA).iso" size="46857584640" crc="2bbeed57" md5="ae6adf63558d6337d28cd0542779066a" sha1="370c6173a238a65121492ed767766250643b71c5"/>
 	</game>
-	<game name="MLB The Show 16 (USA, Asia)" id="37430">
+	<game name="MLB The Show 16 (USA, Korea)" id="37430">
 		<category>Games</category>
 		<serial>CUSA-03018, PCKS 92019</serial>
 		<version>01.00</version>
-		<description>MLB The Show 16 (USA, Asia)</description>
-		<rom name="MLB The Show 16 (USA, Asia).iso" size="47407366144" crc="7139a5da" md5="e66fa615a02543f142bd05674eccc682" sha1="c92f5ff6428485afb11dc3f9e057897bc510e03b"/>
+		<description>MLB The Show 16 (USA, Korea)</description>
+		<rom name="MLB The Show 16 (USA, Korea).iso" size="47407366144" crc="7139a5da" md5="e66fa615a02543f142bd05674eccc682" sha1="c92f5ff6428485afb11dc3f9e057897bc510e03b"/>
 	</game>
 	<game name="MLB The Show 17 (USA)" id="41974">
 		<category>Games</category>
@@ -19005,26 +19005,26 @@
 		<description>Resident Evil 3 (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru)</description>
 		<rom name="Resident Evil 3 (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru).iso" size="46896644096" crc="dba06b49" md5="eeaa5457291ed03a594cedd3d4e708c4" sha1="7479adad14950844f0aa48a97fb6bdc204703762"/>
 	</game>
-	<game name="Resident Evil 4 (Europe) (CUSA-04704)" id="141319">
+	<game name="Resident Evil 4 (Europe)" id="141319">
 		<category>Games</category>
 		<serial>CUSA-04704</serial>
 		<version>01.01</version>
-		<description>Resident Evil 4 (Europe) (CUSA-04704)</description>
-		<rom name="Resident Evil 4 (Europe) (CUSA-04704).iso" size="10052239360" crc="3f837fe6" md5="6a449164d53c582cfa3c0d9d000ca56a" sha1="17975d5b37cea15bd3051c77ce68973b6f9a4170"/>
+		<description>Resident Evil 4 (Europe)</description>
+		<rom name="Resident Evil 4 (Europe).iso" size="10052239360" crc="3f837fe6" md5="6a449164d53c582cfa3c0d9d000ca56a" sha1="17975d5b37cea15bd3051c77ce68973b6f9a4170"/>
 	</game>
-	<game name="Resident Evil 4 (Europe) (CUSA-33388)" id="132801">
+	<game name="Resident Evil 4 (Europe) (2023)" id="132801">
 		<category>Games</category>
 		<serial>CUSA-33388</serial>
 		<version>01.00</version>
-		<description>Resident Evil 4 (Europe) (CUSA-33388)</description>
-		<rom name="Resident Evil 4 (Europe) (CUSA-33388).iso" size="41249275904" crc="5bdb192b" md5="cdd954aeffe9c64300148b6525a5355c" sha1="7e6fab379c353798600836ee40a8c04ce2cbf96f"/>
+		<description>Resident Evil 4 (Europe) (2023)</description>
+		<rom name="Resident Evil 4 (Europe) (2023).iso" size="41249275904" crc="5bdb192b" md5="cdd954aeffe9c64300148b6525a5355c" sha1="7e6fab379c353798600836ee40a8c04ce2cbf96f"/>
 	</game>
-	<game name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar)" id="103109">
+	<game name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023)" id="103109">
 		<category>Games</category>
 		<serial>CUSA-33387</serial>
 		<version>01.00</version>
-		<description>Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar)</description>
-		<rom name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar).iso" size="41249406976" crc="8ab2987f" md5="50c3d7cedb44f8636ae0838c242fd41f" sha1="eb350bb2003b74cee0d084890a597b071883a7b0"/>
+		<description>Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023)</description>
+		<rom name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023).iso" size="41249406976" crc="8ab2987f" md5="50c3d7cedb44f8636ae0838c242fd41f" sha1="eb350bb2003b74cee0d084890a597b071883a7b0"/>
 	</game>
 	<game name="Resident Evil 4 (USA, Asia)" id="41627">
 		<category>Games</category>
@@ -19278,12 +19278,12 @@
 		<description>Rive (USA)</description>
 		<rom name="Rive (USA).iso" size="25024331776" crc="7f4a71c6" md5="d3c881092373e6f78943a7f99299744c" sha1="bb8c36f656b3b87daaba55cf76a797376d3b8aa5"/>
 	</game>
-	<game name="River City Girls (Asia) (En,Ja,Zh,Ko)" id="69978">
+	<game name="River City Girls (Asia, Korea) (En,Ja,Zh,Ko)" id="69978">
 		<category>Games</category>
 		<serial>PLAS 10418, PLKS 10218</serial>
 		<version>01.01</version>
-		<description>River City Girls (Asia) (En,Ja,Zh,Ko)</description>
-		<rom name="River City Girls (Asia) (En,Ja,Zh,Ko).iso" size="6340018176" crc="0c2416b0" md5="90fde34c0ac709987ff12d7771e59b95" sha1="26b0b658fc60176eb9967e31a55f8b1f5817eed8"/>
+		<description>River City Girls (Asia, Korea) (En,Ja,Zh,Ko)</description>
+		<rom name="River City Girls (Asia, Korea) (En,Ja,Zh,Ko).iso" size="6340018176" crc="0c2416b0" md5="90fde34c0ac709987ff12d7771e59b95" sha1="26b0b658fc60176eb9967e31a55f8b1f5817eed8"/>
 	</game>
 	<game name="River City Girls (USA) (En,Ja,Fr,De,Es,It,Ru)" id="66882">
 		<category>Games</category>
@@ -22236,12 +22236,12 @@
 		<description>Stubbs the Zombie in Rebel Without a Pulse (Europe) (En,Fr,De,Es,Zh,Ru)</description>
 		<rom name="Stubbs the Zombie in Rebel Without a Pulse (Europe) (En,Fr,De,Es,Zh,Ru).iso" size="25024331776" crc="aa8af254" md5="c5f9872dffbd014da22ef8b50f351cba" sha1="87d794cde5e5a906e18659040ba1fa97f3222e0b"/>
 	</game>
-	<game name="Styx - Shards of Darkness (Europe, Asia) (En,Fr,De,Es,It,Pl)" id="112801">
+	<game name="Styx - Shards of Darkness (Europe, Korea) (En,Fr,De,Es,It,Pl)" id="112801">
 		<category>Games</category>
 		<serial>CUSA-03877, PLKS 10018</serial>
 		<version>01.02</version>
-		<description>Styx: Shards of Darkness (Europe, Asia) (En,Fr,De,Es,It,Pl)</description>
-		<rom name="Styx - Shards of Darkness (Europe, Asia) (En,Fr,De,Es,It,Pl).iso" size="10689314816" crc="83effcf5" md5="337806e090e8e44a9d9ece0c8cfb0d3b" sha1="f715407e52e68591e3124027a78f2b2ed7515529"/>
+		<description>Styx: Shards of Darkness (Europe, Korea) (En,Fr,De,Es,It,Pl)</description>
+		<rom name="Styx - Shards of Darkness (Europe, Korea) (En,Fr,De,Es,It,Pl).iso" size="10689314816" crc="83effcf5" md5="337806e090e8e44a9d9ece0c8cfb0d3b" sha1="f715407e52e68591e3124027a78f2b2ed7515529"/>
 	</game>
 	<game name="Styx - Shards of Darkness (USA)" id="41818">
 		<category>Games</category>
@@ -22628,12 +22628,12 @@
 		<description>Sword Art Online: Fatal Bullet (USA) (En,Fr,Es,Pt)</description>
 		<rom name="Sword Art Online - Fatal Bullet (USA) (En,Fr,Es,Pt).iso" size="25024331776" crc="51916246" md5="36840ae140b6527588ce705135a70488" sha1="b0b0f09b9f176e8c94da57e967e2ba9808b18f8f"/>
 	</game>
-	<game name="Sword Art Online - Hollow Realization (Asia) (Zh,Ko)" id="115295">
+	<game name="Sword Art Online - Hollow Realization (Asia, Korea) (Zh,Ko)" id="115295">
 		<category>Games</category>
 		<serial>PLAS 05168, PLKS 95095</serial>
 		<version>01.00</version>
-		<description>Sword Art Online: Hollow Realization (Asia) (Zh,Ko)</description>
-		<rom name="Sword Art Online - Hollow Realization (Asia) (Zh,Ko).iso" size="19722403840" crc="ec5aae60" md5="677faf79c7a966a8da8ffa5d5a1ccf44" sha1="098a5d19e445540b826a079f66d6fe4c7e44660f"/>
+		<description>Sword Art Online: Hollow Realization (Asia, Korea) (Zh,Ko)</description>
+		<rom name="Sword Art Online - Hollow Realization (Asia, Korea) (Zh,Ko).iso" size="19722403840" crc="ec5aae60" md5="677faf79c7a966a8da8ffa5d5a1ccf44" sha1="098a5d19e445540b826a079f66d6fe4c7e44660f"/>
 	</game>
 	<game name="Sword Art Online - Hollow Realization (Japan)" id="135161">
 		<category>Games</category>
@@ -23972,12 +23972,12 @@
 		<description>Two Point Hospital (USA) (En,Fr,De,Es,It,Pl,Ru)</description>
 		<rom name="Two Point Hospital (USA) (En,Fr,De,Es,It,Pl,Ru).iso" size="3379888128" crc="86342aad" md5="8754decc08ec1decf255c8a6a25aa68e" sha1="9e766f4cc511a5a350420fb47e8a16afb4931978"/>
 	</game>
-	<game name="Two Point Hospital - Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)" id="96774">
+	<game name="Two Point Hospital - Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru)" id="96774">
 		<category>Games</category>
 		<serial>CUSA-26125, PLAS 10898</serial>
 		<version>01.00</version>
-		<description>Two Point Hospital: Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)</description>
-		<rom name="Two Point Hospital - Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru).iso" size="25024331776" crc="3987cf2c" md5="01930e343f2316ebad5fbee8625ae76d" sha1="ea60b5888e9d5a15aa80109d2374eb89766c2934"/>
+		<description>Two Point Hospital: Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru)</description>
+		<rom name="Two Point Hospital - Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru).iso" size="25024331776" crc="3987cf2c" md5="01930e343f2316ebad5fbee8625ae76d" sha1="ea60b5888e9d5a15aa80109d2374eb89766c2934"/>
 	</game>
 	<game name="Two Point Hospital - Jumbo Edition (Japan)" id="138907">
 		<category>Games</category>
@@ -25197,12 +25197,12 @@
 		<description>Witch and the Hundred Knight, The Revival Edition (USA) (En,Ja)</description>
 		<rom name="Witch and the Hundred Knight, The Revival Edition (USA) (En,Ja).iso" size="25024331776" crc="277a26c0" md5="a7d6ce040968fb36c7770e2f0cafc3ce" sha1="df97a5eb9427f0f2be713efef94942011f3287fa"/>
 	</game>
-	<game name="Witcher 3, The - Wild Hunt (Asia) (En,Zh,Ko)" id="90571">
+	<game name="Witcher 3, The - Wild Hunt (Asia, Korea) (En,Zh,Ko)" id="90571">
 		<category>Games</category>
 		<serial>PLAS 07055, PLKS 97007</serial>
 		<version>01.02</version>
-		<description>Witcher 3, The: Wild Hunt (Asia) (En,Zh,Ko)</description>
-		<rom name="Witcher 3, The - Wild Hunt (Asia) (En,Zh,Ko).iso" size="27325300736" crc="03252147" md5="ea33512333a465176d8348690d05f1db" sha1="51b48aeb4c23a5d7d61f08d4f6d0543d169faea4"/>
+		<description>Witcher 3, The: Wild Hunt (Asia, Korea) (En,Zh,Ko)</description>
+		<rom name="Witcher 3, The - Wild Hunt (Asia, Korea) (En,Zh,Ko).iso" size="27325300736" crc="03252147" md5="ea33512333a465176d8348690d05f1db" sha1="51b48aeb4c23a5d7d61f08d4f6d0543d169faea4"/>
 	</game>
 	<game name="Witcher 3, The - Wild Hunt (Europe)" id="44011">
 		<category>Games</category>

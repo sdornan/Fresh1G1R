@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4 (Retool)</name>
-		<description>Sony - PlayStation 4 (1,716) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-24 06-53-26) (Retool)</description>
-		<version>2026-12-24 06-53-26</version>
-		<date>2026-12-24 08-43-48</date>
+		<description>Sony - PlayStation 4 (1,717) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-24 18-33-26) (Retool)</description>
+		<version>2026-12-24 18-33-26</version>
+		<date>2026-12-25 08-56-10</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -2370,12 +2370,12 @@
 		<version>01.03</version>
 		<rom name="DCL - The Game (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru).iso" size="6608715776" crc="dc35b61c" md5="4590dd46e5796b23891347d8ec562953" sha1="2b4d291dc66f73ec66e1a9e624916e1bc1318ff1"/>
 	</game>
-	<game name="DJMAX Respect (Asia) (En,Ko)" id="111301">
+	<game name="DJMAX Respect (Asia, Korea) (En,Ko)" id="111301">
 		<category>Games</category>
-		<description>DJMAX Respect (Asia) (En,Ko)</description>
+		<description>DJMAX Respect (Asia, Korea) (En,Ko)</description>
 		<serial>PCAS 05006, PCKS 10005</serial>
 		<version>01.06</version>
-		<rom name="DJMAX Respect (Asia) (En,Ko).iso" size="38789775360" crc="fe7071cc" md5="8f2e3501e5eaa84611a2f2f5559b5700" sha1="fc2df69d6a7c8033de5a862ed84e784399beb855"/>
+		<rom name="DJMAX Respect (Asia, Korea) (En,Ko).iso" size="38789775360" crc="fe7071cc" md5="8f2e3501e5eaa84611a2f2f5559b5700" sha1="fc2df69d6a7c8033de5a862ed84e784399beb855"/>
 	</game>
 	<game name="DNF Duel (USA) (En,Ja,Zh,Ko)" id="103661">
 		<category>Games</category>
@@ -6519,12 +6519,12 @@
 		<version>01.00</version>
 		<rom name="MLB 15 - The Show (USA).iso" size="46857584640" crc="2bbeed57" md5="ae6adf63558d6337d28cd0542779066a" sha1="370c6173a238a65121492ed767766250643b71c5"/>
 	</game>
-	<game name="MLB The Show 16 (USA, Asia)" id="37430">
+	<game name="MLB The Show 16 (USA, Korea)" id="37430">
 		<category>Games</category>
-		<description>MLB The Show 16 (USA, Asia)</description>
+		<description>MLB The Show 16 (USA, Korea)</description>
 		<serial>CUSA-03018, PCKS 92019</serial>
 		<version>01.00</version>
-		<rom name="MLB The Show 16 (USA, Asia).iso" size="47407366144" crc="7139a5da" md5="e66fa615a02543f142bd05674eccc682" sha1="c92f5ff6428485afb11dc3f9e057897bc510e03b"/>
+		<rom name="MLB The Show 16 (USA, Korea).iso" size="47407366144" crc="7139a5da" md5="e66fa615a02543f142bd05674eccc682" sha1="c92f5ff6428485afb11dc3f9e057897bc510e03b"/>
 	</game>
 	<game name="MLB The Show 17 (USA)" id="41974">
 		<category>Games</category>
@@ -8759,12 +8759,19 @@
 		<version>01.00</version>
 		<rom name="Resident Evil 3 (USA) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru).iso" size="46896644096" crc="dba06b49" md5="eeaa5457291ed03a594cedd3d4e708c4" sha1="7479adad14950844f0aa48a97fb6bdc204703762"/>
 	</game>
-	<game name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar)" id="103109">
+	<game name="Resident Evil 4 (Europe)" id="141319">
 		<category>Games</category>
-		<description>Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar)</description>
+		<description>Resident Evil 4 (Europe)</description>
+		<serial>CUSA-04704</serial>
+		<version>01.01</version>
+		<rom name="Resident Evil 4 (Europe).iso" size="10052239360" crc="3f837fe6" md5="6a449164d53c582cfa3c0d9d000ca56a" sha1="17975d5b37cea15bd3051c77ce68973b6f9a4170"/>
+	</game>
+	<game name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023)" id="103109">
+		<category>Games</category>
+		<description>Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023)</description>
 		<serial>CUSA-33387</serial>
 		<version>01.00</version>
-		<rom name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar).iso" size="41249406976" crc="8ab2987f" md5="50c3d7cedb44f8636ae0838c242fd41f" sha1="eb350bb2003b74cee0d084890a597b071883a7b0"/>
+		<rom name="Resident Evil 4 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Ru,Ar) (2023).iso" size="41249406976" crc="8ab2987f" md5="50c3d7cedb44f8636ae0838c242fd41f" sha1="eb350bb2003b74cee0d084890a597b071883a7b0"/>
 	</game>
 	<game name="Resident Evil 4 (USA, Asia)" id="41627">
 		<category>Games</category>
@@ -11103,12 +11110,12 @@
 		<version>01.00</version>
 		<rom name="Two Point Campus (Europe) (En,Fr,De,Es,It,Pt,Pl,Tr).iso" size="4219600896" crc="35f1299b" md5="f191ecde64c1238c35f2ae4a92e66968" sha1="9f5340ae15af4040532709b73185c004d2b6e0ad"/>
 	</game>
-	<game name="Two Point Hospital - Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)" id="96774">
+	<game name="Two Point Hospital - Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru)" id="96774">
 		<category>Games</category>
-		<description>Two Point Hospital: Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru)</description>
+		<description>Two Point Hospital: Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru)</description>
 		<serial>CUSA-26125, PLAS 10898</serial>
 		<version>01.00</version>
-		<rom name="Two Point Hospital - Jumbo Edition (Europe, Asia) (En,Fr,De,Es,It,Pt,Pl,Ru).iso" size="25024331776" crc="3987cf2c" md5="01930e343f2316ebad5fbee8625ae76d" sha1="ea60b5888e9d5a15aa80109d2374eb89766c2934"/>
+		<rom name="Two Point Hospital - Jumbo Edition (Europe, Korea) (En,Fr,De,Es,It,Pt,Pl,Ru).iso" size="25024331776" crc="3987cf2c" md5="01930e343f2316ebad5fbee8625ae76d" sha1="ea60b5888e9d5a15aa80109d2374eb89766c2934"/>
 	</game>
 	<game name="UEFA Euro 2016 - France - Winning Eleven 2016 (Japan) (En,Ja)" id="89271">
 		<category>Games</category>

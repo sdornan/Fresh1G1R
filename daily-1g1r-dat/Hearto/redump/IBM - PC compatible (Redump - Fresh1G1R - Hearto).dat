@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,930) (-y) [-aAbBcefkmMoprv] (2026-12-24 07-43-26) (Retool)</description>
-		<version>2026-12-24 07-43-26</version>
-		<date>2026-12-24 08-37-22</date>
+		<description>IBM - PC compatible (26,933) (-y) [-aAbBcefkmMoprv] (2026-12-25 08-33-26) (Retool)</description>
+		<version>2026-12-25 08-33-26</version>
+		<date>2026-12-25 08-52-04</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -8261,12 +8261,12 @@
 		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).bin" size="663195792" crc="b36abdd5" md5="b9b06cecea4e3c54fe46bf09aee643fd" sha1="69df7249e1a8099ce92bf8e68489fdfec61b94d6"/>
 		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).cue" size="105" crc="484880f7" md5="b6ffbef73f7ea8f6c46903fc361df356" sha1="4add1f99fc3a5ef60a1f109e537a11bd23b92b2b"/>
 	</game>
-	<game name="Aliens Versus Predator 2 (USA, Asia) (Disc 2)" id="12831">
+	<game name="Aliens Versus Predator 2 (USA, Korea) (Disc 2)" id="12831">
 		<category>Games</category>
-		<description>Aliens Versus Predator 2 (USA, Asia) (Disc 2)</description>
+		<description>Aliens Versus Predator 2 (USA, Korea) (Disc 2)</description>
 		<version>1.0</version>
-		<rom name="Aliens Versus Predator 2 (USA, Asia) (Disc 2).bin" size="543850608" crc="dc05b5e8" md5="a3b9d88d0ee20e87579d2de6e8d7f72a" sha1="bae3b8a8f8750588ae99e3f62f162b7cf281c203"/>
-		<rom name="Aliens Versus Predator 2 (USA, Asia) (Disc 2).cue" size="111" crc="922b7579" md5="8978b694defa32ff31f2d15ce2484aa9" sha1="92ad99d4fcea78898e5a1dbe737ec1e60269ef37"/>
+		<rom name="Aliens Versus Predator 2 (USA, Korea) (Disc 2).bin" size="543850608" crc="dc05b5e8" md5="a3b9d88d0ee20e87579d2de6e8d7f72a" sha1="bae3b8a8f8750588ae99e3f62f162b7cf281c203"/>
+		<rom name="Aliens Versus Predator 2 (USA, Korea) (Disc 2).cue" size="112" crc="f2123bd6" md5="520ba0e3ad50a6b6a6b1150acfbfa4be" sha1="84b75a8da421057182602161a979cbf9002361ef"/>
 	</game>
 	<game name="Aliens Versus Predator 2 - Primal Hunt (USA)" id="21538">
 		<category>Add-Ons</category>
@@ -12954,11 +12954,11 @@
 		<rom name="Arcturus - The Curse and Loss of Divinity (Korea) (Disc 5) (Track 30).bin" size="1263024" crc="023999f6" md5="25e9832c43fe5669f8bb7b6c9c717341" sha1="8ac564029e06338538caf5f042dfd26e3b31b0dc"/>
 		<rom name="Arcturus - The Curse and Loss of Divinity (Korea) (Disc 5).cue" size="4572" crc="e6b85b7e" md5="9eba980810d18fdfee2b8ba9e5dc2408" sha1="867cffa7a72286e08d2efcd4ee7c527988935bf1"/>
 	</game>
-	<game name="Ardennes Offensive (Russia)" id="72759">
+	<game name="Ardennes Offensive (Europe)" id="141345">
 		<category>Games</category>
-		<description>Ardennes Offensive (Russia)</description>
-		<rom name="Ardennes Offensive (Russia).bin" size="371804160" crc="ef4a5653" md5="9c504f71d650f9c1646e9ce4f14a4c8e" sha1="9544ee45356e9798298358cda076231ce3f4a93b"/>
-		<rom name="Ardennes Offensive (Russia).cue" size="93" crc="359a13e7" md5="eff3c506be0fca98ddf822474fc6e520" sha1="61987fd3c7730962700b435c220b40c9c4c45a9e"/>
+		<description>Ardennes Offensive (Europe)</description>
+		<rom name="Ardennes Offensive (Europe).bin" size="230472480" crc="1c4b4078" md5="eb300e6ed65dc145ffb9ca1ba1152a28" sha1="ccdd99b8e5ddf44f1a6e8b09df507344949d37dc"/>
+		<rom name="Ardennes Offensive (Europe).cue" size="93" crc="60dd93ea" md5="107286b6d1cc7f05f4240dde4d8f89d8" sha1="b064be1b5f9a5fec9ac105170d475b3bcf15ab10"/>
 	</game>
 	<game name="Are You Afraid of the Dark - The Tale of Orpheo's Curse (USA, Europe)" id="35721">
 		<category>Games</category>
@@ -92709,6 +92709,12 @@
 		<rom name="Jones in the Fast Lane (USA) (Track 2).bin" size="390321456" crc="d40fde9a" md5="1ff783b775a95275dc16980b444862e0" sha1="2dd05531fb8da5839c857498ccd525cb3a55e855"/>
 		<rom name="Jones in the Fast Lane (USA).cue" size="226" crc="b17b7359" md5="3c9e885cf67b04fe1e846fa5fb870492" sha1="1882727859056e3273e6636c6ef077f646b55626"/>
 	</game>
+	<game name="Jonny Quest - Cover-Up at Roswell (USA) (Demo)" id="141348">
+		<category>Demos</category>
+		<description>Jonny Quest: Cover-Up at Roswell (USA) (Demo)</description>
+		<rom name="Jonny Quest - Cover-Up at Roswell (USA) (Demo).bin" size="199774176" crc="ad5a901b" md5="e6e81f83b545f1a74f586fa72d438e62" sha1="7d2625d2eff6c01a20d86c697035f4a5cf9c68ea"/>
+		<rom name="Jonny Quest - Cover-Up at Roswell (USA) (Demo).cue" size="135" crc="8528442d" md5="060ebba203c4418690e484faa8e47f9f" sha1="cf730d51d98ee0b11fbefa5a74ecee47dff46719"/>
+	</game>
 	<game name="Jonny Quest - Cover-Up at Roswell (USA) (Disc 1)" id="139165">
 		<category>Games</category>
 		<description>Jonny Quest: Cover-Up at Roswell (USA) (Disc 1)</description>
@@ -105378,12 +105384,6 @@
 		<description>Luntik poznaet mir (Russia)</description>
 		<rom name="Luntik poznaet mir (Russia).iso" size="1475084288" crc="9455aa25" md5="f7f30f85128dead3cbfc40b82c481542" sha1="316cf1877624a546e000e9d928be07c62fe2612f"/>
 	</game>
-	<game name="Luokeren X5 (China)" id="79368">
-		<category>Games</category>
-		<description>Luokeren X5 (China)</description>
-		<rom name="Luokeren X5 (China).bin" size="241867920" crc="a8df0137" md5="e647e0e5cec2ccc1ce8e38990cf9ad38" sha1="acbbf80ab9abaa89d85dfe815c4c5165c6093585"/>
-		<rom name="Luokeren X5 (China).cue" size="85" crc="96e9779f" md5="887d36c09c5e4414a73d8fc9886517f6" sha1="5d62b1ce3ac6dd4b77f210cd942bb2dd7c604349"/>
-	</game>
 	<game name="Lupin the 3rd - Typing Soft - 26 + Alpha no Kagi (Japan)" id="92380">
 		<category>Games</category>
 		<description>Lupin the 3rd: Typing Soft: 26 + Alpha no Kagi (Japan)</description>
@@ -107156,23 +107156,23 @@
 		<rom name="Magic Pudding Adventures, The (Australia).bin" size="752143728" crc="94fc06fb" md5="40e767bbf4f945501b058215793fef38" sha1="7cf3ec8f907bce815b4c8f31d0fbe898931e0eb0"/>
 		<rom name="Magic Pudding Adventures, The (Australia).cue" size="107" crc="5df05805" md5="da29c63db9517782e2bba285e37816da" sha1="fd815ae3b0a3c49196ace4a02a9ef0420ee02b4b"/>
 	</game>
-	<game name="Magic of Interactive Entertainment, The (USA, Canada) (Book Bundle)" id="119917">
+	<game name="Magic of Interactive Entertainment, The (USA, Canada)" id="119917">
 		<category>Demos</category>
-		<description>Magic of Interactive Entertainment, The (USA, Canada) (Book Bundle)</description>
-		<rom name="Magic of Interactive Entertainment, The (USA, Canada) (Book Bundle).bin" size="657844992" crc="b4550883" md5="ccd36b0a53dbb4841348e9bb48ce80a5" sha1="0f1abb786b8afca1017e858a7fe463dd90ed8594"/>
-		<rom name="Magic of Interactive Entertainment, The (USA, Canada) (Book Bundle).cue" size="156" crc="15c897c7" md5="968d6d0b6fb6d6e96ea794b7f4e45027" sha1="c4389a70b9f6933f78cc4bb678259e359562419a"/>
+		<description>Magic of Interactive Entertainment, The (USA, Canada)</description>
+		<rom name="Magic of Interactive Entertainment, The (USA, Canada).bin" size="657844992" crc="b4550883" md5="ccd36b0a53dbb4841348e9bb48ce80a5" sha1="0f1abb786b8afca1017e858a7fe463dd90ed8594"/>
+		<rom name="Magic of Interactive Entertainment, The (USA, Canada).cue" size="142" crc="123959c0" md5="471c401642728116ab077e96af78a21e" sha1="822a1eea8f2f2302195856573263f0c144913779"/>
 	</game>
-	<game name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1) (Book Bundle)" id="119918">
+	<game name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1)" id="119918">
 		<category>Demos</category>
-		<description>Magic of Interactive Entertainment, The: 2nd Edition (USA, Canada) (Disc 1) (Book Bundle)</description>
-		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1) (Book Bundle).bin" size="748909728" crc="1024acae" md5="1e42d83506b5f2b13482266315028026" sha1="57a2b7a38695391dce186425e526af2c103afb3d"/>
-		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1) (Book Bundle).cue" size="179" crc="b1ae7bc9" md5="3cf1e582f4a174ab578eda4631f7223e" sha1="a3f0e66abfcba9d596307d35b1acfed4bb8b4a8b"/>
+		<description>Magic of Interactive Entertainment, The: 2nd Edition (USA, Canada) (Disc 1)</description>
+		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1).bin" size="748909728" crc="1024acae" md5="1e42d83506b5f2b13482266315028026" sha1="57a2b7a38695391dce186425e526af2c103afb3d"/>
+		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 1).cue" size="165" crc="cf82cde3" md5="568a8dcc48e93fc29cee0e152fbb8dc7" sha1="585982c84923c1dd780ffccae33fca5dbee6a72d"/>
 	</game>
-	<game name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2) (Book Bundle)" id="119919">
+	<game name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2)" id="119919">
 		<category>Demos</category>
-		<description>Magic of Interactive Entertainment, The: 2nd Edition (USA, Canada) (Disc 2) (Book Bundle)</description>
-		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2) (Book Bundle).bin" size="741757296" crc="eec3fb55" md5="0d13bb5053d75858d97b2582ed9e746f" sha1="560fa584041c8c3caac37d25cc397170e19d3c99"/>
-		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2) (Book Bundle).cue" size="179" crc="f818aeca" md5="6c33c36ebbabee0a771d8bee9fdcf01f" sha1="638ad41b721eee5723254a735bb0aff0d7b45381"/>
+		<description>Magic of Interactive Entertainment, The: 2nd Edition (USA, Canada) (Disc 2)</description>
+		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2).bin" size="741757296" crc="eec3fb55" md5="0d13bb5053d75858d97b2582ed9e746f" sha1="560fa584041c8c3caac37d25cc397170e19d3c99"/>
+		<rom name="Magic of Interactive Entertainment, The - 2nd Edition (USA, Canada) (Disc 2).cue" size="165" crc="cedfeb32" md5="b8353e4f6f4a3823572b6889ee8a7f21" sha1="60ad65cac638b93ee9db4698bc4e0e9621de2f8e"/>
 	</game>
 	<game name="Magical Antique (Japan)" id="115217">
 		<category>Games</category>
@@ -129807,7 +129807,7 @@
 	<game name="Oni &amp; 4x4 Evo (USA) (Demo)" id="116999">
 		<category>Demos</category>
 		<description>Oni / 4x4 Evo (USA) (Demo)</description>
-		<serial>12DC1-09GM03-11</serial>
+		<serial>12DC1-09GM03-11, 12DC1-09GM03-01</serial>
 		<rom name="Oni &amp; 4x4 Evo (USA) (Demo).bin" size="127643040" crc="f16bfb8d" md5="cb34dc82affb552e3c1ececd13033aa5" sha1="0a27b298fd785fab35c975a552dc1764192802a0"/>
 		<rom name="Oni &amp; 4x4 Evo (USA) (Demo).cue" size="92" crc="93e22a7a" md5="fd1504c0c39d74fc0e368587d0b65122" sha1="a391c463b4a9cb9e0b94ab1f16c9bb3b2370237f"/>
 	</game>
@@ -152463,12 +152463,6 @@
 		<rom name="Rockman 123 (Taiwan).bin" size="243093312" crc="f828e7e6" md5="e8c070d621acbf0eb01cf74ce801e9f1" sha1="9b873f92b050af25534b40ad9a318ed07443d97d"/>
 		<rom name="Rockman 123 (Taiwan).cue" size="86" crc="3ef28062" md5="fdc28373444f2fd808e9b92d39fcea07" sha1="2a6b900e2a8aae766262f8de4bf311fb374d26d1"/>
 	</game>
-	<game name="Rockman Dash (China)" id="79282">
-		<category>Games</category>
-		<description>Rockman Dash (China)</description>
-		<rom name="Rockman Dash (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
-		<rom name="Rockman Dash (China).cue" size="86" crc="e9692b7a" md5="dca4361e39335693e2ece27331388911" sha1="669ff79a15b7282e871638c7dc68547e4f402d41"/>
-	</game>
 	<game name="Rockman Dash - Hagane no Boukenshin (Japan)" id="58228">
 		<category>Games</category>
 		<description>Rockman Dash: Hagane no Boukenshin (Japan)</description>
@@ -152527,6 +152521,12 @@
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 27).bin" size="16816800" crc="9fcde843" md5="955577f40016b6db429e8ac22a3a2dd2" sha1="c94d88be73fee5956f45c1a211a8fef51611ddfb"/>
 		<rom name="Rockman Strategy (China) (Disc 2) (Track 28).bin" size="1625232" crc="75f0de93" md5="bb1e33d916938bc989dad726f380afa0" sha1="71e4d9ba7c66126d240c9ff4f640362c1a7c6a64"/>
 		<rom name="Rockman Strategy (China) (Disc 2).cue" size="3566" crc="c0206e92" md5="a3ac383f390db263d920a21d7e72fd8e" sha1="10944ed8d87850ffc314ed13d74ec37f613f5661"/>
+	</game>
+	<game name="Rockman Weiji (China)" id="79282">
+		<category>Games</category>
+		<description>Rockman Weiji (China)</description>
+		<rom name="Rockman Weiji (China).bin" size="532598640" crc="a15b7aa8" md5="0304fca5e18b44e718c93a3eb3e5407e" sha1="3ee7d70644f69ddf324d52fdfec16805ff585b89"/>
+		<rom name="Rockman Weiji (China).cue" size="87" crc="04527363" md5="1b0f0cae1f9bb78ea5c91b9e49ca539a" sha1="dcf54fdc4fca40f06638c5e72525e21c7af18817"/>
 	</game>
 	<game name="Rockman X (Japan)" id="16383">
 		<category>Games</category>
@@ -158131,6 +158131,69 @@
 		<rom name="Schwarzschild III Truth (Japan) (Track 09).bin" size="42582960" crc="b2fe6374" md5="03ff0dd807f164aeb243d5fa2099dfda" sha1="56d3e920d1b8d9fbe899a60e14f2553c3ab96e30"/>
 		<rom name="Schwarzschild III Truth (Japan) (Track 10).bin" size="42792288" crc="1ac1ad24" md5="207eae459b22595f60c130e670886813" sha1="47227e2ec779e95d0e2ff50b996617819fcaaac1"/>
 		<rom name="Schwarzschild III Truth (Japan).cue" size="1242" crc="d356b6e7" md5="e9cb62cf4698d91f2ed660b2306e4ec9" sha1="eccdfaccf9255780460db88660b4ef54d36671f5"/>
+	</game>
+	<game name="Schwarzschild V - Shin'ou Tanjou (Japan)" id="141337">
+		<category>Games</category>
+		<description>Schwarzschild V: Shin'ou Tanjou (Japan)</description>
+		<serial>KGD-0350</serial>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 01).bin" size="129091872" crc="f890de8a" md5="964642e7c49033d791639c755f64ef99" sha1="7436f70c35234cb8ddec63e9dadeff9ab652c6a6"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 02).bin" size="29073072" crc="15d3b2e5" md5="28a214c2e9f0e9f44e1ee86f0b6c5edc" sha1="b1baaa81ae38042cdd1008407962d24ede7f5d0c"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 03).bin" size="26384736" crc="3aca278c" md5="df4e687b8ab7865d037020e8fd24930b" sha1="69d265c704e6e93e06e1a0b857088b8478f67bb5"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 04).bin" size="23080176" crc="968fd839" md5="a1ad6c07b358bcd754db713393c64473" sha1="e0497850aabf2c5b79fc05e63e5520ea504e3558"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 05).bin" size="16682736" crc="0c3593a3" md5="830af5533bd3423ccfde52577c14fa6d" sha1="9fa8d621bdeda6eba0b2cde3f22b93cdfe08e330"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 06).bin" size="16600416" crc="752be3ad" md5="3da5e7fae1bb6a9998ca26b65b515c20" sha1="5e22112327457da002e8c6887b7d584c02a116d4"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 07).bin" size="9883104" crc="dcf6c21a" md5="91951bf96cbafbbda6a3e978113c9ed0" sha1="279340321b316e61e32f4e305c8a1263b4059108"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 08).bin" size="21057456" crc="6b61b4da" md5="1907c9c96cb04f4d519b22e2a8574512" sha1="5a2b7f1c7641d60f39722b23abcacb116996abe8"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 09).bin" size="34016976" crc="9588b728" md5="99f944f6f88e0da6853529738ec58ef4" sha1="decd6de6e98b0579edf87f97f3fe3d418d75535f"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 10).bin" size="9285696" crc="b6687792" md5="7d8154171677f46d5441393baaae0aac" sha1="c68889a34987999a5e1e389591206633b16e6d7b"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan) (Track 11).bin" size="12750192" crc="52e23156" md5="e7ccd7abbd230f8a02e4b82c65997c0c" sha1="f3ae8be6ca95fff6d84ec4305809367d7fd142f7"/>
+		<rom name="Schwarzschild V - Shin'ou Tanjou (Japan).cue" size="1467" crc="c3a6d438" md5="8fd0dedf9672caefa35712a508f9d390" sha1="5c7725fe24e23c5a974e992648eb65d978d98c2a"/>
+	</game>
+	<game name="Schwarzschild W (Japan) (Disc 1)" id="141338">
+		<category>Games</category>
+		<description>Schwarzschild W (Japan) (Disc 1)</description>
+		<serial>9722-Y8-A-01</serial>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 01).bin" size="304847424" crc="c3c5a89d" md5="192e4f97d180a239eba654b425714603" sha1="86b5bdf9adcfeaad1f43a3bb815138e535a598b7"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 02).bin" size="11712960" crc="d4a7d141" md5="d3302f1ad5c508208bc78705c921c0fc" sha1="a6e7a50ab3e2e99ba91fe9c12cd503b97f9a1c56"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 03).bin" size="23898672" crc="42eda62b" md5="005bf54e6e894524b7b0edb98c5f010f" sha1="44c9e59ac65769b3bbd282d5733b134866675861"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 04).bin" size="23049600" crc="77e37c08" md5="3f5ec11d14b399dd1116f465ae2bf27a" sha1="9bcdc34cffabba4df5e8efdf86e289dc3aa6fb12"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 05).bin" size="22706208" crc="8997d062" md5="0c7e359c36cd0f51b2d513b50dfe86ae" sha1="2c54d100e19e0dc6dc6d0ac493e51da66e1ebf85"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 06).bin" size="28616784" crc="de8bc9e4" md5="962c2af059b184fa923e62475a00c44f" sha1="0f3040179bdd686a136ee393cadfd9414ab90cf1"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 07).bin" size="26850432" crc="686769bd" md5="564024245819484d947c71a06d28cfdc" sha1="daf13dbfbd15626fc5a36b087cc3942f8fdee3f6"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 08).bin" size="12470304" crc="14ad0a18" md5="9f26ed0097aa513de0cc17218fbe0e65" sha1="079d27ac0c170d316430dce2bc50e12e0c822369"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 09).bin" size="20711712" crc="2d84e6cd" md5="7c19d817137fddece4c685d3034c18e5" sha1="052043730714054326c64417bc28e87c291cd104"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 10).bin" size="21685440" crc="e2b8f649" md5="5f269f3a8a69953c661e7418d4e59149" sha1="3abb3c394f6045da5f6ede3add107957bd2a8132"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 11).bin" size="20913984" crc="22202704" md5="3cd7cb262e2d5b5cb2c326fd1e6d83bc" sha1="4e4bb21345d70a2decc10d79c24ab0af39a26a03"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 12).bin" size="13385232" crc="6c7bf4ce" md5="1b1142726627842aa7b42d30eca0d640" sha1="805e8077fe258af67c38ab20c84fce15da0a5d9f"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 13).bin" size="13274688" crc="57ff3da0" md5="e883a0515012d5674cb4995e57c42146" sha1="32d35f75d41b0d88fcb8773010e319d004b33c53"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 14).bin" size="19933200" crc="bfee0ccd" md5="96eeefef150d5da3b63dbfc3bea6ed94" sha1="b3a4317af6ef30b73ddb9ed2de9ffa1e0f4f958b"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 15).bin" size="12138672" crc="1faaa713" md5="ef768229258897264ec193780d090199" sha1="d46d4e77f4809f65fdbe50556eb638db4b3649c9"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 16).bin" size="17630592" crc="10030e67" md5="88964861f693c723f91537cbb4534989" sha1="c99779f225f0bc892d9d6b8fe82e7885a425b1fb"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1) (Track 17).bin" size="1063104" crc="e760a5a9" md5="cf8e1469d90870e3b5b39eb84334550c" sha1="acc45eefd887464d6c9d16a7982324bc4a0029f7"/>
+		<rom name="Schwarzschild W (Japan) (Disc 1).cue" size="1819" crc="a7967534" md5="73bd14e57f45ce283bb72ef02bfaa516" sha1="103c0a6e158ad889e2ee446bc0ec3d22bcf106f9"/>
+	</game>
+	<game name="Schwarzschild W (Japan) (Disc 2)" id="141339">
+		<category>Games</category>
+		<description>Schwarzschild W (Japan) (Disc 2)</description>
+		<serial>9722-Y8-B-01</serial>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 01).bin" size="307801536" crc="91dafa7a" md5="0895bad8cd3573b21e0b17bb54ed0b40" sha1="fd45eb072ad64f5ccdb29ee4ce1271eec0957ffd"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 02).bin" size="11712960" crc="757b00f0" md5="c38d9f13accfb002687029433abc5392" sha1="c0ad8013fc0a818d8019bc3cb5e090d4f4cf0bca"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 03).bin" size="23898672" crc="3dff7d45" md5="476920c79d79d421f79d4af8cbb9c314" sha1="83fc46dc9327a7a5c7d3459db109dbc3f9bc177b"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 04).bin" size="23049600" crc="c59c6630" md5="69d5a29571beab8155ef89bb4e35f8cf" sha1="01f955216eb4b98a9719e595f77e28e1955983f1"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 05).bin" size="22706208" crc="08058367" md5="afb5f9bd503092512a83d30748f2127c" sha1="27bec165c4b908dbe73e3860d2ef449333a7df8f"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 06).bin" size="28616784" crc="55ab1209" md5="a5ce04271efbc9c907022add1e24670a" sha1="ad1145d082d54a58cf04f10ae754f034194013bf"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 07).bin" size="26850432" crc="d295a077" md5="2b019eda685a22db19d26487744601c8" sha1="dff9cf0da8ace0a8fe03c5c0ca9d13ba690a4b48"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 08).bin" size="12470304" crc="9c37b355" md5="f6e764c73e3e778747973725fad67294" sha1="b781799f62cdb9a46643eeb042407ca8844ad5b5"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 09).bin" size="20711712" crc="93431605" md5="8d6e64a916a2dae6dfc8c878c22aaade" sha1="0fb22b5869d035a2fa0948a59e3fa8ae57e94dfc"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 10).bin" size="21685440" crc="fc77bf3a" md5="8a08ccf8821313e9aa1841e6394bac25" sha1="746756f47501585da7d315bd2e9529fb3892882a"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 11).bin" size="20913984" crc="9729d8d8" md5="b374c8b1ab8de6eb7fcc0c0be91d70f2" sha1="b37b9ae876cd4cd31bed6ee298c5998e93aa67b8"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 12).bin" size="13385232" crc="092c7038" md5="214046bcc38085ebb0ba93b959f9bbab" sha1="75b023d205cccaf5427c4f25bc496064c460af94"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 13).bin" size="13274688" crc="c136e433" md5="220ccc3e8f49240497d7f71b421f4b90" sha1="18d0440bbb71a241fe313f7b6a4a206cbdfc6b89"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 14).bin" size="19933200" crc="b19869ca" md5="0b5615f31dab30c63b9d72c2abaa39f6" sha1="471a628a0705ab0be07c109c830e8e57da9a8473"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 15).bin" size="12138672" crc="d451c75e" md5="7f3b7ab6ebe1d2e2967cb32eccaa6ba4" sha1="5f2a9aa7a5b97487eede99cc6e822d9816f3860f"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 16).bin" size="17630592" crc="d7ad9088" md5="748a4aa0ec45a03ee055a2aa5c6d6188" sha1="515b5392532d3185688e87ec96c6970af41c42b6"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2) (Track 17).bin" size="1063104" crc="e760a5a9" md5="cf8e1469d90870e3b5b39eb84334550c" sha1="acc45eefd887464d6c9d16a7982324bc4a0029f7"/>
+		<rom name="Schwarzschild W (Japan) (Disc 2).cue" size="1819" crc="d4b5fc44" md5="8538ae3117dc6e204e7273f939e71276" sha1="cc9758bf5b85d8d343aaec3ae2f453cb8e444985"/>
 	</game>
 	<game name="Schwarzschild X - Aratanaru Kouki (Japan) (Disc 1)" id="139040">
 		<category>Games</category>

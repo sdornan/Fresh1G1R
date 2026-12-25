@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>DVD-Video</name>
-		<description>DVD-Video - Datfile (3748) (2026-12-22 23-55-07)</description>
-		<version>2026-12-22 23-55-07</version>
-		<date>2026-12-22 23-55-07</date>
+		<description>DVD-Video - Datfile (3759) (2026-12-25 02-53-26)</description>
+		<version>2026-12-25 02-53-26</version>
+		<date>2026-12-25 02-53-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -7524,6 +7524,11 @@
 		<description>I Spy: A Thing That Flings and Other Stories (USA) (En,Es)</description>
 		<rom name="I Spy - A Thing That Flings and Other Stories (USA) (En,Es).iso" size="3507965952" crc="f5c7ef8d" md5="ca5488e340570694ecf0cd436ed45246" sha1="239c96ad01ea023651ab9397746e2927f9379081"/>
 	</game>
+	<game name="I Spy - Treasure Hunt (USA)" id="141346">
+		<category>Games</category>
+		<description>I Spy: Treasure Hunt (USA)</description>
+		<rom name="I Spy - Treasure Hunt (USA).iso" size="1792704512" crc="6222d73f" md5="9833f7a4bcd6fc7badeb15fd8bc88aee" sha1="6f597559b213c3199276900f07b4ba5f650f224b"/>
+	</game>
 	<game name="I Spy Fantasy (USA)" id="53809">
 		<category>Games</category>
 		<description>I Spy Fantasy (USA)</description>
@@ -8581,6 +8586,18 @@
 		<serial>8252575-11/RO</serial>
 		<description>Little Britain: The Only Game in the Village (UK)</description>
 		<rom name="Little Britain - The Only Game in the Village (UK).iso" size="7672203264" crc="f4144735" md5="04030a0f419519f00dc69bc950ed70ce" sha1="e3362e126af752484d9d47f5e61f9cd8c4dbf560"/>
+	</game>
+	<game name="LittleBigPlanet - Tentou Houei-you DVD-Video Vol. 1 (Japan)" id="141355">
+		<category>Video</category>
+		<serial>PCPX 96726</serial>
+		<description>LittleBigPlanet: Tentou Houei-you DVD-Video Vol. 1 (Japan)</description>
+		<rom name="LittleBigPlanet - Tentou Houei-you DVD-Video Vol. 1 (Japan).iso" size="175640576" crc="0eeeb93b" md5="775d9cb423dc603d91d8bf412dd1c24d" sha1="ce3fbf558f9842211c26d608472ec0d1a3e3fb14"/>
+	</game>
+	<game name="LittleBigPlanet - Tentou Houei-you DVD-Video Vol. 2 (Japan)" id="141356">
+		<category>Video</category>
+		<serial>PCPX 96727</serial>
+		<description>LittleBigPlanet: Tentou Houei-you DVD-Video Vol. 2 (Japan)</description>
+		<rom name="LittleBigPlanet - Tentou Houei-you DVD-Video Vol. 2 (Japan).iso" size="238077952" crc="c7c47682" md5="529b73cb167cf2587338db75cbdfdac4" sha1="fda1311564d99998ceef0b9b6f5538394fa72c2d"/>
 	</game>
 	<game name="LittleBigPlanet PS Vita - Tentou Houei-you DVD-Video (Japan)" id="131019">
 		<category>Video</category>
@@ -10708,6 +10725,11 @@
 		<category>Coverdiscs</category>
 		<description>Nintendo Power: Volume 194 August 2005: DVD Special (USA)</description>
 		<rom name="Nintendo Power - Volume 194 August 2005 - DVD Special (USA).iso" size="2744745984" crc="1ca8591c" md5="e4c1032d8088b70faa9817614f19d3f7" sha1="e801c1471883bb19ba0c364dd71a2817121cf886"/>
+	</game>
+	<game name="Nintendo Switch Tentou Promotion DVD Vol. 1 (Japan)" id="141343">
+		<category>Video</category>
+		<description>Nintendo Switch Tentou Promotion DVD Vol. 1 (Japan)</description>
+		<rom name="Nintendo Switch Tentou Promotion DVD Vol. 1 (Japan).iso" size="1107460096" crc="b1979e38" md5="e57009ccba3207af611c0cebcd79252e" sha1="a0253be275613c6ff639218113f0c8a113cc5b54"/>
 	</game>
 	<game name="Nintendo Switch Tentou Promotion DVD Vol. 1 - Merry Christmas 2018 (Japan)" id="121772">
 		<category>Video</category>
@@ -15612,6 +15634,12 @@
 		<description>Randevu s neznakomkoj: Zapretnaya zona (Russia)</description>
 		<rom name="Randevu s neznakomkoj - Zapretnaya zona (Russia).iso" size="4638638080" crc="a519661c" md5="d26a8b8404a242d911c7c138584a4984" sha1="92943510aa7c614a8d8467e9583d8a5eb915994f"/>
 	</game>
+	<game name="Ratchet &amp; Clank - Tentou Houei-you DVD-Video (Japan)" id="141342">
+		<category>Video</category>
+		<serial>PCPX 96534</serial>
+		<description>Ratchet &amp; Clank: Tentou Houei-you DVD-Video (Japan)</description>
+		<rom name="Ratchet &amp; Clank - Tentou Houei-you DVD-Video (Japan).iso" size="190971904" crc="ad912ed7" md5="8fed7d433866aa1583bef2354f795bc5" sha1="e11a64e8682680050621dea9460e5cd7b3bd0f4e"/>
+	</game>
 	<game name="Ratchet - Deadlocked (USA) (E3 Video DVD)" id="61820">
 		<category>Video</category>
 		<description>Ratchet: Deadlocked (USA) (E3 Video DVD)</description>
@@ -17121,11 +17149,29 @@
 		<description>Sinbad: Legend of the Seven Seas (USA) (En,Fr,Es) (Widescreen)</description>
 		<rom name="Sinbad - Legend of the Seven Seas (USA) (En,Fr,Es) (Widescreen).iso" size="8223506432" crc="363cf31f" md5="b5bc2c57fad38c2e468be3b1f076266e" sha1="457e5dabeb35a38b4292d9782e81abe90e49f893"/>
 	</game>
+	<game name="Siren - New Translation - Tentou Houei-you DVD-Video (Japan)" id="141353">
+		<category>Video</category>
+		<serial>PCPX 96723</serial>
+		<description>Siren: New Translation: Tentou Houei-you DVD-Video (Japan)</description>
+		<rom name="Siren - New Translation - Tentou Houei-you DVD-Video (Japan).iso" size="309377024" crc="d07c7f79" md5="6097f5c3ee1255f15986c2270709ae6d" sha1="25bff208ee5fa7be630590159a86da10ef9a9677"/>
+	</game>
+	<game name="Siren - Premium Eizou DVD (Japan)" id="141350">
+		<category>Video</category>
+		<serial>PCPX 96553</serial>
+		<description>Siren: Premium Eizou DVD (Japan)</description>
+		<rom name="Siren - Premium Eizou DVD (Japan).iso" size="201050112" crc="bdc6e406" md5="d7083ed64d965584612e3c0c9ce9f713" sha1="ce392dbe45dafbaae253f98cc4b560cfd68dc621"/>
+	</game>
 	<game name="Siren 2 - Promotion DVD Video (Japan)" id="130488">
 		<category>Video</category>
 		<serial>PCPX 98018</serial>
 		<description>Siren 2: Promotion DVD Video (Japan)</description>
 		<rom name="Siren 2 - Promotion DVD Video (Japan).iso" size="521281536" crc="bc8cccd2" md5="795770628938bac04fd2abdc937dbd7d" sha1="1dda52631f731f7793b12e2f742e5d00784ef443"/>
+	</game>
+	<game name="Siren 2 - Tentou Houei-you (Japan)" id="141352">
+		<category>Video</category>
+		<serial>PCPX 96677</serial>
+		<description>Siren 2: Tentou Houei-you (Japan)</description>
+		<rom name="Siren 2 - Tentou Houei-you (Japan).iso" size="660154368" crc="30b8eaab" md5="4f907749232a471d956ca3ee068addc0" sha1="51a25405c3aa55d02bee40303c17bad452cd8f39"/>
 	</game>
 	<game name="Sky Love Promotion Movie (Japan)" id="133781">
 		<category>Video</category>
@@ -18649,6 +18695,11 @@
 		<description>Toro to Tabi Suru Special DVD (Japan)</description>
 		<rom name="Toro to Tabi Suru Special DVD (Japan).iso" size="1205553152" crc="cee21541" md5="8b56711faf6d306945be230f02546714" sha1="9887bb5c820cb6106497f8a239adeded4ae75418"/>
 	</game>
+	<game name="Total Overdose - A Gunslinger's Tale in Mexico - Trailer (USA)" id="141349">
+		<category>Video</category>
+		<description>Total Overdose: A Gunslinger's Tale in Mexico: Trailer (USA)</description>
+		<rom name="Total Overdose - A Gunslinger's Tale in Mexico - Trailer (USA).iso" size="56655872" crc="9ad27290" md5="3f03ea640e805980b6f2200c7aeea67f" sha1="13f505f1bb8fe2bde9fec3f63fc0bc8666830e16"/>
+	</game>
 	<game name="Total War - Eras - Bonus Material (Europe) (PC Game Bundle)" id="83411">
 		<category>Bonus Discs</category>
 		<serial>DIS-TWEDVD</serial>
@@ -19084,6 +19135,12 @@
 		<serial>SREX-0001</serial>
 		<description>Umihara Kawase Soundtrack: Extra Disc (Japan)</description>
 		<rom name="Umihara Kawase Soundtrack - Extra Disc (Japan).iso" size="2063237120" crc="af17677c" md5="304eadc45217162fb3dbfca2647f4720" sha1="29d5dfe09ffc85251395cb42af97336a08cda925"/>
+	</game>
+	<game name="Uncharted - El Dorado no Hihou - Tentou Houei-you DVD-Video (Japan)" id="141357">
+		<category>Video</category>
+		<serial>PCPX 96714</serial>
+		<description>Uncharted: El Dorado no Hihou: Tentou Houei-you DVD-Video (Japan)</description>
+		<rom name="Uncharted - El Dorado no Hihou - Tentou Houei-you DVD-Video (Japan).iso" size="103919616" crc="30bdb2d0" md5="230931a3c5c36f6218ec05aaa6510983" sha1="c566c4e0f3726914ce03cf3ef50d37bf2293adba"/>
 	</game>
 	<game name="Uncharted - Sabaku ni Nemuru Atlantis - Tentou Houei-you DVD-Video (Japan)" id="140283">
 		<category>Video</category>
@@ -20666,6 +20723,12 @@
 		<category>Video</category>
 		<description>Yuuhei Gakusai 2015: Manatsu no Daikyouen: Live-Rec DVD: Yoru no Bu (Japan)</description>
 		<rom name="Yuuhei Gakusai 2015 - Manatsu no Daikyouen - Live-Rec DVD - Yoru no Bu (Japan).iso" size="2655125504" crc="2f3e7340" md5="6cb5567cc9fc89b7b0f1e8080350c587" sha1="e511d26efa27f36fd9a7e9096add90050023c9a8"/>
+	</game>
+	<game name="Yuusha no Kuse ni Namaiki da or2 - Tentou Houei-you DVD-Video (Japan)" id="141354">
+		<category>Video</category>
+		<serial>PCPX 96729</serial>
+		<description>Yuusha no Kuse ni Namaiki da or2: Tentou Houei-you DVD-Video (Japan)</description>
+		<rom name="Yuusha no Kuse ni Namaiki da or2 - Tentou Houei-you DVD-Video (Japan).iso" size="215027712" crc="8430f6d3" md5="e072d58a003ddb28b7ebda2474112f55" sha1="adafcbbe8f145173db3e16a0ec374f82b78a02cb"/>
 	</game>
 	<game name="Zelda no Video - Zelda no Subete o Oshieyou! (Japan)" id="96554">
 		<category>Video</category>

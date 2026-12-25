@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,823) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-24 07-43-26) (Retool)</description>
-		<version>2026-12-24 07-43-26</version>
-		<date>2026-12-24 08-45-09</date>
+		<description>IBM - PC compatible (13,824) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-25 08-33-26) (Retool)</description>
+		<version>2026-12-25 08-33-26</version>
+		<date>2026-12-25 08-57-30</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -4116,12 +4116,12 @@
 		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).bin" size="663195792" crc="b36abdd5" md5="b9b06cecea4e3c54fe46bf09aee643fd" sha1="69df7249e1a8099ce92bf8e68489fdfec61b94d6"/>
 		<rom name="Aliens Versus Predator 2 (USA) (Disc 1).cue" size="105" crc="484880f7" md5="b6ffbef73f7ea8f6c46903fc361df356" sha1="4add1f99fc3a5ef60a1f109e537a11bd23b92b2b"/>
 	</game>
-	<game name="Aliens Versus Predator 2 (USA, Asia) (Disc 2)" id="12831">
+	<game name="Aliens Versus Predator 2 (USA, Korea) (Disc 2)" id="12831">
 		<category>Games</category>
-		<description>Aliens Versus Predator 2 (USA, Asia) (Disc 2)</description>
+		<description>Aliens Versus Predator 2 (USA, Korea) (Disc 2)</description>
 		<version>1.0</version>
-		<rom name="Aliens Versus Predator 2 (USA, Asia) (Disc 2).bin" size="543850608" crc="dc05b5e8" md5="a3b9d88d0ee20e87579d2de6e8d7f72a" sha1="bae3b8a8f8750588ae99e3f62f162b7cf281c203"/>
-		<rom name="Aliens Versus Predator 2 (USA, Asia) (Disc 2).cue" size="111" crc="922b7579" md5="8978b694defa32ff31f2d15ce2484aa9" sha1="92ad99d4fcea78898e5a1dbe737ec1e60269ef37"/>
+		<rom name="Aliens Versus Predator 2 (USA, Korea) (Disc 2).bin" size="543850608" crc="dc05b5e8" md5="a3b9d88d0ee20e87579d2de6e8d7f72a" sha1="bae3b8a8f8750588ae99e3f62f162b7cf281c203"/>
+		<rom name="Aliens Versus Predator 2 (USA, Korea) (Disc 2).cue" size="112" crc="f2123bd6" md5="520ba0e3ad50a6b6a6b1150acfbfa4be" sha1="84b75a8da421057182602161a979cbf9002361ef"/>
 	</game>
 	<game name="Aliens vs. Predator (Australia) (Disc 1)" id="131008">
 		<category>Games</category>
@@ -6186,6 +6186,12 @@
 		<description>Arctic Stud Poker Run (USA)</description>
 		<rom name="Arctic Stud Poker Run (USA).bin" size="137389728" crc="b8f1fa1d" md5="68f0a5e32406341a27ae31c630ba9137" sha1="1aab5a5d90d54bdd03ef1b996eaf78a136098a86"/>
 		<rom name="Arctic Stud Poker Run (USA).cue" size="93" crc="c76992aa" md5="331593ca006f165f856b6d22ac85b1b9" sha1="9a41dc3acde4f8c379d8ede7c898dc326fa6096f"/>
+	</game>
+	<game name="Ardennes Offensive (Europe)" id="141345">
+		<category>Games</category>
+		<description>Ardennes Offensive (Europe)</description>
+		<rom name="Ardennes Offensive (Europe).bin" size="230472480" crc="1c4b4078" md5="eb300e6ed65dc145ffb9ca1ba1152a28" sha1="ccdd99b8e5ddf44f1a6e8b09df507344949d37dc"/>
+		<rom name="Ardennes Offensive (Europe).cue" size="93" crc="60dd93ea" md5="107286b6d1cc7f05f4240dde4d8f89d8" sha1="b064be1b5f9a5fec9ac105170d475b3bcf15ab10"/>
 	</game>
 	<game name="Are You Afraid of the Dark - The Tale of Orpheo's Curse (USA, Europe)" id="35721">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 2</name>
-		<description>Sony - PlayStation 2 - Datfile (11866) (2026-12-22 23-55-32)</description>
-		<version>2026-12-22 23-55-32</version>
-		<date>2026-12-22 23-55-32</date>
+		<description>Sony - PlayStation 2 - Datfile (11870) (2026-12-25 08-33-50)</description>
+		<version>2026-12-25 08-33-50</version>
+		<date>2026-12-25 08-33-50</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -40088,6 +40088,13 @@
 		<description>Magic Pengel: The Quest for Color (USA)</description>
 		<rom name="Magic Pengel - The Quest for Color (USA).iso" size="2478473216" crc="2f053072" md5="079a5153a3498cf4d3afdcbf988af363" sha1="56b973aa18a6df6bd181cb84ed3a41c370591371"/>
 	</game>
+	<game name="Magic Replay - The Ultimate Video Game Cheat Cartridge (Asia) (Unl)" id="141359">
+		<category>Applications</category>
+		<version>1.30</version>
+		<description>Magic Replay: The Ultimate Video Game Cheat Cartridge (Asia) (Unl)</description>
+		<rom name="Magic Replay - The Ultimate Video Game Cheat Cartridge (Asia) (Unl).cue" size="133" crc="825f7c7a" md5="40b52857a749c1eba93e4e068c9595be" sha1="c47a2cb5cf7993eea97bf190d38c0c9b16a75999"/>
+		<rom name="Magic Replay - The Ultimate Video Game Cheat Cartridge (Asia) (Unl).bin" size="21269136" crc="bbf4c2a0" md5="2cc0fe4992518dd3077235aba106ac8c" sha1="3772f1a6106f4cfcc1643d362b80565ae7bb9ce6"/>
+	</game>
 	<game name="Magical Pachinko Cotton - Pachinko Jikki Simulation (Japan)" id="98123">
 		<category>Games</category>
 		<serial>SLPM 62293</serial>
@@ -41299,6 +41306,13 @@
 		<description>Max Drive (Europe) (Unl)</description>
 		<rom name="Max Drive (Europe) (Unl).cue" size="90" crc="8f48cb07" md5="68b1b6ba0e57319e4c9bb7c89a71affb" sha1="fbf7a4b5c9a3a46247723102d760768d5492fbf4"/>
 		<rom name="Max Drive (Europe) (Unl).bin" size="179288256" crc="98a93361" md5="824f4fef9621a9c3fd0ce41e20e54982" sha1="91820ead083222321c260d0d6e5a0ae1124d4ee8"/>
+	</game>
+	<game name="Max Drive (Korea) (Unl)" id="141358">
+		<category>Applications</category>
+		<version>1.38 (Japanese)</version>
+		<description>Max Drive (Korea) (Unl)</description>
+		<rom name="Max Drive (Korea) (Unl).cue" size="89" crc="aa3779dd" md5="1ee9bb33c74779c0e15a215b2f907dee" sha1="ed8c22358eb0677a0a4196ce9b5efa36dbd9cb1d"/>
+		<rom name="Max Drive (Korea) (Unl).bin" size="118731312" crc="d1729947" md5="00a300f88c48b518374d9132a03f4eec" sha1="314e4343225b654c11cf4af69dcf68c409a3ddba"/>
 	</game>
 	<game name="Max Drive (USA) (Unl) (v1.33)" id="92001">
 		<category>Applications</category>
@@ -73611,6 +73625,13 @@
 		<description>Super Robot Taisen MX (Japan)</description>
 		<rom name="Super Robot Taisen MX (Japan).iso" size="3777167360" crc="07f2c8b5" md5="647594c669d52a668f6293403caf514f" sha1="a0742d709e91a37f3a64ad978a3b65b1f3f95bb3"/>
 	</game>
+	<game name="Super Robot Taisen OG - Gaiden (Asia) (Limited Collection Figure Box)" id="141336">
+		<category>Games</category>
+		<serial>SCAJ 20191</serial>
+		<version>1.02</version>
+		<description>Super Robot Taisen OG: Gaiden (Asia) (Limited Collection Figure Box)</description>
+		<rom name="Super Robot Taisen OG - Gaiden (Asia) (Limited Collection Figure Box).iso" size="4666294272" crc="7d9a780d" md5="78f43726107e6393eb3da42e8a35801f" sha1="9a597cf10442d2b0eb4f79f29dcdc8b10515008e"/>
+	</game>
 	<game name="Super Robot Taisen OG - Original Generations (Japan, Korea)" id="25340">
 		<category>Games</category>
 		<serial>SCKA 20097, SLPS 25733</serial>
@@ -73625,12 +73646,12 @@
 		<description>Super Robot Taisen OG Gaiden (Japan, Korea)</description>
 		<rom name="Super Robot Taisen OG Gaiden (Japan, Korea).iso" size="4666294272" crc="542d3c2c" md5="cb7dc4485f46f220c46095c966a3aad0" sha1="2891231bc85603d420c35cda55285d5ecb781f1b"/>
 	</game>
-	<game name="Super Robot Taisen Z (Japan, Korea)" id="4932">
+	<game name="Super Robot Taisen Z (Japan, Asia)" id="4932">
 		<category>Games</category>
-		<serial>SCKA 20131, SLPS 25887</serial>
+		<serial>SCKA 20131, SLPS 25887, SCAJ 20201</serial>
 		<version>1.04</version>
-		<description>Super Robot Taisen Z (Japan, Korea)</description>
-		<rom name="Super Robot Taisen Z (Japan, Korea).iso" size="3758358528" crc="0d9deb37" md5="b8ea8ff82ce2d6e09aa550635a5f61b4" sha1="e8dbe37e88afe8f82d48889b0775274ccde3cf99"/>
+		<description>Super Robot Taisen Z (Japan, Asia)</description>
+		<rom name="Super Robot Taisen Z (Japan, Asia).iso" size="3758358528" crc="0d9deb37" md5="b8ea8ff82ce2d6e09aa550635a5f61b4" sha1="e8dbe37e88afe8f82d48889b0775274ccde3cf99"/>
 	</game>
 	<game name="Super Robot Taisen Z - Special Disc (Japan, Korea)" id="40639">
 		<category>Games</category>
@@ -84088,6 +84109,14 @@
 		<version>1.00</version>
 		<description>X-Men Origins: Wolverine (USA) (En,Fr)</description>
 		<rom name="X-Men Origins - Wolverine (USA) (En,Fr).iso" size="1940619264" crc="57ae7ceb" md5="09bcff7d025dd717c7accf2bf9e1537c" sha1="72129f9e80234ee23f8146f706fc6bb899ca5f01"/>
+	</game>
+	<game name="X-Ploder (Japan) (Unl)" id="141341">
+		<category>Applications</category>
+		<serial>A0613</serial>
+		<version>1.30</version>
+		<description>X-Ploder (Japan) (Unl)</description>
+		<rom name="X-Ploder (Japan) (Unl).cue" size="88" crc="255a27d7" md5="f3b1a8ec2de0534df295ecc65a7848f3" sha1="7af6db9ec19fe43ed76fae4dbde909b1edb8891e"/>
+		<rom name="X-Ploder (Japan) (Unl).bin" size="761692848" crc="e5cd820b" md5="8614480712b772fecfe6cd3260d93f34" sha1="83379b8563f86634d71e8e3445de6101803c2260"/>
 	</game>
 	<game name="X-Port (USA) (Unl)" id="108592">
 		<category>Applications</category>
