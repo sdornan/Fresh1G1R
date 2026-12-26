@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62949) (2026-12-25 08-33-26)</description>
-		<version>2026-12-25 08-33-26</version>
-		<date>2026-12-25 08-33-26</date>
+		<description>IBM - PC compatible - Datfile (62966) (2026-12-26 08-13-26)</description>
+		<version>2026-12-26 08-13-26</version>
+		<date>2026-12-26 08-13-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -10148,6 +10148,8 @@
 	</game>
 	<game name="Age of Empires (Netherlands) (Rerelease)" id="31881">
 		<category>Games</category>
+		<serial>MAE844AT-CD</serial>
+		<version>1.0a</version>
 		<description>Age of Empires (Netherlands) (Rerelease)</description>
 		<rom name="Age of Empires (Netherlands) (Rerelease).cue" size="1872" crc="b772c184" md5="f6906ab47b0f0ebbf30472726ded830c" sha1="8158ac84ff3d8ec51d58a77a95c175cb2b24c891"/>
 		<rom name="Age of Empires (Netherlands) (Rerelease) (Track 01).bin" size="277611264" crc="2762de11" md5="cfd7c7f7bc78cada7f2700b60bd1da44" sha1="44b6117efb07697e6c836af81fec74f05ccade35"/>
@@ -11621,13 +11623,34 @@
 		<rom name="Age of Empires III (Austria, Switzerland) (Disc 3) (Spiel-CD).cue" size="127" crc="a8fa4536" md5="18453cef7d4faec76fd4638e0d64edb4" sha1="e78c622a5857f126a3cba464734ac9223f2d78c1"/>
 		<rom name="Age of Empires III (Austria, Switzerland) (Disc 3) (Spiel-CD).bin" size="609659568" crc="98b7b725" md5="8892fff1b9010069350fb509ef3a0267" sha1="7b7b321f3f92d025d11f2d3676dbc5d18aee8958"/>
 	</game>
-	<game name="Age of Empires III (Canada) (Disc 3) (Disque du jeu)" id="114027">
+	<game name="Age of Empires III (Canada) (Disc 1) (Disque d'installation)" id="139605">
+		<category>Games</category>
+		<serial>G10-00033</serial>
+		<description>Age of Empires III (Canada) (Disc 1) (Disque d'installation)</description>
+		<rom name="Age of Empires III (Canada) (Disc 1) (Disque d'installation).cue" size="126" crc="592b9467" md5="42c0071a7f2aa28f83818e62601ed978" sha1="d6d57e98fa8936a72e6db42ef09d0f72e1376077"/>
+		<rom name="Age of Empires III (Canada) (Disc 1) (Disque d'installation).bin" size="637634256" crc="e2b70339" md5="6916d937e238293ddbda636d80224012" sha1="94a7bad1981a720cf2b67674d4a34a09f97f42b4"/>
+	</game>
+	<game name="Age of Empires III (Canada) (Disc 2) (Disque du jeu)" id="139604">
+		<category>Games</category>
+		<serial>G10-00033</serial>
+		<description>Age of Empires III (Canada) (Disc 2) (Disque du jeu)</description>
+		<rom name="Age of Empires III (Canada) (Disc 2) (Disque du jeu).cue" size="118" crc="4b1eb315" md5="6dec531d0834c6333364795278d9ba8a" sha1="eea06953bc3e81d049c9c4b7c88d6cc75c098a1f"/>
+		<rom name="Age of Empires III (Canada) (Disc 2) (Disque du jeu).bin" size="685358688" crc="27573ba0" md5="1c42a860c9b4f75f5245a35f88b5defb" sha1="ce90d4744ddc5a108f4a51a2e0e2af4a09f50696"/>
+	</game>
+	<game name="Age of Empires III (Canada) (Disc 3) (Disque du jeu)" id="139606">
+		<category>Games</category>
+		<serial>G10-00033</serial>
+		<description>Age of Empires III (Canada) (Disc 3) (Disque du jeu)</description>
+		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu).cue" size="118" crc="b6bda530" md5="28b3fc9c719ca492518c7c8cf3f7d22d" sha1="3d911a046fb6381566d5b9853c00c12f854c78b1"/>
+		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu).bin" size="607803840" crc="71464835" md5="e01b3ac1663b22a8c743fa91cd2333f6" sha1="0c87f6e2d5c9207e4f0c490a271dc79a07c832f1"/>
+	</game>
+	<game name="Age of Empires III (Canada) (Disc 3) (Disque du jeu) (Rerelease)" id="114027">
 		<category>Games</category>
 		<serial>X11-44054 FR</serial>
 		<version>1.12</version>
-		<description>Age of Empires III (Canada) (Disc 3) (Disque du jeu)</description>
-		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu).cue" size="118" crc="b6bda530" md5="28b3fc9c719ca492518c7c8cf3f7d22d" sha1="3d911a046fb6381566d5b9853c00c12f854c78b1"/>
-		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu).bin" size="653432640" crc="1541f4fb" md5="fedc6e14b5151615e04ac3e3f92f3352" sha1="69cb892adac70b0d6aaf424e80ec16a0d3598ab5"/>
+		<description>Age of Empires III (Canada) (Disc 3) (Disque du jeu) (Rerelease)</description>
+		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu) (Rerelease).cue" size="130" crc="37e03022" md5="9cc094eedfa4b0169814a8a3a23954e8" sha1="9ef20270c4b29c5daacd2e604168fbf4c31e6247"/>
+		<rom name="Age of Empires III (Canada) (Disc 3) (Disque du jeu) (Rerelease).bin" size="653432640" crc="1541f4fb" md5="fedc6e14b5151615e04ac3e3f92f3352" sha1="69cb892adac70b0d6aaf424e80ec16a0d3598ab5"/>
 	</game>
 	<game name="Age of Empires III (Europe) (Demo Disc)" id="71156">
 		<category>Demos</category>
@@ -11679,34 +11702,37 @@
 		<rom name="Age of Empires III (Europe) (Disc 3) (Game Disc).cue" size="114" crc="2142b8c3" md5="0bbbb7735046bc9dc1de8af88a61b88b" sha1="129ee5ddbe53e2c2a37aeba0ff2ee3955c6e6377"/>
 		<rom name="Age of Empires III (Europe) (Disc 3) (Game Disc).bin" size="659641920" crc="09a479c0" md5="dfdc94d386fb25395663725946831ae8" sha1="9f1782d3cf4aa6387565f071c49b692aec4f7669"/>
 	</game>
-	<game name="Age of Empires III (France) (Disc 1) (Disque d'installation)" id="139605">
+	<game name="Age of Empires III (France) (Disc 1) (Disque d'installation)" id="141368">
 		<category>Games</category>
-		<serial>G10-00033</serial>
+		<serial>0805 Réf. n°X11-44046 FR</serial>
+		<version>1.0</version>
 		<description>Age of Empires III (France) (Disc 1) (Disque d'installation)</description>
 		<rom name="Age of Empires III (France) (Disc 1) (Disque d'installation).cue" size="126" crc="2667da3f" md5="5e3c6d474370a814c6e48c460144a63b" sha1="bf6f45515e28e5a792aae5b68c63d8e8f3af6f8f"/>
-		<rom name="Age of Empires III (France) (Disc 1) (Disque d'installation).bin" size="637634256" crc="e2b70339" md5="6916d937e238293ddbda636d80224012" sha1="94a7bad1981a720cf2b67674d4a34a09f97f42b4"/>
+		<rom name="Age of Empires III (France) (Disc 1) (Disque d'installation).bin" size="637987056" crc="1f48bb24" md5="f23a4229209dd5a0db89f2fd701e18bc" sha1="45876f56477101b5143735ef88553f17652b7d90"/>
 	</game>
-	<game name="Age of Empires III (France) (Disc 2) (Disque du jeu)" id="139604">
+	<game name="Age of Empires III (France) (Disc 2) (Disque du jeu)" id="141369">
 		<category>Games</category>
-		<serial>G10-00033</serial>
+		<serial>0805 Réf. n°X11-44050 FR</serial>
+		<version>1.0</version>
 		<description>Age of Empires III (France) (Disc 2) (Disque du jeu)</description>
 		<rom name="Age of Empires III (France) (Disc 2) (Disque du jeu).cue" size="118" crc="54896800" md5="bcd7e05b6483ea07b3660abbd241afbd" sha1="0422b8dd8bc14e0d2d152445399d76230bc07eec"/>
-		<rom name="Age of Empires III (France) (Disc 2) (Disque du jeu).bin" size="685358688" crc="27573ba0" md5="1c42a860c9b4f75f5245a35f88b5defb" sha1="ce90d4744ddc5a108f4a51a2e0e2af4a09f50696"/>
+		<rom name="Age of Empires III (France) (Disc 2) (Disque du jeu).bin" size="685711488" crc="ee385a0f" md5="44aad7a51d263ad8df2269e05aeeab10" sha1="9318f834014f62a8009afc14ad254f98e8abcfa9"/>
 	</game>
-	<game name="Age of Empires III (France) (Disc 3)" id="132948">
+	<game name="Age of Empires III (France) (Disc 3) (Disque du jeu)" id="141370">
+		<category>Games</category>
+		<serial>0805 Réf. n°X11-44054 FR</serial>
+		<version>1.0</version>
+		<description>Age of Empires III (France) (Disc 3) (Disque du jeu)</description>
+		<rom name="Age of Empires III (France) (Disc 3) (Disque du jeu).cue" size="118" crc="a92a7e25" md5="c08c61a4eb7e9603e5a0742df712dea8" sha1="802fde0e4d37b4ad478881514e066d14ccd7c0be"/>
+		<rom name="Age of Empires III (France) (Disc 3) (Disque du jeu).bin" size="608156640" crc="247e04cf" md5="4a83e5cac6ecb4a4d79a040ed4432786" sha1="dbd99d7caf33b3c8db44e9b29a07ddb67e9b696a"/>
+	</game>
+	<game name="Age of Empires III (France) (Disc 3) (Rerelease)" id="132948">
 		<category>Games</category>
 		<serial>X11-44054 FR</serial>
 		<version>1.12</version>
-		<description>Age of Empires III (France) (Disc 3)</description>
-		<rom name="Age of Empires III (France) (Disc 3).cue" size="102" crc="7ce88978" md5="36015bc8d77e935412677080a5d26da9" sha1="3c61d7816c496f6d94a64612244f6a890f10d6ec"/>
-		<rom name="Age of Empires III (France) (Disc 3).bin" size="653785440" crc="2be1cc56" md5="5336b1112520786cbd8e1eeae3eccc15" sha1="5923777b37522909cc577c52b86cd3e91fd86398"/>
-	</game>
-	<game name="Age of Empires III (France) (Disc 3) (Disque du jeu)" id="139606">
-		<category>Games</category>
-		<serial>G10-00033</serial>
-		<description>Age of Empires III (France) (Disc 3) (Disque du jeu)</description>
-		<rom name="Age of Empires III (France) (Disc 3) (Disque du jeu).cue" size="118" crc="a92a7e25" md5="c08c61a4eb7e9603e5a0742df712dea8" sha1="802fde0e4d37b4ad478881514e066d14ccd7c0be"/>
-		<rom name="Age of Empires III (France) (Disc 3) (Disque du jeu).bin" size="607803840" crc="71464835" md5="e01b3ac1663b22a8c743fa91cd2333f6" sha1="0c87f6e2d5c9207e4f0c490a271dc79a07c832f1"/>
+		<description>Age of Empires III (France) (Disc 3) (Rerelease)</description>
+		<rom name="Age of Empires III (France) (Disc 3) (Rerelease).cue" size="114" crc="ffdd28e6" md5="4d7268710de51fbeaa9c8e9d01edf96d" sha1="980a7e4b9ede030e9c0c1020689bd0cb0bf51b9a"/>
+		<rom name="Age of Empires III (France) (Disc 3) (Rerelease).bin" size="653785440" crc="2be1cc56" md5="5336b1112520786cbd8e1eeae3eccc15" sha1="5923777b37522909cc577c52b86cd3e91fd86398"/>
 	</game>
 	<game name="Age of Empires III (France, Canada) (Disc 1) (Disque d'installation)" id="114025">
 		<category>Games</category>
@@ -12061,6 +12087,14 @@
 		<description>Age of Empires III: The Asian Dynasties (Europe)</description>
 		<rom name="Age of Empires III - The Asian Dynasties (Europe).cue" size="115" crc="29050a71" md5="3d8587e38bacbc3b67cf9f65b0f929b3" sha1="4611fbb9237f7acf08edde606184ef70141bdc65"/>
 		<rom name="Age of Empires III - The Asian Dynasties (Europe).bin" size="695712192" crc="ecbd19de" md5="bd584f003ce6ef95fd3e63546a2aa213" sha1="d68e3cb1167cc95d58313597f503706b36885074"/>
+	</game>
+	<game name="Age of Empires III - The Asian Dynasties (France)" id="141375">
+		<category>Add-Ons</category>
+		<serial>0807 Réf. n°X13-89199-01 FR</serial>
+		<version>1.0</version>
+		<description>Age of Empires III: The Asian Dynasties (France)</description>
+		<rom name="Age of Empires III - The Asian Dynasties (France).cue" size="115" crc="0f0dbb74" md5="7e1d212e2f10691628552c281230370c" sha1="c4c8ca4f905f765e3b25d75b391c14c69b48fd85"/>
+		<rom name="Age of Empires III - The Asian Dynasties (France).bin" size="660977856" crc="21cc0184" md5="cb4d7901618e6c1e48ef8bf8b9257b14" sha1="0a8275ddaa06fe26afcc35ba3b6fc01940624761"/>
 	</game>
 	<game name="Age of Empires III - The Asian Dynasties (Germany)" id="47430">
 		<category>Add-Ons</category>
@@ -40809,6 +40843,7 @@
 	</game>
 	<game name="Bejeweled 2 Deluxe (USA) (Alt 2)" id="134657">
 		<category>Games</category>
+		<version>1.0</version>
 		<description>Bejeweled 2 Deluxe (USA) (Alt 2)</description>
 		<rom name="Bejeweled 2 Deluxe (USA) (Alt 2).cue" size="3212" crc="c36f314b" md5="4348e0fca619ae535baee465dd9a60ba" sha1="2ebb062205e275c467eb8fc9c4e0327eb172bb32"/>
 		<rom name="Bejeweled 2 Deluxe (USA) (Alt 2) (Track 01).bin" size="19653312" crc="b8f5c814" md5="2eb764fa5f81e0f14bed51a8e7d2bf7b" sha1="d81d1874c3844f31ecc3c9ffe72eed616ccc5743"/>
@@ -53364,12 +53399,12 @@
 		<description>Braid (Russia)</description>
 		<rom name="Braid (Russia).iso" size="2066153472" crc="355d0124" md5="e50c8dedf865e610881ffd666bd3edeb" sha1="ccac54a66e7b3a53e87c2196076f10c43f733fda"/>
 	</game>
-	<game name="Braid (USA)" id="16857">
+	<game name="Braid (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko)" id="16857">
 		<category>Games</category>
 		<version>1.015</version>
-		<description>Braid (USA)</description>
-		<rom name="Braid (USA).cue" size="77" crc="34ac677a" md5="9dd977f47538484258cae79f6a8aea65" sha1="e847146cb099f7dd65da4d079bb7d6a92a88354d"/>
-		<rom name="Braid (USA).bin" size="169950816" crc="6c92baf7" md5="5ec22a5a139c77854da9bc8cccc89f6c" sha1="b436191ba5db94e11e52b4521b733e1e3c0eb7c3"/>
+		<description>Braid (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko)</description>
+		<rom name="Braid (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko).cue" size="106" crc="4c197386" md5="4dbf56b318b3d990d13b253089d5345a" sha1="a8e4f40b21191de33a1e668b45550e0c9c1e2d1d"/>
+		<rom name="Braid (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko).bin" size="169950816" crc="6c92baf7" md5="5ec22a5a139c77854da9bc8cccc89f6c" sha1="b436191ba5db94e11e52b4521b733e1e3c0eb7c3"/>
 	</game>
 	<game name="Brain Battles (USA)" id="118243">
 		<category>Demos</category>
@@ -91020,14 +91055,6 @@
 		<rom name="Creature Crunch (USA).cue" size="87" crc="fdb72145" md5="3168daf32580bcbe560b6ca132a80bdb" sha1="6421dd2f84653441a2d970d71e1d0bcd6b020b65"/>
 		<rom name="Creature Crunch (USA).bin" size="647771376" crc="92b0c3a9" md5="09ea14a11caf51ef108ea0fa42953469" sha1="0ae4997715036b466072961dded2cba7392ab46c"/>
 	</game>
-	<game name="Creature Shock (Europe) (Disc 1) (Alt 2)" id="53541">
-		<category>Games</category>
-		<description>Creature Shock (Europe) (Disc 1) (Alt 2)</description>
-		<rom name="Creature Shock (Europe) (Disc 1) (Alt 2).cue" size="384" crc="3bcd44b0" md5="cb8d6cfb707857d262601879262b3a2f" sha1="1e8eb24bc7c0da80b8df1499af16f0f5c62b8c71"/>
-		<rom name="Creature Shock (Europe) (Disc 1) (Alt 2) (Track 1).bin" size="701157072" crc="986670db" md5="c5d902050553d3c36ed264484babc0c5" sha1="35c05ceffa17d1de6d76fbf802129d60010a7dca"/>
-		<rom name="Creature Shock (Europe) (Disc 1) (Alt 2) (Track 2).bin" size="53891376" crc="946a45c9" md5="1031c569edba1c4dd779d5fe8e52be1e" sha1="0c0fa14372b496ef1f9aa1f19a83597084fa469a"/>
-		<rom name="Creature Shock (Europe) (Disc 1) (Alt 2) (Track 3).bin" size="13491072" crc="8e73ceeb" md5="8350ac5d0f92513b9ff15a90cd9e7eed" sha1="e463ed1405ae00832881dc5b4869f2739c7d4f82"/>
-	</game>
 	<game name="Creature Shock (Europe) (Disc 1) (Alt)" id="31780">
 		<category>Games</category>
 		<description>Creature Shock (Europe) (Disc 1) (Alt)</description>
@@ -91035,6 +91062,14 @@
 		<rom name="Creature Shock (Europe) (Disc 1) (Alt) (Track 1).bin" size="701157072" crc="986670db" md5="c5d902050553d3c36ed264484babc0c5" sha1="35c05ceffa17d1de6d76fbf802129d60010a7dca"/>
 		<rom name="Creature Shock (Europe) (Disc 1) (Alt) (Track 2).bin" size="53891376" crc="bf63d183" md5="2fd4f79b7b19bec5abf0ca4b449a2f54" sha1="a9d75619aa30f4ad34b9902464f2bc23a6bf52a9"/>
 		<rom name="Creature Shock (Europe) (Disc 1) (Alt) (Track 3).bin" size="13491072" crc="ab6d35ef" md5="34071debdda482222a50bc365409ef33" sha1="fd276db23bab0ee7b190147bb2a0fa7e3dd77d38"/>
+	</game>
+	<game name="Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2)" id="53541">
+		<category>Games</category>
+		<description>Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2)</description>
+		<rom name="Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2).cue" size="417" crc="a5cf4374" md5="59dc47bb20ada2141f529e1f7aa02a7f" sha1="11f97f022604ac94f62240511332b0672233ccb5"/>
+		<rom name="Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2) (Track 1).bin" size="701157072" crc="986670db" md5="c5d902050553d3c36ed264484babc0c5" sha1="35c05ceffa17d1de6d76fbf802129d60010a7dca"/>
+		<rom name="Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2) (Track 2).bin" size="53891376" crc="946a45c9" md5="1031c569edba1c4dd779d5fe8e52be1e" sha1="0c0fa14372b496ef1f9aa1f19a83597084fa469a"/>
+		<rom name="Creature Shock (Europe) (En,Fr,De) (Disc 1) (Alt 2) (Track 3).bin" size="13491072" crc="8e73ceeb" md5="8350ac5d0f92513b9ff15a90cd9e7eed" sha1="e463ed1405ae00832881dc5b4869f2739c7d4f82"/>
 	</game>
 	<game name="Creature Shock (Europe, Australia) (Disc 1)" id="16206">
 		<category>Games</category>
@@ -92415,13 +92450,13 @@
 		<rom name="CrossTown - Giftet (Sweden).cue" size="116" crc="acb54377" md5="2c8fb585f75ee9c039e6367c8e54ebdb" sha1="c8e61ab8df7b20ed99feed49387c5eac3e18f0d1"/>
 		<rom name="CrossTown - Giftet (Sweden).bin" size="611355360" crc="f1bb4548" md5="e8538ca10fee6a728528615114b421f4" sha1="9305dc8764a3fec9464b313289a0f4b88601576b"/>
 	</game>
-	<game name="Crossword Addict (USA, Australia)" id="125022">
+	<game name="Crossword Addict (World)" id="125022">
 		<category>Games</category>
-		<serial>Master # 0120A</serial>
+		<serial>Master # 0120A, 0329B</serial>
 		<version>v2</version>
-		<description>Crossword Addict (USA, Australia)</description>
-		<rom name="Crossword Addict (USA, Australia).cue" size="99" crc="dee82121" md5="e53f87736b42cd155ac06dbbccd18824" sha1="0457d07f7f177e5872067d67b0065f6fd94ac845"/>
-		<rom name="Crossword Addict (USA, Australia).bin" size="7542864" crc="7d2fdd58" md5="bcf766d4e1282bd8e54a886989c8b715" sha1="9f9cdfe698892e31fdeb19643f14d4130b79334f"/>
+		<description>Crossword Addict (World)</description>
+		<rom name="Crossword Addict (World).cue" size="90" crc="2560698e" md5="9415bee82a34baac0f5957baa24a5bd5" sha1="17af47f59065bbd44d799dea9e19b3c0b60fd916"/>
+		<rom name="Crossword Addict (World).bin" size="7542864" crc="7d2fdd58" md5="bcf766d4e1282bd8e54a886989c8b715" sha1="9f9cdfe698892e31fdeb19643f14d4130b79334f"/>
 	</game>
 	<game name="Crossword Buff 1501 (UK)" id="121334">
 		<category>Games</category>
@@ -125405,6 +125440,13 @@
 		<description>Dune 2000 (Europe) (En,Fr,De,It) (Manual)</description>
 		<rom name="Dune 2000 (Europe) (En,Fr,De,It) (Manual).cue" size="107" crc="246afde1" md5="745e0c564abf847a1c248f4bb39fa8b9" sha1="46ff0f53ac3260920079d13271d4022c1f45b231"/>
 		<rom name="Dune 2000 (Europe) (En,Fr,De,It) (Manual).bin" size="47331648" crc="bc881546" md5="87b4c9d4b5b7b04dec5a072348be243a" sha1="8e9cb6b775bf23c185af616161d3eb1244529bb3"/>
+	</game>
+	<game name="Dune 2000 (France)" id="141371">
+		<category>Games</category>
+		<version>1.02</version>
+		<description>Dune 2000 (France)</description>
+		<rom name="Dune 2000 (France).cue" size="84" crc="734a81e5" md5="1819bbf51d2da9900ce4d1cb5dd39d2d" sha1="f530ecfe90c7ab5a5943b342f3041623fba0664d"/>
+		<rom name="Dune 2000 (France).bin" size="821358384" crc="8312022c" md5="c98c5700eae30c6d231e0a33039aecb3" sha1="c6603592b3992e8487a87953bed08764e3d2ee32"/>
 	</game>
 	<game name="Dune 2000 (Germany)" id="11365">
 		<category>Games</category>
@@ -229941,6 +229983,14 @@
 		<rom name="Knock-Knock (Poland).cue" size="86" crc="e362973d" md5="183500a5c2056e035e8d6cc8ca1765b1" sha1="f69d1075483faa75b8cc54ab4aee89b5fbc4936c"/>
 		<rom name="Knock-Knock (Poland).bin" size="567490560" crc="0e55e688" md5="159aab4812fedc917251c6d4d0281005" sha1="dac1c768657db7ce2f3b19e7862a60876960ebc1"/>
 	</game>
+	<game name="Knowledge Munchers Deluxe (USA)" id="141377">
+		<category>Educational</category>
+		<serial>KMC744AE-CD</serial>
+		<version>v1.01</version>
+		<description>Knowledge Munchers Deluxe (USA)</description>
+		<rom name="Knowledge Munchers Deluxe (USA).cue" size="97" crc="38639ba5" md5="49b5c99a34e7577f1f9ad86b1d6b0d46" sha1="5a8f5d0c2cdfdf5b5be1c1c367741df4625717ba"/>
+		<rom name="Knowledge Munchers Deluxe (USA).bin" size="316266384" crc="9d8c69e1" md5="53033aae366109b0093d76f7acfebddd" sha1="8f2ae858758e326876da49e0a2aa21c9ddbdccd7"/>
+	</game>
 	<game name="Knudde - EK Editie (Netherlands)" id="134187">
 		<category>Games</category>
 		<description>Knudde: EK Editie (Netherlands)</description>
@@ -246208,6 +246258,14 @@
 		<rom name="Little My Maid (USA).cue" size="86" crc="6463cd5b" md5="ef94917f787f4cb180dc5f841b760b05" sha1="f0a4e52eae3b608e779ad910093065dd3b56d24f"/>
 		<rom name="Little My Maid (USA).bin" size="830462976" crc="4ec8573a" md5="cef61eeff992499bf90b50991d9896ce" sha1="258a593026b5fec6b1d5e249ecbfefe28b188f02"/>
 	</game>
+	<game name="Little People - Farm (USA)" id="141362">
+		<category>Educational</category>
+		<serial>S02184</serial>
+		<version>1.1</version>
+		<description>Little People: Farm (USA)</description>
+		<rom name="Little People - Farm (USA).cue" size="115" crc="e7e12c03" md5="c13d9808b29c8280d01ceeee16b156df" sha1="63dd3435c601212e132323ab76d28389eaa42bdf"/>
+		<rom name="Little People - Farm (USA).bin" size="131721408" crc="56137c63" md5="81095ceb137d28176b5dd916c1a4c9f4" sha1="a795f5f5f2a6aedb6542db497af88e5682b1e6be"/>
+	</game>
 	<game name="Little Polar Bear and the Great Bear (Canada)" id="125931">
 		<category>Educational</category>
 		<description>Little Polar Bear and the Great Bear (Canada)</description>
@@ -249376,6 +249434,30 @@
 		<description>Lord of the Rings, The: The Return of the King (Korea) (Play Disc)</description>
 		<rom name="Lord of the Rings, The - The Return of the King (Korea) (Play Disc).cue" size="133" crc="0826d2f1" md5="8806464bdef5dbebf9650d7de166def7" sha1="8f7abd4afcb5bfd049bef687b1e5cde60da90d31"/>
 		<rom name="Lord of the Rings, The - The Return of the King (Korea) (Play Disc).bin" size="708184848" crc="e7d65a39" md5="34b06674ccb4f443193e619ac1eb2bb4" sha1="aaf03ccc480c84b08fa7e6ca12a9cea877b7acd9"/>
+	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 1)" id="141365">
+		<category>Games</category>
+		<serial>EAX08004073D, 62628</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalação 1)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 1).cue" size="165" crc="b0666b47" md5="a5a573944b5ee81f42d97a9d6e2e018e" sha1="3f48d022d789f5f9c47b434d87811410a51436ae"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 1).bin" size="755114304" crc="25ced8c5" md5="5b9b2c45a4f2e8250ac5cb56c596129b" sha1="62a47fb2f76b257e30e6a041532588c9972cabd7"/>
+	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 2)" id="141366">
+		<category>Games</category>
+		<serial>EAX08004073D2, 62628</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalação 2)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 2).cue" size="165" crc="b13b4d96" md5="139fdfcbceb5164839fd7252c229e800" sha1="1b10880e176bb0fda0955b5e54ddccded8b4b4a5"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 2).bin" size="762866496" crc="917ef164" md5="71dd99faa3f761452fe0f710985b4f6d" sha1="36487c86c69fbdfea03dc552b28f12d2be0c0be3"/>
+	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Jogo)" id="141367">
+		<category>Games</category>
+		<serial>EAX08004073D3, 62628</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Jogo)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Jogo).cue" size="157" crc="7d72bdcd" md5="ed1ee3ffa5f11f04538f3701e0016452" sha1="b0cfb6666cea41f31695fe6d8e215ca40fa06281"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Jogo).bin" size="673337616" crc="a0b518b4" md5="567efdd8d25dba59467b3640719b56cb" sha1="078f5c5f770864603201cac2b19bb0e7f42ebb83"/>
 	</game>
 	<game name="Lord of the Rings, The - The Return of the King (Sweden) (En,Nl,Pt,Sv,Pl) (Install Disc 1)" id="113220">
 		<category>Games</category>
@@ -261209,6 +261291,14 @@
 		<rom name="Math Munchers Deluxe (USA) (Track 1).bin" size="312439680" crc="f7dfc395" md5="b07bfbd98edb40150584aacd44609dc3" sha1="cc3c9cdf1803b333c9b8dd7da0c0f808ebb2ea25"/>
 		<rom name="Math Munchers Deluxe (USA) (Track 2).bin" size="23110752" crc="bdd228ea" md5="e13e95aa10ff81e42807eb7703551cab" sha1="052f5b81811d5d099dfc9e6afb86bc3710355ce3"/>
 	</game>
+	<game name="Math Munchers Deluxe (USA) (v1.12)" id="141376">
+		<category>Educational</category>
+		<serial>MMC744AE-CD</serial>
+		<version>1.12</version>
+		<description>Math Munchers Deluxe (USA) (v1.12)</description>
+		<rom name="Math Munchers Deluxe (USA) (v1.12).cue" size="100" crc="6b6d12e0" md5="814a0760a705eb1ad31cbd1b2a17d7a4" sha1="65489cdcd98fbc5429ec14891798e1c97f88cc86"/>
+		<rom name="Math Munchers Deluxe (USA) (v1.12).bin" size="353879568" crc="852bffdd" md5="470c31b4bff276536597d4b60af01c28" sha1="5ee846a89d3844f4397f512a3858e0027b83fbbb"/>
+	</game>
 	<game name="Math on the Move! 1 - Addition-Subtraction Intermediate (USA)" id="52852">
 		<category>Educational</category>
 		<version>2.0</version>
@@ -268814,7 +268904,8 @@
 		<rom name="Medal of Honor - Warfighter (USA) (Disc 2) (Limited Edition).iso" size="7780055040" crc="7b4bf156" md5="29d194b86b0be867e8d5ba8dfdc04b0c" sha1="414d37d8cec13bc0593a4e24b9f1da987c6a3d5c"/>
 	</game>
 	<game name="Media Creator Software (Europe)" id="125447">
-		<category>Applications</category>
+		<category>Bonus Discs</category>
+		<version>1.20</version>
 		<description>Media Creator Software (Europe)</description>
 		<rom name="Media Creator Software (Europe).cue" size="97" crc="6f5a8d58" md5="0177666dd84e3961b68ee79691fb825b" sha1="5a114964d167e78156a48ea80236a33bdf7c2e2b"/>
 		<rom name="Media Creator Software (Europe).bin" size="31382736" crc="872b5640" md5="a9eaba57ade6ca7c638c17d6f3601b30" sha1="dd904fdd93b500ac47609688a0928e8f366682e4"/>
@@ -300551,6 +300642,13 @@
 		<serial>00100911-01, ECD008668M</serial>
 		<description>New Beginning, A (Germany)</description>
 		<rom name="New Beginning, A (Germany).iso" size="3050405888" crc="810d2dd6" md5="fabcc9acef7c7998ac84660800c63e12" sha1="582c5eb29504043f12dd6660df2a404ede2f6bdd"/>
+	</game>
+	<game name="New Beginning, A - Final Cut (Germany) (En,De)" id="141360">
+		<category>Games</category>
+		<serial>00140401-01</serial>
+		<version>2.0.0.0396</version>
+		<description>New Beginning, A: Final Cut (Germany) (En,De)</description>
+		<rom name="New Beginning, A - Final Cut (Germany) (En,De).iso" size="3735027712" crc="94eb5125" md5="8d5f37a66634920780a1d10b39a076e8" sha1="6de8c93a1d18ab57da3adaf5b4bf812849ff3ffb"/>
 	</game>
 	<game name="New EEP - Eisenbahn X Basic (Germany)" id="49318">
 		<category>Games</category>
@@ -346301,6 +346399,12 @@
 		<description>Prince of Persia: The Two Thrones (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="Prince of Persia - The Two Thrones (Europe) (En,Fr,De,Es,It).iso" size="4457431040" crc="5e939c12" md5="f3b3b033ca60524fbfbf1b00580ec8fb" sha1="6e4753efc0f14f3e5c86cb3e056afdf73682be22"/>
 	</game>
+	<game name="Prince of Persia - The Two Thrones (Poland) (Rerelease)" id="141374">
+		<category>Games</category>
+		<version>1.00.0000</version>
+		<description>Prince of Persia: The Two Thrones (Poland) (Rerelease)</description>
+		<rom name="Prince of Persia - The Two Thrones (Poland) (Rerelease).iso" size="1836843008" crc="14b5c626" md5="360ed1db5409c167b325b90af5915f4d" sha1="6fb737f1b5931c0159bced13190c16e1a46d90da"/>
+	</game>
 	<game name="Prince of Persia - The Two Thrones (Russia)" id="103508">
 		<category>Games</category>
 		<version>1.0.0.188</version>
@@ -366136,10 +366240,11 @@
 		<description>Resident Evil: Operation Raccoon City (Russia)</description>
 		<rom name="Resident Evil - Operation Raccoon City (Russia).iso" size="7013793792" crc="ae03051d" md5="bf6f07a46e09b0ef983a466cff0af758" sha1="edda54a4009c7bfef5964cfe9251ee118b90c4a9"/>
 	</game>
-	<game name="Resident Evil - Revelations (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)" id="29823">
+	<game name="Resident Evil - Revelations (Poland, Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)" id="29823">
 		<category>Games</category>
-		<description>Resident Evil: Revelations (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)</description>
-		<rom name="Resident Evil - Revelations (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru).iso" size="7769686016" crc="2131aa82" md5="ea06c005be854b265fefdd6a84fa125f" sha1="6dadfcabb59be54c758a777b594ef69887fb7e8a"/>
+		<serial>500013531LB</serial>
+		<description>Resident Evil: Revelations (Poland, Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru)</description>
+		<rom name="Resident Evil - Revelations (Poland, Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru).iso" size="7769686016" crc="2131aa82" md5="ea06c005be854b265fefdd6a84fa125f" sha1="6dadfcabb59be54c758a777b594ef69887fb7e8a"/>
 	</game>
 	<game name="Resident Evil 2 (Europe) (Disc 1)" id="9566">
 		<category>Games</category>
@@ -366503,14 +366608,14 @@
 	</game>
 	<game name="Resident Evil 6 (Europe, Australia) (Disc 1)" id="28539">
 		<category>Games</category>
-		<serial>DV197159-00EUR, DV197159-OOEUR</serial>
+		<serial>DV197159-00EUR, 500015742LB1</serial>
 		<version>0.0.0.85</version>
 		<description>Resident Evil 6 (Europe, Australia) (Disc 1)</description>
 		<rom name="Resident Evil 6 (Europe, Australia) (Disc 1).iso" size="8358526976" crc="07ac038d" md5="21beadbe05dc409cf835f14cf0137be8" sha1="60fc6baaff18ac729e158a758484e548434b095f"/>
 	</game>
 	<game name="Resident Evil 6 (Europe, Australia) (Disc 2)" id="28540">
 		<category>Games</category>
-		<serial>DV197159-00EUR, DV297159-00EUR</serial>
+		<serial>DV197159-00EUR, DV297159-00EUR, 500015742LB2</serial>
 		<version>0.0.0.85</version>
 		<description>Resident Evil 6 (Europe, Australia) (Disc 2)</description>
 		<rom name="Resident Evil 6 (Europe, Australia) (Disc 2).iso" size="6017843200" crc="14f70417" md5="b32d4fa985bbbe4197b9fd592bc06f5e" sha1="f306166a4ac86add22619b6d1c2459855083b1bf"/>
@@ -366588,6 +366693,18 @@
 		<version>1.0</version>
 		<description>Resident Evil Origins Collection (Europe, Korea) (En,Ja,Fr,De,Es,It) (Disc 5)</description>
 		<rom name="Resident Evil Origins Collection (Europe, Korea) (En,Ja,Fr,De,Es,It) (Disc 5).iso" size="2968453120" crc="9c26416b" md5="cef5b67aff58134fa044b4fc34c1d1d4" sha1="e6a47a1dd9a40ab5c8ffa6fb357f588b956178f8"/>
+	</game>
+	<game name="Resident Evil Revelations 2 Box Set (Poland) (Disc 1)" id="141379">
+		<category>Games</category>
+		<serial>DV1-97212-00EUR</serial>
+		<description>Resident Evil Revelations 2 Box Set (Poland) (Disc 1)</description>
+		<rom name="Resident Evil Revelations 2 Box Set (Poland) (Disc 1).iso" size="8292139008" crc="da0c4b60" md5="9b9f1b1526111729382122631663e2b0" sha1="8ff1eb5b087add54a9ae7df163deaafcf2e5485f"/>
+	</game>
+	<game name="Resident Evil Revelations 2 Box Set (Poland) (Disc 2)" id="141380">
+		<category>Games</category>
+		<serial>DV2-97212-00EUR</serial>
+		<description>Resident Evil Revelations 2 Box Set (Poland) (Disc 2)</description>
+		<rom name="Resident Evil Revelations 2 Box Set (Poland) (Disc 2).iso" size="6799163392" crc="88732af2" md5="251c7fab30dd607599911cd80717a022" sha1="40614bd6f388aa18afaeb9d057dc2a49720627be"/>
 	</game>
 	<game name="Residents, The - Bad Day on the Midway (France)" id="65731">
 		<category>Games</category>
@@ -374103,6 +374220,14 @@
 		<rom name="RollerCoaster Tycoon 3 (USA) (Rerelease) (2005-01-26).cue" size="119" crc="6b4cd720" md5="2bced4091595ee5146fe31cf3523e256" sha1="85c632f22e74e3108f359f77fe60b101d7932c98"/>
 		<rom name="RollerCoaster Tycoon 3 (USA) (Rerelease) (2005-01-26).bin" size="567118944" crc="77cbc9e4" md5="0ee4a30f9757cc64e8e8d0ea92c9d725" sha1="1b430ee54b4287b541b79fff9756f78b0594bb42"/>
 	</game>
+	<game name="RollerCoaster Tycoon 3 - Deluxe Edition (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)" id="116896">
+		<category>Games</category>
+		<serial>MTC000496-D</serial>
+		<version>1.1</version>
+		<description>RollerCoaster Tycoon 3: Deluxe Edition (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)</description>
+		<rom name="RollerCoaster Tycoon 3 - Deluxe Edition (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).cue" size="146" crc="1b5f2bef" md5="08f2aca6c29b18b643bc8870baec799e" sha1="0226ea352b94e7606e24da39256ca440d0c48c54"/>
+		<rom name="RollerCoaster Tycoon 3 - Deluxe Edition (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).bin" size="824928720" crc="16af40cf" md5="87f5bbcc1028efe8c39660e06616606c" sha1="e7efbcfbf3b8c1430b2b8befe541c3596b646d22"/>
+	</game>
 	<game name="RollerCoaster Tycoon 3 - Magnat industrii razvlechenij (Russia)" id="115515">
 		<category>Games</category>
 		<version>3.2.8.11</version>
@@ -374151,13 +374276,6 @@
 		<description>RollerCoaster Tycoon 3: Wild! (Taiwan) (En,Zh,Ko)</description>
 		<rom name="RollerCoaster Tycoon 3 - Wild! (Taiwan) (En,Zh,Ko).cue" size="116" crc="59a163ac" md5="9664970115e267e4842fddc6fa408731" sha1="d8d70050fc73be5c96f3dd580520986a974ff387"/>
 		<rom name="RollerCoaster Tycoon 3 - Wild! (Taiwan) (En,Zh,Ko).bin" size="837542496" crc="bd9284b7" md5="05579bd6ae29c43aa356280a9334e6e2" sha1="e46dfb3b88beca7831feb5cfeb1eff75ebec0787"/>
-	</game>
-	<game name="RollerCoaster Tycoon 3 Deluxe Edition (Europe)" id="116896">
-		<category>Games</category>
-		<serial>136 MT v.1.A - MTC000496-D</serial>
-		<description>RollerCoaster Tycoon 3 Deluxe Edition (Europe)</description>
-		<rom name="RollerCoaster Tycoon 3 Deluxe Edition (Europe).cue" size="112" crc="47ec4a01" md5="e2ce491dbd4a4f602701e942063f2bfc" sha1="ff4135da5a5b85f8fe6065ce52426f6ec903ef81"/>
-		<rom name="RollerCoaster Tycoon 3 Deluxe Edition (Europe).bin" size="824928720" crc="16af40cf" md5="87f5bbcc1028efe8c39660e06616606c" sha1="e7efbcfbf3b8c1430b2b8befe541c3596b646d22"/>
 	</game>
 	<game name="RollerCoaster Tycoon 3 Deluxe Edition (Germany) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)" id="97490">
 		<category>Games</category>
@@ -413955,6 +414073,13 @@
 		<description>Sonic Riders (Europe) (En,Ja,Fr,De,Es,It)</description>
 		<rom name="Sonic Riders (Europe) (En,Ja,Fr,De,Es,It).iso" size="1959133184" crc="cbc7f881" md5="a201558714ae63105810e38f6201490d" sha1="e7b559b8c17099165c4305213d818a01a4786f4f"/>
 	</game>
+	<game name="Sonic Riders (Europe) (En,Ja,Fr,De,Es,It) (Alt)" id="141378">
+		<category>Games</category>
+		<serial>SEGA-PC051</serial>
+		<version>1.0</version>
+		<description>Sonic Riders (Europe) (En,Ja,Fr,De,Es,It) (Alt)</description>
+		<rom name="Sonic Riders (Europe) (En,Ja,Fr,De,Es,It) (Alt).iso" size="1978269696" crc="9d1e13cf" md5="a44235363ec8fcb7720c74e4fb7aabf0" sha1="083d5c1bb9ee91aafb122b124e5f43b617fa4111"/>
+	</game>
 	<game name="Sonic Riders (Europe, Australia) (En,Ja,Fr,De,Es,It) (Rerelease) (2007-02-09)" id="29181">
 		<category>Games</category>
 		<serial>1697A, THQ70689</serial>
@@ -439024,11 +439149,11 @@
 		<description>Syberia: Złota Edycja (Poland)</description>
 		<rom name="Syberia - Zlota Edycja (Poland).iso" size="2480635904" crc="0a2b3920" md5="291b5f30dcc6b569c04127a4363dcbc0" sha1="f596835d5c0c28de685120beff2a1bf939927de2"/>
 	</game>
-	<game name="Syberia 3 - Day One Edition (Poland) (En,Fr,De,Es,It,Pl)" id="139357">
+	<game name="Syberia 3 - Day One Edition (Poland)" id="139357">
 		<category>Games</category>
 		<serial>SYB3DPC15</serial>
-		<description>Syberia 3: Day One Edition (Poland) (En,Fr,De,Es,It,Pl)</description>
-		<rom name="Syberia 3 - Day One Edition (Poland) (En,Fr,De,Es,It,Pl).iso" size="7446069248" crc="71420a66" md5="bac3a1e70f845bc3002ef5f70c9db9c6" sha1="a380d4db9beaa07e9703d507a2b24963cdd2e4bf"/>
+		<description>Syberia 3: Day One Edition (Poland)</description>
+		<rom name="Syberia 3 - Day One Edition (Poland).iso" size="7446069248" crc="71420a66" md5="bac3a1e70f845bc3002ef5f70c9db9c6" sha1="a380d4db9beaa07e9703d507a2b24963cdd2e4bf"/>
 	</game>
 	<game name="Syberia Antologia (Poland)" id="130893">
 		<category>Games</category>
@@ -459557,19 +459682,19 @@
 		<rom name="Top Secret 12-2002 (Poland) (Disc 2).cue" size="102" crc="28ffc4b4" md5="cb6e863765538b2191b1dcfebbe66874" sha1="0074578eb05d12a626f91a4b8f1d4854ce92d566"/>
 		<rom name="Top Secret 12-2002 (Poland) (Disc 2).bin" size="837711840" crc="4696170b" md5="92dd30aa5e5ac859372791bcb208b2bb" sha1="1fce078a601a4433e0d71ea6e6dccf8abcdcd57d"/>
 	</game>
-	<game name="Top Spin (France) (Disc 1)" id="118249">
-		<category>Games</category>
-		<serial>1018878</serial>
-		<description>Top Spin (France) (Disc 1)</description>
-		<rom name="Top Spin (France) (Disc 1).cue" size="92" crc="eece893c" md5="d2513f40a610fed5d6ef9ca52e6bddfd" sha1="c7d6526befab1cf3a7328c60595738fa4302f135"/>
-		<rom name="Top Spin (France) (Disc 1).bin" size="760006464" crc="7a6f8bac" md5="64c36eefb27c3a30beecc3f54e09b132" sha1="0254e270a2c0d653d0ef2da7a1a52133accd23e9"/>
-	</game>
-	<game name="Top Spin (France) (Disc 2)" id="118250">
+	<game name="Top Spin (Europe) (Disc 2)" id="118250">
 		<category>Games</category>
 		<serial>1018879</serial>
-		<description>Top Spin (France) (Disc 2)</description>
-		<rom name="Top Spin (France) (Disc 2).cue" size="92" crc="ef93afed" md5="65ad1e8e322759396a48f3ce889507a9" sha1="a9693e885495a1341bb2a26a3af68df8d59b2680"/>
-		<rom name="Top Spin (France) (Disc 2).bin" size="784048608" crc="0dcac030" md5="a5a9a42c3384372f40c8d9779814a5b9" sha1="cd34c377c3897579f02ab70526464063fc6d5e73"/>
+		<description>Top Spin (Europe) (Disc 2)</description>
+		<rom name="Top Spin (Europe) (Disc 2).cue" size="92" crc="5d4294d7" md5="d65d4f910f8645ec20a8a188e80f3dce" sha1="261e6c0eb8206a80fe61a5463c1b1a92360e8444"/>
+		<rom name="Top Spin (Europe) (Disc 2).bin" size="784048608" crc="0dcac030" md5="a5a9a42c3384372f40c8d9779814a5b9" sha1="cd34c377c3897579f02ab70526464063fc6d5e73"/>
+	</game>
+	<game name="Top Spin (Europe) (En,Fr,De,It) (Disc 1)" id="118249">
+		<category>Games</category>
+		<serial>1018878</serial>
+		<description>Top Spin (Europe) (En,Fr,De,It) (Disc 1)</description>
+		<rom name="Top Spin (Europe) (En,Fr,De,It) (Disc 1).cue" size="106" crc="8c6afdc0" md5="cee3614323abaf227eb5c04f27bfba7f" sha1="595f1fa6db48cbb132ee7c8a4428846354b1cee9"/>
+		<rom name="Top Spin (Europe) (En,Fr,De,It) (Disc 1).bin" size="760006464" crc="7a6f8bac" md5="64c36eefb27c3a30beecc3f54e09b132" sha1="0254e270a2c0d653d0ef2da7a1a52133accd23e9"/>
 	</game>
 	<game name="Top Spin (USA) (Xbox Press Kit 19.11.03)" id="67116">
 		<category>Multimedia</category>
@@ -482469,6 +482594,12 @@
 		<description>War of the Tribes (Israel)</description>
 		<rom name="War of the Tribes (Israel).cue" size="92" crc="ee604933" md5="5e997e6a9d55a0ea6455c8ea1ef5ab0b" sha1="67ee72e2d08be11b5fec67979c760f0829365840"/>
 		<rom name="War of the Tribes (Israel).bin" size="134437968" crc="b3eb4812" md5="2e0ba9e147bcce50683c4cc0b33fbd7d" sha1="eb3da7ea2b76c4f026ff9ab5d44e7d48f4a98fb2"/>
+	</game>
+	<game name="War Rock (USA)" id="141364">
+		<category>Games</category>
+		<description>War Rock (USA)</description>
+		<rom name="War Rock (USA).cue" size="80" crc="589687ef" md5="25db8b5507975b6c990a08f41bc4390d" sha1="f4b7f6c0c17a05483ed9368437e97d04d9ed0eae"/>
+		<rom name="War Rock (USA).bin" size="817755120" crc="b21ba651" md5="0581f0233978292e6ac8944cff75fadf" sha1="c5822ef8127378e5c444d7a04507d78c7c279fa2"/>
 	</game>
 	<game name="War Train - Normandie 1944 (Germany)" id="112102">
 		<category>Games</category>
