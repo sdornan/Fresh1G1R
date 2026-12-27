@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,941) (-y) [-aAbBcefkmMoprv] (2026-12-26 08-13-26) (Retool)</description>
-		<version>2026-12-26 08-13-26</version>
-		<date>2026-12-26 08-30-27</date>
+		<description>IBM - PC compatible (26,960) (-y) [-aAbBcefkmMoprv] (2026-12-27 03-03-26) (Retool)</description>
+		<version>2026-12-27 03-03-26</version>
+		<date>2026-12-27 08-31-56</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -6914,7 +6914,7 @@
 		<category>Add-Ons</category>
 		<description>Airbus Series Volume 1 (USA) (En,Fr,De)</description>
 		<serial>JFC001260</serial>
-		<version>v1.00</version>
+		<version>1.00</version>
 		<rom name="Airbus Series Volume 1 (USA) (En,Fr,De).iso" size="2865201152" crc="fde5c6fd" md5="fae5df2ebb20e208c7b54c4c33dec8f4" sha1="19627a10b80903598eae022998b02824bdfa447e"/>
 	</game>
 	<game name="Airbus Series Volume 2 (Europe)" id="132180">
@@ -19864,6 +19864,13 @@
 		<description>Belief &amp; Betrayal: El Medallón de Judas (Spain)</description>
 		<rom name="Belief &amp; Betrayal - El Medallon de Judas (Spain).iso" size="1790738432" crc="5c03a419" md5="53981bc5bbad63dc14b693c3a597f208" sha1="d27dad2dd77d6a06468707215f25d83242703c2a"/>
 	</game>
+	<game name="Bellatorus Deluxe (USA)" id="141384">
+		<category>Games</category>
+		<description>Bellatorus Deluxe (USA)</description>
+		<version>2.1.0.30</version>
+		<rom name="Bellatorus Deluxe (USA).bin" size="55262592" crc="b54c3282" md5="f45b25cb9506a95626d0bede1f94cfef" sha1="d9d3c9edc754eabb91ba8ca8c7c2018514c01389"/>
+		<rom name="Bellatorus Deluxe (USA).cue" size="89" crc="13191482" md5="a8781d09307cfdd0452e516756b2d160" sha1="8aee4c83b925f06c671f1aa88f7cf861e17327c2"/>
+	</game>
 	<game name="Beloe solnce pustyni (Russia) (Disc 1)" id="126802">
 		<category>Games</category>
 		<description>Beloe solnce pustyni (Russia) (Disc 1)</description>
@@ -19949,7 +19956,7 @@
 	<game name="Berkley Bass Tournament Tycoon (USA)" id="131119">
 		<category>Games</category>
 		<description>Berkley Bass Tournament Tycoon (USA)</description>
-		<version>V1</version>
+		<version>1</version>
 		<rom name="Berkley Bass Tournament Tycoon (USA).bin" size="116191152" crc="89244391" md5="154b9184db68a591c366ea08d4426f82" sha1="b625712fbfcf7a606ff0c6fdaf75471c71647dd0"/>
 		<rom name="Berkley Bass Tournament Tycoon (USA).cue" size="102" crc="875db323" md5="ac6fbe7e9d2000dcd5a29872f4ae6f26" sha1="8b33dce4b32039f0ab75df2bf1a8ba07c4387852"/>
 	</game>
@@ -21938,6 +21945,13 @@
 		<rom name="Biowars (Germany) (Track 14).bin" size="16769760" crc="6aeda3f8" md5="4084bd4617607b7b181af63f7ecf7ba1" sha1="04f30df597c414f09de52e8e1385c380d50d04e9"/>
 		<rom name="Biowars (Germany) (Track 15).bin" size="31269840" crc="c68d6a93" md5="ebbf59a91ed373bd34957d4f822086ad" sha1="e88d64a72a5a876875130a778c772f4117d2be66"/>
 		<rom name="Biowars (Germany).cue" size="1662" crc="07b0c4b4" md5="bff4f478dfb806977ff1bbc1b5c58915" sha1="62e4c8d085215f21152aa8874e317df1548955e5"/>
+	</game>
+	<game name="Bird Hunter - Upland Edition (USA)" id="141385">
+		<category>Games</category>
+		<description>Bird Hunter: Upland Edition (USA)</description>
+		<serial>P/N 7428</serial>
+		<rom name="Bird Hunter - Upland Edition (USA).bin" size="247590336" crc="e5771a52" md5="3785292616628bccefef18906b89e178" sha1="84425e7c89a96995a09bec5fce17a82f3a5588bd"/>
+		<rom name="Bird Hunter - Upland Edition (USA).cue" size="100" crc="f5efa5cc" md5="a3f82e93f55aa15bdd808a59ac007942" sha1="395969fc7e096410c6a289ecd4eab9ad77f75bba"/>
 	</game>
 	<game name="Bird Watcher - The Interactive Birding Game (USA)" id="119335">
 		<category>Games</category>
@@ -24870,7 +24884,7 @@
 		<category>Games</category>
 		<description>Bridge (UK) (Rev 1)</description>
 		<serial>0940A</serial>
-		<version>v1.0.0.0</version>
+		<version>1.0.0.0</version>
 		<rom name="Bridge (UK) (Rev 1).bin" size="22407504" crc="6de3c0fb" md5="e209ee4401b0cc6e505d871ec5de8835" sha1="f37154d0f0f5cf04a131f24fcacc026bd9114505"/>
 		<rom name="Bridge (UK) (Rev 1).cue" size="85" crc="f71decaf" md5="ab13aa56be00eb1eafea04c633e3a857" sha1="ab999abbfb6c63aab4dcf7b9d8b1757a45608859"/>
 	</game>
@@ -36787,6 +36801,13 @@
 		<rom name="Crazy Machines 1.5 (USA) (Rev 1).bin" size="122160528" crc="7439dfd2" md5="e828bcee7867cf1b771f505ec6a0ee92" sha1="4a3ed77e28cffd9aa3e78d176edae9bf60f7f626"/>
 		<rom name="Crazy Machines 1.5 (USA) (Rev 1).cue" size="98" crc="fde65f56" md5="da59c9657e24305261a8e88e2105cab8" sha1="6863505928f03a2c83474f4d868d9153bf319995"/>
 	</game>
+	<game name="Crazy Machines 2 (USA)" id="141415">
+		<category>Games</category>
+		<description>Crazy Machines 2 (USA)</description>
+		<version>1.03</version>
+		<rom name="Crazy Machines 2 (USA).bin" size="632194080" crc="3000b5c6" md5="da041679e08a5d9fa756767fbd484ce3" sha1="090aee91a44e87111575c37f423d1995478fbf66"/>
+		<rom name="Crazy Machines 2 (USA).cue" size="88" crc="aac5e6ab" md5="b0b2877054b224324643b4b6ff415126" sha1="73e5b111eda9c68e2d3d0b2e1d762e9879879f6a"/>
+	</game>
 	<game name="Crazy Machines 2 - Essential Puzzle Pack (USA)" id="136993">
 		<category>Games</category>
 		<description>Crazy Machines 2: Essential Puzzle Pack (USA)</description>
@@ -37561,7 +37582,7 @@
 		<category>Games</category>
 		<description>Crossword Addict (World)</description>
 		<serial>Master # 0120A, 0329B</serial>
-		<version>v2</version>
+		<version>2</version>
 		<rom name="Crossword Addict (World).bin" size="7542864" crc="7d2fdd58" md5="bcf766d4e1282bd8e54a886989c8b715" sha1="9f9cdfe698892e31fdeb19643f14d4130b79334f"/>
 		<rom name="Crossword Addict (World).cue" size="90" crc="2560698e" md5="9415bee82a34baac0f5957baa24a5bd5" sha1="17af47f59065bbd44d799dea9e19b3c0b60fd916"/>
 	</game>
@@ -49327,11 +49348,12 @@
 		<rom name="Doggie Dash (USA).bin" size="697128096" crc="33055c4f" md5="b156b578c45ce62a135b0083c40eddb1" sha1="5344d8cccd0bf19b8faa6c3e3c61e83fed772df3"/>
 		<rom name="Doggie Dash (USA).cue" size="83" crc="744b8d86" md5="cc0aac1b3c77fc03e8827cb45b78ba91" sha1="fadbadaff5f909a6b329cf1a657ab21c256ecac0"/>
 	</game>
-	<game name="Dogs of War (Europe) (En,Fr,De,It)" id="7385">
+	<game name="Dogs of War (USA)" id="141386">
 		<category>Games</category>
-		<description>Dogs of War (Europe) (En,Fr,De,It)</description>
-		<rom name="Dogs of War (Europe) (En,Fr,De,It).bin" size="788886672" crc="fbf018d1" md5="ebdd58331eed094e9816a20d290c0174" sha1="ae559a4d82fa876405cf09d5f980ff5277d8c347"/>
-		<rom name="Dogs of War (Europe) (En,Fr,De,It).cue" size="100" crc="bec402b6" md5="5dbdd6851a43dd46294ce72179c15e43" sha1="c94d6a6a6ef795916483706029f5bed1bcc470c6"/>
+		<description>Dogs of War (USA)</description>
+		<version>1.0</version>
+		<rom name="Dogs of War (USA).bin" size="614998608" crc="5fe7c3ba" md5="f4d1631aff0fed36379e484e17a9c525" sha1="4a3f49b739c32d6e986a131dc8d0ce79c39447cd"/>
+		<rom name="Dogs of War (USA).cue" size="83" crc="7acd5c4b" md5="28392bb06cabf15310c8ea6a38b630a7" sha1="f12540ca890e171380dc05a0bed2404d6da5e965"/>
 	</game>
 	<game name="Dogs of War (USA) (En,Fr,De,Es,It) (Interactive Demo)" id="117398">
 		<category>Demos</category>
@@ -55392,21 +55414,21 @@
 		<rom name="Elfenwelt - Abenteuer im Elfenland (Germany).bin" size="189171360" crc="2f0e7329" md5="1641d6448f5e44fd853fd8bf3b5f75a8" sha1="c1d1e037c7ecd5da223aa8e6fe4dd902f6e1668f"/>
 		<rom name="Elfenwelt - Abenteuer im Elfenland (Germany).cue" size="110" crc="bfdc4e7a" md5="538a2a71595b5171eca5dac2508442ab" sha1="203d87d12afbf2598d6d88e504327a0086ecd672"/>
 	</game>
-	<game name="Eliminator (Europe) (En,Fr,De,Es,It)" id="43782">
+	<game name="Eliminator (USA) (En,Fr,De,Es,It)" id="141387">
 		<category>Games</category>
-		<description>Eliminator (Europe) (En,Fr,De,Es,It)</description>
-		<serial>Z158010102</serial>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 01).bin" size="206162208" crc="9bd97d95" md5="e89056e016ef832d6370b88242c0ba5d" sha1="1d266834b335236060818fd6622b2637167808af"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 02).bin" size="41677440" crc="813be977" md5="dbc5e4e61c27f302d8429ed6efa4a481" sha1="5c99beb85254b62127c5a8375bd80a87474f1a46"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 03).bin" size="40673136" crc="8fd23bbc" md5="598b7dbad59dd0d9a18fe1e1789eedee" sha1="668b9f41517d695a4ace7d7fb22cdd57fd091371"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 04).bin" size="40021632" crc="132c2609" md5="cd1a33641616c8065330198b99a3b429" sha1="dd77c977790931f5b916de51e73c791c83f87a19"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 05).bin" size="37777824" crc="9fc99681" md5="6417755cc46167610b5b937f134ecd45" sha1="420a240aad0c74521747ef98ff843a9e7a58f20f"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 06).bin" size="54949776" crc="7ac36e6d" md5="5b11cf2f8e798cd3c29bfb103f9f5de4" sha1="e44c6758dca6e641366f7cc2913227dec6853766"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 07).bin" size="43695456" crc="539302db" md5="83120533e2a2f72ebd8b2605ee3709aa" sha1="1fbc9e4f304b5e66d12b26623647e1f424d10ece"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 08).bin" size="45647616" crc="b6481ece" md5="d1506905066129a99bf7d250a6c8fe57" sha1="bbd90352e85e08c4c50a893ec978b04c21223def"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 09).bin" size="37013424" crc="9a1cced9" md5="34851ef48fddea7b25134f828a1c02bd" sha1="66476e31d1c4c23334f2db5869e2683fc1366d7e"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It) (Track 10).bin" size="42865200" crc="371f9b53" md5="ef6b8bc9d0f17b71bf422e38289375ad" sha1="9d1ba55fdbcc48911dc0537e6e0c4cacf6309d79"/>
-		<rom name="Eliminator (Europe) (En,Fr,De,Es,It).cue" size="1108" crc="5312ad3b" md5="ceb2538f307edd6a326a78fff6797fe1" sha1="c60731473e2cf66470c979f4b7280d537a4af53a"/>
+		<description>Eliminator (USA) (En,Fr,De,Es,It)</description>
+		<serial>24442.101.US</serial>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 01).bin" size="206162208" crc="b6ea82bf" md5="90741fa66197a2ed4a87edbab6b25498" sha1="c014e0058c5119d504badc14b79b48c264c64d8d"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 02).bin" size="41677440" crc="d3ce2946" md5="40bcecf3d6b2337658804c998c907983" sha1="044cf570374d9f1201af7c5854ef525a46125300"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 03).bin" size="40673136" crc="ecff25ce" md5="27a03abe29d319fffcce88152d64ca1b" sha1="fd0ae65adeb1ad06f1a9f0afbaa0c33c0e872d7c"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 04).bin" size="40021632" crc="11469075" md5="ce56050c19f2591198f1fa55b01f06ee" sha1="37cdffcf3cf46ad2444196be71ab451228953083"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 05).bin" size="37777824" crc="2539bd62" md5="0d1d5c140a07ebc607d955e21b87a438" sha1="58c45c524ba4027afd0241b18d1ac5baf50cc775"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 06).bin" size="54949776" crc="69062fea" md5="6ef40f8a122199a85af43f7c2d28c319" sha1="a85dcaccc6ae9c6d9fe019360d8b1d6c01d01233"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 07).bin" size="43695456" crc="7f99b473" md5="885e529c51fc08a91c50600613890f34" sha1="60dfbea6979a350268ccfccd293b2c59d5ff730f"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 08).bin" size="45647616" crc="ac9fa0eb" md5="9bcacc6015707670243758c9591249c7" sha1="e510957a8b7bf726cec9819681308679bdde2bf9"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 09).bin" size="37013424" crc="7a201022" md5="15c5a597e1fd6250256169ff62a9650a" sha1="9203e0751135831b07819b1185f5625bb267803f"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It) (Track 10).bin" size="42512400" crc="59969eb1" md5="45f90be02c833c64b70b314d13c43c35" sha1="fef3c10c228b7d506d7b22aedb4328d6ffdf1198"/>
+		<rom name="Eliminator (USA) (En,Fr,De,Es,It).cue" size="1078" crc="df8ed090" md5="dcc91495484322d7cf3b92acadb32a65" sha1="713117cba9f5eeaa89035cb6a475ee97a97a173b"/>
 	</game>
 	<game name="Elisabeth I. (Germany) (Disc 1)" id="100455">
 		<category>Games</category>
@@ -55669,6 +55691,13 @@
 		<rom name="Emergency Rescue Firefighters (USA) (Track 8).bin" size="38523408" crc="0cd32665" md5="d7c87a65bdb8285295b07146be402065" sha1="da4e618f4bad68b17ccbfba586cad21b016ef3f5"/>
 		<rom name="Emergency Rescue Firefighters (USA) (Track 9).bin" size="23240112" crc="2e79da78" md5="d50ce69855e518625f75cd0cbd872f88" sha1="27f652382f085194f09f7ae4574feadd8121e7bd"/>
 		<rom name="Emergency Rescue Firefighters (USA).cue" size="1143" crc="c7af43cf" md5="469d0aa3ce728f575763d94540de289e" sha1="faf87c147bd8e1680308184c40fd453afd04e13e"/>
+	</game>
+	<game name="Emergency Room (USA)" id="141388">
+		<category>Games</category>
+		<description>Emergency Room (USA)</description>
+		<serial>59H7754</serial>
+		<rom name="Emergency Room (USA).bin" size="647498544" crc="816769fb" md5="155ff66e6f569c4786b5b0212fe6cbb9" sha1="f3623f85f417c91c05d61d8e7ce1b69985dc56b3"/>
+		<rom name="Emergency Room (USA).cue" size="109" crc="2b18c982" md5="518ad44fff24069fbf65d52dab7a839f" sha1="42999ecfd2467d41c30c136c0afdbee3dd0be630"/>
 	</game>
 	<game name="Emergency Room - Code Red &amp; Code Blue (USA)" id="98753">
 		<category>Games</category>
@@ -61399,6 +61428,13 @@
 		<serial>CDR740D1</serial>
 		<rom name="Family Entertainment Pack (Europe).bin" size="248215968" crc="dc238ba4" md5="e002557ce82245decde246abdda5b300" sha1="45d8ff268aeba4120bab99a41b4886eef70ac6d8"/>
 		<rom name="Family Entertainment Pack (Europe).cue" size="100" crc="52b20bd6" md5="772a58d7ee844a4763d6b60d4d25a613" sha1="24e7ea90e7759e83b64d5bd31284689409e06557"/>
+	</game>
+	<game name="Family Entertainment Suite (USA) (Disc 3)" id="141389">
+		<category>Games</category>
+		<description>Family Entertainment Suite (USA) (Disc 3)</description>
+		<serial>CDR830D3, SJ112503</serial>
+		<rom name="Family Entertainment Suite (USA) (Disc 3).bin" size="28146384" crc="27e98dbe" md5="5f2c03c0000e20b6bbd3b060fc08a425" sha1="0996e67b7ece77b7c60ee8ce2a400643a0f20a90"/>
+		<rom name="Family Entertainment Suite (USA) (Disc 3).cue" size="107" crc="5db8d1fa" md5="9da26aae8a780feefe5a36d6959dac82" sha1="792f1529aeb41e97abbf5564da73286bb8903fa1"/>
 	</game>
 	<game name="Family Farm (Turkey) (En,De,It,Pl,Cs)" id="133328">
 		<category>Games</category>
@@ -75210,6 +75246,14 @@
 		<rom name="Great Planes RealFlight Add-Ons Volume Three (USA).bin" size="788886672" crc="3a326ddd" md5="62cfae139c7054d541a9fcbfeb15a278" sha1="93ae51bac1c81aaaa90526a02c90227e7e7887ef"/>
 		<rom name="Great Planes RealFlight Add-Ons Volume Three (USA).cue" size="116" crc="03a2f5eb" md5="eccc86dd72fdd8f5728b2ee68d1ece51" sha1="a061b3881d24ee2957a8b6096dc3ec1aa361a0c0"/>
 	</game>
+	<game name="Great Planes RealFlight Add-Ons Volume Two (USA) (En,Fr,De,It,Pt)" id="141390">
+		<category>Add-Ons</category>
+		<description>Great Planes RealFlight Add-Ons Volume Two (USA) (En,Fr,De,It,Pt)</description>
+		<serial>3121105 040819</serial>
+		<version>1.20.156</version>
+		<rom name="Great Planes RealFlight Add-Ons Volume Two (USA) (En,Fr,De,It,Pt).bin" size="788886672" crc="5232ef50" md5="4afcfaac9d473225d7420d988a751d53" sha1="78481237adc9c4decef0b13a1081f673739589b8"/>
+		<rom name="Great Planes RealFlight Add-Ons Volume Two (USA) (En,Fr,De,It,Pt).cue" size="131" crc="aa1fa7da" md5="7c4eb7a69bd279af814b5f76398ed244" sha1="231bf97f0a390c74419cabf47f3a557f95fade29"/>
+	</game>
 	<game name="Great Planes RealFlight R-C Flight Simulator G3.5 (USA) (Disc 1)" id="134420">
 		<category>Games</category>
 		<description>Great Planes RealFlight R/C Flight Simulator G3.5 (USA) (Disc 1)</description>
@@ -76501,10 +76545,91 @@
 		<rom name="Gulf War (Russia).bin" size="841634976" crc="414effc0" md5="47f3a316016564b1aaae565ca266edc9" sha1="91dc9aabfcf925d85b484bef55e47ce438f1b250"/>
 		<rom name="Gulf War (Russia).cue" size="83" crc="469d886a" md5="368b8d8b999ac72d46fd3e2ce0b3894a" sha1="a4c010870cfdd62c34a8cac659bba83887801d6d"/>
 	</game>
+	<game name="Gumuliying (China)" id="141412">
+		<category>Games</category>
+		<description>Gumuliying (China)</description>
+		<rom name="Gumuliying (China) (Track 01).bin" size="204936816" crc="7ab31df8" md5="0c8303a0a7d20c084764d76898334943" sha1="c180757575be22545917bcf7d59bf740af59b72d"/>
+		<rom name="Gumuliying (China) (Track 02).bin" size="35033040" crc="c3baba92" md5="d8f52eef3aba25d4a0cd71848b8e3ec3" sha1="639add4d29b5011505c5a77c5733369bc8219630"/>
+		<rom name="Gumuliying (China) (Track 03).bin" size="21198576" crc="364434a3" md5="fb8f185fc91697ba60195ee33a919705" sha1="e650c6dc235e3c26821f13911d97e36ad0fa0ed3"/>
+		<rom name="Gumuliying (China) (Track 04).bin" size="32302368" crc="ac48efd0" md5="03e1f58d4385a5244b6a7e3cb3f21f40" sha1="9d8d7ef64a182fc4c7a8d034df096d33a3b0f60b"/>
+		<rom name="Gumuliying (China) (Track 05).bin" size="33299616" crc="1c6285ef" md5="007a150770a525b756b52ac30acca222" sha1="261cfe410c157cd62c036d34d7c636cd99812ca1"/>
+		<rom name="Gumuliying (China) (Track 06).bin" size="33097344" crc="24c3e579" md5="9c9c34235636ab36a2edfdc76e4221e9" sha1="884fa92e7bdbcf167b4d3eb4f527e273cdc4631b"/>
+		<rom name="Gumuliying (China) (Track 07).bin" size="11207280" crc="99d52fe2" md5="105dd256fab4a7a8be1021bbfaac8cbb" sha1="b5f37ddf493861d49abd46ed436645b377b590ec"/>
+		<rom name="Gumuliying (China) (Track 08).bin" size="10162992" crc="d528ac57" md5="79a373e990df3dec39418cd0a06528a5" sha1="fc3101047b036dbaf3cd55d084fa98c3ccc62d28"/>
+		<rom name="Gumuliying (China) (Track 09).bin" size="2716560" crc="7bd503c7" md5="fbcf6f9d29394acaa7f76eb2ecf037dd" sha1="e38a743f157c055ce779f739036e9acfaa5a0127"/>
+		<rom name="Gumuliying (China) (Track 10).bin" size="6503280" crc="af882a98" md5="d2c1054a964dd341761c1c2c7fbaa383" sha1="5001da07454d6600bdcdfa9cd1d5b07da5b33ede"/>
+		<rom name="Gumuliying (China).cue" size="928" crc="78a27073" md5="2fe445c7a9d83dfbfb62f74500fbc0e8" sha1="058fd9fe12d92d2b725dd9c97877985bb59d17d5"/>
+	</game>
 	<game name="Gumuliying 7 - Chuanqi (China)" id="136496">
 		<category>Games</category>
 		<description>Gumuliying 7: Chuanqi (China)</description>
 		<rom name="Gumuliying 7 - Chuanqi (China).iso" size="3910307840" crc="9f88b033" md5="eec307af45f51113263e8f19137abc71" sha1="1bfad7c806c86559d876f58e9a9de6ae5bd40e4c"/>
+	</game>
+	<game name="Gumuliying II (China)" id="141413">
+		<category>Games</category>
+		<description>Gumuliying II (China)</description>
+		<rom name="Gumuliying II (China) (Track 01).bin" size="269280480" crc="a0ea4de4" md5="8de5908c1bee77f4663f0aa1ce3f0f6f" sha1="35475720d998beac79e683333866dbc3a15a63f2"/>
+		<rom name="Gumuliying II (China) (Track 02).bin" size="15431472" crc="32bd1032" md5="69bcdf3800aab853f49f2de4f13d2467" sha1="850ef94992d44d128b222317c57d5c9741469305"/>
+		<rom name="Gumuliying II (China) (Track 03).bin" size="20523552" crc="fb02d85c" md5="3af8fd5b58b584a173bce98a099a775e" sha1="4caedc84f71a368ab77dd19eacfddcd20206c101"/>
+		<rom name="Gumuliying II (China) (Track 04).bin" size="24312624" crc="a1a7621e" md5="2438b16582197edb7bbd754967e69d01" sha1="93d3e07e6e1fbd33c9249087fbdcedf4682a791b"/>
+		<rom name="Gumuliying II (China) (Track 05).bin" size="1731072" crc="ddbe9cc9" md5="a6ec0a7796dcb4f0ee6574ab388031b6" sha1="43924b2dc2a4a4c875e9e107fc0868813fe2a117"/>
+		<rom name="Gumuliying II (China) (Track 06).bin" size="1582896" crc="3e906f7f" md5="9e9a7a8a99d4387187dd316ed3f5f981" sha1="8838b02d6f64b64fd9d3de071d93056dcb721d43"/>
+		<rom name="Gumuliying II (China) (Track 07).bin" size="1239504" crc="7669da8c" md5="5a72c0d2f21a1977b10b16a0b7d4e841" sha1="a3db008ea2493087707d85a229630ce499fc41cb"/>
+		<rom name="Gumuliying II (China) (Track 08).bin" size="1244208" crc="fd50dece" md5="bf4cb13a03fd5de9d1a514a930ed1063" sha1="1cded9129dbbc52915e59f6cdd091dcf5f7dbcba"/>
+		<rom name="Gumuliying II (China) (Track 09).bin" size="1413552" crc="efae01e1" md5="8fed8d10a1d1a7a65a3917227aa60f6e" sha1="17d7a7d1d3f1071951c1b2b9c55f001bf6dcc4ad"/>
+		<rom name="Gumuliying II (China) (Track 10).bin" size="2354352" crc="b6330947" md5="bb9317ca15e4136791623c6cb621e938" sha1="b7a2710c0908ed9d728abcac7b6e35e26625be2f"/>
+		<rom name="Gumuliying II (China) (Track 11).bin" size="3142272" crc="c5c98e03" md5="2b173961d51588edf1bfd7f64caf1a60" sha1="88bb12c9c2f06d6a9d4dde7e9715bbf95a91c8cd"/>
+		<rom name="Gumuliying II (China) (Track 12).bin" size="1855728" crc="b3be4dfb" md5="a8d06c83421f3cb8453ca79b3830718c" sha1="6627949fdbe622337a1bbe22f9873cd198d90147"/>
+		<rom name="Gumuliying II (China) (Track 13).bin" size="1963920" crc="ad3583c1" md5="5d4f95ab11e2c43c7c64d0219368426f" sha1="4acfd25cdc33e1a9e64b3c639609088508077c37"/>
+		<rom name="Gumuliying II (China) (Track 14).bin" size="1239504" crc="cf2be135" md5="1fd6f814ed50b20111a2cd847f7a63f5" sha1="e005d0009bc6c13c72b51a7836ca8a98d095b5a4"/>
+		<rom name="Gumuliying II (China) (Track 15).bin" size="1239504" crc="0e322d50" md5="ba38b68ca64a46cc65a355d32fabc565" sha1="9234dc1de7b5bab8eed66ee43882083737c0f40d"/>
+		<rom name="Gumuliying II (China) (Track 16).bin" size="1241856" crc="a98e1fd4" md5="6ab653a72b4eaf9e82fe10e35699e524" sha1="2a0bc399997431d1c683ff9d5e7baa5b5ebe88ef"/>
+		<rom name="Gumuliying II (China) (Track 17).bin" size="1949808" crc="b40932a7" md5="69c18d2eb5abee83964b886fb1d933c9" sha1="036c310015302b5a48b792c68b2be438fcbc4954"/>
+		<rom name="Gumuliying II (China) (Track 18).bin" size="1239504" crc="82837e49" md5="f2ad347795bf0c1a3d18e05675fbf09c" sha1="4c87efee3b8302ed247db588f42f24f4d67ec19c"/>
+		<rom name="Gumuliying II (China) (Track 19).bin" size="1239504" crc="02928227" md5="8f0925ffea2587c6cced977a1e578f12" sha1="e0b871b7708486cf99cbd235f88c2cace39e5eeb"/>
+		<rom name="Gumuliying II (China) (Track 20).bin" size="1239504" crc="d9cca2fb" md5="7e65658139030d8cc1e2192a3707347e" sha1="c7db398baca5d4e8657e29fa4f72fe6de992d000"/>
+		<rom name="Gumuliying II (China) (Track 21).bin" size="1239504" crc="7c7f4958" md5="5e4c604440f0a37cecd8a389a6238159" sha1="d5a4b1365b263c8ae57e1340af0a024178d10f54"/>
+		<rom name="Gumuliying II (China) (Track 22).bin" size="1239504" crc="88974aa2" md5="0cba5e320cf73218d1f123cc248dedfd" sha1="e852ade8b80bc267785625b5edd7df927e1b7e11"/>
+		<rom name="Gumuliying II (China) (Track 23).bin" size="3295152" crc="988cd1e7" md5="5eeda7a0f2dd8b7e5509c1ffd3ddade5" sha1="37faacbb3675c88d87489785f5e00d1d79603512"/>
+		<rom name="Gumuliying II (China) (Track 24).bin" size="1945104" crc="b86ffe68" md5="eb86e7b8ca3b681c2708c0f190045f11" sha1="38b41d9db69fdc052477a95be2f304da14754378"/>
+		<rom name="Gumuliying II (China) (Track 25).bin" size="1239504" crc="bf260859" md5="da6bff96bf8bcfb7b6c31c238a19e75e" sha1="5a239d918c58ced471f3d4b4aca964e752498938"/>
+		<rom name="Gumuliying II (China) (Track 26).bin" size="9506784" crc="6fe09e3e" md5="eba4a5132b5cf1616fa35ca3c18c4f4e" sha1="2c5de0b9a4c67230873fd85c03ba2ac04f7faab5"/>
+		<rom name="Gumuliying II (China) (Track 27).bin" size="21198576" crc="aa71f29b" md5="5a5d287906f7919da227a8ebb3383063" sha1="5c4859a3be0362e0135e1d5c1e3a93b20fea84e9"/>
+		<rom name="Gumuliying II (China) (Track 28).bin" size="21132720" crc="4de7e73a" md5="1763ffe4e6d768fec4d8eb6c4132110b" sha1="ccb288db8270348a348c85058a68ab0fef228426"/>
+		<rom name="Gumuliying II (China) (Track 29).bin" size="29717520" crc="7170c9ee" md5="f1ac1946e04d744db70a0eb1fc44e2e7" sha1="918b9ff07d7a3328952c8055d10cb2f21279d366"/>
+		<rom name="Gumuliying II (China) (Track 30).bin" size="32777472" crc="ecfebf30" md5="0e73be78e102c48bcebf5ac5563231c6" sha1="0cdfb6feeebb7b9e1d1d498e823f52aaf15ee77c"/>
+		<rom name="Gumuliying II (China) (Track 31).bin" size="1724016" crc="d2e6db76" md5="9df7f364650e4539a8d69ea406d0b4b4" sha1="087fba969f5082863cc96d90795af2ed5dfc4862"/>
+		<rom name="Gumuliying II (China) (Track 32).bin" size="1176000" crc="07bf3ea4" md5="faefc0773b8d7a0872d2153af559a0da" sha1="4a9e15cb9ce9becf8f12a3abf59a35b10923f4ed"/>
+		<rom name="Gumuliying II (China) (Track 33).bin" size="3262224" crc="f74ca690" md5="ba762002db134b40d706df6839a4b74c" sha1="27a758f18f68cd89bbec2e4a8a061da987acb329"/>
+		<rom name="Gumuliying II (China) (Track 34).bin" size="9960720" crc="70b434f2" md5="f5568fa1770ef645973c3b053ef7deaf" sha1="8fef7cc25a698ed8dab919eee8c2736ac121df14"/>
+		<rom name="Gumuliying II (China) (Track 35).bin" size="3864336" crc="ebd48cc5" md5="d4c7b67fe135a0a9006125aa0bb7a692" sha1="78eec8e11273a10caf08055bf50c109092d44b6f"/>
+		<rom name="Gumuliying II (China) (Track 36).bin" size="28390992" crc="720a5d49" md5="c478b9625f147e206120d8e30ecb1efc" sha1="513562481764e47a24e77006e2db9a037d92e231"/>
+		<rom name="Gumuliying II (China) (Track 37).bin" size="2504880" crc="89bd3621" md5="130ec94fd8a87cdaeab446fdde3e6934" sha1="939f3dce9c079a72fdbfd48fb157d47473f23318"/>
+		<rom name="Gumuliying II (China) (Track 38).bin" size="2373168" crc="a5528e33" md5="c8fa8990cb761bd79a45644235452309" sha1="ff862556790e50b95b25148fd9003d6aed3c2005"/>
+		<rom name="Gumuliying II (China) (Track 39).bin" size="2975280" crc="b60bc457" md5="763d9431cbcc56261483a28d0455457b" sha1="d9a819f1019384c97d57c98d16ee22cfdbb398e4"/>
+		<rom name="Gumuliying II (China) (Track 40).bin" size="3502128" crc="6b62b9ce" md5="c5aa500f4ab14d8dd6cc3e48438ef815" sha1="c2b3a64fee20f61fea5e43065bc4e06e1b65b936"/>
+		<rom name="Gumuliying II (China) (Track 41).bin" size="10776864" crc="68f459bc" md5="6410e6a5753d26a38ca32ad69c782955" sha1="a85e40d157119c53aa6592bdc6ea655c7b68e8a5"/>
+		<rom name="Gumuliying II (China) (Track 42).bin" size="6246912" crc="664b2ad7" md5="2c5e01121082c25254e896f3820b5f6c" sha1="5eb20af0ab1115a9cadf6efffafcffc05a144478"/>
+		<rom name="Gumuliying II (China) (Track 43).bin" size="1128960" crc="72150169" md5="05b9a292187416bd7b889c80a2fe5936" sha1="f6daee3d8496db38be1429b2d122fdd66d0f7c0f"/>
+		<rom name="Gumuliying II (China) (Track 44).bin" size="2822400" crc="268bc48f" md5="70e819a961cde13457afc41a28b6a193" sha1="5f11270314c711476764f2776fd3efbec26fef1c"/>
+		<rom name="Gumuliying II (China) (Track 45).bin" size="2114448" crc="ac6757f7" md5="bd66020276f699cd84c86202c170adc1" sha1="c231a9eb700193e0b0de30db24850e33a66eb512"/>
+		<rom name="Gumuliying II (China) (Track 46).bin" size="2535456" crc="acf8a5e9" md5="cc5ec11280d3bd4b12211d4e6c50a266" sha1="a5dec9b7d88f22caf5fddb66e08c9297db643d72"/>
+		<rom name="Gumuliying II (China) (Track 47).bin" size="1843968" crc="c02eeb22" md5="432607bc14ad876decd317e18203fa0f" sha1="d9937305c94bdae308c93621582146354f6651dc"/>
+		<rom name="Gumuliying II (China) (Track 48).bin" size="29127168" crc="7b69e618" md5="9afee8dd82228f4211439e075e0f8490" sha1="a2a87878b288c8405d0bb564781e02d51791709b"/>
+		<rom name="Gumuliying II (China) (Track 49).bin" size="12938352" crc="c042e001" md5="ada0c62061563b189a77070a41dbf55a" sha1="5f262d699d6e475853eb285595744aa74b60e8ce"/>
+		<rom name="Gumuliying II (China) (Track 50).bin" size="1700496" crc="e3bd5cd6" md5="3dc42e96a9fa5d2bbd5caa339e3d75ce" sha1="20ebc07f7b49d48defefecee4fc94ded720988f5"/>
+		<rom name="Gumuliying II (China) (Track 51).bin" size="7782768" crc="e224f3f7" md5="ba8bcf4660a39da40f7ed89bc6b865a8" sha1="04b29ca32c1fc6db3f67e347a5215148424fbe8d"/>
+		<rom name="Gumuliying II (China) (Track 52).bin" size="2086224" crc="c00f418b" md5="75588ed85b2db33a8b3f0c1df6c4773f" sha1="0ba28009ba6c3b692c1042699189168ce75144a9"/>
+		<rom name="Gumuliying II (China) (Track 53).bin" size="9015216" crc="2ee6412a" md5="a7660a50f00a2ed735da35996df047ad" sha1="d20fdc213e1ea406443e3bd00e5067c0b9663935"/>
+		<rom name="Gumuliying II (China) (Track 54).bin" size="37328592" crc="2e275221" md5="13e33ea6043c2e8364db37cfc9c2bec3" sha1="bf3daf72a1205f488c1db2351a7be1a7c91a08db"/>
+		<rom name="Gumuliying II (China) (Track 55).bin" size="37356816" crc="ee6cb9fa" md5="0ef1bcc6914f62651cf87979e0ffa140" sha1="b527b0fd3d42323ce29bc154ae2147105eeb0211"/>
+		<rom name="Gumuliying II (China) (Track 56).bin" size="19001808" crc="a64c892c" md5="97a7dfc29d77899982ef58465698932d" sha1="47b0262ab863bcadc717d35b9fc8df5e71882783"/>
+		<rom name="Gumuliying II (China) (Track 57).bin" size="4520544" crc="4053db2d" md5="5addfea73efe0aea4bbd53cb3417de15" sha1="b5e1609a8bc4ea272d621fcd4a8b087f8802d656"/>
+		<rom name="Gumuliying II (China) (Track 58).bin" size="4174800" crc="4f5d4b45" md5="a532a12a3925a80d6c0be88894b0e1d0" sha1="9cbdf28a8ba6b8512572d7a6bf1f29975a0d03bd"/>
+		<rom name="Gumuliying II (China) (Track 59).bin" size="3483312" crc="b6022242" md5="33afe18b6ef8a6e837c0d29bc294861e" sha1="cf5b5cfdbb01bca39ec1d5ea23537f52cd75d598"/>
+		<rom name="Gumuliying II (China) (Track 60).bin" size="29750448" crc="a70152f6" md5="700f1b76d98d70d3e22f28c4b31aab0d" sha1="e3aeae7e3ca63a393c4fe34c7664833ef2a72503"/>
+		<rom name="Gumuliying II (China) (Track 61).bin" size="1239504" crc="43ff170b" md5="01f21822f55dac7e6f24bdd9cc91eba4" sha1="ee1beb5932b9efe9a073d02ac55897b23b09fd15"/>
+		<rom name="Gumuliying II (China).cue" size="7058" crc="2f470b23" md5="ffc0a1cc69adc5ac0dda69e2318b9a72" sha1="6b43e5529f3c0b764aa87299dd7d54898ba68228"/>
 	</game>
 	<game name="Gun (Europe) (En,Fr,Es,It)" id="31669">
 		<category>Games</category>
@@ -77390,7 +77515,7 @@
 		<description>Half-Life 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru,Th) (Disc 3)</description>
 		<version>2153</version>
 		<rom name="Half-Life 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru,Th) (Disc 3).bin" size="785316336" crc="53a3d2da" md5="e07f6850e46e45ad7c8d333c268c5f7f" sha1="a24474d3f5d730b0b1a6a24050287d26c0cfd723"/>
-		<rom name="Half-Life 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru,Th) (Disc 3).cue" size="124" crc="c5846134" md5="e07ccddddca3a4b850e165c030b2435e" sha1="368194ebdf70ff8821f56000498994512d5f8165"/>
+		<rom name="Half-Life 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru,Th) (Disc 3).cue" size="147" crc="9bb2f171" md5="84100fcd1760590560426156212aef55" sha1="be1d164b2eddd4df366f18ac27c4d8701007ef8d"/>
 	</game>
 	<game name="Half-Life 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Ru,Th) (Disc 4)" id="12915">
 		<category>Games</category>
@@ -106651,6 +106776,14 @@
 		<rom name="Mafia Tycoon (Turkey) (Covermount).bin" size="131681424" crc="b4956692" md5="d7782a59f6292140361cf103accbe366" sha1="0f64253e953070ac52550f5ccfe4232b81e4d822"/>
 		<rom name="Mafia Tycoon (Turkey) (Covermount).cue" size="100" crc="4fbad78e" md5="33a98d72372f1c54b80570b5e8fa5c1e" sha1="23e0033fc472de6810e917246308410e6dc357e8"/>
 	</game>
+	<game name="Mag Racer (USA)" id="141391">
+		<category>Games</category>
+		<description>Mag Racer (USA)</description>
+		<serial>PMR144AE-CD</serial>
+		<version>1.00</version>
+		<rom name="Mag Racer (USA).bin" size="51221856" crc="259d6ec8" md5="152366dc7937528a3dd388a1ef9a7a9d" sha1="e78980c13dea6b1daec2f163bfcf63fbe5075d3f"/>
+		<rom name="Mag Racer (USA).cue" size="104" crc="ca2cd239" md5="f01460521f5be76b4f3c9fc3ecfc911e" sha1="f08e83933a9de10daeef3bf9eeef85556f138412"/>
+	</game>
 	<game name="Mag!!! (Germany) (Rev 1)" id="136862">
 		<category>Games</category>
 		<description>Mag!!! (Germany) (Rev 1)</description>
@@ -110244,7 +110377,7 @@
 		<category>Games</category>
 		<description>Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da)</description>
 		<serial>07764 23171-CD v1 S</serial>
-		<version>v1.04</version>
+		<version>1.04</version>
 		<rom name="Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da).bin" size="173951568" crc="3a90e051" md5="9a8569ff7459e960738f9956e5a002df" sha1="e6dfbd7b046f77a46900fb02db65e326564ba00c"/>
 		<rom name="Max &amp; the Magic Marker (USA) (En,Fr,De,Es,It,Nl,Sv,Da).cue" size="120" crc="7741066b" md5="26731ba692eec5dd2e3b3dc04d9988fc" sha1="c35757d42b091cb3b4cb90d98710c0e2097cf194"/>
 	</game>
@@ -117980,31 +118113,29 @@
 		<rom name="Monaco Grand Prix Racing Simulation 2 (Europe) (En,Fr,De,Es,It) (Demo).bin" size="112009296" crc="b2f9ba16" md5="46d35d25ee900283f46f36798b1d8573" sha1="4809fd1e905ae9887ac89b35c72cb8a33bf5986e"/>
 		<rom name="Monaco Grand Prix Racing Simulation 2 (Europe) (En,Fr,De,Es,It) (Demo).cue" size="159" crc="dc44b49c" md5="e513208381b358698c696414d7ca113e" sha1="eaa1ddcf9623afaec2f1dd4a15fb589f41ec2c02"/>
 	</game>
-	<game name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease)" id="66288">
+	<game name="Monaco Grand Prix Racing Simulation 2 (USA)" id="141392">
 		<category>Games</category>
-		<description>Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease)</description>
-		<serial>ESS259</serial>
-		<version>1.0</version>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 01).bin" size="734005104" crc="d8489d35" md5="d7e9ecb66fa964cb26f09923691b608d" sha1="d3e1a7efc8b918e629e0aca72abe96324d9972ed"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 02).bin" size="3344544" crc="f7316975" md5="34b5ecea310abd90b79dce5f35933d98" sha1="2ee2f5c7e6241eacfc26501a9fa5fc7060fb29b0"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 03).bin" size="3168144" crc="ae4cdc6a" md5="aeb8dfdb5bde5c3696d6625ffa7cc8a1" sha1="d6cf5f2137b1c0890a84a6450e2c5426ed313fb6"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 04).bin" size="2662464" crc="3a6d996d" md5="ce4b6fe87fad74fd9ad1b28258e5f102" sha1="f0794b45e6b3dfd2bdaa8f142428e83492e6bb8c"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 05).bin" size="3139920" crc="86a9a4dc" md5="22c45a81eca211d520333dd10775c053" sha1="1cf815636e5e26529f460900412465f840541e94"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 06).bin" size="3074064" crc="760306be" md5="228fc4d0321207901a4956110bb821c5" sha1="12f0fa43a4e6bc75eec31a557467b26844a9198f"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 07).bin" size="3130512" crc="7950aaf6" md5="a23943d42ad9a4fb983fc457f5fc492f" sha1="5061cc5fde3ecac2182281e807e9499f6d5952c6"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 08).bin" size="3172848" crc="bd5321ca" md5="5cd333755dd57b3889982108d0ca6e1a" sha1="c674bb9cd3c4276ca706a602dcea62d7fc0e02fa"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 09).bin" size="2979984" crc="65ef62d9" md5="ccb860e92f5240b452264d5ce0f3d103" sha1="2c3e27bae5e25a55a5cde9e133ca2763f9554669"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 10).bin" size="3739680" crc="1ad4993f" md5="bf65dda6cfc6e22b9bab9af311f5d9c8" sha1="85d1ac39f0c82e8adf91abf310dbdd823a3e2f04"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 11).bin" size="3459792" crc="031f5304" md5="1e0b1a5c01c1f67d3ace7f4ebe8df6ae" sha1="d04ce22c45e9e252e14245fe1614ffa0b0acbc45"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 12).bin" size="3064656" crc="2a1b1855" md5="f78ddbb3dff573bbcf8daf70db5abdc0" sha1="92c2f2d557cc811e4534f14a5c2071b7463b60df"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 13).bin" size="2787120" crc="46efc82f" md5="1a855f001347eb457e3e63b5f9092d0a" sha1="addc12323355bf674b93656f2dd7d457e95d3c8a"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 14).bin" size="3396288" crc="8350f638" md5="8cf18d8de882a3b72b59455b81e3cc5e" sha1="5726ac64f3b4588997e97f55e27249695440a723"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 15).bin" size="3161088" crc="8f9d196e" md5="359ae67af23800624de47e2c54582fe8" sha1="bf03628db1f58ec1af069de4ae77e7e92dee0806"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 16).bin" size="2700096" crc="0fcb200c" md5="168742dbf3ea6cc19df184a9ed200cb5" sha1="6f7c4b22ed73e5a2a62600f7b83077917380f272"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 17).bin" size="3445680" crc="3aabb41a" md5="9c6dd272cac3878462ce13e1fb35ddcc" sha1="12fe2dfa352c0792964e47527f273f0d5e6095f0"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 18).bin" size="3687936" crc="94d6173b" md5="399d40697d501673a248655461e5c8a1" sha1="528221442ed96ee4cd018081e5e5eb1f498830ca"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease) (Track 19).bin" size="3697344" crc="eb9a1a9d" md5="eff432cf7edcbce93b2cc857ef43a476" sha1="4b21c0091b133b246e02cae726a1eb0890125538"/>
-		<rom name="Monaco Grand Prix Racing Simulation 2 (UK) (En,Fr,De,Es,It) (Rerelease).cue" size="2745" crc="b953e716" md5="f1352d905ea368cd9f9244a55de9ce7e" sha1="3218ded558daff53b5f4800486ba4e6ebe9091db"/>
+		<description>Monaco Grand Prix Racing Simulation 2 (USA)</description>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 01).bin" size="734353200" crc="71e4132f" md5="f1672071a02b10ecc3741c0f9e54d17c" sha1="d3096e4276456f76e74c0a36545d6b2faebcd945"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 02).bin" size="3344544" crc="b0e7b6f1" md5="06a249c4559f2f28a4178d3128cb2aa0" sha1="b56ae16f3cd6156855670682a2467a9cc75f7e4f"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 03).bin" size="3168144" crc="b395b78f" md5="e4c103309a1884b086e058e10175a0ad" sha1="bbe15b6da0a52d39e88efeff3adedf9f709c0728"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 04).bin" size="2662464" crc="b89d37fd" md5="4b456fea48777ac99ffa78dfbcb246b0" sha1="df8d2454d1e56be82fe1977ff497d7d53876b276"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 05).bin" size="3139920" crc="7f1952f5" md5="8b7d3abcdc142c19125f3c3c97c2a360" sha1="2c8abc368b56ef16efe726e04e526a01831b0c8b"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 06).bin" size="3074064" crc="cf71f215" md5="cffce30d22230a59091dde5c489d3287" sha1="d312481addc1e50eb30832bb46255784f15e18bd"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 07).bin" size="3130512" crc="c5793a77" md5="ec57f78783a85a6a4ba564a36d650367" sha1="c47e03a3419ab9442a51cdb2d10e32e3cef993cb"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 08).bin" size="3172848" crc="0d8754d0" md5="06bf68d095319e8eea4ea004269abb6c" sha1="df736808462808f72d9dada17e49037b73bc33a8"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 09).bin" size="2979984" crc="a83766f2" md5="c5780f6f970c41d38419d104873a7e33" sha1="1c88bf7c678da3f1c4f14f802d838deb3b9ae981"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 10).bin" size="3739680" crc="f8522a0f" md5="722aa6600de32ae217556fa45bf0e7af" sha1="d8fcf07aee8998cd60bf61ff0ecfe30bb15e1461"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 11).bin" size="3459792" crc="9778a63d" md5="d243c652348949da0d37130aa63d8623" sha1="499311ffd72fdfc5c9184988b37a13bb81ab8ab9"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 12).bin" size="3064656" crc="bbc1a510" md5="3723116c9ea400a8fdf464bf363ac804" sha1="c5fbbaa6a402a4234cd081029767914286493545"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 13).bin" size="2787120" crc="3db128dc" md5="dc224b0c97391414ddfb2278ded8f513" sha1="05be05092ef9e8fbf13d6fd6cb409a1cbf6291fa"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 14).bin" size="3396288" crc="68fe1a7b" md5="34324d5c3717f2060fd3a5747eb8ec17" sha1="743bac530014deea929217c334114fd70d41c081"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 15).bin" size="3161088" crc="fad460d1" md5="137b5e5a8fdaf2245d31818a8dd90caf" sha1="73ddcb046c146c488fa18c30b9df46d5b769ccb4"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 16).bin" size="2700096" crc="edc81c01" md5="5935496611a8a273ce60592be9f5b61b" sha1="741965992d57f09de32d10a4a6cf68d684ee8bfa"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 17).bin" size="3445680" crc="9cf0e95f" md5="6c3e3a1aafb92e0995dd249467991a9b" sha1="880b310ef1447ea663b3302090715aed19d234c3"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 18).bin" size="3687936" crc="0a001e29" md5="fcf45e0d0cacfd0ddf20d8791960b4ff" sha1="7d4574b7c71359efb61e568f7273cf8a85327a29"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA) (Track 19).bin" size="4050144" crc="8350c639" md5="3e0793cfc28e51880cc6a5dc37fe6fe4" sha1="f93e5d5e4866afb24cc51056ee4d4ec364044bf3"/>
+		<rom name="Monaco Grand Prix Racing Simulation 2 (USA).cue" size="2483" crc="23758d10" md5="e8131deccbf19998e1831524a554da0f" sha1="f114b616954a82124c9e0d7dd9847999cb4c4951"/>
 	</game>
 	<game name="Monarch Monarch (Japan)" id="110767">
 		<category>Games</category>
@@ -129834,6 +129965,13 @@
 		<rom name="Onegai Countdown (Japan).bin" size="358522416" crc="a07b6eba" md5="4792c9cc348a9ad735545367b806eebc" sha1="96788b228f1173040b2d2d643b6f9e5be815865d"/>
 		<rom name="Onegai Countdown (Japan).cue" size="90" crc="3adb08ff" md5="5244226b33115098a4e721287cf46fff" sha1="00caf6d02e898055e1ae91b5883d0fb7e0be392d"/>
 	</game>
+	<game name="Onesimus - A Quest for Freedom (USA)" id="141393">
+		<category>Games</category>
+		<description>Onesimus: A Quest for Freedom (USA)</description>
+		<version>1.5</version>
+		<rom name="Onesimus - A Quest for Freedom (USA).bin" size="1514688" crc="b717c7c3" md5="929c04b7953de4e678ab4d5d04585fce" sha1="b6f9a0762feacaa281cbd47503260d5006bbb49f"/>
+		<rom name="Onesimus - A Quest for Freedom (USA).cue" size="102" crc="d5c9f628" md5="e96070c948c8ef2887278b7704c12e87" sha1="ed460723d1565a273c492e2d65ff42e05c6db390"/>
+	</game>
 	<game name="Oni &amp; 4x4 Evo (USA) (Demo)" id="116999">
 		<category>Demos</category>
 		<description>Oni / 4x4 Evo (USA) (Demo)</description>
@@ -133531,7 +133669,7 @@
 	<game name="Panzer General 3D Assault (Scandinavia)" id="137685">
 		<category>Games</category>
 		<description>Panzer General 3D Assault (Scandinavia)</description>
-		<version>v. 1.0</version>
+		<version>1.0</version>
 		<rom name="Panzer General 3D Assault (Scandinavia).bin" size="616997808" crc="ec85ba97" md5="23d306b38f3f4a127670c25cc26ecd70" sha1="832f939dbde57f96dc637d27ea7c67eb5b2a9aac"/>
 		<rom name="Panzer General 3D Assault (Scandinavia).cue" size="105" crc="0a822f6e" md5="8021ff64de5dfc2595aca3019112acb6" sha1="471490aedc01d3a363cbacaafd90b5c1e5b60318"/>
 	</game>
@@ -149708,6 +149846,24 @@
 		<rom name="Resident Evil 2 (Europe) (Disc 2) (Claire) (Sold Out Extreme).bin" size="755311872" crc="6598d900" md5="479119a9cad5132bab42378a0afa9d3a" sha1="2d1cdf03dc961cb80919cc268678881ece73a5bf"/>
 		<rom name="Resident Evil 2 (Europe) (Disc 2) (Claire) (Sold Out Extreme).cue" size="150" crc="874da94b" md5="f5b635c54021510b8adb5ab255070690" sha1="6dfed6725b5b5a0ba5b0044adc5c56ea97fcdedd"/>
 	</game>
+	<game name="Resident Evil 2 (Poland) (Disc 1) (2019)" id="141381">
+		<category>Games</category>
+		<description>Resident Evil 2 (Poland) (Disc 1) (2019)</description>
+		<serial>DV1-97247-00EUR</serial>
+		<rom name="Resident Evil 2 (Poland) (Disc 1) (2019).iso" size="8292007936" crc="80745a3e" md5="7e8e427dda57fc20b85af2364298e95a" sha1="f76df90a4eb6d22c55cd6b5d94be632fd631fcc6"/>
+	</game>
+	<game name="Resident Evil 2 (Poland) (Disc 2) (2019)" id="141382">
+		<category>Games</category>
+		<description>Resident Evil 2 (Poland) (Disc 2) (2019)</description>
+		<serial>DV2-97247-00EUR</serial>
+		<rom name="Resident Evil 2 (Poland) (Disc 2) (2019).iso" size="8283947008" crc="43050c0e" md5="41bd005378ada1154186d0cb6ab73b96" sha1="2b66a1940cae792f6899f470c061554fe622771c"/>
+	</game>
+	<game name="Resident Evil 2 (Poland) (Disc 3) (2019)" id="141383">
+		<category>Games</category>
+		<description>Resident Evil 2 (Poland) (Disc 3) (2019)</description>
+		<serial>DV3-97247-00EUR</serial>
+		<rom name="Resident Evil 2 (Poland) (Disc 3) (2019).iso" size="6650527744" crc="fa2ac787" md5="a95f222cb7ec4961035617ce4ca7cd1c" sha1="ac542623f097eed6638fb9c377218b0c4eee9193"/>
+	</game>
 	<game name="Resident Evil 2 (Russia)" id="17438">
 		<category>Games</category>
 		<description>Resident Evil 2 (Russia)</description>
@@ -160095,7 +160251,7 @@
 	<game name="Semper Fidelis - Marine Corps (USA)" id="137694">
 		<category>Games</category>
 		<description>Semper Fidelis: Marine Corps (USA)</description>
-		<version>v33671</version>
+		<version>33671</version>
 		<rom name="Semper Fidelis - Marine Corps (USA).bin" size="718982880" crc="1be5b1c6" md5="1b6ec3ff94a04dff77efafb26c5385ff" sha1="94d9443a4fdd4f0e89ff3ca56393fdb505baf053"/>
 		<rom name="Semper Fidelis - Marine Corps (USA).cue" size="101" crc="64eeee46" md5="b7e7dcb1b54a0696a5fe06a3efd0e74e" sha1="e7e617235a4a5c21b293309a8c8d0283d0975d15"/>
 	</game>
@@ -163545,6 +163701,13 @@
 		<version>1.0</version>
 		<rom name="Shiqi Shidai (Taiwan).bin" size="523449360" crc="e4638c81" md5="b477bfc2b62527b255ab9f822349dc14" sha1="d0f270163772eb587185a65e24a3f7e565263f2f"/>
 		<rom name="Shiqi Shidai (Taiwan).cue" size="87" crc="ec3b85d5" md5="deddc348811ebfff29db0e0cf2433887" sha1="9d8f09fbe08e0eaa64f80ea13c8daf206e29dfe1"/>
+	</game>
+	<game name="Shiratti Commander Flight!Zone for Microsoft Flight Simulator 5 (USA)" id="141394">
+		<category>Add-Ons</category>
+		<description>Shiratti Commander Flight!Zone for Microsoft Flight Simulator 5 (USA)</description>
+		<serial>P/N 7192</serial>
+		<rom name="Shiratti Commander Flight!Zone for Microsoft Flight Simulator 5 (USA).bin" size="13505184" crc="f00598e6" md5="9a9e7463856c90322ca4ab01432e686d" sha1="78747ee176dd6dfcd975117e044ec16386e7ca2e"/>
+		<rom name="Shiratti Commander Flight!Zone for Microsoft Flight Simulator 5 (USA).cue" size="173" crc="11cf9468" md5="d7f08fcb8b3661f439348a19c1ad5e87" sha1="4a5009fdae9d55f2b76d1ed38fda476dc5b6e19f"/>
 	</game>
 	<game name="Shiro to Kuro no Densetsu - Shin Hyakki-hen (Japan) (Rerelease)" id="136266">
 		<category>Games</category>
@@ -169534,7 +169697,7 @@
 	<game name="Smart Games Word Puzzles 1 (USA)" id="139747">
 		<category>Games</category>
 		<description>Smart Games Word Puzzles 1 (USA)</description>
-		<version>Version 1.0 Revision 4</version>
+		<version>1.0 Revision 4</version>
 		<rom name="Smart Games Word Puzzles 1 (USA).bin" size="15116304" crc="39f95933" md5="b8f2f8a748c8f2e16004ec6d97c57f95" sha1="0e595f3c35ea784e3cda31798c54f42b8a2419a3"/>
 		<rom name="Smart Games Word Puzzles 1 (USA).cue" size="98" crc="364df7af" md5="4a2cfa1fbef5b362cc75e693b2650938" sha1="db8270a43d8322eeae693d0851026b29c23974ce"/>
 	</game>
@@ -170026,16 +170189,17 @@
 		<rom name="Snow Storm (Brazil).bin" size="327607728" crc="ae14fd4c" md5="08e073083ed0b34dcfeed0e6e17bd4d9" sha1="480f835a822aa0fd1b32fbbbe5a021ae24309042"/>
 		<rom name="Snow Storm (Brazil).cue" size="85" crc="ed7f619d" md5="4b9cb96300763770168c173a938a2782" sha1="60b2f9877d92a77d7014f2f66a690caaa662ae96"/>
 	</game>
-	<game name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt)" id="44318">
+	<game name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt)" id="141396">
 		<category>Games</category>
-		<description>Snow Wave: Avalanche (Europe) (En,Fr,De,Es,It,Pt)</description>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 1).bin" size="45499440" crc="9d7fe76a" md5="172e9078bd54b8f73593559caa8187d9" sha1="8c0343014cfd28c7c960ae7238adafaa0f4c2d3f"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 2).bin" size="43460256" crc="b3923f32" md5="daa100229e99d94d969981dab158dfcd" sha1="81035a48294c8c0d2dd2d0b18a288d0938657537"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 3).bin" size="39913440" crc="b2f96049" md5="1619bb557ba4c9a55840862d20dbb918" sha1="646c90838c839befd7b84342fd5430dd9594a697"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 4).bin" size="36340752" crc="18954676" md5="6e67cc36a70ae8caf5d298d7c3ad434b" sha1="23b3d3797dbf9e0c04623d60e8bd9e133c00467e"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 5).bin" size="26930400" crc="af51532b" md5="92101a2a59c6570cbf2ddf55f4987068" sha1="51e029167f7679adb1589de9fced4c224c133359"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt) (Track 6).bin" size="24703056" crc="c1740403" md5="d1f375a17c56aa2eeff169ed5f836fdb" sha1="bc569431f80c6a5c35110a403d460295f8cd9002"/>
-		<rom name="Snow Wave - Avalanche (Europe) (En,Fr,De,Es,It,Pt).cue" size="754" crc="b75d07ad" md5="e5a6d064938d846c91a7828e0f4eab2b" sha1="71c41fd3376a096b578bfe9e03dbfa65c95dee54"/>
+		<description>Snow Wave: Avalanche (USA) (En,Fr,De,Es,It,Pt)</description>
+		<version>1.998</version>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 1).bin" size="51812208" crc="e2882863" md5="a265fe2569c34905d839704ce7269458" sha1="205d9c88d17923c87b4047848851baf88dd0cc43"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 2).bin" size="35783328" crc="d4a17b3f" md5="650b46b8d6b710f058a2c7f9f523687f" sha1="1dc6c0bf4a52d647156d7b495437f6e0790ccc17"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 3).bin" size="40270944" crc="856c8293" md5="30f17fc39113cb05fd956cae95b61120" sha1="6de919a66ef5541511fd754f7a7985bf59cf596c"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 4).bin" size="36698256" crc="2f5b9011" md5="0cdab72c918002aad9ae1550af4e1118" sha1="99a2ef8e59c50ad168c8639663f58761d3641db8"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 5).bin" size="32713968" crc="750389ec" md5="062d61d0401cb24e19c4a1a9a1316bc9" sha1="203ce516f0268d4f51c4be6d258306e3557f45c2"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt) (Track 6).bin" size="25060560" crc="69b4d14c" md5="a1f3a3cdc58b99b0d99b645d25b7c1d7" sha1="0de4b6729abf4eec626b35a3942d067fa3e524a0"/>
+		<rom name="Snow Wave - Avalanche (USA) (En,Fr,De,Es,It,Pt).cue" size="828" crc="2d264ae4" md5="112ad74fc8a61d6e1b6fe66829324f27" sha1="92ac5f3ca4bef66e4c1416339c1b512cb19faa35"/>
 	</game>
 	<game name="SnowCross (Europe) (En,Fr,De,Es,It,Pt)" id="31676">
 		<category>Games</category>
@@ -170056,6 +170220,13 @@
 		<rom name="SnowCross (Europe) (En,Fr,De,Es,It,Pt) (Track 13).bin" size="38488128" crc="df4e76d5" md5="8a3bd4ed20cbbcbc99cd12ab925689b6" sha1="7c91426a01af624a105298464f7d2ffd2b463bf9"/>
 		<rom name="SnowCross (Europe) (En,Fr,De,Es,It,Pt) (Track 14).bin" size="33106752" crc="d79516e6" md5="bac3b6c7e4d2b348124c950312f254ab" sha1="0583392e2cde20ea54175571f6bad7b7de7a2e20"/>
 		<rom name="SnowCross (Europe) (En,Fr,De,Es,It,Pt).cue" size="1844" crc="3d2a813a" md5="bfec7516d22792e43cf065e7f71210c1" sha1="370281c6be8d0a9f9f57c436ff6fbcd5099ff3e3"/>
+	</game>
+	<game name="Snowball Run (USA)" id="141397">
+		<category>Games</category>
+		<description>Snowball Run (USA)</description>
+		<serial>ALA3-3005-164d</serial>
+		<rom name="Snowball Run (USA).bin" size="35806848" crc="eac51b6d" md5="0e2abfd6279bc7fead56cb2213998cec" sha1="484b8d7b8cc85cfcebd2567ed7a4932e1753cec7"/>
+		<rom name="Snowball Run (USA).cue" size="84" crc="b7a9c0fd" md5="f271d83a061e0cc42cc9fc617c4b83b5" sha1="8732918a9185c8d39ab133b1dc72906cca8ca44c"/>
 	</game>
 	<game name="Snowboard Jupik Team (Poland)" id="111116">
 		<category>Games</category>
@@ -170491,17 +170662,6 @@
 		<version>1.1.2.178</version>
 		<rom name="Soldaty Anarxii (Russia).bin" size="790629504" crc="c495879d" md5="899fc6d9eb7340a3bb3b5c64b76e4370" sha1="06ed2d510b9c1347740f86ee87d09d444b7c3985"/>
 		<rom name="Soldaty Anarxii (Russia).cue" size="90" crc="f93cc1ad" md5="52b9702e35c35c14f192ec621b0766c0" sha1="33d6015f9dd5d2d93ea49d02e4d0a168f27429e8"/>
-	</game>
-	<game name="Soldier (Russia) (En,Ru)" id="141271">
-		<category>Games</category>
-		<description>Soldier (Russia) (En,Ru)</description>
-		<rom name="Soldier (Russia) (En,Ru) (Track 1).bin" size="599317824" crc="1ebc6a99" md5="53fe909356c335db70ba65f1b644f1cf" sha1="596379857d5d553b79eee607d0cef96f24faf7bb"/>
-		<rom name="Soldier (Russia) (En,Ru) (Track 2).bin" size="34529712" crc="1632d2d8" md5="95419ae756953266fa7eee463da252b3" sha1="7ad8f53a0e68a15275545f84f7e7ea148e265eac"/>
-		<rom name="Soldier (Russia) (En,Ru) (Track 3).bin" size="34882512" crc="2b7720dc" md5="edc3ffe99e6109cef3adec52fe0736f3" sha1="d1103be69bfb504864eec4992099b8d44145e7cb"/>
-		<rom name="Soldier (Russia) (En,Ru) (Track 4).bin" size="33090288" crc="18d20971" md5="c9a430359001fb99ff8708d38630c41d" sha1="21f7ee113a2fd843a2d0db37ef929f6c55f490e6"/>
-		<rom name="Soldier (Russia) (En,Ru) (Track 5).bin" size="40515552" crc="6da465c5" md5="f84aa48a2cd0d7b1282fbb538cf7dcc6" sha1="d00fb31af92ed2c4a910346ea798f1ded86777cf"/>
-		<rom name="Soldier (Russia) (En,Ru) (Track 6).bin" size="36239616" crc="76c9c345" md5="d4f6715a58cdc94dd8465c0cb3b70e01" sha1="5f9b866a24160ccb8b030c4de75d791a0d9b5ecd"/>
-		<rom name="Soldier (Russia) (En,Ru).cue" size="598" crc="1b6f42b4" md5="dfe1e810fae881d602876c755d0f86a7" sha1="74a714a3dc82eb2f6330bf753bc72243415646c9"/>
 	</game>
 	<game name="Soldier Elite (USA)" id="135817">
 		<category>Games</category>
@@ -172082,6 +172242,12 @@
 		<serial>E348EDED</serial>
 		<rom name="Space Hulk - Vengeance of the Blood Angels (Europe).bin" size="668443104" crc="0f0c6801" md5="9f55f8448545c41b7604237af7b30085" sha1="6bbf8994813d0190d7476c6338fcb2acae989ce7"/>
 		<rom name="Space Hulk - Vengeance of the Blood Angels (Europe).cue" size="117" crc="4eb67529" md5="6df74c869c0f9bd8e1895c5d295675c6" sha1="249df30835f89c599ff8ccb3fb30533777d3ba9a"/>
+	</game>
+	<game name="Space Interceptor (USA)" id="141398">
+		<category>Games</category>
+		<description>Space Interceptor (USA)</description>
+		<rom name="Space Interceptor (USA).bin" size="515725392" crc="4b4c34f4" md5="88f23302d4427e3254ad9431fad952ea" sha1="e72c2af1b5da2aa87c6af8c93e8ec924ba856f55"/>
+		<rom name="Space Interceptor (USA).cue" size="89" crc="da105219" md5="c5e8a9689e2803331ed56d3525761ff8" sha1="45babc9f5fd206b9e3ff320f2b7b417931c2fddb"/>
 	</game>
 	<game name="Space Invada!! Type Shinai to Tama ga Denai. (Japan)" id="78912">
 		<category>Games</category>
@@ -177723,7 +177889,7 @@
 		<category>Games</category>
 		<description>Sting!, The (Europe)</description>
 		<serial>ROTHESTING0004USLAB</serial>
-		<version>v2.0e</version>
+		<version>2.0e</version>
 		<rom name="Sting!, The (Europe) (Track 01).bin" size="406423248" crc="6c06d1bf" md5="537fe27fc657608c522932bc6ca98d4c" sha1="505693e36c7401c6a5ed2ba86abd758972fd2a9d"/>
 		<rom name="Sting!, The (Europe) (Track 02).bin" size="20100192" crc="6b2539bd" md5="851742a15e9b5f45ed0c793e8cc5f31c" sha1="0353951e52340115f9c35e8fe8d532d56099e2d2"/>
 		<rom name="Sting!, The (Europe) (Track 03).bin" size="45036096" crc="338f71f4" md5="31d5c01b76b00cfecfb21227b7a21ce0" sha1="2102f80f01282ec6189610a51b0afaac372e48c7"/>
@@ -180268,17 +180434,17 @@
 		<serial>33418010US</serial>
 		<rom name="Surface - Mystery of Another World (USA) (Collector's Edition).iso" size="1206288384" crc="ab39d548" md5="14e1193cf2aac5ff60b9a2642c1d098e" sha1="9736b495492d0f74f62b6b7b6e1dbbdeb5fb6875"/>
 	</game>
-	<game name="Surface Tension (Europe) (Sold Out Software)" id="92375">
+	<game name="Surface Tension (USA)" id="141399">
 		<category>Games</category>
-		<description>Surface Tension (Europe) (Sold Out Software)</description>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 1).bin" size="371679504" crc="de6aa69a" md5="417d469081f024d3110e3ba4ecc81fe1" sha1="68e6fc8669a8df7d93edfcd8e094a819ee8010f4"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 2).bin" size="32805696" crc="8509416a" md5="a2d8f6456967609530facd0f3863f217" sha1="b068d8703acad397860556cf5ca4a450e659fe94"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 3).bin" size="39459504" crc="add5f3c0" md5="3d739183c154c189489968019e50fdd4" sha1="8c9d397cba120fc11999e995ff28bd67a846869d"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 4).bin" size="41157648" crc="7f7772a6" md5="7207e334cba4f36223c2f885f460eb28" sha1="832a99a23e9f1138710062045965844b6fa9c251"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 5).bin" size="32137728" crc="883085a7" md5="91b670410cfd048090287ff9b1dafccc" sha1="0291d72c52b7a186e44b92052f00020eb08eea90"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 6).bin" size="37472064" crc="7b0b7093" md5="646a3a56bee7a1e54f11d725879b0ba2" sha1="816b34573a818eb8e6b37d1fee42882646ca1b80"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software) (Track 7).bin" size="33217296" crc="5f3d4437" md5="cb01be7f43692712b639f6a7b7ee0e6d" sha1="11a741368629aa2317a27cf341fc1ca331ee8bc5"/>
-		<rom name="Surface Tension (Europe) (Sold Out Software).cue" size="833" crc="84dfaee4" md5="aaa9d58f35c92414d3a3901462fc05fa" sha1="4b09b8597f2c2a2f94a14cbeef92b75157f3f958"/>
+		<description>Surface Tension (USA)</description>
+		<rom name="Surface Tension (USA) (Track 1).bin" size="367229520" crc="d380fc33" md5="dab44f48f9ce491403911c57e9fe02c5" sha1="a19a841952b5e5f2d3ef691d21261a3114805acc"/>
+		<rom name="Surface Tension (USA) (Track 2).bin" size="32789232" crc="19525590" md5="3bdbd4431ca5fd178cd310a400db0557" sha1="f885675eabebb660b51b39b56713dee0cddd899a"/>
+		<rom name="Surface Tension (USA) (Track 3).bin" size="39795840" crc="f0906ad7" md5="2385e005333d5541913c34775603e83c" sha1="50ec29dcf0571b37a09fd0405f2e3b7f9f192e75"/>
+		<rom name="Surface Tension (USA) (Track 4).bin" size="41493984" crc="a10d465a" md5="660afeab27fa192878b1e5208049a76a" sha1="780472d435c5b4eff10b764b340412ff6b984437"/>
+		<rom name="Surface Tension (USA) (Track 5).bin" size="32474064" crc="f47acd54" md5="24c78753e643aff076cece35032193b7" sha1="5072fca4c5413a310bab4c64e5969f4970ba5b77"/>
+		<rom name="Surface Tension (USA) (Track 6).bin" size="37808400" crc="7a14bd12" md5="b1d0154ebb67f9ddc1b24237e739ad94" sha1="77c908fc18050679aa3fc80b95708bdfb73b5b07"/>
+		<rom name="Surface Tension (USA) (Track 7).bin" size="33222000" crc="8ec2d3b1" md5="dab802939e9b44160f5768c980634b7a" sha1="3174234e0469bd221ce8a265cd1c41a68668985f"/>
+		<rom name="Surface Tension (USA).cue" size="649" crc="c94ab96f" md5="017a5b4004cedde312a33f1236e6007f" sha1="4535f9462523545ada51c6d84e575dd2fc45c6be"/>
 	</game>
 	<game name="Surfin' Sam (USA)" id="131081">
 		<category>Games</category>
@@ -181243,6 +181409,14 @@
 		<serial>5005495</serial>
 		<version>1.0.0.188</version>
 		<rom name="TMNT - Teenage Mutant Ninja Turtles (Europe) (En,Fr,De,Es,It).iso" size="1964343296" crc="20c1d4a6" md5="03d8603ee2bcccba21688a71d02725df" sha1="098d8c977c1cdd07a9356941c4411d3390a3c501"/>
+	</game>
+	<game name="TNN Outdoors Pro Hunter 2 (USA)" id="141400">
+		<category>Games</category>
+		<description>TNN Outdoors Pro Hunter 2 (USA)</description>
+		<serial>MED 10137</serial>
+		<version>1.0.29</version>
+		<rom name="TNN Outdoors Pro Hunter 2 (USA).bin" size="531241536" crc="1d9f44f1" md5="3c9b2652078ad94b8837a0163f4b45fa" sha1="036d8070c31c8f42dc7200ac6d700de7683fa34b"/>
+		<rom name="TNN Outdoors Pro Hunter 2 (USA).cue" size="97" crc="bd182253" md5="050bb77cfe71caf2a2f706102df80b39" sha1="781f6fed766086d0a94606f437f8536fc08be803"/>
 	</game>
 	<game name="TOCA 2 - Touring Car Challenge (USA) (En,Fr,Es)" id="67091">
 		<category>Games</category>
@@ -193509,6 +193683,14 @@
 		<rom name="U.S. Navy Fighters - Gold (USA).bin" size="220333008" crc="ca842a3a" md5="6c9ca7ab7fc89b031f82cead0446ba25" sha1="547d6ac17cae9afd90647c4b46fa57774fce6ac3"/>
 		<rom name="U.S. Navy Fighters - Gold (USA).cue" size="120" crc="1d636fd2" md5="6327b700ee99008fa8dc56dff1630937" sha1="99d45ad61f9b8efe4b3be4d42741690ea7460e76"/>
 	</game>
+	<game name="U.S. Navy Fighters Expansion Disk - Marine Fighters (USA)" id="141401">
+		<category>Add-Ons</category>
+		<description>U.S. Navy Fighters Expansion Disk: Marine Fighters (USA)</description>
+		<serial>7581</serial>
+		<version>1.2</version>
+		<rom name="U.S. Navy Fighters Expansion Disk - Marine Fighters (USA).bin" size="33577152" crc="e078bd88" md5="e7c3f54c9b76e1696bef4742af47d5f3" sha1="a209727fb37debe0a325f48d8f8400e0bd122ef4"/>
+		<rom name="U.S. Navy Fighters Expansion Disk - Marine Fighters (USA).cue" size="146" crc="5be60f36" md5="2342a1c8b5591ac5088110c39548d14a" sha1="26ee95afbff5980e3d1e7ed64cf09263c9fd8a64"/>
+	</game>
 	<game name="U.S.N.F. Gold (Germany)" id="56079">
 		<category>Games</category>
 		<description>U.S.N.F. Gold (Germany)</description>
@@ -194579,6 +194761,13 @@
 		<version>2.1</version>
 		<rom name="Ultimate PC Pinball - Cyborgirl &amp; Enigma (USA) (En,Fr,De,Es,It).bin" size="2370816" crc="a218e748" md5="4040f2b279ff7f891354d6d4efa38311" sha1="0a9366e579c1fa7c05230d05c57ed02bb2b0ff5f"/>
 		<rom name="Ultimate PC Pinball - Cyborgirl &amp; Enigma (USA) (En,Fr,De,Es,It).cue" size="152" crc="31d5fabc" md5="7cfbf5b2699c93d6ed6996ae105c1b51" sha1="e38126394c64a71ff43fac02417d9005f978f997"/>
+	</game>
+	<game name="Ultimate PC Pinball - Space Journey &amp; Toy Factory (USA) (En,Fr,De,Es)" id="141402">
+		<category>Games</category>
+		<description>Ultimate PC Pinball: Space Journey &amp; Toy Factory (USA) (En,Fr,De,Es)</description>
+		<version>2.1</version>
+		<rom name="Ultimate PC Pinball - Space Journey &amp; Toy Factory (USA) (En,Fr,De,Es).bin" size="2375520" crc="cee06dfb" md5="01a5e11ca8d67617e60376beee699128" sha1="237caabc9a2c671315fd900961707b6b18a05108"/>
+		<rom name="Ultimate PC Pinball - Space Journey &amp; Toy Factory (USA) (En,Fr,De,Es).cue" size="158" crc="fa4a0f1a" md5="ab20647681e3f40e2265438ba3632b96" sha1="a3889572df0a6671708dab59c0cc01931dbd978b"/>
 	</game>
 	<game name="Ultimate Pinball (USA)" id="59414">
 		<category>Games</category>
@@ -205578,6 +205767,12 @@
 		<version>1.0</version>
 		<rom name="Word Mania (USA).bin" size="696798816" crc="649fa7ca" md5="ef87dea093c5e062931fd462995ab0ea" sha1="c656c480740f80c4b7cb32d5894eba605fc417d1"/>
 		<rom name="Word Mania (USA).cue" size="82" crc="d74540b4" md5="cfa982779f38a4c9bced5f418465d421" sha1="e7491a7c1328c141a567ea71d13e868e8401258a"/>
+	</game>
+	<game name="Word Travels (USA)" id="141403">
+		<category>Games</category>
+		<description>Word Travels (USA)</description>
+		<rom name="Word Travels (USA).bin" size="21342048" crc="610b23ed" md5="02f46bc20cf372bdd2572d70f12debd5" sha1="a24825bfbf2f7d9cccf4a2076208ac90550a36b4"/>
+		<rom name="Word Travels (USA).cue" size="84" crc="c4398cc8" md5="0953b0680c319f31deddc972fcfe0471" sha1="a0c302997b1c7feb3c899a5d613de22af37f064d"/>
 	</game>
 	<game name="Word Wonders - The Tower of Babel (USA)" id="131644">
 		<category>Games</category>

@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sega - Dreamcast</name>
-		<description>Sega - Dreamcast - Datfile (1525) (2026-12-24 07-13-26)</description>
-		<version>2026-12-24 07-13-26</version>
-		<date>2026-12-24 07-13-26</date>
+		<description>Sega - Dreamcast - Datfile (1527) (2026-12-26 23-23-26)</description>
+		<version>2026-12-26 23-23-26</version>
+		<date>2026-12-26 23-23-26</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -2293,6 +2293,14 @@
 		<rom name="Coaster Works (USA) (Track 16).bin" size="11082624" crc="3653aa62" md5="39cd91673555e7e71bf43ff7391d5bf6" sha1="c7f3b3ae6b9a62abb1d3b7ca2f1643b02b3d0edd"/>
 		<rom name="Coaster Works (USA) (Track 17).bin" size="31149888" crc="42c9415d" md5="e05abbcb01dcf80df19f14355d0290d3" sha1="8744fbdc8d5b73aef61c3dd8d2d585301c77bf3d"/>
 	</game>
+	<game name="Code Breaker (USA) (Unl)" id="141416">
+		<category>Applications</category>
+		<version>1.000</version>
+		<description>Code Breaker (USA) (Unl)</description>
+		<rom name="Code Breaker (USA) (Unl).cue" size="232" crc="c3846eb7" md5="a3bbc1246ec695e31ec000a0c5879877" sha1="a1f6ab75962b917244215aff4b1635d285cecb49"/>
+		<rom name="Code Breaker (USA) (Unl) (Track 1).bin" size="382204704" crc="6e7c71d5" md5="db89e02c04d75ff51c4695b0504a3d4e" sha1="bd932fe36d240d7696de01dadac2824d28490284"/>
+		<rom name="Code Breaker (USA) (Unl) (Track 2).bin" size="330416016" crc="e4481f36" md5="43c32b8ba9f453261301d0627659903a" sha1="a9eeea873336dff2f352786889b54ab8ce1411a5"/>
+	</game>
 	<game name="Comic Party (Japan) (Disc 1) (Rev A)" id="39505">
 		<category>Games</category>
 		<serial>T-38301M, T-38302M</serial>
@@ -2951,6 +2959,14 @@
 		<rom name="DC-UA - Dreamcast Universal Adapter (Japan) (Unl).cue" size="277" crc="3708846b" md5="fa7e7458645720bccf800f41d13d6f53" sha1="94c498263bfb7a9e23bb4d38ebce5560bb6c2155"/>
 		<rom name="DC-UA - Dreamcast Universal Adapter (Japan) (Unl) (Track 1).bin" size="5729472" crc="d0a97dee" md5="d02e11092411607af34944be1eaaa81e" sha1="96780d51885c8f03be94ad3933bac123322173a2"/>
 		<rom name="DC-UA - Dreamcast Universal Adapter (Japan) (Unl) (Track 2).bin" size="2972928" crc="ad0a5e0b" md5="2d75cbf9858692e81480216c42b13715" sha1="d0b6142be77308678e86fd3162fda59b1a09661c"/>
+	</game>
+	<game name="DC-X (USA) (Unl)" id="141418">
+		<category>Applications</category>
+		<version>1.000</version>
+		<description>DC-X (USA) (Unl)</description>
+		<rom name="DC-X (USA) (Unl).cue" size="216" crc="5ead456b" md5="69c85bd56c933054e00ccf8b91d51b5f" sha1="84ea435e65e65632e72000bc5a6ab9be534e24fe"/>
+		<rom name="DC-X (USA) (Unl) (Track 1).bin" size="382204704" crc="b9068bb7" md5="30f9c1527baf6fc64da34efd51b9839d" sha1="3efc22dd71016ef3f7d2f6e2cf349f89f0b08682"/>
+		<rom name="DC-X (USA) (Unl) (Track 2).bin" size="329642208" crc="40d10af0" md5="a7eaedac4e51d0f95ac503b99f526410" sha1="d49c388a025d0cf6f6345195ee640a4f3e2e52bc"/>
 	</game>
 	<game name="De La Jet Set Radio (Japan) (En,Ja,Fr,De,Es)" id="6022">
 		<category>Games</category>
