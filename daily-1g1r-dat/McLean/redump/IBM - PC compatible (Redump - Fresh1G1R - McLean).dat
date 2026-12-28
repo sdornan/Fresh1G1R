@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,842) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-27 03-03-26) (Retool)</description>
-		<version>2026-12-27 03-03-26</version>
-		<date>2026-12-27 08-36-45</date>
+		<description>IBM - PC compatible (13,844) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-28 05-27-01) (Retool)</description>
+		<version>2026-12-28 05-27-01</version>
+		<date>2026-12-28 09-42-45</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -7115,12 +7115,12 @@
 		<rom name="Asterix - Searching for the Black Gold (Europe) (En,Fr,De).bin" size="550452672" crc="f2fe3eb0" md5="6dd136b76804ecad67b0f4476018e17d" sha1="78e4a494b1c1e63bb06103ec8c7df93d04b64a5c"/>
 		<rom name="Asterix - Searching for the Black Gold (Europe) (En,Fr,De).cue" size="147" crc="3f005d0d" md5="0c3910b571d4d2a5e8f24ce6bdbe1da5" sha1="232a3a3aa8fa6f5bc469fd08b2a3053b28dff86f"/>
 	</game>
-	<game name="Asterix - The Gallic War (Europe)" id="43139">
+	<game name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl)" id="43139">
 		<category>Games</category>
-		<description>Astérix: The Gallic War (Europe)</description>
-		<serial>HFAST2PCDGFDEIN/A</serial>
-		<rom name="Asterix - The Gallic War (Europe).bin" size="694397424" crc="c6378ddd" md5="bed7462dc64446825f167e895de5b2f5" sha1="6e44f65306c7d80f802fef276116915406f0aba0"/>
-		<rom name="Asterix - The Gallic War (Europe).cue" size="114" crc="f5898a2c" md5="dd9815f0182750f7360facf40aefcc0f" sha1="3ac0ed1450364229fc2abd290cc4b6ff733fb4f8"/>
+		<description>Astérix: The Gallic War (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<serial>HFAST2PCDGFDEIN/A, HFAST2PCGFDEIN/A</serial>
+		<rom name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl).bin" size="694397424" crc="c6378ddd" md5="bed7462dc64446825f167e895de5b2f5" sha1="6e44f65306c7d80f802fef276116915406f0aba0"/>
+		<rom name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl).cue" size="134" crc="d6a7870f" md5="f255e854e17905d8f1a5148f9278b496" sha1="84a65466847ed5940173237c6430244b2605c943"/>
 	</game>
 	<game name="Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It,Nl)" id="85315">
 		<category>Games</category>
@@ -49247,10 +49247,10 @@
 	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1)" id="67892">
 		<category>Games</category>
 		<description>Jane's Combat Simulations: AH-64D Longbow (Europe) (Disc 1)</description>
-		<serial>LONG7CD3GB</serial>
+		<serial>LONG7CD3GB, ORE05100896D1</serial>
 		<version>1.07F</version>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).bin" size="611503536" crc="ba8079da" md5="90efb050bf141cdeeef171aa8520a53f" sha1="d85f5c9da2e699ea9a4164232ffdf5ad5931d999"/>
-		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).cue" size="126" crc="6d18fcb8" md5="870b5f7560f4afce4f4fb4170ffc4c26" sha1="0d3de4e9bc65713d287e58109468ffba963cf356"/>
+		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).cue" size="149" crc="fa292ef7" md5="ede0471ce44b87e8caf639a116a2f75b" sha1="d5791288e253e1b19a1d096fd7224bc6e11547d8"/>
 	</game>
 	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2)" id="67893">
 		<category>Games</category>
@@ -59738,12 +59738,12 @@
 		<rom name="Medieval - Total War (USA, Europe) (Disc 2).bin" size="765613632" crc="187fe8e1" md5="184cc4a02e09ee74e660c7e6893ba33b" sha1="d14e3c607f082428f946026999909d730b43783b"/>
 		<rom name="Medieval - Total War (USA, Europe) (Disc 2).cue" size="109" crc="8f1de1a2" md5="1900f028b6d3e14af31d2d7dcb5e5ca9" sha1="3ae9b69efc5edd4c10225aa1032bb9d418de663e"/>
 	</game>
-	<game name="Medieval - Total War - Gold Edition (Europe) (En,Fr,De,Es,It)" id="83408">
+	<game name="Medieval - Total War - Gold Edition (USA, Europe) (En,Fr,De,Es,It)" id="83408">
 		<category>Games</category>
-		<description>Medieval: Total War: Gold Edition (Europe) (En,Fr,De,Es,It)</description>
+		<description>Medieval: Total War: Gold Edition (USA, Europe) (En,Fr,De,Es,It)</description>
 		<serial>DIS-TWEMED, SEGA-PC126-R, SEGA-PC028</serial>
 		<version>2.01</version>
-		<rom name="Medieval - Total War - Gold Edition (Europe) (En,Fr,De,Es,It).iso" size="2596012032" crc="8141fb59" md5="5bf4c14b5bf1e1e2f88f6ff2d24e0fab" sha1="242d5699416f192635a8fb63d853db709b8efe18"/>
+		<rom name="Medieval - Total War - Gold Edition (USA, Europe) (En,Fr,De,Es,It).iso" size="2596012032" crc="8141fb59" md5="5bf4c14b5bf1e1e2f88f6ff2d24e0fab" sha1="242d5699416f192635a8fb63d853db709b8efe18"/>
 	</game>
 	<game name="Medieval - Total War - Viking Invasion Expansion Pack (UK)" id="138057">
 		<category>Games</category>
@@ -60872,13 +60872,13 @@
 		<rom name="Microsoft Golf - Multimedia Edition (USA, Canada) (Rev 1).bin" size="119316960" crc="4b62ce77" md5="0920075abd12ddf6254a46433510a75e" sha1="994f8c76aee9934fe38e9cee68fcbd31f141b653"/>
 		<rom name="Microsoft Golf - Multimedia Edition (USA, Canada) (Rev 1).cue" size="146" crc="ad2c42bc" md5="b97e19d31b01982daabe10631c0a8410" sha1="25f20f7f2539efe6459098f8103455e47ca63913"/>
 	</game>
-	<game name="Microsoft Golf 1998 Edition (USA) (Rerelease)" id="64914">
+	<game name="Microsoft Golf 1998 Edition (USA, Europe)" id="16555">
 		<category>Games</category>
-		<description>Microsoft Golf 1998 Edition (USA) (Rerelease)</description>
-		<serial>379324-CD</serial>
-		<version>4.0.57.0326</version>
-		<rom name="Microsoft Golf 1998 Edition (USA) (Rerelease).bin" size="782564496" crc="58b28fd2" md5="11f26650d5626cca2c27d9a2ce4426ce" sha1="1d24dd13f2bf5e47df1797f7ab2fd2cf2a6b8f7d"/>
-		<rom name="Microsoft Golf 1998 Edition (USA) (Rerelease).cue" size="111" crc="6c794024" md5="298945c89942670eea3d1209118b15ea" sha1="7d82d5a273246539c171397af483efce38684960"/>
+		<description>Microsoft Golf 1998 Edition (USA, Europe)</description>
+		<serial>0398 Part No. X03-64700</serial>
+		<version>4.0</version>
+		<rom name="Microsoft Golf 1998 Edition (USA, Europe).bin" size="777587664" crc="18dbfc45" md5="cea58b9da099ed3bb58e2b0c8338feb9" sha1="e60da72c5966b26173dbf0fe5d6514db6b720bb7"/>
+		<rom name="Microsoft Golf 1998 Edition (USA, Europe).cue" size="107" crc="d253e928" md5="09c411ae0c288956c0d49b8a06011c18" sha1="c14b6aa9c1bd7d55a7d58e7d4b48b9007ae93e24"/>
 	</game>
 	<game name="Microsoft Golf 1999 Edition (USA) (Disc 1)" id="33397">
 		<category>Games</category>
@@ -74047,6 +74047,11 @@
 		<version>1337</version>
 		<rom name="Postal 2 Classic (Japan).bin" size="795636912" crc="1d0596a6" md5="d79782886c11bbd41c8cd6c843bb3184" sha1="a8811dc41a099bc6363224afe5758d56788336d4"/>
 		<rom name="Postal 2 Classic (Japan).cue" size="90" crc="4c735b1f" md5="800f577a0e0f4db0cdde29ac2bc04120" sha1="eb674a814bc60eb18bf7a5eb5385636b5566146f"/>
+	</game>
+	<game name="Postal Fudge Pack - Re-Packed &amp; Extra Fudged (USA)" id="141431">
+		<category>Games</category>
+		<description>Postal Fudge Pack: Re-Packed &amp; Extra Fudged (USA)</description>
+		<rom name="Postal Fudge Pack - Re-Packed &amp; Extra Fudged (USA).iso" size="28451012608" crc="6be0ace8" md5="c387ee36760b22e2a00d86cb544d9a62" sha1="d35930e340a02c8dc3602dab4948135a7c6a2960"/>
 	</game>
 	<game name="Postal III (USA) (Disc 1)" id="69136">
 		<category>Games</category>
@@ -87567,6 +87572,12 @@
 		<description>Slot Quest 3 Pack (USA)</description>
 		<version>0</version>
 		<rom name="Slot Quest 3 Pack (USA).iso" size="1083703296" crc="73e12703" md5="c95b6664a8f3ebe8dc7c97e8eb717d49" sha1="621031032260b91369a0d5b847d09fa0a9a43de6"/>
+	</game>
+	<game name="Slots &amp; Casino (USA)" id="141434">
+		<category>Games</category>
+		<description>Slots &amp; Casino (USA)</description>
+		<rom name="Slots &amp; Casino (USA).bin" size="189357168" crc="2c17a370" md5="a7230d4baf86fc9422372dab81e49581" sha1="6cc62f52ed41cbbf8a48f0e9422041961a6040c8"/>
+		<rom name="Slots &amp; Casino (USA).cue" size="86" crc="f433bb77" md5="c32b0b60b6dd0b30b3d0dedd5f9da3cf" sha1="7b330257ed034e61c725b7b3a8747a232784cbf2"/>
 	</game>
 	<game name="Slots 100 (USA)" id="67379">
 		<category>Games</category>
@@ -103035,7 +103046,7 @@
 	<game name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2)" id="82406">
 		<category>Games</category>
 		<description>Uru: Complete Chronicles (USA) (En,Fr,De) (Disc 2)</description>
-		<serial>652038-CD2</serial>
+		<serial>652038-CD2, 751830-CD2</serial>
 		<rom name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2).bin" size="441143472" crc="141ef5ce" md5="f936f93393b70f24f98b19903ffee958" sha1="241541b0c98f8c57343321230782891e993814c1"/>
 		<rom name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2).cue" size="117" crc="f997f0c9" md5="b29bb763d35e7dc2d66d1b633cb5305b" sha1="ad4a523ab6972a4b2c564300d63999aaf062e075"/>
 	</game>

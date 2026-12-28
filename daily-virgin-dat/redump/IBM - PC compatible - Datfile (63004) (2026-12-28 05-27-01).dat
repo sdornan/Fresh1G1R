@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (62994) (2026-12-27 03-03-26)</description>
-		<version>2026-12-27 03-03-26</version>
-		<date>2026-12-27 03-03-26</date>
+		<description>IBM - PC compatible - Datfile (63004) (2026-12-28 05-27-01)</description>
+		<version>2026-12-28 05-27-01</version>
+		<date>2026-12-28 05-27-01</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -23268,6 +23268,12 @@
 		<description>Anno 1701: Der Fluch des Drachen (Germany)</description>
 		<rom name="Anno 1701 - Der Fluch des Drachen (Germany).iso" size="4694425600" crc="94bbb0c3" md5="0eb71f301194981bc0f9847fa7b59ab5" sha1="2f3beb90a0fd95c6157f056d587b35e0d9e39231"/>
 	</game>
+	<game name="Anno 1701 Test Disc (Europe)" id="141442">
+		<category>Preproduction</category>
+		<description>Anno 1701 Test Disc (Europe)</description>
+		<rom name="Anno 1701 Test Disc (Europe).cue" size="94" crc="ece25641" md5="a0685152acae27209375f70f0ac023a4" sha1="c7f0cba17ce3a0ec4664bcac56af38fce2dcf91f"/>
+		<rom name="Anno 1701 Test Disc (Europe).bin" size="781569600" crc="bfe160c8" md5="7ca8c125487588e7e032d74e73c60b26" sha1="8569cf861d8775c348dce19044c55f44064ea143"/>
+	</game>
 	<game name="Anno 2070 (Europe, Australia) (En,Fr,De,Es,It,Pl)" id="67062">
 		<category>Games</category>
 		<serial>300041389, 300041391, 300038262, 300041390</serial>
@@ -28630,12 +28636,12 @@
 		<rom name="Asterix - Searching for the Black Gold (Europe) (En,Fr,De).cue" size="147" crc="3f005d0d" md5="0c3910b571d4d2a5e8f24ce6bdbe1da5" sha1="232a3a3aa8fa6f5bc469fd08b2a3053b28dff86f"/>
 		<rom name="Asterix - Searching for the Black Gold (Europe) (En,Fr,De).bin" size="550452672" crc="f2fe3eb0" md5="6dd136b76804ecad67b0f4476018e17d" sha1="78e4a494b1c1e63bb06103ec8c7df93d04b64a5c"/>
 	</game>
-	<game name="Asterix - The Gallic War (Europe)" id="43139">
+	<game name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl)" id="43139">
 		<category>Games</category>
-		<serial>HFAST2PCDGFDEIN/A</serial>
-		<description>Astérix: The Gallic War (Europe)</description>
-		<rom name="Asterix - The Gallic War (Europe).cue" size="114" crc="f5898a2c" md5="dd9815f0182750f7360facf40aefcc0f" sha1="3ac0ed1450364229fc2abd290cc4b6ff733fb4f8"/>
-		<rom name="Asterix - The Gallic War (Europe).bin" size="694397424" crc="c6378ddd" md5="bed7462dc64446825f167e895de5b2f5" sha1="6e44f65306c7d80f802fef276116915406f0aba0"/>
+		<serial>HFAST2PCDGFDEIN/A, HFAST2PCGFDEIN/A</serial>
+		<description>Astérix: The Gallic War (Europe) (En,Fr,De,Es,It,Nl)</description>
+		<rom name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl).cue" size="134" crc="d6a7870f" md5="f255e854e17905d8f1a5148f9278b496" sha1="84a65466847ed5940173237c6430244b2605c943"/>
+		<rom name="Asterix - The Gallic War (Europe) (En,Fr,De,Es,It,Nl).bin" size="694397424" crc="c6378ddd" md5="bed7462dc64446825f167e895de5b2f5" sha1="6e44f65306c7d80f802fef276116915406f0aba0"/>
 	</game>
 	<game name="Asterix at the Olympic Games (Europe) (En,Fr,De,Es,It,Nl)" id="85315">
 		<category>Games</category>
@@ -59674,7 +59680,7 @@
 	</game>
 	<game name="Call of Duty 2 (Germany) (Rerelease)" id="140204">
 		<category>Games</category>
-		<serial>32865.101.GM</serial>
+		<serial>32865.101.GM, 32865.101.GM/1</serial>
 		<version>1.2</version>
 		<description>Call of Duty 2 (Germany) (Rerelease)</description>
 		<rom name="Call of Duty 2 (Germany) (Rerelease).iso" size="3767271424" crc="e1393492" md5="c8335df6ca0d3bc22efcf70a999439dc" sha1="aa2e366b5d8a051e3e45c981e59695bef93fbcff"/>
@@ -104335,6 +104341,14 @@
 		<rom name="Delta Force - Black Hawk Down (Europe) (OEM) (Alt).cue" size="139" crc="2ebceae1" md5="06ffa0b1a08e5e2602049b516e3b9139" sha1="75d901eddc8fc1428b42311b01f41ef20723478b"/>
 		<rom name="Delta Force - Black Hawk Down (Europe) (OEM) (Alt).bin" size="823811520" crc="59e59e98" md5="c7ba8b6fdc760e9396f6c08ce60b10c0" sha1="211ebc395e30ccc5abf3c61dabf0f7cae9e4dc37"/>
 	</game>
+	<game name="Delta Force - Black Hawk Down (Europe) (Rerelease)" id="61370">
+		<category>Games</category>
+		<serial>1415A</serial>
+		<version>1.2.2.11</version>
+		<description>Delta Force: Black Hawk Down (Europe) (Rerelease)</description>
+		<rom name="Delta Force - Black Hawk Down (Europe) (Rerelease).cue" size="116" crc="da2e72f6" md5="792ba8849736f2acb036dff6ff5e5c80" sha1="3b4e2ab8aa971f67cf3b51cf41e93c86e2a6dd71"/>
+		<rom name="Delta Force - Black Hawk Down (Europe) (Rerelease).bin" size="838262208" crc="f000dff8" md5="4fddd0b0a8ca0ab5ebf82560d22bd3ae" sha1="70b986adfb164d2cbe76c834f919edf29a74d71b"/>
+	</game>
 	<game name="Delta Force - Black Hawk Down (Europe) (v1.2.2.4)" id="18818">
 		<category>Games</category>
 		<serial>9817-01-301</serial>
@@ -104373,14 +104387,6 @@
 		<description>Delta Force: Black Hawk Down (Scandinavia)</description>
 		<rom name="Delta Force - Black Hawk Down (Scandinavia).cue" size="109" crc="2dba4eb9" md5="1525df6f34c25f096ad36ecb5d6c5a88" sha1="093afe6dfdd12b3b00632c506d722ed1d4ad99b0"/>
 		<rom name="Delta Force - Black Hawk Down (Scandinavia).bin" size="836371200" crc="86c56fc0" md5="85f80c1b1dc45c0c92347cbb63b31154" sha1="16faaa98fc926cea1f403c7eea0acc62d2bd0638"/>
-	</game>
-	<game name="Delta Force - Black Hawk Down (UK, Italy)" id="61370">
-		<category>Games</category>
-		<serial>1415A</serial>
-		<version>1.2.2.11</version>
-		<description>Delta Force: Black Hawk Down (UK, Italy)</description>
-		<rom name="Delta Force - Black Hawk Down (UK, Italy).cue" size="107" crc="c704aeb8" md5="a2a2659aceba187cb6529ac6ccd423d0" sha1="f3bf3890b4aac31877094b0d2555ef67f91aca22"/>
-		<rom name="Delta Force - Black Hawk Down (UK, Italy).bin" size="838262208" crc="f000dff8" md5="4fddd0b0a8ca0ab5ebf82560d22bd3ae" sha1="70b986adfb164d2cbe76c834f919edf29a74d71b"/>
 	</game>
 	<game name="Delta Force - Black Hawk Down (USA)" id="16544">
 		<category>Games</category>
@@ -173270,6 +173276,12 @@
 		<rom name="GE'G 2 - Nazad v budushhee (Russia).cue" size="124" crc="345b61c2" md5="cc0797dd20001dd6dbf71ee2df1ebf11" sha1="76d13ad0d0161064d7e7dbbe707b45044ee9fefc"/>
 		<rom name="GE'G 2 - Nazad v budushhee (Russia).bin" size="829491600" crc="24d9a473" md5="68e3663233d5be5ee2d9c5f79d61e572" sha1="49272cf3fd7f19ee61da259244539cfcd5a5bd4e"/>
 	</game>
+	<game name="GE'G 2 - Nazad v budushhee (Russia) (Alt)" id="141432">
+		<category>Games</category>
+		<description>GE'G 2: Nazad v budushhee (Russia) (Alt)</description>
+		<rom name="GE'G 2 - Nazad v budushhee (Russia) (Alt).cue" size="107" crc="f51015c9" md5="5452c7776d67d1f9a4114ce1262f4cd3" sha1="23e08487d5e856700518ddc4c2664b1e5267332d"/>
+		<rom name="GE'G 2 - Nazad v budushhee (Russia) (Alt).bin" size="829491600" crc="13974433" md5="0edc5e75c1c0d5c88e7e3d84d63cbfcc" sha1="150d7c1a763f9b25c738037264b08163e764b6b6"/>
+	</game>
 	<game name="GE'G 2 - Nazad v budushhee (Ukraine)" id="108746">
 		<category>Games</category>
 		<description>GE'G 2: Nazad v budushhee (Ukraine)</description>
@@ -184599,24 +184611,6 @@
 		<description>GTR Evolution (USA)</description>
 		<rom name="GTR Evolution (USA).iso" size="7900692480" crc="d1ac3ae5" md5="7dadf386b4d4eb958bbde8645e3b1673" sha1="cb70497dc7f0625dbd19f31da7677fd7485cc399"/>
 	</game>
-	<game name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 1)" id="35670">
-		<category>Games</category>
-		<version>1.5.8.0</version>
-		<description>Gu Jian Qi Tan: Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 1)</description>
-		<rom name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 1).iso" size="3664052224" crc="9977ba96" md5="8bfdc45e3badf3fb1b7411192aa0bf4d" sha1="dccb7b80eb6588b22836f91e55f4ee4658dce74f"/>
-	</game>
-	<game name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 2)" id="35671">
-		<category>Games</category>
-		<version>1.5.8.0</version>
-		<description>Gu Jian Qi Tan: Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 2)</description>
-		<rom name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 2).iso" size="3875110912" crc="00dfa48b" md5="cc665e66ac0f1d4ad6a88a70ed081a87" sha1="1af9f1acba3d09023dc05fc1d21fde3fa58585d1"/>
-	</game>
-	<game name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 3)" id="35672">
-		<category>Games</category>
-		<version>1.5.8.0</version>
-		<description>Gu Jian Qi Tan: Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 3)</description>
-		<rom name="Gu Jian Qi Tan - Qin Xin Jian Po Jin He Zai (Taiwan) (Disc 3).iso" size="2222358528" crc="7203932b" md5="8705d6acdb68aafef3d178931540382e" sha1="a2ca1425272ed0d33addef9468b2177a4841485c"/>
-	</game>
 	<game name="Gu Jian Qi Tan 2 - Yong Ye Chu Han Ning Bi Tian (Taiwan) (Disc 1)" id="33738">
 		<category>Games</category>
 		<serial>MFSA030122</serial>
@@ -185566,6 +185560,24 @@
 		<version>1.0.0</version>
 		<description>Gujian Qitan: Qinxin Jianpo Jin Hezai (China) (Disc 2)</description>
 		<rom name="Gujian Qitan - Qinxin Jianpo Jin Hezai (China) (Disc 2).iso" size="4005036032" crc="cd847ebd" md5="01aeccf09dbe62ba26e64c1bd194744d" sha1="74cba65f3b5eb62deee4aa7bbcde9de1b42642e5"/>
+	</game>
+	<game name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 1)" id="35670">
+		<category>Games</category>
+		<version>1.5.8.0</version>
+		<description>Gujian Qitan: Qinxin Jianpo Jin Hezai (Taiwan) (Disc 1)</description>
+		<rom name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 1).iso" size="3664052224" crc="9977ba96" md5="8bfdc45e3badf3fb1b7411192aa0bf4d" sha1="dccb7b80eb6588b22836f91e55f4ee4658dce74f"/>
+	</game>
+	<game name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 2)" id="35671">
+		<category>Games</category>
+		<version>1.5.8.0</version>
+		<description>Gujian Qitan: Qinxin Jianpo Jin Hezai (Taiwan) (Disc 2)</description>
+		<rom name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 2).iso" size="3875110912" crc="00dfa48b" md5="cc665e66ac0f1d4ad6a88a70ed081a87" sha1="1af9f1acba3d09023dc05fc1d21fde3fa58585d1"/>
+	</game>
+	<game name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 3)" id="35672">
+		<category>Games</category>
+		<version>1.5.8.0</version>
+		<description>Gujian Qitan: Qinxin Jianpo Jin Hezai (Taiwan) (Disc 3)</description>
+		<rom name="Gujian Qitan - Qinxin Jianpo Jin Hezai (Taiwan) (Disc 3).iso" size="2222358528" crc="7203932b" md5="8705d6acdb68aafef3d178931540382e" sha1="a2ca1425272ed0d33addef9468b2177a4841485c"/>
 	</game>
 	<game name="Guldans Rache (Germany)" id="130670">
 		<category>Add-Ons</category>
@@ -200624,7 +200636,7 @@
 	<game name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 1)" id="121727">
 		<category>Games</category>
 		<serial>S1000266</serial>
-		<version>1.0</version>
+		<version>1.00</version>
 		<description>Hobbit, The: The Prelude to the Lord of the Rings (Europe) (Disc 1)</description>
 		<rom name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 1).cue" size="134" crc="13927271" md5="7c5c7e8225282943613aac7cbd1752ac" sha1="62cdcaf8c9ae1dc5a344790f677f0496e0243593"/>
 		<rom name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 1).bin" size="766450944" crc="d69cd5dc" md5="7958a81cb3779b970ebf07085ebc4465" sha1="d1c43a08fef7457cef607095134d1f8bf0f152d6"/>
@@ -200639,7 +200651,7 @@
 	<game name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 2)" id="121728">
 		<category>Games</category>
 		<serial>S1000267, sov. 2.5.7.2.1</serial>
-		<version>1.0</version>
+		<version>1.00</version>
 		<description>Hobbit, The: The Prelude to the Lord of the Rings (Europe) (Disc 2)</description>
 		<rom name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 2).cue" size="134" crc="12cf54a0" md5="3d839b48affb0e8cf2f9cd936e2fc552" sha1="766deb7fa9139b0f9abd9fa1ffa55cc5d0d78453"/>
 		<rom name="Hobbit, The - The Prelude to the Lord of the Rings (Europe) (Disc 2).bin" size="759430224" crc="26078099" md5="0136848965d53042888aa38075c83180" sha1="95a5781f9ba97144ce41323c386ea31c5f197cd9"/>
@@ -204489,6 +204501,13 @@
 		<description>Humongous Entertainment: Interactive Demo Sampler (USA)</description>
 		<rom name="Humongous Entertainment - Interactive Demo Sampler (USA).cue" size="122" crc="2ed0e184" md5="112cf5b8421f6d28accd3d248bdebae3" sha1="ab04619648a904af7bb95a39781ed33462606b22"/>
 		<rom name="Humongous Entertainment - Interactive Demo Sampler (USA).bin" size="122405136" crc="b10c7af9" md5="b59dd856e57df1e74b8ecbeb850979bf" sha1="37add77d79bf662c0b4e1df9bb25d101b14dea51"/>
+	</game>
+	<game name="Humongous Entertainment - Interactive Demo Sampler (USA) (Rev 1)" id="141428">
+		<category>Demos</category>
+		<version>Rev 1</version>
+		<description>Humongous Entertainment: Interactive Demo Sampler (USA) (Rev 1)</description>
+		<rom name="Humongous Entertainment - Interactive Demo Sampler (USA) (Rev 1).cue" size="130" crc="19438753" md5="79fcf3919ec943d5d9f2688d3b17c94d" sha1="feb436cf9b3d8b9816e9173edd476a07d2d6ac08"/>
+		<rom name="Humongous Entertainment - Interactive Demo Sampler (USA) (Rev 1).bin" size="282578688" crc="82d3ac93" md5="2c89c734ac1177262dc19ad355021826" sha1="605ef634c08c5ceb23995bc88b018a7ea0252d6f"/>
 	</game>
 	<game name="Humongous Entertainment - Triple Treat 2 (USA)" id="135722">
 		<category>Games</category>
@@ -209889,6 +209908,14 @@
 		<description>Impossible Creatures (Germany) (Disc 1)</description>
 		<rom name="Impossible Creatures (Germany) (Disc 1).cue" size="105" crc="0d2fe04a" md5="23ba8aa1136fc71264038920c0868e84" sha1="39ac4ebb3101d28474e4bb5caafb0bb1e5cbc59f"/>
 		<rom name="Impossible Creatures (Germany) (Disc 1).bin" size="648900336" crc="645e0b36" md5="762feaca1b01b73403780bd0b4966581" sha1="a367e316e148707a7e915a512fcb28aecab441ee"/>
+	</game>
+	<game name="Impossible Creatures (Germany) (Disc 2)" id="141433">
+		<category>Games</category>
+		<serial>1202 Artikelnr. X08-72108 DE</serial>
+		<version>1.0</version>
+		<description>Impossible Creatures (Germany) (Disc 2)</description>
+		<rom name="Impossible Creatures (Germany) (Disc 2).cue" size="105" crc="0c72c69b" md5="0ca0ec9e06808781c04e52c89e59fa8b" sha1="cf35e7f0fb2061c17844c35199111a6c90291fa9"/>
+		<rom name="Impossible Creatures (Germany) (Disc 2).bin" size="756466704" crc="ffae3e1d" md5="ab6393ea268a50de5a7637b6c32fe0ae" sha1="13f4d3c21572be8c90f4325296ae392bcd0110b1"/>
 	</game>
 	<game name="Impossible Creatures (Russia) (En,Ru)" id="110399">
 		<category>Games</category>
@@ -217582,10 +217609,10 @@
 	</game>
 	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1)" id="67892">
 		<category>Games</category>
-		<serial>LONG7CD3GB</serial>
+		<serial>LONG7CD3GB, ORE05100896D1</serial>
 		<version>1.07F</version>
 		<description>Jane's Combat Simulations: AH-64D Longbow (Europe) (Disc 1)</description>
-		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).cue" size="126" crc="6d18fcb8" md5="870b5f7560f4afce4f4fb4170ffc4c26" sha1="0d3de4e9bc65713d287e58109468ffba963cf356"/>
+		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).cue" size="149" crc="fa292ef7" md5="ede0471ce44b87e8caf639a116a2f75b" sha1="d5791288e253e1b19a1d096fd7224bc6e11547d8"/>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 1).bin" size="611503536" crc="ba8079da" md5="90efb050bf141cdeeef171aa8520a53f" sha1="d85f5c9da2e699ea9a4164232ffdf5ad5931d999"/>
 	</game>
 	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2)" id="67893">
@@ -217595,6 +217622,14 @@
 		<description>Jane's Combat Simulations: AH-64D Longbow (Europe) (Disc 2)</description>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2).cue" size="126" crc="6c45da69" md5="a50a8bcb0d464761a099285e823272ab" sha1="ea356aee33536aab636ab689de485eb5c7ba8aa9"/>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2).bin" size="680983968" crc="c4a09a0f" md5="a38add30a150681f787cc7e42f05a393" sha1="d11931230bc0aef28e2f013805d8e4c9330f96bb"/>
+	</game>
+	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2) (Alt 2)" id="64758">
+		<category>Games</category>
+		<serial>ECA532, ORE05100896D2</serial>
+		<version>1.07F</version>
+		<description>Jane's Combat Simulations: AH-64D Longbow (Europe) (Disc 2) (Alt 2)</description>
+		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2) (Alt 2).cue" size="157" crc="a3d5bf0a" md5="eb770c0cf8c39aba95817f07debfe493" sha1="aeaed18b2814fc59bf56bbc88ee4cd936fbbb9b3"/>
+		<rom name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2) (Alt 2).bin" size="680631168" crc="c054414b" md5="ff4829b2ea72868ba185e5e23f65ffe3" sha1="3179084029cbe410fe08d48f5bb44f5a4604bce4"/>
 	</game>
 	<game name="Jane's Combat Simulations - AH-64D Longbow (Europe) (Disc 2) (Alt)" id="109533">
 		<category>Games</category>
@@ -217627,14 +217662,6 @@
 		<description>Jane's Combat Simulations: AH-64D Longbow (Italy) (Disc 1) (Rerelease)</description>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Italy) (Disc 1) (Rerelease).cue" size="160" crc="4dcd7239" md5="bd62003e0dc0e6f0177da0ef64226fd2" sha1="6e055ba489ed41e705fd8d5b9149f885b5e09933"/>
 		<rom name="Jane's Combat Simulations - AH-64D Longbow (Italy) (Disc 1) (Rerelease).bin" size="622042848" crc="2d4f2614" md5="132203e009f194808a5349170709e9ca" sha1="3577745a176626dbb1a642d0d3772f28e956ad9d"/>
-	</game>
-	<game name="Jane's Combat Simulations - AH-64D Longbow (Italy) (Disc 2) (Rerelease)" id="64758">
-		<category>Games</category>
-		<serial>ECA532</serial>
-		<version>1.07 f</version>
-		<description>Jane's Combat Simulations: AH-64D Longbow (Italy) (Disc 2) (Rerelease)</description>
-		<rom name="Jane's Combat Simulations - AH-64D Longbow (Italy) (Disc 2) (Rerelease).cue" size="160" crc="bf6c5795" md5="aeb7239ef2bea5dd483a269038558046" sha1="bb988d73b0dc5b56195281c0f4324a357fe76ebf"/>
-		<rom name="Jane's Combat Simulations - AH-64D Longbow (Italy) (Disc 2) (Rerelease).bin" size="680631168" crc="c054414b" md5="ff4829b2ea72868ba185e5e23f65ffe3" sha1="3179084029cbe410fe08d48f5bb44f5a4604bce4"/>
 	</game>
 	<game name="Jane's Combat Simulations - AH-64D Longbow (USA) (Limited Edition)" id="11601">
 		<category>Demos</category>
@@ -217774,12 +217801,12 @@
 		<rom name="Jane's Combat Simulations - F-15 (USA) (Disc 2) (Rerelease) (1999-10-04).cue" size="161" crc="666908be" md5="605439433faa2cb7765807a647d534ab" sha1="0348d500fa77a6a9387eb661f0afd4c7a6496502"/>
 		<rom name="Jane's Combat Simulations - F-15 (USA) (Disc 2) (Rerelease) (1999-10-04).bin" size="617715168" crc="d80bf489" md5="4ae248b20f523992ee901f7af88ad14a" sha1="a11352386a04c4b78c80042c36d2c28d9e26e10f"/>
 	</game>
-	<game name="Jane's Combat Simulations - F-A-18 Simulator (Germany)" id="72143">
+	<game name="Jane's Combat Simulations - F-A-18 Simulator (Germany) (En,De)" id="72143">
 		<category>Games</category>
 		<serial>EAG08902542D</serial>
-		<description>Jane's Combat Simulations: F/A-18 Simulator (Germany)</description>
-		<rom name="Jane's Combat Simulations - F-A-18 Simulator (Germany).cue" size="120" crc="3972cd51" md5="68e9ec2f612c84e5c8c65a9602431a6f" sha1="90cda8af87e31bb2802e71eb83034958a69c9b14"/>
-		<rom name="Jane's Combat Simulations - F-A-18 Simulator (Germany).bin" size="756113904" crc="5a70cb54" md5="c106b8282e6f36038ebea8e0f7f12036" sha1="21568f3cc67da81384d48eb73a5511779a10090e"/>
+		<description>Jane's Combat Simulations: F/A-18 Simulator (Germany) (En,De)</description>
+		<rom name="Jane's Combat Simulations - F-A-18 Simulator (Germany) (En,De).cue" size="128" crc="f879bafc" md5="bd8437ee74a7dbf17dd5259a8622ac31" sha1="05b85639d9cb3d894a3f329b3dab7b7bb541893f"/>
+		<rom name="Jane's Combat Simulations - F-A-18 Simulator (Germany) (En,De).bin" size="756113904" crc="5a70cb54" md5="c106b8282e6f36038ebea8e0f7f12036" sha1="21568f3cc67da81384d48eb73a5511779a10090e"/>
 	</game>
 	<game name="Jane's Combat Simulations - F-A-18 Simulator (USA) (En,De)" id="59009">
 		<category>Games</category>
@@ -237343,6 +237370,12 @@
 		<description>Laura's Ster (Netherlands)</description>
 		<rom name="Laura's Ster (Netherlands).cue" size="92" crc="85006ad7" md5="6f9a9fce9b92209c3ad5687478b3fad1" sha1="229bc561d516e85b93ada68e4adeccd7ed67485e"/>
 		<rom name="Laura's Ster (Netherlands).bin" size="576719808" crc="4c4de6b9" md5="05367e468843023fd329ced7cb63524e" sha1="687e8e35f110beab00d3e91fbc4f4d977d572a91"/>
+	</game>
+	<game name="Lavyrinthos tis Gnosis, O (Greece)" id="141429">
+		<category>Educational</category>
+		<description>Lavyrinthos tis Gnosis, O (Greece)</description>
+		<rom name="Lavyrinthos tis Gnosis, O (Greece).cue" size="100" crc="14d1096c" md5="5b4073f8c85b9a665424708356c76718" sha1="6758b579524d277064a8454985dc80984caf9a13"/>
+		<rom name="Lavyrinthos tis Gnosis, O (Greece).bin" size="552541248" crc="de205c17" md5="78758f6b4709d9f43115bc8ced1409ae" sha1="4f3d419ed2f18d930969b0f25ce1ef0c8d39f0ee"/>
 	</game>
 	<game name="Law &amp; Order - Bei Aufschlag Mord (Germany) (Disc 1)" id="110199">
 		<category>Games</category>
@@ -269247,12 +269280,12 @@
 		<description>Medieval: Total War: Gold Edition (Argentina) (En,Fr,De,Es,It)</description>
 		<rom name="Medieval - Total War - Gold Edition (Argentina) (En,Fr,De,Es,It).iso" size="2593718272" crc="f93fd7e3" md5="8aa20a992803413a56f0b2217d3d048d" sha1="37554e9b364a925fc46718185a36eb5bbcaa90f3"/>
 	</game>
-	<game name="Medieval - Total War - Gold Edition (Europe) (En,Fr,De,Es,It)" id="83408">
+	<game name="Medieval - Total War - Gold Edition (USA, Europe) (En,Fr,De,Es,It)" id="83408">
 		<category>Games</category>
 		<serial>DIS-TWEMED, SEGA-PC126-R, SEGA-PC028</serial>
 		<version>2.01</version>
-		<description>Medieval: Total War: Gold Edition (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Medieval - Total War - Gold Edition (Europe) (En,Fr,De,Es,It).iso" size="2596012032" crc="8141fb59" md5="5bf4c14b5bf1e1e2f88f6ff2d24e0fab" sha1="242d5699416f192635a8fb63d853db709b8efe18"/>
+		<description>Medieval: Total War: Gold Edition (USA, Europe) (En,Fr,De,Es,It)</description>
+		<rom name="Medieval - Total War - Gold Edition (USA, Europe) (En,Fr,De,Es,It).iso" size="2596012032" crc="8141fb59" md5="5bf4c14b5bf1e1e2f88f6ff2d24e0fab" sha1="242d5699416f192635a8fb63d853db709b8efe18"/>
 	</game>
 	<game name="Medieval - Total War - The Complete Edition (Romania)" id="73792">
 		<category>Games</category>
@@ -275523,14 +275556,6 @@
 		<rom name="Microsoft Golf 1998 Edition (Germany).cue" size="103" crc="635afa02" md5="72b4886c620e44d3de8a78a726a92802" sha1="f08c0a839f20189331bdbd50204a5550387e8614"/>
 		<rom name="Microsoft Golf 1998 Edition (Germany).bin" size="776620992" crc="7717a14f" md5="d2249265f97160f0567f92536f8c74bb" sha1="3196be444642a98414f471fcc1914810b9b4c231"/>
 	</game>
-	<game name="Microsoft Golf 1998 Edition (UK)" id="16555">
-		<category>Games</category>
-		<serial>0398 Part No. X03-64700</serial>
-		<version>4.0.57.0326</version>
-		<description>Microsoft Golf 1998 Edition (UK)</description>
-		<rom name="Microsoft Golf 1998 Edition (UK).cue" size="98" crc="dc4ed939" md5="e08bf81454b6fdc7eefc84aa53c1c1c5" sha1="c3eb4ad279ed19e18b049c2de2ca2bc561770cb7"/>
-		<rom name="Microsoft Golf 1998 Edition (UK).bin" size="777587664" crc="18dbfc45" md5="cea58b9da099ed3bb58e2b0c8338feb9" sha1="e60da72c5966b26173dbf0fe5d6514db6b720bb7"/>
-	</game>
 	<game name="Microsoft Golf 1998 Edition (USA) (OEM)" id="29787">
 		<category>Games</category>
 		<serial>0398 Part No. X03-64700</serial>
@@ -275546,6 +275571,14 @@
 		<description>Microsoft Golf 1998 Edition (USA) (Rerelease)</description>
 		<rom name="Microsoft Golf 1998 Edition (USA) (Rerelease).cue" size="111" crc="6c794024" md5="298945c89942670eea3d1209118b15ea" sha1="7d82d5a273246539c171397af483efce38684960"/>
 		<rom name="Microsoft Golf 1998 Edition (USA) (Rerelease).bin" size="782564496" crc="58b28fd2" md5="11f26650d5626cca2c27d9a2ce4426ce" sha1="1d24dd13f2bf5e47df1797f7ab2fd2cf2a6b8f7d"/>
+	</game>
+	<game name="Microsoft Golf 1998 Edition (USA, Europe)" id="16555">
+		<category>Games</category>
+		<serial>0398 Part No. X03-64700</serial>
+		<version>4.0</version>
+		<description>Microsoft Golf 1998 Edition (USA, Europe)</description>
+		<rom name="Microsoft Golf 1998 Edition (USA, Europe).cue" size="107" crc="d253e928" md5="09c411ae0c288956c0d49b8a06011c18" sha1="c14b6aa9c1bd7d55a7d58e7d4b48b9007ae93e24"/>
+		<rom name="Microsoft Golf 1998 Edition (USA, Europe).bin" size="777587664" crc="18dbfc45" md5="cea58b9da099ed3bb58e2b0c8338feb9" sha1="e60da72c5966b26173dbf0fe5d6514db6b720bb7"/>
 	</game>
 	<game name="Microsoft Golf 1998 Special Edition (USA)" id="126621">
 		<category>Demos</category>
@@ -344317,6 +344350,11 @@
 		<description>Postal 4: No Regerts (USA)</description>
 		<rom name="Postal 4 - No Regerts (USA).iso" size="7869792256" crc="0025815d" md5="9deca21da55dd482954c544273104155" sha1="481eb92fde0ab4db77a1454eb09c05d1a62cf5ff"/>
 	</game>
+	<game name="Postal Fudge Pack - Re-Packed &amp; Extra Fudged (USA)" id="141431">
+		<category>Games</category>
+		<description>Postal Fudge Pack: Re-Packed &amp; Extra Fudged (USA)</description>
+		<rom name="Postal Fudge Pack - Re-Packed &amp; Extra Fudged (USA).iso" size="28451012608" crc="6be0ace8" md5="c387ee36760b22e2a00d86cb544d9a62" sha1="d35930e340a02c8dc3602dab4948135a7c6a2960"/>
+	</game>
 	<game name="Postal III (Russia) (Disc 1)" id="109021">
 		<category>Games</category>
 		<description>Postal III (Russia) (Disc 1)</description>
@@ -409595,6 +409633,12 @@
 		<rom name="Slot Shite kara ne (Japan).cue" size="92" crc="6f8b4257" md5="109141e364080e3f74291373b59a2d85" sha1="84b78c6193eff459487cb2f71e4fab9c4aa5a7b7"/>
 		<rom name="Slot Shite kara ne (Japan).bin" size="558637632" crc="0c86bc6f" md5="210540dac3680a905047de5ec3d6dd08" sha1="7ffb2b3a403fde3accfcd736dd160052382804f7"/>
 	</game>
+	<game name="Slots &amp; Casino (USA)" id="141434">
+		<category>Games</category>
+		<description>Slots &amp; Casino (USA)</description>
+		<rom name="Slots &amp; Casino (USA).cue" size="86" crc="f433bb77" md5="c32b0b60b6dd0b30b3d0dedd5f9da3cf" sha1="7b330257ed034e61c725b7b3a8747a232784cbf2"/>
+		<rom name="Slots &amp; Casino (USA).bin" size="189357168" crc="2c17a370" md5="a7230d4baf86fc9422372dab81e49581" sha1="6cc62f52ed41cbbf8a48f0e9422041961a6040c8"/>
+	</game>
 	<game name="Slots 100 (USA)" id="67379">
 		<category>Games</category>
 		<serial>CDR712D1, SJ 062001</serial>
@@ -425164,12 +425208,12 @@
 		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Europe) (En,Fr,De,Es) (Rerelease).cue" size="142" crc="d35fc2db" md5="b75c0689adad1b2c63c5e4b9fdf16267" sha1="c7234342c396e224ce49c1fbc5dc070016ff8b77"/>
 		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Europe) (En,Fr,De,Es) (Rerelease).bin" size="775294464" crc="27e63aa6" md5="73480f27b7c48ee0c64f161545e9fe19" sha1="0c64c367a61545d359e0a3589e3cf08df8c18921"/>
 	</game>
-	<game name="Star Wars - Jedi Knight II - Jedi Outcast (Germany)" id="61059">
+	<game name="Star Wars - Jedi Knight II - Jedi Outcast (Germany) (En,Fr,De)" id="61059">
 		<category>Games</category>
 		<serial>32573.101.GM</serial>
-		<description>Star Wars: Jedi Knight II: Jedi Outcast (Germany)</description>
-		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Germany).cue" size="117" crc="92429881" md5="e921169331157f5a2e5232cc122260e9" sha1="583c92207920a99784298910522fae64b848a3e7"/>
-		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Germany).bin" size="773902080" crc="767039b6" md5="8126d14df3e0ef6fcac671ba9664d2cd" sha1="4c14d577a06d325216c590237375c1ae51e08c55"/>
+		<description>Star Wars: Jedi Knight II: Jedi Outcast (Germany) (En,Fr,De)</description>
+		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Germany) (En,Fr,De).cue" size="128" crc="d3c6c407" md5="6eb5e9a89cc03ec60af1010a1d6def3d" sha1="4e086e4f199d4630a4b5d8e3149f07f484ee3549"/>
+		<rom name="Star Wars - Jedi Knight II - Jedi Outcast (Germany) (En,Fr,De).bin" size="773902080" crc="767039b6" md5="8126d14df3e0ef6fcac671ba9664d2cd" sha1="4c14d577a06d325216c590237375c1ae51e08c55"/>
 	</game>
 	<game name="Star Wars - Jedi Knight II - Jedi Outcast (Germany) (Rerelease)" id="138861">
 		<category>Games</category>
@@ -445866,6 +445910,13 @@
 		<rom name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv).cue" size="107" crc="98ef98f4" md5="6542cd2b7e5156ba1c062bcbce2615c2" sha1="da033a2334af92bf53c875036a80a023345b4c7c"/>
 		<rom name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv).bin" size="633492384" crc="6f84657a" md5="3e9ad9ff1520d754bb6c02e3150a9259" sha1="0e692d3ea057243fdafe8b6b751d998ac5d2dcad"/>
 	</game>
+	<game name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Alt)" id="72195">
+		<category>Games</category>
+		<serial>BFD08903316D, BFS08903316D</serial>
+		<description>Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Alt)</description>
+		<rom name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Alt).cue" size="113" crc="3d2dabec" md5="3d62318834ee2cb2e01aafaa28bdda18" sha1="2688915d720aaa166cecb8cb74919cccf66927a6"/>
+		<rom name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Alt).bin" size="633492384" crc="ccd70e5e" md5="d787e8c56886c1e48e5015f1efd81e6d" sha1="13f167cfbdf03c389379ca39d20e1f9b2b5fc172"/>
+	</game>
 	<game name="Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Sold Out Software)" id="87888">
 		<category>Games</category>
 		<description>Theme Park Inc. (Europe) (En,Fr,De,Nl,Sv) (Sold Out Software)</description>
@@ -445878,13 +445929,6 @@
 		<description>Theme Park Inc. (UK) (Sold Out Software)</description>
 		<rom name="Theme Park Inc. (UK) (Sold Out Software).cue" size="106" crc="1668aee0" md5="9fe85951338cee10890831759467a9a2" sha1="6960d751006a83c269e80793ea4e7714308e9415"/>
 		<rom name="Theme Park Inc. (UK) (Sold Out Software).bin" size="788889024" crc="99cd32ac" md5="db3bc0ad4962bc942539868ed377cca3" sha1="e6f2ef006d64d44a75d2462bbcc5a0c003fda325"/>
-	</game>
-	<game name="Theme Park Manager (Germany)" id="72195">
-		<category>Games</category>
-		<serial>BFD08903316D</serial>
-		<description>Theme Park Manager (Germany)</description>
-		<rom name="Theme Park Manager (Germany).cue" size="94" crc="c7ac745f" md5="a84b931dd3611bd4c52539222bc83d7f" sha1="c329eb1812f1629382431081c64dfa691bd6eaed"/>
-		<rom name="Theme Park Manager (Germany).bin" size="633492384" crc="ccd70e5e" md5="d787e8c56886c1e48e5015f1efd81e6d" sha1="13f167cfbdf03c389379ca39d20e1f9b2b5fc172"/>
 	</game>
 	<game name="Theme Park Manager (Germany) (Tandem)" id="126064">
 		<category>Games</category>
@@ -445923,6 +445967,7 @@
 	</game>
 	<game name="Theme Park World (Germany) (En,Fr,De,Sv,Da) (Rerelease)" id="9465">
 		<category>Games</category>
+		<serial>BFD08903973D</serial>
 		<description>Theme Park World (Germany) (En,Fr,De,Sv,Da) (Rerelease)</description>
 		<rom name="Theme Park World (Germany) (En,Fr,De,Sv,Da) (Rerelease).cue" size="121" crc="407305d8" md5="f0419d1acc7ad2e68aabd4077b4712d2" sha1="1751edc178be72ba2ded45176549b64ac9d33ce3"/>
 		<rom name="Theme Park World (Germany) (En,Fr,De,Sv,Da) (Rerelease).bin" size="779278752" crc="5058015e" md5="3c6590e438b3134e9208b407cc970d33" sha1="85d0d799293c1134372e5b90f6451dbdfe17f77f"/>
@@ -445955,6 +446000,12 @@
 		<description>Theme Park World (Poland)</description>
 		<rom name="Theme Park World (Poland).cue" size="91" crc="15efbe56" md5="91f938daa3ae5a217941b8e149e5ee81" sha1="7c92441250468178b70f8fda7112e9140a809481"/>
 		<rom name="Theme Park World (Poland).bin" size="711736368" crc="1236ced5" md5="4cb046ff1138a84449682d143b028678" sha1="004052779ae4d34bfcbf2daadeccb909ba48016f"/>
+	</game>
+	<game name="Theme Park World (Portugal) (En,Fr,De,Sv,Da)" id="141440">
+		<category>Games</category>
+		<description>Theme Park World (Portugal) (En,Fr,De,Sv,Da)</description>
+		<rom name="Theme Park World (Portugal) (En,Fr,De,Sv,Da).cue" size="110" crc="0338cbe5" md5="5cb88c643c1f279a0e1fc5eb01f3f508" sha1="ddb73bda4b865939b825b738190762a6c8626bdb"/>
+		<rom name="Theme Park World (Portugal) (En,Fr,De,Sv,Da).bin" size="765895872" crc="e3bfc76f" md5="5603aec07a2963b7ba9e21ff39c327b9" sha1="ad5c110ed4e3965fefcf32a301e7e140ea4f5f93"/>
 	</game>
 	<game name="Theme Park World (UK) (Rolling Demo)" id="91256">
 		<category>Video</category>
@@ -461462,6 +461513,20 @@
 		<rom name="Total Club Manager 2004 (Portugal) (Demo).cue" size="107" crc="e7b418df" md5="cc81b64f38ce2879f531e298e88d62b0" sha1="6af23481cb43b5f18be0d38868893a21e3c687a5"/>
 		<rom name="Total Club Manager 2004 (Portugal) (Demo).bin" size="799428336" crc="69a8d2fe" md5="e0dd76b72fa3e130ddfde2cf883ed580" sha1="aa132dcde2f571716b386f3ad47b25294bcf855b"/>
 	</game>
+	<game name="Total Club Manager 2004 (Portugal) (Disc 1)" id="141426">
+		<category>Games</category>
+		<serial>EAE08004037D, 63332</serial>
+		<description>Total Club Manager 2004 (Portugal) (Disc 1)</description>
+		<rom name="Total Club Manager 2004 (Portugal) (Disc 1).cue" size="109" crc="20fa5ef6" md5="703646b0d5d520b15ca0d4b1c2ac94d3" sha1="c52e6bb50b68626818fa0f6c67a836018d631796"/>
+		<rom name="Total Club Manager 2004 (Portugal) (Disc 1).bin" size="672152208" crc="c696910e" md5="720e609757c1cc630b0c6da9d76dafc6" sha1="aec766d59b61dfd49f6b22524f92a5f608c07a85"/>
+	</game>
+	<game name="Total Club Manager 2004 (Portugal) (Disc 2)" id="141427">
+		<category>Games</category>
+		<serial>EAE08004037D2, 63332</serial>
+		<description>Total Club Manager 2004 (Portugal) (Disc 2)</description>
+		<rom name="Total Club Manager 2004 (Portugal) (Disc 2).cue" size="109" crc="21a77827" md5="965119f830f6bac3cb5fc363858cd3f4" sha1="46fd21286114c6bdda60302f2627d2bdefea7372"/>
+		<rom name="Total Club Manager 2004 (Portugal) (Disc 2).bin" size="601655712" crc="0123aa2a" md5="ad5f72522acc62107e0c77cacaafaabf" sha1="f1aeb5d17eaf83ae43a7a5a3d27226d3fc217a63"/>
+	</game>
 	<game name="Total Club Manager 2004 (Sweden) (Demo)" id="138107">
 		<category>Demos</category>
 		<serial>EAE08004037DD</serial>
@@ -474937,7 +475002,7 @@
 	</game>
 	<game name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2)" id="82406">
 		<category>Games</category>
-		<serial>652038-CD2</serial>
+		<serial>652038-CD2, 751830-CD2</serial>
 		<description>Uru: Complete Chronicles (USA) (En,Fr,De) (Disc 2)</description>
 		<rom name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2).cue" size="117" crc="f997f0c9" md5="b29bb763d35e7dc2d66d1b633cb5305b" sha1="ad4a523ab6972a4b2c564300d63999aaf062e075"/>
 		<rom name="Uru - Complete Chronicles (USA) (En,Fr,De) (Disc 2).bin" size="441143472" crc="141ef5ce" md5="f936f93393b70f24f98b19903ffee958" sha1="241541b0c98f8c57343321230782891e993814c1"/>

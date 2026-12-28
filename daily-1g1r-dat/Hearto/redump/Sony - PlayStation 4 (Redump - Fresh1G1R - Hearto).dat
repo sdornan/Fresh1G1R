@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sony - PlayStation 4 (Retool)</name>
-		<description>Sony - PlayStation 4 (2,041) (-y) [-aAbBcefkmMoprv] (2026-12-26 11-13-50) (Retool)</description>
-		<version>2026-12-26 11-13-50</version>
-		<date>2026-12-27 08-32-45</date>
+		<description>Sony - PlayStation 4 (2,045) (-y) [-aAbBcefkmMoprv] (2026-12-27 18-03-26) (Retool)</description>
+		<version>2026-12-27 18-03-26</version>
+		<date>2026-12-28 09-37-36</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -3756,6 +3756,13 @@
 		<version>02.00</version>
 		<rom name="Dreams (USA) (En,Fr,Es,Pt).iso" size="25024331776" crc="64cf4678" md5="5e6c8ccca8cd2b2d325b09754dc393fa" sha1="4a95b8ecc8b20878a119e28cb6534378c3dfef9c"/>
 	</game>
+	<game name="Dreams Universe (Japan)" id="141436">
+		<category>Games</category>
+		<description>Dreams Universe (Japan)</description>
+		<serial>PCJS 66065</serial>
+		<version>02.00</version>
+		<rom name="Dreams Universe (Japan).iso" size="25024331776" crc="38fb2f95" md5="38457e10477c40b504cb8c19918e7279" sha1="5dd5e445b65fde8de4975feafe7d274eb1224c42"/>
+	</game>
 	<game name="Drive! Drive! Drive! (USA)" id="86878">
 		<category>Games</category>
 		<description>Drive! Drive! Drive! (USA)</description>
@@ -4785,6 +4792,13 @@
 		<version>01.00</version>
 		<rom name="Firewall - Zero Hour (USA).iso" size="11480858624" crc="cb8133a7" md5="49ea779bdb5cab4dfc72fcbe29efa328" sha1="8a36c22ffeaf752c0595a592b0767aec48263534"/>
 	</game>
+	<game name="Fist - Guren-jou no Yami (Japan)" id="141438">
+		<category>Games</category>
+		<description>Fist: Guren-jou no Yami (Japan)</description>
+		<serial>PLJM 16887</serial>
+		<version>01.01</version>
+		<rom name="Fist - Guren-jou no Yami (Japan).iso" size="25024331776" crc="f45bb670" md5="a2070da38fb8dfa3ce6c905d0d6332fc" sha1="83d82a2596dcff93a1dee141bf91f56faa5d4ac8"/>
+	</game>
 	<game name="Fist of the North Star - Lost Paradise (USA)" id="67757">
 		<category>Games</category>
 		<description>Fist of the North Star: Lost Paradise (USA)</description>
@@ -5485,12 +5499,12 @@
 		<version>01.01</version>
 		<rom name="Grid (USA) (En,Fr,De,Es,It,Pt,Pl).iso" size="48591142912" crc="8fd68847" md5="05cf342bb6517a994858b08a733b6f36" sha1="abaafe5d0a40fa2a43a0f45bf1c3ae82747ed9c5"/>
 	</game>
-	<game name="Grid Legends (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru)" id="95890">
+	<game name="Grid Legends (USA, Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru)" id="95890">
 		<category>Games</category>
-		<description>Grid Legends (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru)</description>
-		<serial>CUSA-28261</serial>
+		<description>Grid Legends (USA, Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru)</description>
+		<serial>CUSA-28261, PLJM 17002</serial>
 		<version>01.00</version>
-		<rom name="Grid Legends (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).iso" size="37441241088" crc="fc8f05fe" md5="673958b48423386d5bc5c78b8ef77699" sha1="c56c508130b778705ee3b11663001f51c569156f"/>
+		<rom name="Grid Legends (USA, Japan) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).iso" size="37441241088" crc="fc8f05fe" md5="673958b48423386d5bc5c78b8ef77699" sha1="c56c508130b778705ee3b11663001f51c569156f"/>
 	</game>
 	<game name="Grim Fandango Remastered (USA)" id="86879">
 		<category>Games</category>
@@ -8906,6 +8920,13 @@
 		<version>01.00</version>
 		<rom name="Ninja Gaiden - Master Collection (Japan, Asia).iso" size="25024331776" crc="0b2edb88" md5="f685d234cf67d40263ec4d1a488473ab" sha1="a4f868bf22199cd7a6c6977bcd465bc9155b2889"/>
 	</game>
+	<game name="Ninja Jajamaru - Collection (Japan)" id="141437">
+		<category>Games</category>
+		<description>Ninja Jajamaru: Collection (Japan)</description>
+		<serial>PLJM 16432</serial>
+		<version>01.01</version>
+		<rom name="Ninja Jajamaru - Collection (Japan).iso" size="2047475712" crc="308ed09a" md5="1e5fa37996bc63aa8a4cc703717350a8" sha1="84d12d26bd196162e5935a1844cc7fad38e4e22e"/>
+	</game>
 	<game name="Ninja Jajamaru - The Great Yokai Battle +Hell - Deluxe Edition (Europe)" id="140675">
 		<category>Games</category>
 		<description>Ninja Jajamaru: The Great Yokai Battle +Hell: Deluxe Edition (Europe)</description>
@@ -10731,6 +10752,13 @@
 		<serial>CUSA-28559</serial>
 		<version>01.00</version>
 		<rom name="Rugby 22 (Europe).iso" size="6274940928" crc="80e6cd16" md5="175afed3f1ed62ded12aa1f022636774" sha1="0c1fd5a74b9cdaddfce42f0429efaea521943dda"/>
+	</game>
+	<game name="Rugby League 26 (Europe)" id="141435">
+		<category>Games</category>
+		<description>Rugby League 26 (Europe)</description>
+		<serial>CUSA-53162</serial>
+		<version>01.00</version>
+		<rom name="Rugby League 26 (Europe).iso" size="14835777536" crc="41527589" md5="be297231d9422c4840086af90791cae3" sha1="2b02b06ef744515d6a37566991a5e65a05d5238a"/>
 	</game>
 	<game name="Rugby League Live 3 (Australia)" id="136974">
 		<category>Games</category>

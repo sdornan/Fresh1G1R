@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Sega - Dreamcast</name>
-		<description>Sega - Dreamcast - Datfile (1527) (2026-12-26 23-23-26)</description>
-		<version>2026-12-26 23-23-26</version>
-		<date>2026-12-26 23-23-26</date>
+		<description>Sega - Dreamcast - Datfile (1529) (2026-12-28 05-37-01)</description>
+		<version>2026-12-28 05-37-01</version>
+		<date>2026-12-28 05-37-01</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -17029,7 +17029,6 @@
 	</game>
 	<game name="Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es) (Beta) (2001-05-21)" id="102507">
 		<category>Preproduction</category>
-		<serial>MK-5111750</serial>
 		<version>1.002</version>
 		<description>Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es) (Beta) (2001-05-21)</description>
 		<rom name="Sonic Adventure 2 (Europe) (En,Ja,Fr,De,Es) (Beta) (2001-05-21).cue" size="483" crc="6deb83ca" md5="edfe3109f9522165d9ab5634e3ee44cc" sha1="5cd927f168321244625111723fc8315f672602b9"/>
@@ -20454,6 +20453,22 @@
 		<rom name="Utau - Tumbling Dice (Japan) (Track 1).bin" size="705600" crc="3015ca01" md5="0871294e5b6ffbe80d92580272af8c68" sha1="2a83ae11249db3362c0a4bf1c347d5b85f563729"/>
 		<rom name="Utau - Tumbling Dice (Japan) (Track 2).bin" size="2302608" crc="a9684d33" md5="3a23931b29da109b04737c79cbcc18fc" sha1="1312a9ce85a306e731945dc0e97a047b2a7c6187"/>
 		<rom name="Utau - Tumbling Dice (Japan) (Track 3).bin" size="1185760800" crc="17d089d9" md5="6ab528d54a4407ad86d901a74d6bebf3" sha1="a3b57e4cdcc75ed19608f8519f708ff41ded35f2"/>
+	</game>
+	<game name="Utopia Boot CD V1.1 (Russia) (Unl)" id="141444">
+		<category>Applications</category>
+		<version>1.000</version>
+		<description>Utopia Boot CD V1.1 (Russia) (Unl)</description>
+		<rom name="Utopia Boot CD V1.1 (Russia) (Unl).cue" size="252" crc="c3eb1928" md5="43667d0da7f39e040c589a2afa4d08b5" sha1="1c14b4cc987d38bb424750f7ac7168a099f8283e"/>
+		<rom name="Utopia Boot CD V1.1 (Russia) (Unl) (Track 1).bin" size="710304" crc="9a778489" md5="739bc35ed6de4762ea5d5eedb17b3250" sha1="7dc7c869c19e08d9d6fd64ceccba165bf1ac1cf9"/>
+		<rom name="Utopia Boot CD V1.1 (Russia) (Unl) (Track 2).bin" size="2827104" crc="2f4c27fe" md5="7f9c6d3eda163f0ea6d0a46592f1347a" sha1="db437b2fcc88560ed85dd3c5d181b66669aa4a86"/>
+	</game>
+	<game name="Utopia Boot CD V1.2 (Russia) (Unl)" id="141443">
+		<category>Applications</category>
+		<version>1.000</version>
+		<description>Utopia Boot CD V1.2 (Russia) (Unl)</description>
+		<rom name="Utopia Boot CD V1.2 (Russia) (Unl).cue" size="247" crc="cc801c63" md5="da917f68b53cbb6236e0b0ee80df829c" sha1="54752f18c41bf0d4c45215330a0363cd3035d9da"/>
+		<rom name="Utopia Boot CD V1.2 (Russia) (Unl) (Track 1).bin" size="1001952" crc="8547a486" md5="c3bc14844ee2e01c7a3b098ca86a9d20" sha1="5c2d4dc0954a919db7a1726e43116d79ef305eae"/>
+		<rom name="Utopia Boot CD V1.2 (Russia) (Unl) (Track 2).bin" size="2469600" crc="968681b1" md5="9eb5f4aaaa8bbb167d22cf817b732683" sha1="f248f7723878a7612ff5c09d9eba1d3010c991d8"/>
 	</game>
 	<game name="V-Rally 2 - Expert Edition (Europe) (En,Fr,De)" id="19670">
 		<category>Games</category>
