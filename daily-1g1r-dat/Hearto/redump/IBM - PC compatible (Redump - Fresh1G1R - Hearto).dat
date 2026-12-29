@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (26,962) (-y) [-aAbBcefkmMoprv] (2026-12-28 05-27-01) (Retool)</description>
-		<version>2026-12-28 05-27-01</version>
-		<date>2026-12-28 09-37-28</date>
+		<description>IBM - PC compatible (26,962) (-y) [-aAbBcefkmMoprv] (2026-12-29 05-54-21) (Retool)</description>
+		<version>2026-12-29 05-54-21</version>
+		<date>2026-12-29 09-23-40</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -11017,17 +11017,17 @@
 		<serial>ECD900032D UK00091006-01</serial>
 		<rom name="Anno 1701 (Europe).iso" size="4697497600" crc="d228c701" md5="8e1cb9d0334bfb4266953a3e0051d210" sha1="53b0aae28775c588fd2133adf6775060864e604e"/>
 	</game>
+	<game name="Anno 1701 (Europe) (Test Disc)" id="141442">
+		<category>Preproduction</category>
+		<description>Anno 1701 (Europe) (Test Disc)</description>
+		<rom name="Anno 1701 (Europe) (Test Disc).bin" size="781569600" crc="bfe160c8" md5="7ca8c125487588e7e032d74e73c60b26" sha1="8569cf861d8775c348dce19044c55f44064ea143"/>
+		<rom name="Anno 1701 (Europe) (Test Disc).cue" size="96" crc="f89c8f7b" md5="979a11419246aa2d8dd01cd212c0a0a5" sha1="36805a9d9b06e3216d852a6a850b5cea71a33fc8"/>
+	</game>
 	<game name="Anno 1701 - Der Fluch des Drachen (Germany)" id="47429">
 		<category>Add-Ons</category>
 		<description>Anno 1701: Der Fluch des Drachen (Germany)</description>
 		<serial>300017345</serial>
 		<rom name="Anno 1701 - Der Fluch des Drachen (Germany).iso" size="4694425600" crc="94bbb0c3" md5="0eb71f301194981bc0f9847fa7b59ab5" sha1="2f3beb90a0fd95c6157f056d587b35e0d9e39231"/>
-	</game>
-	<game name="Anno 1701 Test Disc (Europe)" id="141442">
-		<category>Preproduction</category>
-		<description>Anno 1701 Test Disc (Europe)</description>
-		<rom name="Anno 1701 Test Disc (Europe).bin" size="781569600" crc="bfe160c8" md5="7ca8c125487588e7e032d74e73c60b26" sha1="8569cf861d8775c348dce19044c55f44064ea143"/>
-		<rom name="Anno 1701 Test Disc (Europe).cue" size="94" crc="ece25641" md5="a0685152acae27209375f70f0ac023a4" sha1="c7f0cba17ce3a0ec4664bcac56af38fce2dcf91f"/>
 	</game>
 	<game name="Anno 2070 (Europe, Australia) (En,Fr,De,Es,It,Pl)" id="67062">
 		<category>Games</category>
@@ -25541,7 +25541,7 @@
 		<rom name="Bubble Bobble also featuring Rainbow Islands (USA, Europe).cue" size="147" crc="857d5831" md5="bb0492359b6224d3c42ccc11e5ac8b14" sha1="30b0d0959f0528c26f100d2980ccfbe6c54d673c"/>
 	</game>
 	<game name="Bubble Mania - Case 1 (Argentina) (Covermount)" id="135173">
-		<category>Games</category>
+		<category>Demos</category>
 		<description>Bubble Mania: Case 1 (Argentina) (Covermount)</description>
 		<version>1.00.0000</version>
 		<rom name="Bubble Mania - Case 1 (Argentina) (Covermount).bin" size="710713248" crc="9badb10f" md5="f7881365c7830d27b422c38a6d1eca4b" sha1="eec1d7d3ed9073fd7b7e64da3eb539224a1e67d7"/>
@@ -99087,7 +99087,7 @@
 		<category>Games</category>
 		<description>Lands of Lore III (USA) (Disc 1)</description>
 		<serial>1800307</serial>
-		<version>1.0</version>
+		<version>(VERIFY THIS) 1.0</version>
 		<rom name="Lands of Lore III (USA) (Disc 1).bin" size="808464720" crc="48011748" md5="1d4c90a1b7d49a3235ab7ef9e0c28a86" sha1="ffb15180c57ac2838f625f38028e7e998981cd9a"/>
 		<rom name="Lands of Lore III (USA) (Disc 1).cue" size="98" crc="a851b7ad" md5="09e3843264b1805db4a485000d2cad27" sha1="1e7bef1a9e74296ed6ba7a60c92445b89604287a"/>
 	</game>
@@ -99095,7 +99095,7 @@
 		<category>Games</category>
 		<description>Lands of Lore III (USA) (Disc 2)</description>
 		<serial>1800317</serial>
-		<version>1.0</version>
+		<version>(VERIFY THIS) 1.0</version>
 		<rom name="Lands of Lore III (USA) (Disc 2).bin" size="807547440" crc="ac96c3f3" md5="16f91553532617885473a5339993f105" sha1="03bd1247fe378119326bd485a8e401df342081da"/>
 		<rom name="Lands of Lore III (USA) (Disc 2).cue" size="121" crc="540967be" md5="e08a96eabb280aea9acb1800053303ad" sha1="6b218becd3d73e363af391818881c3e9130bd592"/>
 	</game>
@@ -116272,11 +116272,11 @@
 		<rom name="Mimi &amp; the Mites (Spain).bin" size="393449616" crc="0409f6f5" md5="e24655d2242640a899e50bd596e43730" sha1="22591fa20234c4ed75930c82c2ed8cc598f4653f"/>
 		<rom name="Mimi &amp; the Mites (Spain).cue" size="90" crc="fcf08fa9" md5="93d9adb5d0c922a8d6d581ef542db99f" sha1="0fa9569ec609466d68564295f0a8b441a1d15ad9"/>
 	</game>
-	<game name="Mimi in de Beuk van de Reus (Belgium, Netherlands)" id="120541">
+	<game name="Mimi in de Buik van de Reus (Belgium, Netherlands)" id="120541">
 		<category>Games</category>
-		<description>Mimi in de Beuk van de Reus (Belgium, Netherlands)</description>
-		<rom name="Mimi in de Beuk van de Reus (Belgium, Netherlands).bin" size="778121568" crc="32aa5abe" md5="f5acae1a45dcec07ae16a10accecfced" sha1="ea18f3a186092b7318ee4b4c7a9b50b63b98ed03"/>
-		<rom name="Mimi in de Beuk van de Reus (Belgium, Netherlands).cue" size="116" crc="4955f924" md5="a25da5a88bbceb0ba37943e8505075d2" sha1="1286e5ca67e07ad4f8e9cd44ec5572f5905e65cf"/>
+		<description>Mimi in de Buik van de Reus (Belgium, Netherlands)</description>
+		<rom name="Mimi in de Buik van de Reus (Belgium, Netherlands).bin" size="778121568" crc="32aa5abe" md5="f5acae1a45dcec07ae16a10accecfced" sha1="ea18f3a186092b7318ee4b4c7a9b50b63b98ed03"/>
+		<rom name="Mimi in de Buik van de Reus (Belgium, Netherlands).cue" size="116" crc="73cf4d0a" md5="82200e16d393707207c18bfe9899d438" sha1="76811a7b9b0ec01a067d97f0f86d42773362d14f"/>
 	</game>
 	<game name="Min Ponny (Sweden)" id="127816">
 		<category>Games</category>
@@ -129777,11 +129777,11 @@
 		<rom name="Omega Stone, The - Secrets of the Ancients (Europe) (Disc 4).bin" size="427831152" crc="0b67b280" md5="df2f657f35490116c8d5442b67530ace" sha1="bc22fa25bfdac5d7869ff9932acb81fde2f16d8c"/>
 		<rom name="Omega Stone, The - Secrets of the Ancients (Europe) (Disc 4).cue" size="126" crc="72d8e351" md5="8b04c3a45a042152293f2c360dcaf62c" sha1="585c40e853407f515156016fde61615138678206"/>
 	</game>
-	<game name="Omerta - City of Gangsters (Germany) (Covermount)" id="35884">
+	<game name="Omerta - City of Gangsters (Europe) (En,Fr,De,Es,It,Pl)" id="141449">
 		<category>Games</category>
-		<description>Omerta: City of Gangsters (Germany) (Covermount)</description>
-		<serial>G1DVD0215</serial>
-		<rom name="Omerta - City of Gangsters (Germany) (Covermount).iso" size="8148025344" crc="acba253e" md5="1a8827594a31d13673059c95f01ac68f" sha1="046f5d60dffdc49260f7752848b7df90e33e3151"/>
+		<description>Omerta: City of Gangsters (Europe) (En,Fr,De,Es,It,Pl)</description>
+		<serial>414655</serial>
+		<rom name="Omerta - City of Gangsters (Europe) (En,Fr,De,Es,It,Pl).iso" size="1220345856" crc="a9a1883d" md5="0c5bed5b6109767b07058adf91ab085d" sha1="99a5f847461bccb6221c0b6e5851c9b994760737"/>
 	</game>
 	<game name="Omikron - The Nomad Soul (USA) (Disc 1)" id="56467">
 		<category>Games</category>
@@ -140986,6 +140986,7 @@
 	<game name="Precious Love (Japan)" id="129194">
 		<category>Games</category>
 		<description>Precious Love (Japan)</description>
+		<version>1.0</version>
 		<rom name="Precious Love (Japan) (Track 01).bin" size="302636544" crc="7fb506c6" md5="e35dc8ca3a5565cc1f48ac2e98f6cee2" sha1="e0d6f592fcb80a149f7a24e89cdadec8cbea7a9c"/>
 		<rom name="Precious Love (Japan) (Track 02).bin" size="23160144" crc="94346abe" md5="6cd2d3beea5353c6a49a8997731932f3" sha1="3b98fb7bd9f6dcefd4e872779962be4c3b8ed6af"/>
 		<rom name="Precious Love (Japan) (Track 03).bin" size="22685040" crc="e1014fc7" md5="b81c5c13edf64349f2e1d8b47aa8768a" sha1="b8dea18755162c399e9791007f5b68833cbbb4e5"/>
@@ -182834,6 +182835,7 @@
 	<game name="Tasogare (Japan) (Disc 1)" id="28699">
 		<category>Games</category>
 		<description>Tasogare (Japan) (Disc 1)</description>
+		<version>1.0</version>
 		<rom name="Tasogare (Japan) (Disc 1).bin" size="706679568" crc="15768d50" md5="fbda22add196881f3d56d5c2460fc90c" sha1="3f1b4040203220fa9fe849c1d6187e197ee2a1a3"/>
 		<rom name="Tasogare (Japan) (Disc 1).cue" size="91" crc="d60ab379" md5="21573d2fd4bb473d1b3a8f63b4ab59ac" sha1="82497d0ceac006283098a201ac2edc815c40355b"/>
 	</game>
