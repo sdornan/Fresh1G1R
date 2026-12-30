@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Commodore - Amiga CD (Retool)</name>
-		<description>Commodore - Amiga CD (80) (-y) [-aAbBcefkmMoprv] (2026-12-21 19-15-38) (Retool)</description>
-		<version>2026-12-21 19-15-38</version>
-		<date>2026-12-29 09-22-31</date>
+		<description>Commodore - Amiga CD (81) (-y) [-aAbBcefkmMoprv] (2026-12-29 16-54-21) (Retool)</description>
+		<version>2026-12-29 16-54-21</version>
+		<date>2026-12-30 09-11-18</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -83,6 +83,12 @@
 		<version>1.06</version>
 		<rom name="Descent - FreeSpace - The Great War (Europe).bin" size="711722256" crc="2623abbd" md5="260384883904847659195f2aabcdd513" sha1="51ccc7e71886e6a6977e93ea9d034a64a399a260"/>
 		<rom name="Descent - FreeSpace - The Great War (Europe).cue" size="110" crc="2774fe3b" md5="74f1db3653b0538a056ca2e92dd5dea9" sha1="becf83e75803535f345ee626b3d353f2b9b35913"/>
+	</game>
+	<game name="Epic Collection 3 (UK)" id="141465">
+		<category>Games</category>
+		<description>Epic Collection 3 (UK)</description>
+		<rom name="Epic Collection 3 (UK).bin" size="745932096" crc="df1b8642" md5="0041086c5d1ccd7d50ab0556e3cee2fc" sha1="5259216b91e7c858dab3342a96015541d7977f26"/>
+		<rom name="Epic Collection 3 (UK).cue" size="88" crc="cd512b97" md5="54457074a569e7042b28d2c62e1d97fc" sha1="5fce18cc5d0172ca76638146741f8a9ed31ba4fc"/>
 	</game>
 	<game name="Erben der Erde - Die grosse Suche (Germany)" id="17719">
 		<category>Games</category>

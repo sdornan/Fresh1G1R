@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Microsoft - Xbox 360</name>
-		<description>Microsoft - Xbox 360 - Datfile (3751) (2026-12-28 07-40-24)</description>
-		<version>2026-12-28 07-40-24</version>
-		<date>2026-12-28 07-40-24</date>
+		<description>Microsoft - Xbox 360 - Datfile (3752) (2026-12-30 07-18-37)</description>
+		<version>2026-12-30 07-18-37</version>
+		<date>2026-12-30 07-18-37</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -1543,7 +1543,6 @@
 	</game>
 	<game name="Beatles, The - Rock Band (World) (En,Fr,De,Es,It)" id="36255">
 		<category>Games</category>
-		<serial>EA-2225</serial>
 		<description>Beatles, The: Rock Band (World) (En,Fr,De,Es,It)</description>
 		<rom name="Beatles, The - Rock Band (World) (En,Fr,De,Es,It).iso" size="7838695424" crc="169ce9bb" md5="69defd30fb664d36ebcaf201eeae27e0" sha1="abce566748aa7de299caa106a4fcd5a1179c9ec4"/>
 	</game>
@@ -1811,7 +1810,6 @@
 	</game>
 	<game name="BioShock Infinite (World) (En,Fr,De,Es,It,Pt)" id="52057">
 		<category>Games</category>
-		<serial>TT-2141</serial>
 		<description>BioShock Infinite (World) (En,Fr,De,Es,It,Pt)</description>
 		<rom name="BioShock Infinite (World) (En,Fr,De,Es,It,Pt).iso" size="8738846720" crc="97643271" md5="03dee3ccddb257f005101d930bd81612" sha1="1f8554c98105e9a0a871c50bbcfc0943802d3f4c"/>
 	</game>
@@ -2986,7 +2984,6 @@
 	</game>
 	<game name="Call of Duty - Modern Warfare 3 (USA, Europe)" id="37074">
 		<category>Games</category>
-		<serial>AV-2251</serial>
 		<description>Call of Duty: Modern Warfare 3 (USA, Europe)</description>
 		<rom name="Call of Duty - Modern Warfare 3 (USA, Europe).iso" size="8738846720" crc="8021a551" md5="e5d890dd4d59d1fed9792c9b6f0364d1" sha1="3d79c295f4778eff3dc19090c5e6f5c968d5c618"/>
 	</game>
@@ -3373,7 +3370,6 @@
 	</game>
 	<game name="Chromehounds (USA, Europe) (En,Ja,Fr,De)" id="14835">
 		<category>Games</category>
-		<serial>SE-2004</serial>
 		<description>Chromehounds (USA, Europe) (En,Ja,Fr,De)</description>
 		<rom name="Chromehounds (USA, Europe) (En,Ja,Fr,De).iso" size="7834892288" crc="75161a36" md5="7d695e15d9d3c53a15c0ee9c2e4649b5" sha1="fe2a443cdf31ade0dc3af866c28983b0e28d3398"/>
 	</game>
@@ -11121,11 +11117,10 @@
 		<description>King of Fighters XII, The (World) (En,Ja,Fr,De,Es,It)</description>
 		<rom name="King of Fighters XII, The (World) (En,Ja,Fr,De,Es,It).iso" size="7838695424" crc="8358a8b3" md5="e0a982b47ef1dc36fed8c70d4be20afc" sha1="87c5b219b689be1a4e14dba91108ede127620042"/>
 	</game>
-	<game name="King of Fighters XIII, The (World)" id="57381">
+	<game name="King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko)" id="57381">
 		<category>Games</category>
-		<serial>SN-2012</serial>
-		<description>King of Fighters XIII, The (World)</description>
-		<rom name="King of Fighters XIII, The (World).iso" size="7838695424" crc="5abaa919" md5="937c9983a3eed899aaf62fa8beb258fa" sha1="ba17e3310aadac544953a5fcb4d890677fd63dae"/>
+		<description>King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko)</description>
+		<rom name="King of Fighters XIII, The (World) (En,Ja,Fr,De,Es,It,Zh,Ko).iso" size="7838695424" crc="5abaa919" md5="937c9983a3eed899aaf62fa8beb258fa" sha1="ba17e3310aadac544953a5fcb4d890677fd63dae"/>
 	</game>
 	<game name="King's Quest - The Complete Collection (USA) (En,Fr,De)" id="103334">
 		<category>Games</category>
@@ -13539,7 +13534,6 @@
 	</game>
 	<game name="N3 - Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It)" id="12506">
 		<category>Games</category>
-		<serial>MS-2011</serial>
 		<description>N3: Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It)</description>
 		<rom name="N3 - Ninety-Nine Nights (USA, Europe) (En,Fr,De,Es,It).iso" size="7834892288" crc="31ea5cb3" md5="13fbd26bceb66eace90a4c6f0d12d771" sha1="bad37596f661a1d4f6443c2f8c0a95fa3c96f474"/>
 	</game>
@@ -13874,6 +13868,12 @@
 		<serial>TT-2031</serial>
 		<description>NBA 2K7 (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="NBA 2K7 (Europe) (En,Fr,De,Es,It).iso" size="7834892288" crc="2e2b40cd" md5="7e024123eac6008097749b84a76c01e0" sha1="2e5264401455686fc00dc0577cf19cdd8b7e50dc"/>
+	</game>
+	<game name="NBA 2K7 (Korea)" id="141460">
+		<category>Games</category>
+		<serial>TT-2031</serial>
+		<description>NBA 2K7 (Korea)</description>
+		<rom name="NBA 2K7 (Korea).iso" size="7834892288" crc="dbc1a9a8" md5="0c431d6d9813ffb986a167b8f6856e59" sha1="c326df72c4203c2a5904faedff2351212b4b62e8"/>
 	</game>
 	<game name="NBA 2K7 (USA)" id="59744">
 		<category>Games</category>
@@ -16029,7 +16029,6 @@
 	</game>
 	<game name="Pinball Hall of Fame - The Williams Collection (USA)" id="16341">
 		<category>Games</category>
-		<serial>CV-2007</serial>
 		<description>Pinball Hall of Fame: The Williams Collection (USA)</description>
 		<rom name="Pinball Hall of Fame - The Williams Collection (USA).iso" size="7838695424" crc="d734b9a2" md5="45930f2947f20f149eb2c8390a3b6063" sha1="76e1cfa11892984ebc4329d0da6fb4a8862021b4"/>
 	</game>
@@ -16161,7 +16160,6 @@
 	</game>
 	<game name="Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl)" id="9722">
 		<category>Games</category>
-		<serial>US-2060</serial>
 		<description>Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl)</description>
 		<rom name="Prince of Persia (USA, Europe) (En,Fr,De,Es,It,Nl).iso" size="7835492352" crc="da42e93a" md5="1c5d299264a09a81ac06540225dd5db6" sha1="39f4d88979100e2abb74eb1a40c62decd685b670"/>
 	</game>
@@ -16249,7 +16247,6 @@
 	</game>
 	<game name="Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu)" id="11813">
 		<category>Games</category>
-		<serial>MS-2041</serial>
 		<description>Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu)</description>
 		<rom name="Project Gotham Racing 4 (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu).iso" size="7835492352" crc="8ded8ed7" md5="9d3bb32e8ea6301f54019cc51ffa8608" sha1="45dac3fe332a80f9164a33821c84b0e816bac600"/>
 	</game>
@@ -17041,7 +17038,6 @@
 	</game>
 	<game name="Rock Band (USA)" id="42251">
 		<category>Games</category>
-		<serial>EA-2089</serial>
 		<description>Rock Band (USA)</description>
 		<rom name="Rock Band (USA).iso" size="7835492352" crc="cb449b05" md5="d92706e38da9aca998ae7806ed7267eb" sha1="684515879e284011a69208800ff3e2e73f3e00d3"/>
 	</game>
@@ -17083,7 +17079,6 @@
 	</game>
 	<game name="Rock Band 2 (USA)" id="42252">
 		<category>Games</category>
-		<serial>EA-2153</serial>
 		<description>Rock Band 2 (USA)</description>
 		<rom name="Rock Band 2 (USA).iso" size="7835492352" crc="35301de3" md5="1351e68026a79b863d913e8b0a87b106" sha1="9c5d9792cd2401b946da539aacbe8cf294d0a7e4"/>
 	</game>
@@ -19442,7 +19437,6 @@
 	</game>
 	<game name="TimeShift (USA, Europe) (En,Fr,Es,It)" id="20045">
 		<category>Games</category>
-		<serial>VU-2010</serial>
 		<description>TimeShift (USA, Europe) (En,Fr,Es,It)</description>
 		<rom name="TimeShift (USA, Europe) (En,Fr,Es,It).iso" size="7835492352" crc="2b565ad3" md5="694977f9cd3ff7d72647f90c6719bccb" sha1="04b6a4a9ba2e0e6b4388c0a67c59c0ccfa8a5229"/>
 	</game>
@@ -20969,7 +20963,6 @@
 	</game>
 	<game name="Wolfenstein (World) (En,Fr,De,Es,It,Ru)" id="13296">
 		<category>Games</category>
-		<serial>AV-2014</serial>
 		<description>Wolfenstein (World) (En,Fr,De,Es,It,Ru)</description>
 		<rom name="Wolfenstein (World) (En,Fr,De,Es,It,Ru).iso" size="7838695424" crc="6783631a" md5="b308a3800e4710d7eed6d9967040f6c2" sha1="84283e07016e064889589d7c49145e880ff728ea"/>
 	</game>
