@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (63032) (2026-12-31 09-02-06)</description>
-		<version>2026-12-31 09-02-06</version>
-		<date>2026-12-31 09-02-06</date>
+		<description>IBM - PC compatible - Datfile (63038) (2027-01-01 09-07-22)</description>
+		<version>2027-01-01 09-07-22</version>
+		<date>2027-01-01 09-07-22</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -61157,12 +61157,12 @@
 		<rom name="Card Game Classics 95 (USA).cue" size="116" crc="2cd78836" md5="0255001f39c09c012fa02e096c43e380" sha1="2fac6396332805fa672c1be901d8cad9f4e4b1ca"/>
 		<rom name="Card Game Classics 95 (USA).bin" size="48676992" crc="9ec5b522" md5="dd1bbf456725e3e79a90291247baceeb" sha1="d9305e970285f3b820dba7f0b6ca22d3f37fd127"/>
 	</game>
-	<game name="Card Games (USA)" id="67151">
+	<game name="Card Games (USA, Australia)" id="67151">
 		<category>Games</category>
-		<serial>CDRAZ720D1, SJ012005</serial>
-		<description>Card Games (USA)</description>
-		<rom name="Card Games (USA).cue" size="82" crc="e5f2d275" md5="ead695f898f69e4e1d5177ce50e10cf1" sha1="e6034b0587794b33e9b4e777894dbdc4156ef4e1"/>
-		<rom name="Card Games (USA).bin" size="54895680" crc="13f8f1b7" md5="dd65f74c2ebff48f93796a11a0019df3" sha1="b6f7320ca2dfeb2342e439d84b3568057d5ca166"/>
+		<serial>CDRAZ720D1, SJ012005, SJ012006</serial>
+		<description>Card Games (USA, Australia)</description>
+		<rom name="Card Games (USA, Australia).cue" size="93" crc="ebd5d1f8" md5="8ef0b255cb6dc791f2998766c05d3765" sha1="2c58846a45963cd93440f449486eda72372b7687"/>
+		<rom name="Card Games (USA, Australia).bin" size="54895680" crc="13f8f1b7" md5="dd65f74c2ebff48f93796a11a0019df3" sha1="b6f7320ca2dfeb2342e439d84b3568057d5ca166"/>
 	</game>
 	<game name="Card Games - Mega Collection! (USA)" id="89724">
 		<category>Games</category>
@@ -67367,17 +67367,17 @@
 		<rom name="CD-ROM Magazin Spiele 2-95 (Germany).cue" size="102" crc="e58a4a92" md5="8b8f2f51cc1e1875d95af412553abaa1" sha1="2ecc74a924344941570be511e447987d6e647498"/>
 		<rom name="CD-ROM Magazin Spiele 2-95 (Germany).bin" size="466792032" crc="ba8102c5" md5="6ce89a9bc8b0199fa4eb3c8ccdb15e6c" sha1="f96795d5153eda327dc9d132b5cbb4bea0067ee8"/>
 	</game>
-	<game name="CD-ROM Magazine - Octobre 1996 (France)" id="136393">
-		<category>Coverdiscs</category>
-		<description>CD-ROM Magazine: Octobre 1996 (France)</description>
-		<rom name="CD-ROM Magazine - Octobre 1996 (France).cue" size="105" crc="4daadf9c" md5="e48e832a18d90e00dac73fcb1c40f8a6" sha1="d7ff4ef32656df964896b213b971434300040afd"/>
-		<rom name="CD-ROM Magazine - Octobre 1996 (France).bin" size="672796656" crc="1f5d8e34" md5="ea8d58f2068c6a134339389537cba6d0" sha1="a3c84bb177b49f431da4091e370ca51b98f32567"/>
-	</game>
 	<game name="CD-ROM Magazine Interactive - Disc 6, March '95 (UK)" id="132697">
 		<category>Coverdiscs</category>
 		<description>CD-ROM Magazine Interactive: Disc 6, March '95 (UK)</description>
 		<rom name="CD-ROM Magazine Interactive - Disc 6, March '95 (UK).cue" size="141" crc="6500cbd5" md5="fd98e3fe035de1329f135800bd47a9c4" sha1="75e9675dbc03b85d55f365d30d1ec74cfd685e1f"/>
 		<rom name="CD-ROM Magazine Interactive - Disc 6, March '95 (UK).bin" size="620097744" crc="8048d3f5" md5="f17098273a076458639259efe61158cc" sha1="493ddbb63de790fea87c38e480567a5850690a29"/>
+	</game>
+	<game name="CD-ROM Magazine Numero 12 - Octobre 1996 (France)" id="136393">
+		<category>Coverdiscs</category>
+		<description>CD-ROM Magazine Numéro 12: Octobre 1996 (France)</description>
+		<rom name="CD-ROM Magazine Numero 12 - Octobre 1996 (France).cue" size="115" crc="5894860d" md5="4d9dda121d838ffae2fc0721aa91d1cd" sha1="ee97827b5d0a543c760e37be0bc420d2a26d804f"/>
+		<rom name="CD-ROM Magazine Numero 12 - Octobre 1996 (France).bin" size="672796656" crc="1f5d8e34" md5="ea8d58f2068c6a134339389537cba6d0" sha1="a3c84bb177b49f431da4091e370ca51b98f32567"/>
 	</game>
 	<game name="CD-ROM Magazine Otanoshimi CD5 (Japan)" id="94544">
 		<category>Coverdiscs</category>
@@ -89805,18 +89805,6 @@
 		<rom name="Counter Blow (Japan) (Track 7).bin" size="3690288" crc="d753e6a5" md5="02eae27bec868bb84516d5c78d2e7bdf" sha1="fbe0b7711f8b34ad3a488b90bdc1bfc69a7e41bd"/>
 		<rom name="Counter Blow (Japan) (Track 8).bin" size="1632288" crc="7ce6f64e" md5="7ebd1b04de7cc5e918402286e2400726" sha1="ae9417a1bd4c0cb72285148df805d3b984be827b"/>
 	</game>
-	<game name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM)" id="125956">
-		<category>Games</category>
-		<serial>180-G3D059-100</serial>
-		<description>Counter Strike: Condition Zero (USA) (Disc 2) (OEM)</description>
-		<rom name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM).cue" size="118" crc="a601fc52" md5="5d623713059bdb8cbd1e6cf58687d168" sha1="4a991f40684c3f04fcccca31c8dd833037f5b27a"/>
-		<rom name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM).bin" size="669212208" crc="44f9be5e" md5="f29ab6f601d65f1f1bed5de5043e6114" sha1="0f9e25f13360087879bddc8737f0d095f89d429d"/>
-	</game>
-	<game name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
-		<category>Games</category>
-		<description>Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
-		<rom name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
-	</game>
 	<game name="Counter Terrorism Unit - Marine Sharpshooter (Australia)" id="103745">
 		<category>Games</category>
 		<serial>02005PCG</serial>
@@ -89901,6 +89889,13 @@
 		<description>Counter-Strike: Condition Zero (USA) (Disc 2)</description>
 		<rom name="Counter-Strike - Condition Zero (USA) (Disc 2).cue" size="112" crc="9b3c195b" md5="506cd25e405a340d0b1ed6bd9de8ea7e" sha1="bbb892658629c6cb1146024cb37d26c4c33f8aa1"/>
 		<rom name="Counter-Strike - Condition Zero (USA) (Disc 2).bin" size="669252192" crc="4ccc551d" md5="5d036e5600f6346ec3058b1788bb75ea" sha1="c1f70b4b4d2b0b2e940c8136a8b02d1a4e7322e3"/>
+	</game>
+	<game name="Counter-Strike - Condition Zero (USA) (Disc 2) (OEM)" id="125956">
+		<category>Games</category>
+		<serial>180-G3D059-100</serial>
+		<description>Counter-Strike: Condition Zero (USA) (Disc 2) (OEM)</description>
+		<rom name="Counter-Strike - Condition Zero (USA) (Disc 2) (OEM).cue" size="118" crc="f7844fac" md5="037ea23a43fa2da9625256c53de6db10" sha1="dfdccbf72e719d6711e4bd79badc7b4f9d2226fb"/>
+		<rom name="Counter-Strike - Condition Zero (USA) (Disc 2) (OEM).bin" size="669212208" crc="44f9be5e" md5="f29ab6f601d65f1f1bed5de5043e6114" sha1="0f9e25f13360087879bddc8737f0d095f89d429d"/>
 	</game>
 	<game name="Counter-Strike - Global Offensive (Russia)" id="104080">
 		<category>Games</category>
@@ -90086,6 +90081,11 @@
 		<description>Counter-Strike 1 Anthology (USA) (Disc 2)</description>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).cue" size="107" crc="84d562cb" md5="5cd3e5518170a1151113ab5f3a225814" sha1="1dc74121692c7a659b446adc9aba4f393ae73162"/>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).bin" size="779558640" crc="5e66c662" md5="79f6103641a6bec55c8509f4ba2f13ba" sha1="e97a531f240f59900e6a4d4a42eb5f23229c3bdd"/>
+	</game>
+	<game name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
+		<category>Games</category>
+		<description>Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
+		<rom name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
 	</game>
 	<game name="Counting Skills Interactive Games (USA)" id="122591">
 		<category>Educational</category>
@@ -153603,6 +153603,13 @@
 		<description>Fly &amp; Fight (Germany)</description>
 		<rom name="Fly &amp; Fight (Germany).cue" size="87" crc="3f743315" md5="b24ca9ff20c5e9aa2e6599157d72c9f7" sha1="31d8c9d59ae39791013ff16f7355bfdb49111e47"/>
 		<rom name="Fly &amp; Fight (Germany).bin" size="54542880" crc="68de49cc" md5="33f26717936e13b4a3a5d788afbe287e" sha1="d03c149b45a7acf423feb78e51d30e636f21aabe"/>
+	</game>
+	<game name="Fly the Airbus A380 (USA)" id="141487">
+		<category>Add-Ons</category>
+		<version>V2</version>
+		<description>Fly the Airbus A380 (USA)</description>
+		<rom name="Fly the Airbus A380 (USA).cue" size="91" crc="0ad69cae" md5="eb3e6bf4fb7d9fd9ce954c323ef3251c" sha1="1b5d6ab33a47ebd91a50e8e3c1929a8eca3fc31e"/>
+		<rom name="Fly the Airbus A380 (USA).bin" size="351802752" crc="0a4eb963" md5="d1e7f5a68330c740045d09d3bfcfe6d7" sha1="91b0107bc0efea7075e4028d4957e449bceb140d"/>
 	</game>
 	<game name="Fly to Africa (Europe) (En,Fr,De,Es,It)" id="125241">
 		<category>Add-Ons</category>
@@ -219474,6 +219481,13 @@
 		<rom name="Jewel Quest IV - Heritage (USA).cue" size="97" crc="56b3e780" md5="cf64ed912e70a87b97a6e8db2851c00b" sha1="f43849bc9e8d5b2194691798521bf01a63950500"/>
 		<rom name="Jewel Quest IV - Heritage (USA).bin" size="673085952" crc="ac67fb39" md5="ad07e6fe36698a163350dc3a91ac5970" sha1="bb1aa324a2b15fb3d01803fc2c3cc8e5de5bddc7"/>
 	</game>
+	<game name="Jewel Quest Mysteries - Curse of the Emerald Tear (Australia)" id="141488">
+		<category>Games</category>
+		<serial>2164B</serial>
+		<description>Jewel Quest Mysteries: Curse of the Emerald Tear (Australia)</description>
+		<rom name="Jewel Quest Mysteries - Curse of the Emerald Tear (Australia).cue" size="127" crc="2a56ca87" md5="4774e6520174e965af0613968f54f53e" sha1="3c2d9f05264b5ede82b3c48de61046ac374505e7"/>
+		<rom name="Jewel Quest Mysteries - Curse of the Emerald Tear (Australia).bin" size="431011056" crc="52798ae0" md5="a617be2343e2f969d1a264110c1496a1" sha1="37a10559f4c43ee9393de3ab2edf8e2eadc605a5"/>
+	</game>
 	<game name="Jewel Quest Mysteries - Curse of the Emerald Tear (USA)" id="80621">
 		<category>Games</category>
 		<description>Jewel Quest Mysteries: Curse of the Emerald Tear (USA)</description>
@@ -246110,6 +246124,12 @@
 		<description>LinSoft CD-ROM 7: Kids (Netherlands)</description>
 		<rom name="LinSoft CD-ROM 7 - Kids (Netherlands).cue" size="103" crc="36533d18" md5="488de00cf4569211cd91f29a4b185d15" sha1="caca3031144b7479dde340d3bfb78597588ffddf"/>
 		<rom name="LinSoft CD-ROM 7 - Kids (Netherlands).bin" size="57668688" crc="3953726d" md5="fc321ec969b912a838963f4b8dd41785" sha1="d68a79172cbe0e7750d1e09358f679b9cabe588a"/>
+	</game>
+	<game name="Linux Format - Issue 27 - May 2002 (UK) (DVD)" id="141482">
+		<category>Coverdiscs</category>
+		<serial>LXF27D/05/02</serial>
+		<description>Linux Format: Issue 27: May 2002 (UK) (DVD)</description>
+		<rom name="Linux Format - Issue 27 - May 2002 (UK) (DVD).iso" size="4210524160" crc="261362ab" md5="e67ee2663adf3b37ab5eeff687bb9095" sha1="85b857a06396e19205dc66581033c9af1e05c823"/>
 	</game>
 	<game name="Linux Format - Issue 49 - January 2004 (UK)" id="111066">
 		<category>Coverdiscs</category>
@@ -279281,6 +279301,12 @@
 		<rom name="Minato Gensou - Venice Fantastica (Japan) (Track 11).bin" size="15346800" crc="da4acdf0" md5="61eb811664b131126cdd2d273699a8e4" sha1="c4d5f43c2778d0c03809dc0ca6209c9a6ac9cfa4"/>
 		<rom name="Minato Gensou - Venice Fantastica (Japan) (Track 12).bin" size="14723520" crc="f4f82a9a" md5="f2bd5ca359ffb87f0ae93d8c18677c03" sha1="59bb5a562c325b21f4c48ee7f3abf5c0e2e541cf"/>
 	</game>
+	<game name="Mind Bending Word Puzzles (Australia)" id="141484">
+		<category>Games</category>
+		<description>Mind Bending Word Puzzles (Australia)</description>
+		<rom name="Mind Bending Word Puzzles (Australia).cue" size="103" crc="e4afc595" md5="57e4a8eb4e67633d787acd99b8788fda" sha1="09db0e2ca63263261aeb1342244aa5b84174f53d"/>
+		<rom name="Mind Bending Word Puzzles (Australia).bin" size="276893904" crc="78ffcd31" md5="4e4d1625a6a52e9671c7b9d7b854bad6" sha1="af1602b508933bfa03a580a3ec67b41e1d5166ea"/>
+	</game>
 	<game name="Mind Games Collection, The (USA)" id="139323">
 		<category>Demos</category>
 		<description>Mind Games Collection, The (USA)</description>
@@ -286718,11 +286744,11 @@
 		<rom name="Moto Racer 3 (USA, Thailand).cue" size="94" crc="d818dbd8" md5="20b9b59e9485170aee7e8d7e389df825" sha1="303eb4a2d5303508d24c1da6e774c2958dd2a030"/>
 		<rom name="Moto Racer 3 (USA, Thailand).bin" size="783216000" crc="b5451800" md5="12a2238159240b6e020e3877b4862ee6" sha1="f218c3a3188bf7c2af8b5b8b9fe4908d5a849126"/>
 	</game>
-	<game name="Moto Racer 4 (Europe) (En,Fr,De,Es,It)" id="94211">
+	<game name="Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It)" id="94211">
 		<category>Games</category>
 		<serial>MR4PC01</serial>
-		<description>Moto Racer 4 (Europe) (En,Fr,De,Es,It)</description>
-		<rom name="Moto Racer 4 (Europe) (En,Fr,De,Es,It).iso" size="3032940544" crc="90ba65cb" md5="a34d161d0bada17070d9642068a4b2e4" sha1="0eb560590dc7aa76437b395b8395e00dbcd9b162"/>
+		<description>Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It)</description>
+		<rom name="Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It).iso" size="3032940544" crc="90ba65cb" md5="a34d161d0bada17070d9642068a4b2e4" sha1="0eb560590dc7aa76437b395b8395e00dbcd9b162"/>
 	</game>
 	<game name="Moto Racer Collection (Netherlands) (En,Fr,De,Es,It)" id="33128">
 		<category>Games</category>
@@ -289868,6 +289894,12 @@
 		<description>MVP Software (Canada)</description>
 		<rom name="MVP Software (Canada).cue" size="110" crc="0b02a11c" md5="17ccd15b81593d0165d99f594cf18990" sha1="f0cdfba357241b8d305d24e11c9905744fb61576"/>
 		<rom name="MVP Software (Canada).bin" size="65728992" crc="2bdc42c4" md5="cc93f5f8f13b6f0557c9178af6499f6a" sha1="492bbbf395fa72011f3c9230afdad94241f47aa3"/>
+	</game>
+	<game name="MX vs ATV Supercross Encore (Australia)" id="141486">
+		<category>Games</category>
+		<serial>006947</serial>
+		<description>MX vs ATV Supercross Encore (Australia)</description>
+		<rom name="MX vs ATV Supercross Encore (Australia).iso" size="3946016768" crc="42ac1f06" md5="264e7a04b6f25dda19909e89116d159c" sha1="67d66de451c0321c173d8ecfb0b2b7f9896b9dfc"/>
 	</game>
 	<game name="MX vs. ATV Reflex (Germany) (En,Fr,De,Es,It)" id="120301">
 		<category>Games</category>
@@ -312422,16 +312454,16 @@
 		<description>Oyungezer: Mart 2010 (Turkey)</description>
 		<rom name="Oyungezer - Mart 2010 (Turkey).iso" size="8232271872" crc="1df843d4" md5="7de2a1ab77e1881c34f6feb1653bdc63" sha1="d3fa6475fd3c9c8be8cf579f3cf2beff9bfff3dc"/>
 	</game>
+	<game name="Oyunlarla Dil Bilgisi &amp; Oyunlarla Matematik - 2. Sinif (Turkey)" id="138948">
+		<category>Educational</category>
+		<description>Oyunlarla Dil Bilgisi / Oyunlarla Matematik: 2. Sınıf (Turkey)</description>
+		<rom name="Oyunlarla Dil Bilgisi &amp; Oyunlarla Matematik - 2. Sinif (Turkey).iso" size="1799946240" crc="4da48e32" md5="636631a5b5b0527ff302287db4c21fc2" sha1="703beca212bd23e384c1962aebf4e239aa8c9dbd"/>
+	</game>
 	<game name="Oyunlarla Dil Bilgisi Oyunlarla Matematik (Turkey)" id="105567">
 		<category>Games</category>
 		<description>Oyunlarla Dil Bilgisi Oyunlarla Matematik (Turkey)</description>
 		<rom name="Oyunlarla Dil Bilgisi Oyunlarla Matematik (Turkey).cue" size="116" crc="f7cdcdfd" md5="828d969eff831e770d4f56067d6e1302" sha1="afa3a50a301d84ca4c8488f25f7df616f5abd1a5"/>
 		<rom name="Oyunlarla Dil Bilgisi Oyunlarla Matematik (Turkey).bin" size="29305920" crc="3fd6a001" md5="2cb122cd0892cf27c36a288449f01686" sha1="709de185a29b15ad18b416bd263ca484dc02c423"/>
-	</game>
-	<game name="Oyunlarla Dil Bilgisi Oyunlarla Matematik - 2. Sinif (Turkey)" id="138948">
-		<category>Educational</category>
-		<description>Oyunlarla Dil Bilgisi Oyunlarla Matematik: 2. Sınıf (Turkey)</description>
-		<rom name="Oyunlarla Dil Bilgisi Oyunlarla Matematik - 2. Sinif (Turkey).iso" size="1799946240" crc="4da48e32" md5="636631a5b5b0527ff302287db4c21fc2" sha1="703beca212bd23e384c1962aebf4e239aa8c9dbd"/>
 	</game>
 	<game name="Oz - The Magical Adventure (USA)" id="90159">
 		<category>Educational</category>
@@ -317432,12 +317464,6 @@
 		<rom name="PC Collector #8 (France) (Disc 3) (Track 4).bin" size="27744192" crc="5ab9b7fc" md5="aa13ea0a4775d9bcc035b09fb7673c6f" sha1="7992c4aba5c82d9a4e9ac7b539ef271da13cc4ec"/>
 		<rom name="PC Collector #8 (France) (Disc 3) (Track 5).bin" size="26347104" crc="65feb8dc" md5="ecfdd05b92c13a7e3c0c94880fac92f3" sha1="440ab6e1d7e65f6b2d4973f75d5a30878dae82c1"/>
 	</game>
-	<game name="PC Collector - HS 13 (Mars-Avril 1998) (France) (Disc 4)" id="90761">
-		<category>Coverdiscs</category>
-		<description>PC Collector: HS 13 (Mars/Avril 1998) (France) (Disc 4)</description>
-		<rom name="PC Collector - HS 13 (Mars-Avril 1998) (France) (Disc 4).cue" size="145" crc="37fe35e3" md5="a0bdce160086c618052b7e8908fc9acf" sha1="0b0a8f6672df84048220daeeb73e3987f7f12393"/>
-		<rom name="PC Collector - HS 13 (Mars-Avril 1998) (France) (Disc 4).bin" size="727395984" crc="19bb1c22" md5="432764d728a2247e5681ec281bc4e361" sha1="3d81c95455d9e76a34c8fbce3a2f23a36315365e"/>
-	</game>
 	<game name="PC Collector No 10 (France) (Disc 1)" id="90602">
 		<category>Coverdiscs</category>
 		<description>PC Collector No 10 (France) (Disc 1)</description>
@@ -317476,6 +317502,12 @@
 		<rom name="PC Collector No 10 (France) (Disc 4) (Track 14).bin" size="7785120" crc="aa36c5c3" md5="7f17c42560d9b141c3557a240f859945" sha1="b02f0bae067921e47a227d877a5ba65bd767032a"/>
 		<rom name="PC Collector No 10 (France) (Disc 4) (Track 15).bin" size="5929392" crc="753f35ce" md5="b7ad11d7616d34e95711984a1214906f" sha1="6920d401a00a1804e8785bf56c2bb16257e31289"/>
 		<rom name="PC Collector No 10 (France) (Disc 4) (Track 16).bin" size="6562080" crc="79f33491" md5="811b81955b3e288e00bcedb9a39d26f3" sha1="00f1113ec8d850b5facb1c1a99b7f489fb53297c"/>
+	</game>
+	<game name="PC Collector No 13 (Mars-Avril 1998) (France) (Disc 4)" id="90761">
+		<category>Coverdiscs</category>
+		<description>PC Collector No 13 (Mars/Avril 1998) (France) (Disc 4)</description>
+		<rom name="PC Collector No 13 (Mars-Avril 1998) (France) (Disc 4).cue" size="143" crc="8bdbf5a4" md5="c5cc1fbd3906fda307e3aefcb9770c97" sha1="0aa152157246a8a5dc0ab419a4b6c84541264cac"/>
+		<rom name="PC Collector No 13 (Mars-Avril 1998) (France) (Disc 4).bin" size="727395984" crc="19bb1c22" md5="432764d728a2247e5681ec281bc4e361" sha1="3d81c95455d9e76a34c8fbce3a2f23a36315365e"/>
 	</game>
 	<game name="PC Computing - Best Free Software (USA)" id="121989">
 		<category>Coverdiscs</category>
@@ -441746,6 +441778,12 @@
 		<description>Tamashi-hime (Japan)</description>
 		<rom name="Tamashi-hime (Japan).cue" size="86" crc="7ace3305" md5="eaef6e5d1531bd57eb05b4e90a20a6ba" sha1="a5c815ccd3e1bf6c5823178bc262865e965afedf"/>
 		<rom name="Tamashi-hime (Japan).bin" size="305510688" crc="6455da9e" md5="9664c2fa2658bbefc996ecbb92806f67" sha1="ad61ea8547aee93d017b1a879e8412c3ff2f678d"/>
+	</game>
+	<game name="TamaToy (Thailand)" id="141485">
+		<category>Games</category>
+		<description>TamaToy (Thailand)</description>
+		<rom name="TamaToy (Thailand).cue" size="84" crc="0d8f0632" md5="3091294883c9ee07ad76dbb5595f0bd6" sha1="82195458ffa8fc54b3ff2f91e0c57fe5c6ba2d54"/>
+		<rom name="TamaToy (Thailand).bin" size="584029824" crc="4a15eb8d" md5="966cdc74fb8acbd6daabb81dc2d39634" sha1="8c456bb0e264c5aaef009ec5ddd45ad22a654889"/>
 	</game>
 	<game name="Tan Tan Teo (Japan)" id="110453">
 		<category>Games</category>

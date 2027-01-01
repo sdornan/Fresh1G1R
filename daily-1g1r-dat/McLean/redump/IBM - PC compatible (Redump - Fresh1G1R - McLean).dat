@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible (Retool)</name>
-		<description>IBM - PC compatible (13,854) (-ly) [-aAbBcdDefkmMopPruv] (2026-12-31 09-02-06) (Retool)</description>
-		<version>2026-12-31 09-02-06</version>
-		<date>2026-12-31 09-20-41</date>
+		<description>IBM - PC compatible (13,856) (-ly) [-aAbBcdDefkmMopPruv] (2027-01-01 09-07-22) (Retool)</description>
+		<version>2027-01-01 09-07-22</version>
+		<date>2027-01-01 09-40-38</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -15361,12 +15361,12 @@
 		<rom name="Card Game Classics 95 (USA).bin" size="48676992" crc="9ec5b522" md5="dd1bbf456725e3e79a90291247baceeb" sha1="d9305e970285f3b820dba7f0b6ca22d3f37fd127"/>
 		<rom name="Card Game Classics 95 (USA).cue" size="116" crc="2cd78836" md5="0255001f39c09c012fa02e096c43e380" sha1="2fac6396332805fa672c1be901d8cad9f4e4b1ca"/>
 	</game>
-	<game name="Card Games (USA)" id="67151">
+	<game name="Card Games (USA, Australia)" id="67151">
 		<category>Games</category>
-		<description>Card Games (USA)</description>
-		<serial>CDRAZ720D1, SJ012005</serial>
-		<rom name="Card Games (USA).bin" size="54895680" crc="13f8f1b7" md5="dd65f74c2ebff48f93796a11a0019df3" sha1="b6f7320ca2dfeb2342e439d84b3568057d5ca166"/>
-		<rom name="Card Games (USA).cue" size="82" crc="e5f2d275" md5="ead695f898f69e4e1d5177ce50e10cf1" sha1="e6034b0587794b33e9b4e777894dbdc4156ef4e1"/>
+		<description>Card Games (USA, Australia)</description>
+		<serial>CDRAZ720D1, SJ012005, SJ012006</serial>
+		<rom name="Card Games (USA, Australia).bin" size="54895680" crc="13f8f1b7" md5="dd65f74c2ebff48f93796a11a0019df3" sha1="b6f7320ca2dfeb2342e439d84b3568057d5ca166"/>
+		<rom name="Card Games (USA, Australia).cue" size="93" crc="ebd5d1f8" md5="8ef0b255cb6dc791f2998766c05d3765" sha1="2c58846a45963cd93440f449486eda72372b7687"/>
 	</game>
 	<game name="Card Games - Mega Collection! (USA)" id="89724">
 		<category>Games</category>
@@ -19816,18 +19816,6 @@
 		<rom name="Counter Blow (Germany).bin" size="539642880" crc="e21bb40d" md5="4eb4ba8aad59fdfad75066f566f15a05" sha1="2fa55c402b7a27a908ee975b9ddd535b3a053f38"/>
 		<rom name="Counter Blow (Germany).cue" size="88" crc="a54c4443" md5="55ab164277e54e488dd7e35a471fa37e" sha1="c03804bad4cf2d784d228a14718dac414721391b"/>
 	</game>
-	<game name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM)" id="125956">
-		<category>Games</category>
-		<description>Counter Strike: Condition Zero (USA) (Disc 2) (OEM)</description>
-		<serial>180-G3D059-100</serial>
-		<rom name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM).bin" size="669212208" crc="44f9be5e" md5="f29ab6f601d65f1f1bed5de5043e6114" sha1="0f9e25f13360087879bddc8737f0d095f89d429d"/>
-		<rom name="Counter Strike - Condition Zero (USA) (Disc 2) (OEM).cue" size="118" crc="a601fc52" md5="5d623713059bdb8cbd1e6cf58687d168" sha1="4a991f40684c3f04fcccca31c8dd833037f5b27a"/>
-	</game>
-	<game name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
-		<category>Games</category>
-		<description>Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
-		<rom name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
-	</game>
 	<game name="Counter Terrorism Unit - Marine Sharpshooter (Australia)" id="103745">
 		<category>Games</category>
 		<description>Counter Terrorism Unit: Marine Sharpshooter (Australia)</description>
@@ -19950,6 +19938,11 @@
 		<serial>984217</serial>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).bin" size="779558640" crc="5e66c662" md5="79f6103641a6bec55c8509f4ba2f13ba" sha1="e97a531f240f59900e6a4d4a42eb5f23229c3bdd"/>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).cue" size="107" crc="84d562cb" md5="5cd3e5518170a1151113ab5f3a225814" sha1="1dc74121692c7a659b446adc9aba4f393ae73162"/>
+	</game>
+	<game name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
+		<category>Games</category>
+		<description>Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
+		<rom name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
 	</game>
 	<game name="Country Varmint Hunter (USA)" id="140502">
 		<category>Games</category>
@@ -56288,6 +56281,12 @@
 		<rom name="MVP Baseball 2005 (USA) (Disc 2).bin" size="803605488" crc="79f77830" md5="a0e208972f8364c0f1fe002d19125333" sha1="f08ca3a5e43b386b0a3e4defb629d5df8b4e2ecf"/>
 		<rom name="MVP Baseball 2005 (USA) (Disc 2).cue" size="98" crc="0bcb7192" md5="112115736173a70b6bd100b32b5f6c2d" sha1="cfdac8ae28ac91f1d3070c3e4ab21572f23b5329"/>
 	</game>
+	<game name="MX vs ATV Supercross Encore (Australia)" id="141486">
+		<category>Games</category>
+		<description>MX vs ATV Supercross Encore (Australia)</description>
+		<serial>006947</serial>
+		<rom name="MX vs ATV Supercross Encore (Australia).iso" size="3946016768" crc="42ac1f06" md5="264e7a04b6f25dda19909e89116d159c" sha1="67d66de451c0321c173d8ecfb0b2b7f9896b9dfc"/>
+	</game>
 	<game name="MX vs. ATV Reflex (Germany) (En,Fr,De,Es,It)" id="120301">
 		<category>Games</category>
 		<description>MX vs. ATV Reflex (Germany) (En,Fr,De,Es,It)</description>
@@ -62046,6 +62045,12 @@
 		<rom name="Mimi &amp; the Mites (Spain).bin" size="393449616" crc="0409f6f5" md5="e24655d2242640a899e50bd596e43730" sha1="22591fa20234c4ed75930c82c2ed8cc598f4653f"/>
 		<rom name="Mimi &amp; the Mites (Spain).cue" size="90" crc="fcf08fa9" md5="93d9adb5d0c922a8d6d581ef542db99f" sha1="0fa9569ec609466d68564295f0a8b441a1d15ad9"/>
 	</game>
+	<game name="Mind Bending Word Puzzles (Australia)" id="141484">
+		<category>Games</category>
+		<description>Mind Bending Word Puzzles (Australia)</description>
+		<rom name="Mind Bending Word Puzzles (Australia).bin" size="276893904" crc="78ffcd31" md5="4e4d1625a6a52e9671c7b9d7b854bad6" sha1="af1602b508933bfa03a580a3ec67b41e1d5166ea"/>
+		<rom name="Mind Bending Word Puzzles (Australia).cue" size="103" crc="e4afc595" md5="57e4a8eb4e67633d787acd99b8788fda" sha1="09db0e2ca63263261aeb1342244aa5b84174f53d"/>
+	</game>
 	<game name="Mind Grind (USA)" id="126665">
 		<category>Games</category>
 		<description>Mind Grind (USA)</description>
@@ -63693,11 +63698,11 @@
 		<rom name="Moto Racer 3 (USA, Thailand).bin" size="783216000" crc="b5451800" md5="12a2238159240b6e020e3877b4862ee6" sha1="f218c3a3188bf7c2af8b5b8b9fe4908d5a849126"/>
 		<rom name="Moto Racer 3 (USA, Thailand).cue" size="94" crc="d818dbd8" md5="20b9b59e9485170aee7e8d7e389df825" sha1="303eb4a2d5303508d24c1da6e774c2958dd2a030"/>
 	</game>
-	<game name="Moto Racer 4 (Europe) (En,Fr,De,Es,It)" id="94211">
+	<game name="Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It)" id="94211">
 		<category>Games</category>
-		<description>Moto Racer 4 (Europe) (En,Fr,De,Es,It)</description>
+		<description>Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It)</description>
 		<serial>MR4PC01</serial>
-		<rom name="Moto Racer 4 (Europe) (En,Fr,De,Es,It).iso" size="3032940544" crc="90ba65cb" md5="a34d161d0bada17070d9642068a4b2e4" sha1="0eb560590dc7aa76437b395b8395e00dbcd9b162"/>
+		<rom name="Moto Racer 4 (Europe, Australia) (En,Fr,De,Es,It).iso" size="3032940544" crc="90ba65cb" md5="a34d161d0bada17070d9642068a4b2e4" sha1="0eb560590dc7aa76437b395b8395e00dbcd9b162"/>
 	</game>
 	<game name="Moto Racer Collection (Netherlands) (En,Fr,De,Es,It)" id="33128">
 		<category>Games</category>
@@ -95230,6 +95235,12 @@
 		<category>Games</category>
 		<description>Talvisota: Icy Hell (Finland)</description>
 		<rom name="Talvisota - Icy Hell (Finland).iso" size="1036910592" crc="42e0e178" md5="1c6e9362a5caf7feb27bcbee7a2fc446" sha1="21b629a8a8935c1d6554448bbd1113578f1f72e2"/>
+	</game>
+	<game name="TamaToy (Thailand)" id="141485">
+		<category>Games</category>
+		<description>TamaToy (Thailand)</description>
+		<rom name="TamaToy (Thailand).bin" size="584029824" crc="4a15eb8d" md5="966cdc74fb8acbd6daabb81dc2d39634" sha1="8c456bb0e264c5aaef009ec5ddd45ad22a654889"/>
+		<rom name="TamaToy (Thailand).cue" size="84" crc="0d8f0632" md5="3091294883c9ee07ad76dbb5595f0bd6" sha1="82195458ffa8fc54b3ff2f91e0c57fe5c6ba2d54"/>
 	</game>
 	<game name="Tamagotchi CD-ROM (Japan) (US Version)" id="87320">
 		<category>Games</category>
