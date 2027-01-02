@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>Commodore - Amiga CDTV (Retool)</name>
-		<description>Commodore - Amiga CDTV (30) (-y) [-aAbBcefkmMoprv] (2026-12-21 18-55-38) (Retool)</description>
-		<version>2026-12-21 18-55-38</version>
-		<date>2027-01-01 09-34-30</date>
+		<description>Commodore - Amiga CDTV (31) (-y) [-aAbBcefkmMoprv] (2027-01-01 18-50-49) (Retool)</description>
+		<version>2027-01-01 18-50-49</version>
+		<date>2027-01-02 09-02-36</date>
 		<author>redump.info</author>
 		<homepage>http://www.github.com/unexpectedpanda/retool</homepage>
 		<url>https://redump.info/</url>
@@ -31,17 +31,24 @@
 		<rom name="Battlestorm (Europe) (Track 15).bin" size="2646000" crc="b8c4f957" md5="c93be2e6989d4bd23b5b1d38a33f421d" sha1="4a01923e7d3276271353f66778a4e86bedf73a85"/>
 		<rom name="Battlestorm (Europe).cue" size="1684" crc="2da3db97" md5="daeadbf55fb85f00c0768876d975c7b5" sha1="0c6741f5bf9f181ec86da8a4255a93cf8b099a0e"/>
 	</game>
+	<game name="CDTV Interactive Point of Sale Compact Disc, The (Europe)" id="141304">
+		<category>Demos</category>
+		<description>CDTV Interactive Point of Sale Compact Disc, The (Europe)</description>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe) (Track 1).bin" size="150116400" crc="543ad246" md5="f74f3d8d55405576fc9917a01d82a01f" sha1="0fe8c3eebaf38cc7b23d3400eac62ebcdc2113b0"/>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe) (Track 2).bin" size="131947200" crc="bd278cfd" md5="7fab6e68802eaab59041f0fd3b9c277f" sha1="8a4e618c4c80d1e7e24174e7ab74aa61c8ff1cc9"/>
+		<rom name="CDTV Interactive Point of Sale Compact Disc, The (Europe).cue" size="261" crc="6a4a4c93" md5="5bb45a115cd9cd7e492b2ab4affa820b" sha1="d6921e8c72ffb6417bfb33232d9514dc84394098"/>
+	</game>
 	<game name="Case of the Cautious Condor, The (Europe)" id="78537">
 		<category>Games</category>
 		<description>Case of the Cautious Condor, The (Europe)</description>
 		<rom name="Case of the Cautious Condor, The (Europe).bin" size="153204576" crc="057a0f34" md5="b1ef10bd3234fbafa04dcb477b1da105" sha1="506500ac32ba1d775d4ef75968cd84e8967f0690"/>
 		<rom name="Case of the Cautious Condor, The (Europe).cue" size="107" crc="c3d776df" md5="5b2ab5c87a950b487ab8c18068e566c3" sha1="2e89f9191f721b3980aecf06f80de7878fa6876b"/>
 	</game>
-	<game name="Classic Board Games (USA)" id="141303">
+	<game name="Classic Board Games (USA) (En,Ja,Fr,De,Es,It)" id="141303">
 		<category>Games</category>
-		<description>Classic Board Games (USA)</description>
-		<rom name="Classic Board Games (USA).bin" size="114189600" crc="2927bfe6" md5="691579e9b3e97526a783673180a62dd0" sha1="cb113c61cbd8ea9ff25761ddf292f19d29660bab"/>
-		<rom name="Classic Board Games (USA).cue" size="91" crc="9049bb3b" md5="7cee8d6ed8d2f6583f28fa5530209eea" sha1="cf6440ed4587e719a7db7bb412e46809dc0418de"/>
+		<description>Classic Board Games (USA) (En,Ja,Fr,De,Es,It)</description>
+		<rom name="Classic Board Games (USA) (En,Ja,Fr,De,Es,It).bin" size="114189600" crc="2927bfe6" md5="691579e9b3e97526a783673180a62dd0" sha1="cb113c61cbd8ea9ff25761ddf292f19d29660bab"/>
+		<rom name="Classic Board Games (USA) (En,Ja,Fr,De,Es,It).cue" size="111" crc="528b84c4" md5="3382a5be1189d591cd76c2d96cc5e8de" sha1="f3692bcda2585cca63ff0987eef904a50cec38f9"/>
 	</game>
 	<game name="Curse of Ra, The (Germany)" id="3046">
 		<category>Games</category>

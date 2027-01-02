@@ -3,9 +3,9 @@
 <datafile>
 	<header>
 		<name>IBM - PC compatible</name>
-		<description>IBM - PC compatible - Datfile (63038) (2027-01-01 09-07-22)</description>
-		<version>2027-01-01 09-07-22</version>
-		<date>2027-01-01 09-07-22</date>
+		<description>IBM - PC compatible - Datfile (63079) (2027-01-02 03-40-50)</description>
+		<version>2027-01-02 03-40-50</version>
+		<date>2027-01-02 03-40-50</date>
 		<author>redump.info</author>
 		<homepage>redump.info</homepage>
 		<url>https://redump.info/</url>
@@ -4665,6 +4665,12 @@
 		<version>2.10</version>
 		<description>747-400X: Queen of the Skies (Europe)</description>
 		<rom name="747-400X - Queen of the Skies (Europe).iso" size="2324692992" crc="12910a27" md5="94bdbb5e4b4e7fff3149524dd1cca6a2" sha1="a992c4cb008c3eeb50c695d69989175ba85a6042"/>
+	</game>
+	<game name="7554 (Germany) (En,Fr,De)" id="141498">
+		<category>Games</category>
+		<version>1.0.0.1</version>
+		<description>7554 (Germany) (En,Fr,De)</description>
+		<rom name="7554 (Germany) (En,Fr,De).iso" size="4323278848" crc="479bcf7d" md5="1cf456a45d5d0076b110221f02b80273" sha1="256e0e845426a6f752d3d32605e1c10f6af1ad79"/>
 	</game>
 	<game name="7554 (USA) (En,Fr,De)" id="90965">
 		<category>Games</category>
@@ -15285,6 +15291,12 @@
 		<rom name="Alge-Blaster 3 (USA).cue" size="109" crc="71949777" md5="db9738e0c343bb086e99de0e527ac99a" sha1="53f3377eba2d13142746b9094ec77b7e07c36c57"/>
 		<rom name="Alge-Blaster 3 (USA).bin" size="153246912" crc="f8999e22" md5="9b3c31b8b1129e8b613dc8b98aae92c1" sha1="e2d2e6b9b9bffe251d43720487546fe7be082227"/>
 	</game>
+	<game name="Algevra gymnasiou (Greece)" id="141508">
+		<category>Educational</category>
+		<description>Algevra gymnasiou (Greece)</description>
+		<rom name="Algevra gymnasiou (Greece).cue" size="115" crc="f586ecaf" md5="092eb2ae720efbf70a1e137f338bf705" sha1="9d4fec2183c13fac2ecc22a5d2d0c789d930ffc0"/>
+		<rom name="Algevra gymnasiou (Greece).bin" size="724942848" crc="ce3e7912" md5="10cc4a913b5009fc16ae56fadc0aeb86" sha1="210bdf67d9f9aa87ba5fd8c08e02e630adf19995"/>
+	</game>
 	<game name="Ali Baba and the 40 Thieves (Europe)" id="129177">
 		<category>Games</category>
 		<description>Ali Baba and the 40 Thieves (Europe)</description>
@@ -21913,6 +21925,13 @@
 		<rom name="Anachronox (USA, Europe) (Disc 2).cue" size="99" crc="d115c246" md5="7e0e60d336b830b2dbcf76053f8a87c9" sha1="18f9fd26328119730f43c05817ca211db2bd58a7"/>
 		<rom name="Anachronox (USA, Europe) (Disc 2).bin" size="711228336" crc="bee09333" md5="de933575dd11bfb9b71d77bae3b5ed0e" sha1="6193fc98edf1a94ffe4645c7a8052689f6545feb"/>
 	</game>
+	<game name="Anakalypto ti fysi (Greece)" id="141507">
+		<category>Educational</category>
+		<version>1.1 (QT)</version>
+		<description>Anakalypto ti fysi (Greece)</description>
+		<rom name="Anakalypto ti fysi (Greece).cue" size="93" crc="f799d095" md5="78bd989ec7b6ce5181bfd6549e6f6af7" sha1="9c0d40cef3d419d3631b87f265cad7a3fbe881d3"/>
+		<rom name="Anakalypto ti fysi (Greece).bin" size="799816416" crc="32a19800" md5="32a2e73a736d24bfa11bf1ac83b3bcd9" sha1="3df08413f2c0ea1d751abca78691e70ddd4a48de"/>
+	</game>
 	<game name="Anakalypto ton Kosmo (Greece)" id="82846">
 		<category>Games</category>
 		<description>Anakalypto ton Kosmo (Greece)</description>
@@ -26633,6 +26652,13 @@
 		<description>Armored Fist (USA)</description>
 		<rom name="Armored Fist (USA).cue" size="84" crc="9dcebf99" md5="91c783d05dd349410cf9c825a14a91d2" sha1="d1e46bc12c12eeab3209eb01b383722051419be4"/>
 		<rom name="Armored Fist (USA).bin" size="55989360" crc="31f19520" md5="190a894c12f4644d8f495db3601391ef" sha1="2195ab9dfc9287df380c250e6cf792fae8f26210"/>
+	</game>
+	<game name="Armored Fist (USA) (Alt)" id="141511">
+		<category>Games</category>
+		<version>AF-CD 1A10</version>
+		<description>Armored Fist (USA) (Alt)</description>
+		<rom name="Armored Fist (USA) (Alt).cue" size="113" crc="db194c60" md5="f7f00867e7965a2b8d4c6ec44a0bdfb0" sha1="3053dca1d5919eabf1adaa82366afbc98a4bfa88"/>
+		<rom name="Armored Fist (USA) (Alt).bin" size="55438992" crc="c476e16b" md5="72e2df43d350ba4fad7a4e053ad89b3f" sha1="f9375831446300edfc09d6ee241437f7a60787ea"/>
 	</game>
 	<game name="Armored Fist 2 (USA)" id="106377">
 		<category>Games</category>
@@ -38684,6 +38710,13 @@
 		<description>BattleForge (USA)</description>
 		<rom name="BattleForge (USA).iso" size="3028418560" crc="d9eaa1c3" md5="7e8905a900341276cf3e8008517496ed" sha1="7250330ecd363bddd96984b583a7ae86eae1f3ee"/>
 	</game>
+	<game name="Battlegammon (USA)" id="141510">
+		<category>Games</category>
+		<serial>CDR 696 D1 SJ 091099 G</serial>
+		<description>Battlegammon (USA)</description>
+		<rom name="Battlegammon (USA).cue" size="84" crc="45624fcb" md5="e27e604744fd2aee0966391860828c5e" sha1="021a49bac44527917856c30b21938bc1ddde4e19"/>
+		<rom name="Battlegammon (USA).bin" size="184062816" crc="35da5287" md5="21e7e585bc7f975c2a2d538e05235038" sha1="1e53a4319c08424dab2b2f6ab46f9fd26ad6ded8"/>
+	</game>
 	<game name="Battleground - Antietam (Europe)" id="132727">
 		<category>Games</category>
 		<serial>EI-1022</serial>
@@ -48196,6 +48229,14 @@
 		<rom name="Birth of America (Russia).cue" size="91" crc="80bd455f" md5="4367b47131bc27f564b3d9445491efcc" sha1="f6522b5f0877496aae7cdc5ac248c06554106703"/>
 		<rom name="Birth of America (Russia).bin" size="380271360" crc="03681be4" md5="c6aa97bcbf683b8349cc27596658f0e1" sha1="72aee40016bd5f310e34a7b9241889f80d200e7a"/>
 	</game>
+	<game name="Birth of America (USA)" id="141513">
+		<category>Games</category>
+		<serial>CDR2073/US2</serial>
+		<version>1.13d</version>
+		<description>Birth of America (USA)</description>
+		<rom name="Birth of America (USA).cue" size="88" crc="22041b06" md5="e8e844025ca06495484f4cf215293e75" sha1="e3b0be83cdd2e7061e92dc2694b18966b42680be"/>
+		<rom name="Birth of America (USA).bin" size="335835024" crc="ad60b24a" md5="09071d10ebfed5e08e0c34a1e12bcad3" sha1="8de2f7eb86230daf57e864fb794dc7e39912cd06"/>
+	</game>
 	<game name="Bishoujo Densetsu Complete (Japan)" id="94549">
 		<category>Multimedia</category>
 		<serial>Aq-0005</serial>
@@ -51125,6 +51166,12 @@
 		<description>Blood Bowl (UK)</description>
 		<rom name="Blood Bowl (UK).iso" size="4312268800" crc="582a2ea9" md5="5825573688af4764c6e2ad1a574c70c3" sha1="0e1da97fc5e32300ff3d2354d3e441f4490490a7"/>
 	</game>
+	<game name="Blood Bowl (USA)" id="141512">
+		<category>Games</category>
+		<description>Blood Bowl (USA)</description>
+		<rom name="Blood Bowl (USA).cue" size="105" crc="ba70e53b" md5="dfeca8247430981282c41f2b4d9a994c" sha1="dec7e7497cc2d07429867fa2d387a1cfbcf0b41a"/>
+		<rom name="Blood Bowl (USA).bin" size="101044272" crc="fa209869" md5="783e187043c51c9bc4a587408fff7acb" sha1="0e8dfecf873763eb965f8a322b000f4f4ae3d5ee"/>
+	</game>
 	<game name="Blood Bowl - Dark Elves Edition (USA) (En,Es)" id="140302">
 		<category>Games</category>
 		<serial>50051-LBL</serial>
@@ -52775,6 +52822,13 @@
 		<rom name="Bonez Adventures - Chapter 1 - Tomb of Fulaos (Poland).cue" size="120" crc="8ecce164" md5="9f135cd6d77e3a066776bf74daea7b3d" sha1="9659120d8bbec058da5c47f700ef3f51b4a0a752"/>
 		<rom name="Bonez Adventures - Chapter 1 - Tomb of Fulaos (Poland).bin" size="517153056" crc="628e0bc0" md5="11695d2a765b4614cd3a7982cf8ecd29" sha1="574eb60e0aa33acde5c93c591702186baf3db86c"/>
 	</game>
+	<game name="Bongo Loves the Bible (USA)" id="141514">
+		<category>Games</category>
+		<version>1.21</version>
+		<description>Bongo Loves the Bible (USA)</description>
+		<rom name="Bongo Loves the Bible (USA).cue" size="93" crc="ca5d29ce" md5="0a7009ae436f1b086ef530bdd7571543" sha1="15f3945ac387450ad0f422c2958b3546806cb632"/>
+		<rom name="Bongo Loves the Bible (USA).bin" size="113542800" crc="9736c6d6" md5="f1c655da662d6480f443bc9ff2fa85d5" sha1="40add1a00f854698a103540bae1c6e2223ac1a07"/>
+	</game>
 	<game name="Bonker's Razende Rekenspelletjes (Belgium, Netherlands)" id="120514">
 		<category>Games</category>
 		<description>Bonker's Razende Rekenspelletjes (Belgium, Netherlands)</description>
@@ -53433,6 +53487,12 @@
 		<description>Brain Battles (USA)</description>
 		<rom name="Brain Battles (USA).cue" size="108" crc="3cf294b8" md5="304f309f739105bd1e1f327f3feade17" sha1="8e24328924b2e96f1ebe8cdf097867fbea95d7e1"/>
 		<rom name="Brain Battles (USA).bin" size="34635552" crc="95857979" md5="5e19af85aade2f80083c10039ae46aac" sha1="c9c45d617f8a5b60580cf36e47da9e84b6c1e9ab"/>
+	</game>
+	<game name="Brain Booster (USA)" id="141515">
+		<category>Educational</category>
+		<description>Brain Booster (USA)</description>
+		<rom name="Brain Booster (USA).cue" size="85" crc="9b604279" md5="aef6abad9a0a6171767d53ecd767225a" sha1="97bc98a2bf9f0b35664398315da045ce0372df20"/>
+		<rom name="Brain Booster (USA).bin" size="18242112" crc="2ca736f2" md5="abb194530f7357449b53a574577ff308" sha1="08aaac6faf7d1afe1fc5319af18d1c3d42e80bb7"/>
 	</game>
 	<game name="Brain Buster Quiz (Europe)" id="52359">
 		<category>Educational</category>
@@ -70368,6 +70428,12 @@
 		<rom name="Chill Manor (USA).cue" size="106" crc="7a441c73" md5="0ece8d89ad22d4ca302af7a2b84121f5" sha1="6fe11ea26b9b8e3909aa8203192f0b9797b7c319"/>
 		<rom name="Chill Manor (USA).bin" size="131871936" crc="27695c56" md5="b1862854065d3206784a91800bc90e18" sha1="cba0a24b1c49c62f917c537fb576ff09f8d7a94f"/>
 	</game>
+	<game name="Chimeia anorgani-organiki (Greece)" id="141506">
+		<category>Educational</category>
+		<description>Chimeia anorgani-organiki (Greece)</description>
+		<rom name="Chimeia anorgani-organiki (Greece).cue" size="123" crc="8464c2ff" md5="c0752c1379e2e5a98db603622b08296a" sha1="cba759bae422d3dd425569fff9875b9e1c70b4fb"/>
+		<rom name="Chimeia anorgani-organiki (Greece).bin" size="694275120" crc="8d9f7690" md5="c0a56b93e65be337252c7fead0035f5c" sha1="fdef5b9d953833bf5e9fbee5eb7d53455c2159aa"/>
+	</game>
 	<game name="Chine - Intrigue dans la Cite Interdite (France)" id="64169">
 		<category>Games</category>
 		<serial>CHPC-CD</serial>
@@ -76688,6 +76754,14 @@
 		<rom name="Cold War Conflicts (Germany) (Rerelease).cue" size="106" crc="a69de49c" md5="e264cb941c8a33f8ebb2f5d9cfc5572f" sha1="15d10465c248c7cb858dc95db49b46f28513b7e5"/>
 		<rom name="Cold War Conflicts (Germany) (Rerelease).bin" size="341482176" crc="a644dcb9" md5="248c21fac3e4f22e05de29dbf35f3bfe" sha1="78bead5e45361d549cc7bc601209a63638c8c62e"/>
 	</game>
+	<game name="Cold War Conflicts (USA)" id="141520">
+		<category>Games</category>
+		<serial>PF1006/US2</serial>
+		<version>2.2</version>
+		<description>Cold War Conflicts (USA)</description>
+		<rom name="Cold War Conflicts (USA).cue" size="90" crc="357da589" md5="8b858868c2593531c4b18f8b2c31c846" sha1="761df318f62797d46f2b4d86e325802aedecaf08"/>
+		<rom name="Cold War Conflicts (USA).bin" size="360314640" crc="d5b6c91b" md5="61e8d56f666c4bcab41961442cac742a" sha1="604449c74b58a70c0673638d999cf0d31229a4c8"/>
+	</game>
 	<game name="Cold Zero - No Mercy (USA)" id="105346">
 		<category>Games</category>
 		<serial>28008-CD</serial>
@@ -76973,6 +77047,14 @@
 		<description>Colin McRae Rally 2.0 (Europe) (En,Fr,De,Es,It) (Rerelease) (2001-08-13)</description>
 		<rom name="Colin McRae Rally 2.0 (Europe) (En,Fr,De,Es,It) (Rerelease) (2001-08-13).cue" size="138" crc="64fa8272" md5="ce4bae03fa3d2170b0237d4beb03b5f9" sha1="8ec5beb21da39adc4764e85794052e7fd8e67271"/>
 		<rom name="Colin McRae Rally 2.0 (Europe) (En,Fr,De,Es,It) (Rerelease) (2001-08-13).bin" size="789378240" crc="504dbd2e" md5="e33fb87fc04895318d21d56f263c1c75" sha1="676e97f0c1122b0c8a83de9e4161b338bd628b98"/>
+	</game>
+	<game name="Colin McRae Rally 2.0 (France) (En,Fr,De,Es,It)" id="141495">
+		<category>Games</category>
+		<serial>CD 2332</serial>
+		<version>1.11</version>
+		<description>Colin McRae Rally 2.0 (France) (En,Fr,De,Es,It)</description>
+		<rom name="Colin McRae Rally 2.0 (France) (En,Fr,De,Es,It).cue" size="113" crc="417c4784" md5="f072a2c4b30c807b4b2e766363292ed9" sha1="2589f057917b121cc6e8104b9c2aa1532c15207a"/>
+		<rom name="Colin McRae Rally 2.0 (France) (En,Fr,De,Es,It).bin" size="785384544" crc="911a560a" md5="ea1799321dc5a992f7206c306f1aa5c5" sha1="72013c421ef007f6747b75627ea167a038487e1b"/>
 	</game>
 	<game name="Colin McRae Rally 2.0 (Germany) (En,Fr,De,Es,It)" id="112504">
 		<category>Games</category>
@@ -89805,6 +89887,11 @@
 		<rom name="Counter Blow (Japan) (Track 7).bin" size="3690288" crc="d753e6a5" md5="02eae27bec868bb84516d5c78d2e7bdf" sha1="fbe0b7711f8b34ad3a488b90bdc1bfc69a7e41bd"/>
 		<rom name="Counter Blow (Japan) (Track 8).bin" size="1632288" crc="7ce6f64e" md5="7ebd1b04de7cc5e918402286e2400726" sha1="ae9417a1bd4c0cb72285148df805d3b984be827b"/>
 	</game>
+	<game name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
+		<category>Games</category>
+		<description>Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
+		<rom name="Counter Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
+	</game>
 	<game name="Counter Terrorism Unit - Marine Sharpshooter (Australia)" id="103745">
 		<category>Games</category>
 		<serial>02005PCG</serial>
@@ -90081,11 +90168,6 @@
 		<description>Counter-Strike 1 Anthology (USA) (Disc 2)</description>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).cue" size="107" crc="84d562cb" md5="5cd3e5518170a1151113ab5f3a225814" sha1="1dc74121692c7a659b446adc9aba4f393ae73162"/>
 		<rom name="Counter-Strike 1 Anthology (USA) (Disc 2).bin" size="779558640" crc="5e66c662" md5="79f6103641a6bec55c8509f4ba2f13ba" sha1="e97a531f240f59900e6a4d4a42eb5f23229c3bdd"/>
-	</game>
-	<game name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)" id="103515">
-		<category>Games</category>
-		<description>Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th)</description>
-		<rom name="Counter-Strike Antologiya (Russia) (En,Ja,Fr,De,Es,It,Nl,Pt,Sv,No,Fi,Zh,Ko,Ru,Th).iso" size="3886645248" crc="456b1ad3" md5="6d78749957fd90e46809e6d83c710059" sha1="3cf1a235d314180453e2aac658456737ca10c0d6"/>
 	</game>
 	<game name="Counting Skills Interactive Games (USA)" id="122591">
 		<category>Educational</category>
@@ -91814,6 +91896,21 @@
 		<description>Crimzon Clover (Japan) (Demo)</description>
 		<rom name="Crimzon Clover (Japan) (Demo).cue" size="95" crc="363f8f55" md5="040ccf38b6b1924f02fde134996b2d9e" sha1="8f2d3dfd093172e55d1e3fc6f0e71a00ee25ff3e"/>
 		<rom name="Crimzon Clover (Japan) (Demo).bin" size="66996720" crc="31839a11" md5="527b8ac13a69a8ae655ed0a6c4f8dbd5" sha1="ee5240b37294138f763606dd99a97c966311753e"/>
+	</game>
+	<game name="Crisis Team - Ambulance Driver (USA)" id="141522">
+		<category>Games</category>
+		<serial>P/N: 10159</serial>
+		<version>1.0</version>
+		<description>Crisis Team: Ambulance Driver (USA)</description>
+		<rom name="Crisis Team - Ambulance Driver (USA).cue" size="999" crc="192a568d" md5="704868620ed2424fa649bc486e0a8291" sha1="e653e01170b94f519fd32477f6d969ba7bae3238"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 1).bin" size="172841424" crc="5690841b" md5="db1ad5c66ef303fe7efb7da67e687713" sha1="4b5b7fc4da4c3a66c50fc28c4e25aed961c70a09"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 2).bin" size="21290304" crc="12667424" md5="09f2ffdcac157a4c4a09663d10f45245" sha1="f117cde1d57f4048e5ad7a3f58a659aa0a7aab9d"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 3).bin" size="23903376" crc="888df1ba" md5="7662de93cbade230a4abb22cb7f5f7df" sha1="e69e4b2bef44fc8e9f4d55d25242ce2310637822"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 4).bin" size="41606880" crc="4d61cfc9" md5="a0e81a06d5719a8f76e57eaf24989d9a" sha1="d6a2e361391f5b9b35b172110456ade48b263812"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 5).bin" size="9970128" crc="ce749db7" md5="a8ba22e770ef597a4ff720dd7a459750" sha1="fd2a67ce20a2cd8195f002068f2fb69212df283b"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 6).bin" size="24244416" crc="4d6d97fb" md5="3a54eff03bdef50d8fd9700683d9713f" sha1="8d7f5dcae942d1100778152212c348c9fb12b30d"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 7).bin" size="23268336" crc="9044aeef" md5="b68eecbcab3475990e7828248077b897" sha1="296620a62baf22b2f2cc71f71b23083d401ced51"/>
+		<rom name="Crisis Team - Ambulance Driver (USA) (Track 8).bin" size="710304" crc="700a18fa" md5="c2024cb3ca485031a27d84ae094d03bf" sha1="9eee1202937898e429321b8ec513847fd7501431"/>
 	</game>
 	<game name="Cristiano Ronaldo Freestyle (Portugal) (En,Fr,De,Es,It,Nl,Pt)" id="87695">
 		<category>Games</category>
@@ -96650,6 +96747,18 @@
 		<description>Cycling Manager (USA) (En,Fr,De,Es,It,Nl) (X3D)</description>
 		<rom name="Cycling Manager (USA) (En,Fr,De,Es,It,Nl) (X3D).cue" size="113" crc="431d4f99" md5="94fdadf0db1129de2abb891faff8a706" sha1="2e2b8c0d0de3c707abc940d74c26258a0bf4bf21"/>
 		<rom name="Cycling Manager (USA) (En,Fr,De,Es,It,Nl) (X3D).bin" size="566512128" crc="8d07c12b" md5="c25562886e216a9092a1f92d3321b15e" sha1="85ab79c57def5d581c60c07c02ff9dedb13f99eb"/>
+	</game>
+	<game name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Da) (Disc 2)" id="141518">
+		<category>Games</category>
+		<description>Cycling Manager 2 (UK) (En,Fr,De,Es,It,Da) (Disc 2)</description>
+		<rom name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Da) (Disc 2).cue" size="117" crc="cbeb1944" md5="d0db31fb0d2148622eb358fa8ea189fb" sha1="e96250e7fe365bbb660b0ea9a6281638a9ed4fe8"/>
+		<rom name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Da) (Disc 2).bin" size="818615952" crc="427ee7b6" md5="1ba8662ef4655670280f6d24ce6485ad" sha1="87c6d99a8b452bbdc1263953716ad3e3733a760f"/>
+	</game>
+	<game name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Nl) (Disc 1)" id="141517">
+		<category>Games</category>
+		<description>Cycling Manager 2 (UK) (En,Fr,De,Es,It,Nl) (Disc 1)</description>
+		<rom name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Nl) (Disc 1).cue" size="117" crc="5e9b5054" md5="f16d0ac640117f01c6d54f6217f3c695" sha1="92fc64793b26cd9c97fa472912940f4158a1f55d"/>
+		<rom name="Cycling Manager 2 (UK) (En,Fr,De,Es,It,Nl) (Disc 1).bin" size="792294720" crc="f51ea305" md5="2964e6423fb85ff35a165bbd8f31417d" sha1="1aebefa46704152a6cfc8fb57a99d431f92509ae"/>
 	</game>
 	<game name="Cycling Manager 3 (France)" id="127000">
 		<category>Games</category>
@@ -104923,6 +105032,13 @@
 		<serial>Cat# 3013</serial>
 		<description>Demolition (USA) (Demo)</description>
 		<rom name="Demolition (USA) (Demo).iso" size="505147392" crc="d2c196d8" md5="558e6a0ff6968ac8d1b452aaec53fcaf" sha1="d55bbfb2b81fd1d97849744da62cbd8a887c6d92"/>
+	</game>
+	<game name="Demolition Champions (USA)" id="141524">
+		<category>Games</category>
+		<serial>03469</serial>
+		<description>Demolition Champions (USA)</description>
+		<rom name="Demolition Champions (USA).cue" size="92" crc="e83e69e3" md5="5e89d698bea321e557da8979d1bc0c98" sha1="c52eb4dc10a6066f1f36e90780a6a63177671afe"/>
+		<rom name="Demolition Champions (USA).bin" size="411171936" crc="de2ce56e" md5="545efad84b86a1f5175cdf74a743f799" sha1="1642c4b703626607d02b85c5c0499727239b43d6"/>
 	</game>
 	<game name="Demolition Company - Gold Edition (Europe)" id="87103">
 		<category>Games</category>
@@ -125570,6 +125686,22 @@
 		<rom name="Dune II - The Building of a Dynasty (USA).cue" size="107" crc="6393cd2d" md5="c82bc9a2869eacdb0934e6304c5c0e60" sha1="47ade064382d770001d12dc58f6d8d97fa0dde5a"/>
 		<rom name="Dune II - The Building of a Dynasty (USA).bin" size="11223744" crc="11a655ac" md5="9e37f60219eb3d4b093906163a423f9f" sha1="533a0c6a5555210dd10f8b0666a4e5f8afa8f1e8"/>
 	</game>
+	<game name="Dunes of War (USA) (Disc 1)" id="141525">
+		<category>Games</category>
+		<serial>PCO539CD Version DPV1.0</serial>
+		<version>1.60.0</version>
+		<description>Dunes of War (USA) (Disc 1)</description>
+		<rom name="Dunes of War (USA) (Disc 1).cue" size="93" crc="51b74f8d" md5="8e337fdcfd027d34b5b5f231d0f0d9ac" sha1="90fffc9a425791a2a36df6892d54a45b0c46b2c4"/>
+		<rom name="Dunes of War (USA) (Disc 1).bin" size="783632304" crc="be02d0be" md5="dc816267e4fbe81582c9a56154757131" sha1="7fea1096f30abfee99a610592bca1743db57fef7"/>
+	</game>
+	<game name="Dunes of War (USA) (Disc 2)" id="141526">
+		<category>Games</category>
+		<serial>PCO539CD Version DPV1.0</serial>
+		<version>1.60.0</version>
+		<description>Dunes of War (USA) (Disc 2)</description>
+		<rom name="Dunes of War (USA) (Disc 2).cue" size="93" crc="50ea695c" md5="51e9037bc08b666cbe949f74a3ffd362" sha1="5f02a083383edc07533d78fced4828dd5836d0f3"/>
+		<rom name="Dunes of War (USA) (Disc 2).bin" size="332615136" crc="a79a0fe0" md5="5d0affbf14467fb7f37fc71581323e98" sha1="a57de2ae7e30b1380121467d95163b28ddeed2a2"/>
+	</game>
 	<game name="Dungeon Designer 2 (Europe)" id="51174">
 		<category>Applications</category>
 		<description>Dungeon Designer 2 (Europe)</description>
@@ -131990,17 +132122,18 @@
 		<rom name="Elder Scrolls III, The - Tribunal (France) (Rerelease).cue" size="120" crc="6cb950cd" md5="3e58fb13410ead47ed5a094f0af8bb7b" sha1="febdc902f73606e4a8960a080025534a27e7459e"/>
 		<rom name="Elder Scrolls III, The - Tribunal (France) (Rerelease).bin" size="163184112" crc="1bd48911" md5="5d432539dd3ca92722ea5875805d47f1" sha1="b25cc05f88f72445c2dfb224f43f18a4e15902bb"/>
 	</game>
-	<game name="Elder Scrolls III, The - Tribunal (Russia)" id="2218">
-		<category>Add-Ons</category>
-		<description>Elder Scrolls III, The: Tribunal (Russia)</description>
-		<rom name="Elder Scrolls III, The - Tribunal (Russia).cue" size="108" crc="b3b8e594" md5="934a775d5a65b4b90a1ea830d999a70c" sha1="fce5b69b3ed2ebb788c81275aa9e1602693d093d"/>
-		<rom name="Elder Scrolls III, The - Tribunal (Russia).bin" size="359305632" crc="38322c37" md5="2d993817323e72e38f523a12b1d54fbc" sha1="6b6ab25d30782524279b92320a3415ea29fcf72e"/>
-	</game>
 	<game name="Elder Scrolls III, The - Tribunal (Russia) (Rerelease)" id="106252">
 		<category>Add-Ons</category>
 		<version>1.3.1029</version>
 		<description>Elder Scrolls III, The: Tribunal (Russia) (Rerelease)</description>
 		<rom name="Elder Scrolls III, The - Tribunal (Russia) (Rerelease).iso" size="374276096" crc="2f2e4a87" md5="7d0d3347c3af393c31bfbd894905ebdb" sha1="5bc53925e5ed3d634ae32da542eb8c948516de71"/>
+	</game>
+	<game name="Elder Scrolls III, The - Tribunal (Russia, Ukraine)" id="2218">
+		<category>Add-Ons</category>
+		<version>1.3.1029</version>
+		<description>Elder Scrolls III, The: Tribunal (Russia, Ukraine)</description>
+		<rom name="Elder Scrolls III, The - Tribunal (Russia, Ukraine).cue" size="117" crc="2850f294" md5="32c678f8a65ce9a40e6d664abcb95a35" sha1="c3d20839ed043405d00cd7790ee3abc3fc1ab69c"/>
+		<rom name="Elder Scrolls III, The - Tribunal (Russia, Ukraine).bin" size="359305632" crc="38322c37" md5="2d993817323e72e38f523a12b1d54fbc" sha1="6b6ab25d30782524279b92320a3415ea29fcf72e"/>
 	</game>
 	<game name="Elder Scrolls III, The - Tribunal (USA)" id="44299">
 		<category>Add-Ons</category>
@@ -133439,6 +133572,20 @@
 		<serial>G1DVD0315</serial>
 		<description>Emergency 2013 (Germany) (Covermount)</description>
 		<rom name="Emergency 2013 (Germany) (Covermount).iso" size="8394932224" crc="3b1e42bf" md5="75dd5c080743e0e241aa8f8f8d2ccda5" sha1="242611074db9d7c37378e87395334cd3e98f08d1"/>
+	</game>
+	<game name="Emergency 3 (USA) (Disc 1)" id="141527">
+		<category>Games</category>
+		<serial>90335CD1</serial>
+		<description>Emergency 3 (USA) (Disc 1)</description>
+		<rom name="Emergency 3 (USA) (Disc 1).cue" size="92" crc="9a66d9db" md5="1f5f32f24823005999d052e4f3385554" sha1="90367a308efc63370047b237209eb6f0896b1df4"/>
+		<rom name="Emergency 3 (USA) (Disc 1).bin" size="372034656" crc="f10d48d8" md5="dc62b99eb12b504290df1d27d111a834" sha1="e252bc23410b42f9422eacb321182fd09d41e689"/>
+	</game>
+	<game name="Emergency 3 (USA) (Disc 2)" id="141528">
+		<category>Games</category>
+		<serial>90335CD2</serial>
+		<description>Emergency 3 (USA) (Disc 2)</description>
+		<rom name="Emergency 3 (USA) (Disc 2).cue" size="92" crc="9b3bff0a" md5="1c94a1e700724bc35c7d83bd2964a5c1" sha1="f9fd057b6193df5978db0be9b4174098822d24f7"/>
+		<rom name="Emergency 3 (USA) (Disc 2).bin" size="602013216" crc="b13d150a" md5="750f94305feb5bed05f95f3ccb3f1a0b" sha1="222fd3e324398a4a632085f28a046b5ad6450b31"/>
 	</game>
 	<game name="Emergency 3 - Sluzhba Spaseniya 911 (Russia) (Disc 1)" id="99931">
 		<category>Games</category>
@@ -144484,6 +144631,13 @@
 		<rom name="Family Casino Games (Europe).cue" size="94" crc="3c1e8dcf" md5="3da066d0e043db041b802a63a6f9e4be" sha1="b54d8730112f12e251783e8755b07621d8ca4372"/>
 		<rom name="Family Casino Games (Europe).bin" size="717381168" crc="2066534e" md5="09d484ba6a3cdfddbd6cd5f6c3be2878" sha1="dafd93960719db9cee92ad119d2934f5589794e3"/>
 	</game>
+	<game name="Family Chess Pack (USA) (Disc 1)" id="141519">
+		<category>Games</category>
+		<serial>17532-CD1 V.1.0</serial>
+		<description>Family Chess Pack (USA) (Disc 1)</description>
+		<rom name="Family Chess Pack (USA) (Disc 1).cue" size="98" crc="30175f2d" md5="425ba8182fc71e75395d9d4c717cbb5a" sha1="71f022ef08a34037654f3325ab33c60ff63789b0"/>
+		<rom name="Family Chess Pack (USA) (Disc 1).bin" size="590831808" crc="3e44816e" md5="1fcc1f4be9628ef6da48b19813f9dfca" sha1="87d20840139ce8fba918485d2db23099ec817cb2"/>
+	</game>
 	<game name="Family Entertainment Pack (Europe)" id="105867">
 		<category>Games</category>
 		<serial>CDR740D1</serial>
@@ -154432,12 +154586,14 @@
 	<game name="Football Manager 2018 (Europe)" id="114321">
 		<category>Games</category>
 		<serial>SEGA-PC178</serial>
+		<version>18.0.0</version>
 		<description>Football Manager 2018 (Europe)</description>
 		<rom name="Football Manager 2018 (Europe).iso" size="2089615360" crc="6f922fab" md5="a28dae27c042bc4c4fe77aba73670869" sha1="9ee565316a56b1b64148dbb102fbb8fd0698eba2"/>
 	</game>
 	<game name="Football Manager 2019 (Turkey)" id="138261">
 		<category>Games</category>
 		<serial>SEGA-PC182</serial>
+		<version>19.0.0</version>
 		<description>Football Manager 2019 (Turkey)</description>
 		<rom name="Football Manager 2019 (Turkey).iso" size="2427125760" crc="e41b40f5" md5="fa8cc2d8df815d62c4901f5d9d0a02e8" sha1="48267632a5d442231811c2cfa49aad0661477ea8"/>
 	</game>
@@ -157709,6 +157865,13 @@
 		<description>Frobot (USA) (Demo)</description>
 		<rom name="Frobot (USA) (Demo).cue" size="85" crc="f4955961" md5="90f5b3bca5b879ceb0ae7923269368aa" sha1="14d0233e360736c2dc1ebadac6078a8505b26a5c"/>
 		<rom name="Frobot (USA) (Demo).bin" size="11821152" crc="395ef0c3" md5="37db92fca5f06206204eddbe5d68699d" sha1="8642dea77a62d1d1473fef74638a19281756fc13"/>
+	</game>
+	<game name="Frog Frenzy 2 (USA)" id="141509">
+		<category>Games</category>
+		<serial>CDR879D1 SJ050502</serial>
+		<description>Frog Frenzy 2 (USA)</description>
+		<rom name="Frog Frenzy 2 (USA).cue" size="85" crc="cbc2e2b5" md5="0f5aecc4904304cb46d774f3500a6c7a" sha1="8ffbcb69231b12eea85c6f884666884d1784ef09"/>
+		<rom name="Frog Frenzy 2 (USA).bin" size="16779168" crc="e1cf8905" md5="93c7c1a85a3941d10880c6d137a0c31f" sha1="b0dd51fecadbbdbe3698269620d840559f74d0ab"/>
 	</game>
 	<game name="Frogger (Europe) (En,Fr,De,Es,It) (v1.1e)" id="34405">
 		<category>Games</category>
@@ -237392,11 +237555,11 @@
 		<rom name="Laura's Ster (Netherlands).cue" size="92" crc="85006ad7" md5="6f9a9fce9b92209c3ad5687478b3fad1" sha1="229bc561d516e85b93ada68e4adeccd7ed67485e"/>
 		<rom name="Laura's Ster (Netherlands).bin" size="576719808" crc="4c4de6b9" md5="05367e468843023fd329ced7cb63524e" sha1="687e8e35f110beab00d3e91fbc4f4d977d572a91"/>
 	</game>
-	<game name="Lavyrinthos tis Gnosis, O (Greece)" id="141429">
+	<game name="lavyrinthos tis gnosis, O (Greece)" id="141429">
 		<category>Educational</category>
-		<description>Lavyrinthos tis Gnosis, O (Greece)</description>
-		<rom name="Lavyrinthos tis Gnosis, O (Greece).cue" size="100" crc="14d1096c" md5="5b4073f8c85b9a665424708356c76718" sha1="6758b579524d277064a8454985dc80984caf9a13"/>
-		<rom name="Lavyrinthos tis Gnosis, O (Greece).bin" size="552541248" crc="de205c17" md5="78758f6b4709d9f43115bc8ced1409ae" sha1="4f3d419ed2f18d930969b0f25ce1ef0c8d39f0ee"/>
+		<description>lavyrinthos tis gnosis, O (Greece)</description>
+		<rom name="lavyrinthos tis gnosis, O (Greece).cue" size="100" crc="4b674094" md5="5976686d57a5130837223043cfea1905" sha1="c4392bb55f85f7eeb8ca13b7163969c6e5e2707b"/>
+		<rom name="lavyrinthos tis gnosis, O (Greece).bin" size="552541248" crc="de205c17" md5="78758f6b4709d9f43115bc8ced1409ae" sha1="4f3d419ed2f18d930969b0f25ce1ef0c8d39f0ee"/>
 	</game>
 	<game name="Law &amp; Order - Bei Aufschlag Mord (Germany) (Disc 1)" id="110199">
 		<category>Games</category>
@@ -244486,6 +244649,21 @@
 		<rom name="Liberation Day (Germany) (Alt) (Track 09).bin" size="35872704" crc="31c58fd5" md5="41e889b897f2878f4b28a36eaf1760df" sha1="293af8ada58eda96dd3acdd6e4b866f6350c0f59"/>
 		<rom name="Liberation Day (Germany) (Alt) (Track 10).bin" size="28191072" crc="085ab0b8" md5="9f53f39ea162313754f7ee0b0433fd2b" sha1="db103a623444b15abbefbf00eb0b6776e840aeaf"/>
 	</game>
+	<game name="Liberation Day (Germany) (Covermount)" id="141534">
+		<category>Games</category>
+		<description>Liberation Day (Germany) (Covermount)</description>
+		<rom name="Liberation Day (Germany) (Covermount).cue" size="1302" crc="493264f0" md5="298d968ba322d8e4f740e40e6603cf54" sha1="8a3e8479152b64e9c45d9e59a56e4712bbbce3ae"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 01).bin" size="500470320" crc="fd3ac29c" md5="aabf1675641011b7d90cb7947bc34415" sha1="c231b4bbd0fccfd17b8b0ec42db90e80fd48f36f"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 02).bin" size="27450192" crc="22c3bcd5" md5="ff310930905c0c1a84f96aaa18667bf4" sha1="4390ee78648bb18cedcc8543a47586920c5c1eee"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 03).bin" size="28948416" crc="833edd3c" md5="136bc8be9b8a3dc0f2cb3b88fa6aeeb4" sha1="35bbd7d31df9d1205f4cdbe6932d8523f2d626e9"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 04).bin" size="32598720" crc="12e8fbae" md5="04be0f6713385f4252d6bbcfcbbeb74b" sha1="83030775f4480b1d6c5d82a8c7bb0cc892e0edb4"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 05).bin" size="33436032" crc="232b27da" md5="83cb8a5acf564b4b35fdee5c687793f1" sha1="4c52082c00034898f3253400de66346c6766bc27"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 06).bin" size="32321184" crc="eac576db" md5="85fd13bbc3592906cd9895856c00a156" sha1="a7130cab95bc8178b8ec54bd5c364a4fd62a826b"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 07).bin" size="30432528" crc="7553d968" md5="5d84556b507558335f313e0eaa651ee4" sha1="fa83a1d4d797e5234b3860f5bf073bcee7b0511f"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 08).bin" size="31519152" crc="ca2a62df" md5="7ac958a8a5155dc762ef1cabb6f2bd4c" sha1="497174cac47f8cb445d61dd4db9d20d6c76fbda7"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 09).bin" size="36230208" crc="de4ff679" md5="b94ccea48877662b5b77971c4087fbd0" sha1="47a4a6f01bcdb7072e43e97f91b9a5b32f6f2e85"/>
+		<rom name="Liberation Day (Germany) (Covermount) (Track 10).bin" size="28193424" crc="aecd1290" md5="6cdd346cb37f00d42de84aee167c79e3" sha1="9726757f45836070b6af43a566fe65ba42f8ecc9"/>
+	</game>
 	<game name="Liberation Day (Netherlands)" id="32342">
 		<category>Games</category>
 		<description>Liberation Day (Netherlands)</description>
@@ -246130,6 +246308,18 @@
 		<serial>LXF27D/05/02</serial>
 		<description>Linux Format: Issue 27: May 2002 (UK) (DVD)</description>
 		<rom name="Linux Format - Issue 27 - May 2002 (UK) (DVD).iso" size="4210524160" crc="261362ab" md5="e67ee2663adf3b37ab5eeff687bb9095" sha1="85b857a06396e19205dc66581033c9af1e05c823"/>
+	</game>
+	<game name="Linux Format - Issue 30 - August 2002 (UK) (DVD)" id="141529">
+		<category>Coverdiscs</category>
+		<serial>LXF30D/08/02</serial>
+		<description>Linux Format: Issue 30: August 2002 (UK) (DVD)</description>
+		<rom name="Linux Format - Issue 30 - August 2002 (UK) (DVD).iso" size="4264361984" crc="d30019e6" md5="c2c5b892b7bd9e4fd8d8e1aaec36d5ff" sha1="89c0f69d93ff0861752fb8bccf094796ae2cfe13"/>
+	</game>
+	<game name="Linux Format - Issue 33 - November 2002 (UK) (DVD)" id="141530">
+		<category>Coverdiscs</category>
+		<serial>LXF33D/11/02</serial>
+		<description>Linux Format: Issue 33: November 2002 (UK) (DVD)</description>
+		<rom name="Linux Format - Issue 33 - November 2002 (UK) (DVD).iso" size="4261609472" crc="e7e8cb7b" md5="33afd22a37a7ea7444947f113aee0806" sha1="de250afb5d9a1c90eb456faa0756a625aa07f7fd"/>
 	</game>
 	<game name="Linux Format - Issue 49 - January 2004 (UK)" id="111066">
 		<category>Coverdiscs</category>
@@ -249643,6 +249833,30 @@
 		<rom name="Lord of the Rings, The - The Return of the King (Korea) (Play Disc).cue" size="133" crc="0826d2f1" md5="8806464bdef5dbebf9650d7de166def7" sha1="8f7abd4afcb5bfd049bef687b1e5cde60da90d31"/>
 		<rom name="Lord of the Rings, The - The Return of the King (Korea) (Play Disc).bin" size="708184848" crc="e7d65a39" md5="34b06674ccb4f443193e619ac1eb2bb4" sha1="aaf03ccc480c84b08fa7e6ca12a9cea877b7acd9"/>
 	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 1)" id="141503">
+		<category>Games</category>
+		<serial>EAH08004073BD1</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 1)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 1).cue" size="184" crc="0426bf89" md5="cc5e489d3fdb7fb52070eab83c419ed8" sha1="47b04c84de156ee545ad7dfd2279a9a2ac57425f"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 1).bin" size="832464528" crc="16e93dba" md5="25e7d5b79143805d2ca8c481a02fa58c" sha1="72918eb6e8c406d29ea557a9ec6500f8f01b4deb"/>
+	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 2)" id="141504">
+		<category>Games</category>
+		<serial>EAH08004073BD2</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 2)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 2).cue" size="184" crc="057b9958" md5="ab465660cd958722995808aaf1ebf647" sha1="3d0b619506a12134fc41ee0d751588290ec485f8"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Install Disc 2).bin" size="762443136" crc="eb0036ba" md5="ebcb8f1ea15c30f549c3062306a2637d" sha1="31b93e7eade36c4f750f9b319ce2994f15da4d40"/>
+	</game>
+	<game name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Play Disc)" id="141505">
+		<category>Games</category>
+		<serial>EAH08004073BD3</serial>
+		<version>1.0</version>
+		<description>Lord of the Rings, The: The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Play Disc)</description>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Play Disc).cue" size="156" crc="233b2b63" md5="1f6cc367208e1cc38858bb987d8e45ca" sha1="94d01891a3f6f5a3452fad093e173293025e98d7"/>
+		<rom name="Lord of the Rings, The - The Return of the King (Netherlands) (En,Nl,Pt,Sv,Pl) (Play Disc).bin" size="785897280" crc="22028c80" md5="2cf3986ab6ef2fd18966cadc404c3799" sha1="4fdaf09a9c62eb732434897746bfd00820d0b3d8"/>
+	</game>
 	<game name="Lord of the Rings, The - The Return of the King (Portugal) (En,Nl,Pt,Sv,Pl) (Disco de Instalacao 1)" id="141365">
 		<category>Games</category>
 		<serial>EAX08004073D, 62628</serial>
@@ -252486,6 +252700,14 @@
 		<description>LVF 2004 Volleyball (Italy) (En,It)</description>
 		<rom name="LVF 2004 Volleyball (Italy) (En,It).cue" size="101" crc="a27b56e1" md5="02540449b77aac028d854b5186b04384" sha1="1a18da6c4b1309015697e4fe9c4aeb3a251f8bed"/>
 		<rom name="LVF 2004 Volleyball (Italy) (En,It).bin" size="136300752" crc="a88e3170" md5="cf73c95b0d865dd986065bddcb83c52e" sha1="042591738fa0d9c78eb44f64be3cdf0037a86c0e"/>
+	</game>
+	<game name="Lyriq Crosswords (USA)" id="141523">
+		<category>Games</category>
+		<serial>ROM-53333</serial>
+		<version>1.4a</version>
+		<description>Lyriq Crosswords (USA)</description>
+		<rom name="Lyriq Crosswords (USA).cue" size="88" crc="d24672e3" md5="db62cc2a1a29ab204489dbca73237eb9" sha1="c4b4fd4275babd65c30a7e3d9faa2590e3c16845"/>
+		<rom name="Lyriq Crosswords (USA).bin" size="1298304" crc="0d278d46" md5="e1a96fd1995fb2c7b5692ce0e938387e" sha1="629b389875249985f6a6ce040b642c7278be21b0"/>
 	</game>
 	<game name="M - Alieno Paranoia (Italy)" id="62268">
 		<category>Games</category>
@@ -312289,6 +312511,13 @@
 		<rom name="Overboard! (Europe) (Dice) (Alt) (Track 30).bin" size="3177552" crc="2117f5a8" md5="a8cfa10811ebfd28c2a2e25416ea1bbb" sha1="663f9701e74624c51c30b007ceb180eb6ac9c92f"/>
 		<rom name="Overboard! (Europe) (Dice) (Alt) (Track 31).bin" size="33071472" crc="2bc9dd22" md5="5b0c0e321258cb87cfa414e494975c75" sha1="c61ede7691394414c8bfe44f0e6b06c48f07c7f2"/>
 	</game>
+	<game name="Overclocked - Therapie de Choc (France)" id="141496">
+		<category>Games</category>
+		<serial>7988</serial>
+		<version>1.1</version>
+		<description>Overclocked: Thérapie de Choc (France)</description>
+		<rom name="Overclocked - Therapie de Choc (France).iso" size="7319879680" crc="aa077c6e" md5="11ade15e2970753dd17cd6361943eec1" sha1="c4b64a1bf3e66fc7043496c6d0dbb3c716dd4fa7"/>
+	</game>
 	<game name="Overclocked - Una Storia di Violenza (Italy)" id="79258">
 		<category>Games</category>
 		<version>1.1</version>
@@ -326864,6 +327093,12 @@
 		<rom name="PC Player Plus 2-98 (Germany).cue" size="95" crc="451b67a7" md5="a243b5799f1dd43ebfae199da410d124" sha1="4d48832e29eba24e527b3a5ad713488fdecc545e"/>
 		<rom name="PC Player Plus 2-98 (Germany).bin" size="706860672" crc="c0269297" md5="7ee03d3d1259ad3dc7f3e0f6bf0df533" sha1="9a7176556f128e4e434261d1f74d5002272b9ddf"/>
 	</game>
+	<game name="PC Player Plus 2-99 A (Germany)" id="141531">
+		<category>Coverdiscs</category>
+		<description>PC Player Plus 2/99 A (Germany)</description>
+		<rom name="PC Player Plus 2-99 A (Germany).cue" size="97" crc="a62592b6" md5="daa9271f895c15d719631f23e31126dc" sha1="a480f278df46e3924a09b73d27721f4ec2006718"/>
+		<rom name="PC Player Plus 2-99 A (Germany).bin" size="779471616" crc="cca70e11" md5="8f7afa37d71fdc23b6332dabd96c53fe" sha1="ba600293eb0d1a107f4db0354d5ee012c4ef34ad"/>
+	</game>
 	<game name="PC Player Plus 2-99 B (Germany)" id="52705">
 		<category>Coverdiscs</category>
 		<description>PC Player Plus 2/99 B (Germany)</description>
@@ -326891,6 +327126,12 @@
 		<description>PC Player Plus 3/98 (Germany)</description>
 		<rom name="PC Player Plus 3-98 (Germany).cue" size="95" crc="a25486fc" md5="7e34549e7aff019a34fa9d5356d19d97" sha1="5a0d319c22b1f6159922b0338bdf8e47e575cb4a"/>
 		<rom name="PC Player Plus 3-98 (Germany).bin" size="773386992" crc="80749a08" md5="e8b2541e2bc90011852464fe426b73ba" sha1="d2676228534c04f7cea34023d8ff664e2a2e0e0c"/>
+	</game>
+	<game name="PC Player Plus 3-99 A (Germany)" id="141532">
+		<category>Coverdiscs</category>
+		<description>PC Player Plus 3/99 A (Germany)</description>
+		<rom name="PC Player Plus 3-99 A (Germany).cue" size="97" crc="3b4f1afb" md5="a3c9c17176f3033e25ccd4ea8022f4bf" sha1="383fc1ff9aea766b9cbb5f6c33edc00fbea2a235"/>
+		<rom name="PC Player Plus 3-99 A (Germany).bin" size="758284800" crc="f1a85cc6" md5="5c1b154834dbccb9eb92e66edf78bb18" sha1="54a405cf273e9d8947bf50466f66391b3ac98c20"/>
 	</game>
 	<game name="PC Player Plus 3-99 B (Germany)" id="52707">
 		<category>Coverdiscs</category>
@@ -326981,6 +327222,12 @@
 		<description>PC Player Plus 5/98 (Germany)</description>
 		<rom name="PC Player Plus 5-98 (Germany).cue" size="95" crc="9c67cbe5" md5="94add42216c04a21649f6e581705ecca" sha1="3c0fc9d6becdef87e573e3bd7d1b49e8297d15e5"/>
 		<rom name="PC Player Plus 5-98 (Germany).bin" size="769315680" crc="c7d317b9" md5="e2dec1f3f5a95f62a572a9f84031478b" sha1="4735c90ea339335b6fd03bd605987eda72df2e58"/>
+	</game>
+	<game name="PC Player Plus 5-99 A (Germany)" id="141533">
+		<category>Coverdiscs</category>
+		<description>PC Player Plus 5/99 A (Germany)</description>
+		<rom name="PC Player Plus 5-99 A (Germany).cue" size="97" crc="bb0a898e" md5="ffdb5da0329c0a1eaa2f502388c40d2a" sha1="3634b3bf154347d5847ff3ce53044b8fbed663fb"/>
+		<rom name="PC Player Plus 5-99 A (Germany).bin" size="769532064" crc="0843fcff" md5="db099b7b20200d09c4787f0ed361ee48" sha1="c14bab458538006f34c4687029facd3611d87373"/>
 	</game>
 	<game name="PC Player Plus 5-99 B (Germany)" id="52733">
 		<category>Coverdiscs</category>
@@ -397653,6 +397900,14 @@
 		<rom name="Sid Meier's Alpha Centauri (Germany) (Rerelease).cue" size="114" crc="bb7986ca" md5="008599434a6f92e81237fdc5c206ad6c" sha1="11d28668885e4695b05d86a655b74a004b4efd0a"/>
 		<rom name="Sid Meier's Alpha Centauri (Germany) (Rerelease).bin" size="555906960" crc="f9fcf801" md5="01c30717937d0d51c96bbb0ee1f0c10c" sha1="6368b99d0d605c24d60019c8e20d663c6eeb01f6"/>
 	</game>
+	<game name="Sid Meier's Alpha Centauri (Germany) (Rerelease) (2001-06-05)" id="141499">
+		<category>Games</category>
+		<serial>DCG 006612</serial>
+		<version>1.0I</version>
+		<description>Sid Meier's Alpha Centauri (Germany) (Rerelease) (2001-06-05)</description>
+		<rom name="Sid Meier's Alpha Centauri (Germany) (Rerelease) (2001-06-05).cue" size="150" crc="9d6b6fdd" md5="6eafa480f0b2b0cc80bf820a0e2f9d00" sha1="72928801cb02e67f76e2e5d78395e18bf82969ce"/>
+		<rom name="Sid Meier's Alpha Centauri (Germany) (Rerelease) (2001-06-05).bin" size="564964512" crc="c716d2df" md5="56cd9bb2967dcbcffb82fe73b9ad8522" sha1="09bbe1b0342b69575ad18d7a119f0e00985e5968"/>
+	</game>
 	<game name="Sid Meier's Alpha Centauri (Spain)" id="133670">
 		<category>Games</category>
 		<serial>ORS08901524D</serial>
@@ -430150,6 +430405,13 @@
 		<description>Steel Beasts: Gold Edition (USA) (En,Fr,De,Es,Nl,Sv,Da)</description>
 		<rom name="Steel Beasts - Gold Edition (USA) (En,Fr,De,Es,Nl,Sv,Da).cue" size="122" crc="4fbcfa9a" md5="78b24995d0609701bc2c975eba1d12f8" sha1="629ade9ad5957c1f9b6762f37caa61232c2a84f4"/>
 		<rom name="Steel Beasts - Gold Edition (USA) (En,Fr,De,Es,Nl,Sv,Da).bin" size="216503952" crc="588b876a" md5="c4d63893e4b764ec7ae143357310b8a2" sha1="7e9c05b480c4647443b9cf133be021c7abd7dc99"/>
+	</game>
+	<game name="Steel Empire (Korea)" id="141492">
+		<category>Games</category>
+		<version>1.02</version>
+		<description>Steel Empire (Korea)</description>
+		<rom name="Steel Empire (Korea).cue" size="109" crc="c477d06b" md5="1f7b5aa7e129e46f6cfce30d2bb40dc7" sha1="91694e3d40be76b48c6829bf0a21f0151db43aa0"/>
+		<rom name="Steel Empire (Korea).bin" size="548274720" crc="e1165e1d" md5="4efc4f62452f391d7ad386ee271e7946" sha1="6cf9800ac30ed2a83ed7a1bf71c5cdc32a6c379d"/>
 	</game>
 	<game name="Steel Panthers (Europe)" id="34755">
 		<category>Games</category>
@@ -471712,6 +471974,12 @@
 		<rom name="Ultimate Games for Boyz (USA) (Disc 2) (Pokemon - Masters Arena &amp; Dino Island).cue" size="144" crc="0f80f0f5" md5="ca6ffc1703b05b6d3460cbdb201a3d70" sha1="0c0fc035c8f2787b6f0f1fe90186e40f08fb7a76"/>
 		<rom name="Ultimate Games for Boyz (USA) (Disc 2) (Pokemon - Masters Arena &amp; Dino Island).bin" size="832723248" crc="72c978c8" md5="21af905a5ddb6a9c9dbb7f89c7d63bd7" sha1="2dc4923c0d1ac655b4917bc548b3acb97f008afc"/>
 	</game>
+	<game name="Ultimate Games for Boyz 3 (USA) (Disc 2)" id="141521">
+		<category>Games</category>
+		<description>Ultimate Games for Boyz 3 (USA) (Disc 2)</description>
+		<rom name="Ultimate Games for Boyz 3 (USA) (Disc 2).cue" size="106" crc="b6c374a9" md5="3508369ae55ee5a8b49417b491dbfc0a" sha1="55b007d0c3f541f2954e6d81eb8be0dac3ca4eca"/>
+		<rom name="Ultimate Games for Boyz 3 (USA) (Disc 2).bin" size="395575824" crc="4a036eea" md5="99508dd5dad9f31df95a6c71beec27f3" sha1="6f579970db2f11866f8e8614f2ae6e24a6023608"/>
+	</game>
 	<game name="Ultimate Games for Girls 2 (USA) (Disc 2) (My Fantasy Wedding &amp; Hello Kitty - Dream Carnival)" id="115774">
 		<category>Games</category>
 		<serial>P/N: 10476/2</serial>
@@ -484573,6 +484841,14 @@
 		<rom name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2004-09-09).cue" size="130" crc="73c7d850" md5="c6c235d4e8fb75ca144d5322669ac0f7" sha1="1488919e9d946e08ab320d8cbe50bfee81df3ee3"/>
 		<rom name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2004-09-09).bin" size="757663872" crc="d1c77e50" md5="2dba4b4a3436963bc1193662ed0a9646" sha1="5178637647fb225fa2e6ed3c347e48c77d74147b"/>
 	</game>
+	<game name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2004-09-09) (Alt)" id="141497">
+		<category>Games</category>
+		<serial>S1003043</serial>
+		<version>1.00</version>
+		<description>WarCraft III: Reign of Chaos (Germany) (Rerelease) (2004-09-09) (Alt)</description>
+		<rom name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2004-09-09) (Alt).cue" size="136" crc="276218cd" md5="c74dac02a0b3cfd9c505f9e79a3180fc" sha1="a006a4881189be21718091b5a32149bfde6fe9ed"/>
+		<rom name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2004-09-09) (Alt).bin" size="757663872" crc="badc5c46" md5="eeb36f00c55264ecc66e2327db502bd9" sha1="c4b06885926d697fabaa5c611805b8cdd40e38b7"/>
+	</game>
 	<game name="WarCraft III - Reign of Chaos (Germany) (Rerelease) (2008-02-19)" id="119572">
 		<category>Games</category>
 		<serial>S1069501</serial>
@@ -486463,6 +486739,13 @@
 		<rom name="Warlords Battlecry II (Italy) (Covermount).cue" size="108" crc="4823b36a" md5="673f8b6df48f48c9f5b06fc4e53178f2" sha1="3e52fda0c2ee801e8680a540fce2c7c5cfd54755"/>
 		<rom name="Warlords Battlecry II (Italy) (Covermount).bin" size="753813648" crc="942a0335" md5="775c7cd1164ec984c23223d78edb2153" sha1="2e7edf61d0af80b4afd7568f659e55664b9f1ca9"/>
 	</game>
+	<game name="Warlords Battlecry II (Netherlands)" id="141500">
+		<category>Games</category>
+		<version>1.00</version>
+		<description>Warlords Battlecry II (Netherlands)</description>
+		<rom name="Warlords Battlecry II (Netherlands).cue" size="101" crc="a719467e" md5="02402a50fd7fdcad6ef9bc548f4f3ca9" sha1="cb00564d1b8a980a9f5fbe8cad34dcf46c2e9963"/>
+		<rom name="Warlords Battlecry II (Netherlands).bin" size="789239472" crc="60bb2929" md5="38c28117a1acd89501c9e7a26875fdc4" sha1="c294f4cd700d05e0dad33ff69996787fdfded926"/>
+	</game>
 	<game name="Warlords Battlecry II (Portugal) (Rerelease)" id="25183">
 		<category>Games</category>
 		<version>1.00</version>
@@ -487091,6 +487374,22 @@
 		<rom name="Warzone 2100 (Japan) (Disc 2) (Track 4).bin" size="3880800" crc="ac0aa2db" md5="d1b5407d0587ca64b39ec27708c2f945" sha1="71ce63a8b31ebe2d8461d9202fb5b038c7cc4c76"/>
 		<rom name="Warzone 2100 (Japan) (Disc 2) (Track 5).bin" size="140807184" crc="96c3a722" md5="4c8ed9bd08dc01e9269a2f8eb9ebe18a" sha1="f2119a47af0efcbe0b9fab6bccafad2b7b538c46"/>
 		<rom name="Warzone 2100 (Japan) (Disc 2) (Track 6).bin" size="3010560" crc="94c9552a" md5="96ad600a9a3bdf38c53ca8c8385cf032" sha1="afed30136289f1274e58cb79e8c5922845bb357f"/>
+	</game>
+	<game name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 1) (Sold Out Software)" id="141501">
+		<category>Games</category>
+		<serial>MMICDR 5800</serial>
+		<version>1.0</version>
+		<description>Warzone 2100 (Netherlands) (En,Es,It) (Disc 1) (Sold Out Software)</description>
+		<rom name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 1) (Sold Out Software).cue" size="132" crc="98669425" md5="e7ffb38c5744f2da0ac9c561274506fe" sha1="fd5da68b1d194a52976df7b7d0db76aba2f3c5a6"/>
+		<rom name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 1) (Sold Out Software).bin" size="695763936" crc="152ceea5" md5="87da6de5efa2f80f70cef3824b0fd381" sha1="e3eb55ae64bae59cf59afa7292e77b91898f6b33"/>
+	</game>
+	<game name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 2) (Sold Out Software)" id="141502">
+		<category>Games</category>
+		<serial>MMICDR 5800</serial>
+		<version>1.0</version>
+		<description>Warzone 2100 (Netherlands) (En,Es,It) (Disc 2) (Sold Out Software)</description>
+		<rom name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 2) (Sold Out Software).cue" size="132" crc="18b5b1ab" md5="92dfbfa625ca12a0a7d7d4eb76435e7f" sha1="8cd96f08e178973db84a12fac6eaf1448005e9b7"/>
+		<rom name="Warzone 2100 (Netherlands) (En,Es,It) (Disc 2) (Sold Out Software).bin" size="571091472" crc="26c8c53b" md5="f5d71e3dbecc06baa794216d248ed0a6" sha1="76d81b3236da42472e23f5e68f6aaf91eb49a785"/>
 	</game>
 	<game name="Warzone 2100 (USA) (Beta) (1999-01-05)" id="107993">
 		<category>Preproduction</category>
@@ -495422,13 +495721,6 @@
 		<description>World of WarCraft (Europe) (En,Fr,De,Es) (Rerelease) (v3.0.1.8874)</description>
 		<rom name="World of WarCraft (Europe) (En,Fr,De,Es) (Rerelease) (v3.0.1.8874).iso" size="7809794048" crc="d35964f7" md5="58c5db31851ab0ce31c86ecd8cd766f5" sha1="1e74f7f43dc4c226c35187f83f6f837cf4a714dd"/>
 	</game>
-	<game name="World of WarCraft (Europe) (En,Fr,De,Es,Ru) (Disc 1) (Rerelease) (v3.1.0.9767)" id="139090">
-		<category>Games</category>
-		<serial>S2143012</serial>
-		<version>3.1.0.9767</version>
-		<description>World of WarCraft (Europe) (En,Fr,De,Es,Ru) (Disc 1) (Rerelease) (v3.1.0.9767)</description>
-		<rom name="World of WarCraft (Europe) (En,Fr,De,Es,Ru) (Disc 1) (Rerelease) (v3.1.0.9767).iso" size="7540375552" crc="743f42f2" md5="a98047115d8e4eb687db726d99b2df51" sha1="0d1a747fc849fe98e6464ff89e3ce5574e454509"/>
-	</game>
 	<game name="World of WarCraft (France) (Disc 1)" id="114978">
 		<category>Games</category>
 		<serial>S0103703</serial>
@@ -495696,6 +495988,13 @@
 		<version>3.1.0.9767</version>
 		<description>World of WarCraft (USA) (DVD-ROM) (v3.1.0)</description>
 		<rom name="World of WarCraft (USA) (DVD-ROM) (v3.1.0).iso" size="8238628864" crc="ad20f0de" md5="92e4d9e97bf2b95a6fdc4c12e7c2f863" sha1="e66ce0aa06d7698ef075ef17d032a67aabd9056d"/>
+	</game>
+	<game name="World of WarCraft - Battle Chest (Europe) (En,Fr,De,Es,Ru) (Game DVD)" id="139090">
+		<category>Games</category>
+		<serial>S2143012</serial>
+		<version>3.1.0.9767</version>
+		<description>World of WarCraft: Battle Chest (Europe) (En,Fr,De,Es,Ru) (Game DVD)</description>
+		<rom name="World of WarCraft - Battle Chest (Europe) (En,Fr,De,Es,Ru) (Game DVD).iso" size="7540375552" crc="743f42f2" md5="a98047115d8e4eb687db726d99b2df51" sha1="0d1a747fc849fe98e6464ff89e3ce5574e454509"/>
 	</game>
 	<game name="World of WarCraft - Battle Chest (USA) (Game DVD)" id="61960">
 		<category>Games</category>
@@ -498063,6 +498362,13 @@
 		<version>1.0</version>
 		<description>WRC 2: FIA World Rally Championship (Europe) (En,Fr,De,Es,It)</description>
 		<rom name="WRC 2 - FIA World Rally Championship (Europe) (En,Fr,De,Es,It).iso" size="4088856576" crc="b9b95324" md5="23a73c62bd790df9ebb33050b7e538fb" sha1="4a2f6655349cacc138eb852f23f1bfa1c94dac21"/>
+	</game>
+	<game name="WRC 3 - FIA World Rally Championship (Europe) (En,Fr,De,It,Sv)" id="141494">
+		<category>Games</category>
+		<serial>WRC32012RPC</serial>
+		<version>1.0</version>
+		<description>WRC 3: FIA World Rally Championship (Europe) (En,Fr,De,It,Sv)</description>
+		<rom name="WRC 3 - FIA World Rally Championship (Europe) (En,Fr,De,It,Sv).iso" size="4586426368" crc="f99ec53c" md5="ff2bd623d87c8f5a5ad70ac7250b7043" sha1="78ce15ba96a30a1ce7c97fc7fd34d8f7b33f4642"/>
 	</game>
 	<game name="WRC 3 - The Official Game of the FIA World Rally Championship (Europe) (Press Materials - October 2003)" id="69566">
 		<category>Multimedia</category>
